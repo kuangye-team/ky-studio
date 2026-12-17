@@ -1,0 +1,99 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:fastvideo-fasth3-8step-v2-pruned",
+            "family": "MiniMax",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:fastvideo-fasth3-8step-v2-pruned:bf16",
+                    "name": "fastvideo_fasth3_8step_v2_pruned_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 44079246824,
+                    "sources": [
+                        {
+                            "project": "huggingface:FastVideo/FastVideo-FastH3-Comfy",
+                            "url": "https://huggingface.co/FastVideo/FastVideo-FastH3-Comfy/resolve/main/diffusion_models/fastvideo_fasth3_8step_v2_pruned_bf16.safetensors",
+                            "sha256": "d44a963fc56784dc38696a40680e6aa17c6b221e80a32f01d33f9a3ccc3a2ebd"
+                        },
+                        {
+                            "project": "modelscope:FastVideo/FastVideo-FastH3-Comfy",
+                            "url": "https://modelscope.cn/models/FastVideo/FastVideo-FastH3-Comfy/resolve/master/diffusion_models/fastvideo_fasth3_8step_v2_pruned_bf16.safetensors",
+                            "sha256": "d44a963fc56784dc38696a40680e6aa17c6b221e80a32f01d33f9a3ccc3a2ebd"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/b8/5f/5a/b85f5a556082e8488efb5cc205c13814"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:fastvideo-fasth3-8step-v2-pruned:int8_convrot",
+                    "name": "fastvideo_fasth3_8step_v2_pruned_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 22128378696,
+                    "sources": [
+                        {
+                            "project": "huggingface:FastVideo/FastVideo-FastH3-Comfy",
+                            "url": "https://huggingface.co/FastVideo/FastVideo-FastH3-Comfy/resolve/main/diffusion_models/fastvideo_fasth3_8step_v2_pruned_int8_convrot.safetensors",
+                            "sha256": "0922785978dc9bfe1adf27d8b291b0ca763f9f165f882e6cb297c72fbb6deda8"
+                        },
+                        {
+                            "project": "modelscope:FastVideo/FastVideo-FastH3-Comfy",
+                            "url": "https://modelscope.cn/models/FastVideo/FastVideo-FastH3-Comfy/resolve/master/diffusion_models/fastvideo_fasth3_8step_v2_pruned_int8_convrot.safetensors",
+                            "sha256": "0922785978dc9bfe1adf27d8b291b0ca763f9f165f882e6cb297c72fbb6deda8"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/97/de/0a/97de0ad1b814569d95d71252e0c60b0f"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:fastvideo-fasth3-8step-v2-pruned:nvfp4",
+                    "name": "fastvideo_fasth3_8step_v2_pruned_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 13612462670,
+                    "sources": [
+                        {
+                            "project": "huggingface:FastVideo/FastVideo-FastH3-8-Step-V2-NVFP4-Comfy",
+                            "url": "https://huggingface.co/FastVideo/FastVideo-FastH3-8-Step-V2-NVFP4-Comfy/resolve/994a40beb8c8f15739e4f0fad96aec101bb7123c/diffusion_models/fastvideo_fasth3_8step_v2_pruned_nvfp4.safetensors",
+                            "sha256": "49371f21b546e59813984938a1b4fbea9348eb5003e07a01d48083efcc5a1d94"
+                        },
+                        {
+                            "project": "modelscope:FastVideo/FastVideo-FastH3-8-Step-V2-NVFP4-Comfy",
+                            "url": "https://modelscope.cn/models/FastVideo/FastVideo-FastH3-8-Step-V2-NVFP4-Comfy/resolve/master/diffusion_models/fastvideo_fasth3_8step_v2_pruned_nvfp4.safetensors",
+                            "sha256": "49371f21b546e59813984938a1b4fbea9348eb5003e07a01d48083efcc5a1d94"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/97/7d/5b/977d5bc74ae77acb0d6c88ac861954a7"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:fastvideo-fasth3-8step-v2-pruned:q4_k_m",
+                    "name": "fastvideo_fasth3_8step_v2_pruned-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 13613532704,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/FastVideo-FastH3-8-Step-V2-ComfyUI-GGUF",
+                            "url": "https://huggingface.co/vantagewithai/FastVideo-FastH3-8-Step-V2-ComfyUI-GGUF/resolve/448ffec4210efe431a6b4a945672d88aea5f25f4/fastvideo_fasth3_8step_v2_pruned-Q4_K_M.gguf",
+                            "sha256": "2f2bb5b1c3e55782ceeda1cf4620cae97c748620001c6e35e85f5e71e5a478cc"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/FastVideo-FastH3-8-Step-V2-ComfyUI-GGUF",
+                            "url": "https://modelscope.cn/models/vantagewithai/FastVideo-FastH3-8-Step-V2-ComfyUI-GGUF/resolve/master/fastvideo_fasth3_8step_v2_pruned-Q4_K_M.gguf",
+                            "sha256": "2f2bb5b1c3e55782ceeda1cf4620cae97c748620001c6e35e85f5e71e5a478cc"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

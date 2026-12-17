@@ -1,0 +1,237 @@
+{
+  "264": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "umt5_xxl_int8_convrot.safetensors",
+      "type": "wan",
+      "device": "default"
+    }
+  },
+  "265": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "Wan2_1_VAE_bf16.safetensors"
+    }
+  },
+  "284": {
+    "class_type": "StringConcatenate",
+    "inputs": {
+      "string_a": "You are a helpful assistant specialized in text-to-video generation.",
+      "string_b": "The light shifts to soft golden evening light.",
+      "delimiter": " "
+    }
+  },
+  "280": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "264",
+        0
+      ],
+      "text": [
+        "284",
+        0
+      ]
+    }
+  },
+  "267": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "264",
+        0
+      ],
+      "text": "oversaturated colors, overexposure, blurry details, subtitles, worst quality, low quality, deformities, extra limbs"
+    }
+  },
+  "270": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "wan2.2_bernini_r_high_noise_fp8_scaled.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "272": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "wan2.2_bernini_r_low_noise_fp8_scaled.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "271": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "lora_name": "lightx2v_T2V_14B_cfg_step_distill_v2_lora_rank64_bf16.safetensors",
+      "model": [
+        "270",
+        0
+      ],
+      "strength_model": 3
+    }
+  },
+  "266": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "lora_name": "lightx2v_T2V_14B_cfg_step_distill_v2_lora_rank64_bf16.safetensors",
+      "model": [
+        "272",
+        0
+      ],
+      "strength_model": 1.5
+    }
+  },
+  "278": {
+    "class_type": "BerniniConditioning",
+    "inputs": {
+      "positive": [
+        "280",
+        0
+      ],
+      "negative": [
+        "267",
+        0
+      ],
+      "vae": [
+        "265",
+        0
+      ],
+      "width": 832,
+      "height": 480,
+      "length": 81,
+      "batch_size": 1,
+      "ref_max_size": 848
+    }
+  },
+  "276": {
+    "class_type": "BasicScheduler",
+    "inputs": {
+      "model": [
+        "272",
+        0
+      ],
+      "scheduler": "simple",
+      "steps": 6,
+      "denoise": 1
+    }
+  },
+  "268": {
+    "class_type": "SplitSigmas",
+    "inputs": {
+      "sigmas": [
+        "276",
+        0
+      ],
+      "step": 3
+    }
+  },
+  "269": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "res_multistep"
+    }
+  },
+  "275": {
+    "class_type": "SamplerCustom",
+    "inputs": {
+      "model": [
+        "271",
+        0
+      ],
+      "add_noise": true,
+      "noise_seed": 42,
+      "cfg": 1,
+      "positive": [
+        "278",
+        0
+      ],
+      "negative": [
+        "278",
+        1
+      ],
+      "sampler": [
+        "269",
+        0
+      ],
+      "sigmas": [
+        "268",
+        0
+      ],
+      "latent_image": [
+        "278",
+        2
+      ]
+    }
+  },
+  "277": {
+    "class_type": "SamplerCustom",
+    "inputs": {
+      "model": [
+        "266",
+        0
+      ],
+      "add_noise": false,
+      "noise_seed": 0,
+      "cfg": 1,
+      "positive": [
+        "278",
+        0
+      ],
+      "negative": [
+        "278",
+        1
+      ],
+      "sampler": [
+        "269",
+        0
+      ],
+      "sigmas": [
+        "268",
+        1
+      ],
+      "latent_image": [
+        "275",
+        0
+      ]
+    }
+  },
+  "273": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "277",
+        0
+      ],
+      "vae": [
+        "265",
+        0
+      ]
+    }
+  },
+  "290": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "fps": 16,
+      "images": [
+        "273",
+        0
+      ],
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "chroma_subsampling": "auto",
+      "codec": "none"
+    }
+  },
+  "291": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "290",
+        0
+      ],
+      "filename_prefix": "t2v/bernini-r",
+      "format": "mp4",
+      "format.codec": "auto",
+      "codec": "auto"
+    }
+  }
+}

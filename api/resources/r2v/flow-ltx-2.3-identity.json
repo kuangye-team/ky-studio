@@ -1,0 +1,584 @@
+{
+  "269": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "vintage_thinker.png"
+    }
+  },
+  "276": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": "ltx23_reference_audio.mp3"
+    }
+  },
+  "341": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "filename_prefix": "r2v/ltx-2.3-identity",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "312",
+        0
+      ]
+    }
+  },
+  "285": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 42
+    }
+  },
+  "286": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 597157848195547
+    }
+  },
+  "287": {
+    "class_type": "LTXVConcatAVLatent",
+    "inputs": {
+      "video_latent": [
+        "296",
+        0
+      ],
+      "audio_latent": [
+        "309",
+        1
+      ]
+    }
+  },
+  "288": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler"
+    }
+  },
+  "289": {
+    "class_type": "ManualSigmas",
+    "inputs": {
+      "sigmas": "0.85, 0.7250, 0.4219, 0.0"
+    }
+  },
+  "290": {
+    "class_type": "CFGGuider",
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "293",
+        0
+      ],
+      "positive": [
+        "292",
+        0
+      ],
+      "negative": [
+        "292",
+        1
+      ]
+    }
+  },
+  "291": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "286",
+        0
+      ],
+      "guider": [
+        "315",
+        0
+      ],
+      "sampler": [
+        "298",
+        0
+      ],
+      "sigmas": [
+        "308",
+        0
+      ],
+      "latent_image": [
+        "326",
+        0
+      ]
+    }
+  },
+  "292": {
+    "class_type": "LTXVCropGuides",
+    "inputs": {
+      "positive": [
+        "307",
+        0
+      ],
+      "negative": [
+        "307",
+        1
+      ],
+      "latent": [
+        "309",
+        0
+      ]
+    }
+  },
+  "295": {
+    "class_type": "LTXVLatentUpsampler",
+    "inputs": {
+      "samples": [
+        "309",
+        0
+      ],
+      "upscale_model": [
+        "313",
+        0
+      ],
+      "vae": [
+        "317",
+        2
+      ]
+    }
+  },
+  "296": {
+    "class_type": "LTXVImgToVideoInplace",
+    "inputs": {
+      "strength": 1,
+      "bypass": false,
+      "vae": [
+        "317",
+        2
+      ],
+      "image": [
+        "334",
+        0
+      ],
+      "latent": [
+        "295",
+        0
+      ]
+    }
+  },
+  "298": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler"
+    }
+  },
+  "303": {
+    "class_type": "LTXVAudioVAEDecode",
+    "inputs": {
+      "samples": [
+        "311",
+        1
+      ],
+      "audio_vae": [
+        "335",
+        0
+      ]
+    }
+  },
+  "306": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": [
+        "319",
+        0
+      ],
+      "clip": [
+        "318",
+        0
+      ]
+    }
+  },
+  "307": {
+    "class_type": "LTXVConditioning",
+    "inputs": {
+      "frame_rate": [
+        "304",
+        0
+      ],
+      "positive": [
+        "349",
+        1
+      ],
+      "negative": [
+        "349",
+        2
+      ]
+    }
+  },
+  "308": {
+    "class_type": "ManualSigmas",
+    "inputs": {
+      "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+    }
+  },
+  "309": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "291",
+        0
+      ]
+    }
+  },
+  "310": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "285",
+        0
+      ],
+      "guider": [
+        "290",
+        0
+      ],
+      "sampler": [
+        "288",
+        0
+      ],
+      "sigmas": [
+        "289",
+        0
+      ],
+      "latent_image": [
+        "287",
+        0
+      ]
+    }
+  },
+  "311": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "310",
+        0
+      ]
+    }
+  },
+  "314": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "pc game, console game, video game, cartoon, childish, ugly",
+      "clip": [
+        "318",
+        0
+      ]
+    }
+  },
+  "315": {
+    "class_type": "CFGGuider",
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "349",
+        0
+      ],
+      "positive": [
+        "307",
+        0
+      ],
+      "negative": [
+        "307",
+        1
+      ]
+    }
+  },
+  "316": {
+    "class_type": "VAEDecodeTiled",
+    "inputs": {
+      "tile_size": 768,
+      "overlap": 64,
+      "temporal_size": 4096,
+      "temporal_overlap": 4,
+      "samples": [
+        "311",
+        0
+      ],
+      "vae": [
+        "317",
+        2
+      ]
+    }
+  },
+  "325": {
+    "class_type": "LTXVImgToVideoInplace",
+    "inputs": {
+      "strength": 0.7,
+      "bypass": false,
+      "vae": [
+        "317",
+        2
+      ],
+      "image": [
+        "334",
+        0
+      ],
+      "latent": [
+        "302",
+        0
+      ]
+    }
+  },
+  "330": {
+    "class_type": "PrimitiveInt",
+    "inputs": {
+      "value": 1280
+    }
+  },
+  "335": {
+    "class_type": "LTXVAudioVAELoader",
+    "inputs": {
+      "ckpt_name": "ltx-2.3-22b-dev-fp8.safetensors"
+    }
+  },
+  "334": {
+    "class_type": "LTXVPreprocess",
+    "inputs": {
+      "img_compression": 18,
+      "image": [
+        "356",
+        0
+      ]
+    }
+  },
+  "301": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "a/2",
+      "values.a": [
+        "324",
+        0
+      ]
+    }
+  },
+  "299": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "a/2",
+      "values.a": [
+        "330",
+        0
+      ]
+    }
+  },
+  "304": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "a",
+      "values.a": [
+        "323",
+        0
+      ]
+    }
+  },
+  "312": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "fps": [
+        "304",
+        0
+      ],
+      "bit_depth": 8,
+      "color_space": "sRGB",
+      "chroma_subsampling": "auto",
+      "codec": "none",
+      "images": [
+        "316",
+        0
+      ],
+      "audio": [
+        "303",
+        0
+      ]
+    }
+  },
+  "331": {
+    "class_type": "PrimitiveFloat",
+    "inputs": {
+      "value": 10
+    }
+  },
+  "323": {
+    "class_type": "PrimitiveInt",
+    "inputs": {
+      "value": 25
+    }
+  },
+  "302": {
+    "class_type": "EmptyLTXVLatentVideo",
+    "inputs": {
+      "width": [
+        "299",
+        1
+      ],
+      "height": [
+        "301",
+        1
+      ],
+      "length": [
+        "329",
+        1
+      ],
+      "batch_size": 1
+    }
+  },
+  "329": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "a * b + 1",
+      "values.a": [
+        "331",
+        0
+      ],
+      "values.b": [
+        "323",
+        0
+      ]
+    }
+  },
+  "324": {
+    "class_type": "PrimitiveInt",
+    "inputs": {
+      "value": 720
+    }
+  },
+  "326": {
+    "class_type": "LTXVConcatAVLatent",
+    "inputs": {
+      "video_latent": [
+        "325",
+        0
+      ],
+      "audio_latent": [
+        "348",
+        0
+      ]
+    }
+  },
+  "313": {
+    "class_type": "LatentUpscaleModelLoader",
+    "inputs": {
+      "model_name": "ltx-2.3-spatial-upscaler-x2-1.1.safetensors"
+    }
+  },
+  "293": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "lora_name": "ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors",
+      "strength_model": 0.5,
+      "model": [
+        "317",
+        0
+      ]
+    }
+  },
+  "317": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "ltx-2.3-22b-dev-fp8.safetensors"
+    }
+  },
+  "318": {
+    "class_type": "LTXAVTextEncoderLoader",
+    "inputs": {
+      "text_encoder": "gemma_3_12B_it_fp4_mixed.safetensors",
+      "ckpt_name": "ltx-2.3-22b-dev-fp8.safetensors",
+      "device": "default"
+    }
+  },
+  "319": {
+    "class_type": "PrimitiveStringMultiline",
+    "inputs": {
+      "value": "[VISUAL]: A close shot of the person from the reference image looking out across the lake. [SPEECH]: The lake is quiet this morning. [SOUNDS]: Birdsong and gentle wind."
+    }
+  },
+  "297": {
+    "class_type": "ResizeImageMaskNode",
+    "inputs": {
+      "resize_type": "scale dimensions",
+      "resize_type.width": [
+        "330",
+        0
+      ],
+      "resize_type.height": [
+        "324",
+        0
+      ],
+      "resize_type.crop": "center",
+      "scale_method": "lanczos",
+      "input": [
+        "269",
+        0
+      ]
+    }
+  },
+  "346": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "lora_name": "ltx-2.3-id-lora-talkvid-3k.safetensors",
+      "strength_model": 1,
+      "model": [
+        "293",
+        0
+      ]
+    }
+  },
+  "348": {
+    "class_type": "LTXVEmptyLatentAudio",
+    "inputs": {
+      "frames_number": [
+        "329",
+        1
+      ],
+      "frame_rate": [
+        "304",
+        1
+      ],
+      "batch_size": 1,
+      "audio_vae": [
+        "335",
+        0
+      ]
+    }
+  },
+  "349": {
+    "class_type": "LTXVReferenceAudio",
+    "inputs": {
+      "identity_guidance_scale": 3,
+      "start_percent": 0,
+      "end_percent": 1,
+      "model": [
+        "346",
+        0
+      ],
+      "positive": [
+        "306",
+        0
+      ],
+      "negative": [
+        "314",
+        0
+      ],
+      "reference_audio": [
+        "276",
+        0
+      ],
+      "audio_vae": [
+        "335",
+        0
+      ]
+    }
+  },
+  "356": {
+    "class_type": "ResizeImageMaskNode",
+    "inputs": {
+      "resize_type": "scale longer dimension",
+      "resize_type.longer_size": 1536,
+      "scale_method": "lanczos",
+      "input": [
+        "297",
+        0
+      ]
+    }
+  }
+}

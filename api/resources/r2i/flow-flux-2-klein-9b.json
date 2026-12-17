@@ -1,0 +1,223 @@
+{
+  "1": {
+    "class_type": "PrimitiveStringMultiline",
+    "inputs": {
+      "value": "A city lifestyle magazine cover. Use the person’s short hair from Image 1, the denim texture from Image 2, and the warm yellow tones from Image 3. The person leans against the window of a corner café."
+    }
+  },
+  "2": {
+    "class_type": "ResolutionSelector",
+    "inputs": {
+      "aspect_ratio": "1:1 (Square)",
+      "megapixels": 1,
+      "multiple": 16
+    }
+  },
+  "3": {
+    "class_type": "PrimitiveInt",
+    "inputs": {
+      "value": 42
+    }
+  },
+  "20": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "21": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "211",
+        0
+      ],
+      "vae": [
+        "20",
+        0
+      ]
+    }
+  },
+  "22": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "r2i/flux-2-klein-9b",
+      "images": [
+        "21",
+        0
+      ]
+    }
+  },
+  "201": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "202": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen_3_8b_int8_convrot.safetensors",
+      "type": "flux2",
+      "device": "default"
+    }
+  },
+  "204": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": [
+        "1",
+        0
+      ],
+      "clip": [
+        "202",
+        0
+      ]
+    }
+  },
+  "206": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "204",
+        0
+      ]
+    }
+  },
+  "207": {
+    "class_type": "CFGGuider",
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "201",
+        0
+      ],
+      "positive": [
+        "750",
+        0
+      ],
+      "negative": [
+        "750",
+        1
+      ]
+    }
+  },
+  "208": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler"
+    }
+  },
+  "209": {
+    "class_type": "Flux2Scheduler",
+    "inputs": {
+      "steps": 4,
+      "width": [
+        "2",
+        0
+      ],
+      "height": [
+        "2",
+        1
+      ]
+    }
+  },
+  "210": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": [
+        "3",
+        0
+      ]
+    }
+  },
+  "211": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "210",
+        0
+      ],
+      "guider": [
+        "207",
+        0
+      ],
+      "sampler": [
+        "208",
+        0
+      ],
+      "sigmas": [
+        "209",
+        0
+      ],
+      "latent_image": [
+        "751",
+        0
+      ]
+    }
+  },
+  "724": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "portrait_model_denim.png"
+    }
+  },
+  "725": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "clothing_light_blue_denim_shirt.png"
+    }
+  },
+  "740": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "vintage_yellow_taxi.png"
+    }
+  },
+  "750": {
+    "class_type": "ReferenceMultiLatent",
+    "inputs": {
+      "resolution": "resize",
+      "resolution.megapixels": 1,
+      "positive": [
+        "204",
+        0
+      ],
+      "negative": [
+        "206",
+        0
+      ],
+      "vae": [
+        "20",
+        0
+      ],
+      "images.image0": [
+        "724",
+        0
+      ],
+      "images.image1": [
+        "725",
+        0
+      ],
+      "images.image2": [
+        "740",
+        0
+      ]
+    }
+  },
+  "751": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": [
+        "2",
+        0
+      ],
+      "height": [
+        "2",
+        1
+      ],
+      "batch_size": 1
+    }
+  }
+}

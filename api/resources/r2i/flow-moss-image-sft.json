@@ -1,0 +1,283 @@
+{
+  "55": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "example.png"
+    }
+  },
+  "77": {
+    "class_type": "ImageScaleToTotalPixels",
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 1,
+      "resolution_steps": 16,
+      "image": [
+        "55",
+        0
+      ]
+    }
+  },
+  "73": {
+    "class_type": "LoadMoGeModel",
+    "inputs": {
+      "model_name": "moge_3_vitg_fp16.safetensors"
+    }
+  },
+  "74": {
+    "class_type": "MoGeInference",
+    "inputs": {
+      "resolution_level": 9,
+      "fov_x_degrees": 0,
+      "batch_size": 4,
+      "force_projection": true,
+      "apply_mask": true,
+      "refine_steps": 3,
+      "moge_model": [
+        "73",
+        0
+      ],
+      "image": [
+        "77",
+        0
+      ]
+    }
+  },
+  "75": {
+    "class_type": "MoGeRender",
+    "inputs": {
+      "output": "depth",
+      "moge_geometry": [
+        "74",
+        0
+      ]
+    }
+  },
+  "61": {
+    "class_type": "GetImageSize",
+    "inputs": {
+      "image": [
+        "77",
+        0
+      ]
+    }
+  },
+  "54": {
+    "class_type": "EmptyLatentImage",
+    "inputs": {
+      "width": [
+        "61",
+        0
+      ],
+      "height": [
+        "61",
+        1
+      ],
+      "batch_size": 1
+    }
+  },
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "moss_image_sft_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "49": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "lora_name": "moss_image_color_depth_control.safetensors",
+      "strength_model": 1,
+      "model": [
+        "1",
+        0
+      ]
+    }
+  },
+  "16": {
+    "class_type": "TemporalScoreRescaling",
+    "inputs": {
+      "tsr_k": 0.95,
+      "tsr_sigma": 1,
+      "model": [
+        "49",
+        0
+      ]
+    }
+  },
+  "36": {
+    "class_type": "ModelSamplingAuraFlow",
+    "inputs": {
+      "shift": 5,
+      "sampling": "flow",
+      "model": [
+        "16",
+        0
+      ]
+    }
+  },
+  "2": {
+    "class_type": "SkipLayerGuidanceDiTSimple",
+    "inputs": {
+      "double_layers": "",
+      "single_layers": "24",
+      "start_percent": 0,
+      "end_percent": 1,
+      "model": [
+        "36",
+        0
+      ]
+    }
+  },
+  "3": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+      "type": "moss_image",
+      "device": "default"
+    }
+  },
+  "4": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae_small.safetensors"
+    }
+  },
+  "10": {
+    "class_type": "PrimitiveStringMultiline",
+    "inputs": {
+      "value": "On an old street at dusk, warm light outlines a person in a soft navy coat."
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": [
+        "10",
+        0
+      ],
+      "clip": [
+        "3",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact",
+      "clip": [
+        "3",
+        0
+      ]
+    }
+  },
+  "53": {
+    "class_type": "MOSSImageControl",
+    "inputs": {
+      "strength": 1,
+      "start_percent": 0,
+      "end_percent": 0.6,
+      "positive": [
+        "5",
+        0
+      ],
+      "negative": [
+        "6",
+        0
+      ],
+      "vae": [
+        "4",
+        0
+      ],
+      "depth_map": [
+        "75",
+        0
+      ]
+    }
+  },
+  "21": {
+    "class_type": "SamplerER_SDE",
+    "inputs": {
+      "solver_type": "ER-SDE",
+      "max_stage": 3,
+      "eta": 1,
+      "s_noise": 1.05
+    }
+  },
+  "22": {
+    "class_type": "BasicScheduler",
+    "inputs": {
+      "scheduler": "simple",
+      "steps": 25,
+      "denoise": 1,
+      "model": [
+        "2",
+        0
+      ]
+    }
+  },
+  "12": {
+    "class_type": "PrimitiveInt",
+    "inputs": {
+      "value": 42
+    }
+  },
+  "20": {
+    "class_type": "SamplerCustom",
+    "inputs": {
+      "add_noise": true,
+      "noise_seed": [
+        "12",
+        0
+      ],
+      "cfg": 3,
+      "model": [
+        "2",
+        0
+      ],
+      "positive": [
+        "53",
+        0
+      ],
+      "negative": [
+        "53",
+        1
+      ],
+      "sampler": [
+        "21",
+        0
+      ],
+      "sigmas": [
+        "22",
+        0
+      ],
+      "latent_image": [
+        "54",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "20",
+        0
+      ],
+      "vae": [
+        "4",
+        0
+      ]
+    }
+  },
+  "85": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "r2i/moss-image-sft",
+      "images": [
+        "9",
+        0
+      ]
+    }
+  }
+}

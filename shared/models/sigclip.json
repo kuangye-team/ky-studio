@@ -1,0 +1,34 @@
+{
+    "models": [
+        {
+            "id": "clip_vision:sigclip-vision-patch14-384",
+            "family": "SigLIP",
+            "directory": "clip_vision",
+            "files": [
+                {
+                    "id": "clip_vision:sigclip-vision-patch14-384:f16",
+                    "name": "sigclip_vision_patch14_384.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 856505640,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/sigclip_vision_384",
+                            "url": "https://huggingface.co/Comfy-Org/sigclip_vision_384/resolve/main/sigclip_vision_patch14_384.safetensors",
+                            "sha256": "1fee501deabac72f0ed17610307d7131e3e9d1e838d0363aa3c2b97a6e03fb33"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/sigclip_vision_384",
+                            "url": "https://modelscope.cn/models/Comfy-Org/sigclip_vision_384/resolve/master/sigclip_vision_patch14_384.safetensors",
+                            "sha256": "1fee501deabac72f0ed17610307d7131e3e9d1e838d0363aa3c2b97a6e03fb33"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/fa/29/47/fa294780b168c7d435b1c42b98b4aa6d"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

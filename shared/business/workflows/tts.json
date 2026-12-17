@@ -1,0 +1,60 @@
+{
+  "qwen3-tts": {
+    "series": "qwen3-tts",
+    "model_name": "Qwen3-TTS CustomVoice",
+    "operation": "text_to_speech",
+    "engine_model": {"set": "qwen3-tts-customvoice", "bind": ["3", "model"]},
+    "prompt": [["3", "text"]],
+    "parameters": {
+      "seed": {"bind": [["3", "seed"]], "min": -1, "max": 4294967295, "step": 1, "default": -1},
+      "speaker": {
+        "bind": [["3", "speaker"]],
+        "choices": {
+          "Aiden": "American English · Bright male voice, clear midrange",
+          "Dylan": "Beijing dialect · Clear, natural young male voice",
+          "Eric": "Sichuan dialect · Lively male voice with a hint of rasp",
+          "Ono_Anna": "Japanese · Light, playful female voice",
+          "Ryan": "English · Energetic, rhythmic male voice",
+          "Serena": "Chinese · Soft, warm young female voice",
+          "Sohee": "Korean · Warm, expressive female voice",
+          "Uncle_Fu": "Chinese · Deep, mellow mature male voice",
+          "Vivian": "Chinese · Bright young female voice with a slight edge"
+        }
+      },
+      "voice_description": {"bind": [["3", "voice_description"]]}
+    },
+    "hint": "Choose a preset voice and describe how it should sound."
+  },
+  "voxcpm2": {
+    "series": "voxcpm2",
+    "operation": "text_to_speech",
+    "engine_model": {"set": "voxcpm-model", "bind": ["3", "model"]},
+    "prompt": [["3", "text"]],
+    "parameters": {"seed": {"bind": [["3", "seed"]], "min": -1, "max": 4294967295, "step": 1, "default": -1}}
+  },
+  "breeze-tts-2": {
+    "series": "breeze-tts-2",
+    "operation": "text_to_speech",
+    "engine_model": {"set": "breeze-tts-2", "bind": ["3", "model"]},
+    "prompt": [["3", "text"]],
+    "parameters": {"seed": {"bind": [["3", "seed"]], "min": -1, "max": 4294967295, "step": 1, "default": -1}},
+    "hint": "Write in English or Chinese. Try adding (laugh) or (sigh) to your dialogue."
+  },
+  "stable-audio-3-small-sfx": {
+    "series": "stable-audio-3",
+    "model_name": "Stable Audio 3 Small SFX",
+    "model_parameters": "433M",
+    "operation": "text_to_audio",
+    "files": {
+      "checkpoints:stable-audio-3-small-sfx:fp32": [["25", "ckpt_name"]],
+      "text_encoders:t5gemma-b-b-ul2:bf16": [["26", "clip_name"]]
+    },
+    "prompt": [["6", "text"]],
+    "parameters": {
+      "duration": {"bind": [["11", "seconds"]], "min": 1, "max": 120, "step": 1},
+      "seed": {"bind": [["3", "seed"]], "default": -1}
+    },
+    "placeholder": "For example, rain hits the eaves and distant thunder gradually fades.",
+    "hint": "For sounds such as footsteps and rain. Describe the source, surroundings, and changes in the sound in English."
+  }
+}

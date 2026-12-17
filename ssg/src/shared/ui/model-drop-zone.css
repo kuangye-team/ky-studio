@@ -1,0 +1,30 @@
+.model-drop-zone {
+  position: relative;
+  min-height: 120px;
+}
+.model-drop-zone.is-dragging::after {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  border-radius: 4px;
+  background: #bb405618;
+  pointer-events: none;
+  content: '';
+}
+.model-drop-hint {
+  position: absolute;
+  z-index: 3;
+  bottom: 10px;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transform: translateX(-50%);
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: var(--canvas);
+  background: var(--ink);
+  font-size: 13px;
+  white-space: nowrap;
+  pointer-events: none;
+}

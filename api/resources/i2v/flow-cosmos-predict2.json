@@ -1,0 +1,133 @@
+{
+  "10": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "oldt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "type": "cosmos",
+      "device": "default"
+    }
+  },
+  "15": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "wan_2.1_vae.safetensors"
+    }
+  },
+  "6": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "10",
+        0
+      ],
+      "text": "The camera tracks down the street after a rain shower, with city lights reflecting off the road."
+    }
+  },
+  "7": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "10",
+        0
+      ],
+      "text": ""
+    }
+  },
+  "13": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "cosmos_predict2_2B_video2world_480p_16fps.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "35": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "start.png"
+    }
+  },
+  "34": {
+    "class_type": "CosmosPredict2ImageToVideoLatent",
+    "inputs": {
+      "vae": [
+        "15",
+        0
+      ],
+      "start_image": [
+        "35",
+        0
+      ],
+      "width": 848,
+      "height": 480,
+      "length": 93,
+      "batch_size": 1
+    }
+  },
+  "3": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "13",
+        0
+      ],
+      "positive": [
+        "6",
+        0
+      ],
+      "negative": [
+        "7",
+        0
+      ],
+      "latent_image": [
+        "34",
+        0
+      ],
+      "seed": 42,
+      "steps": 35,
+      "cfg": 4,
+      "sampler_name": "euler",
+      "scheduler": "karras",
+      "denoise": 1
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "3",
+        0
+      ],
+      "vae": [
+        "15",
+        0
+      ]
+    }
+  },
+  "37": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "fps": 16,
+      "images": [
+        "8",
+        0
+      ],
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "chroma_subsampling": "auto",
+      "codec": "none"
+    }
+  },
+  "38": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "37",
+        0
+      ],
+      "filename_prefix": "i2v/cosmos-predict2",
+      "format": "mp4",
+      "format.codec": "auto",
+      "codec": "auto"
+    }
+  }
+}

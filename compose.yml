@@ -1,0 +1,27 @@
+name: ky
+
+# Select one profile with --profile external or --profile gpu.
+# Override the image and mounts so source builds use paths relative to this file.
+services:
+  studio:
+    extends:
+      file: deploy/docker/compose.yml
+      service: studio
+    image: ky-studio:external
+    build:
+      context: .
+      target: external
+    volumes:
+      - &data "${STUDIO_DATA_PATH:-./data}:/data"
+
+  studio-gpu:
+    extends:
+      file: deploy/docker/compose.yml
+      service: studio-gpu
+    image: ky-studio:gpu
+    build:
+      context: .
+      target: gpu
+    volumes:
+      - *data
+      - "${COMFYUI_MODELS_PATH:-./models}:/opt/ComfyUI/models:${COMFYUI_MODELS_MODE:-rw}"

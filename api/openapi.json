@@ -1,0 +1,3215 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "AI Workspace",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/api/auth/session": {
+      "get": {
+        "summary": "Session",
+        "operationId": "session_api_auth_session_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/auth/setup": {
+      "post": {
+        "summary": "Setup",
+        "operationId": "setup_api_auth_setup_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Credentials"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/auth/login": {
+      "post": {
+        "summary": "Login",
+        "operationId": "login_api_auth_login_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Credentials"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/auth/account": {
+      "post": {
+        "summary": "Update account",
+        "operationId": "update_account",
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "username",
+                  "current_password"
+                ],
+                "properties": {
+                  "username": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 64
+                  },
+                  "current_password": {
+                    "type": "string",
+                    "format": "password"
+                  },
+                  "new_password": {
+                    "type": "string",
+                    "format": "password",
+                    "minLength": 8,
+                    "maxLength": 128
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated account",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "username"
+                  ],
+                  "properties": {
+                    "username": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Sign in required"
+          },
+          "422": {
+            "description": "Invalid account details or current password"
+          }
+        }
+      }
+    },
+    "/api/auth/logout": {
+      "post": {
+        "summary": "Logout",
+        "operationId": "logout_api_auth_logout_post",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          }
+        }
+      }
+    },
+    "/api/instances/{instance_id}/public-models": {
+      "post": {
+        "summary": "Prepare Models",
+        "operationId": "prepare_models_api_instances__instance_id__public_models_post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelCheck"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/plugins": {
+      "get": {
+        "summary": "List Plugins",
+        "operationId": "list_plugins_api_instances__instance_id__plugins_get",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["plugins", "network"],
+                  "properties": {
+                    "plugins": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "version": { "type": "string", "description": "Installed release number without a leading v. Omitted when unavailable." }
+                        }
+                      }
+                    },
+                    "network": {
+                      "type": "object",
+                      "properties": {
+                        "current": { "type": ["string", "null"], "description": "Mode reported by the running Manager." },
+                        "saved": { "type": ["string", "null"], "description": "Mode in the installation configuration." },
+                        "editable": { "type": "boolean" },
+                        "running": { "type": "boolean" }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/plugins/network": {
+      "put": {
+        "summary": "Save the plugin manager network mode",
+        "operationId": "save_plugin_network",
+        "parameters": [
+          { "name": "instance_id", "in": "path", "required": true, "schema": { "type": "string" } }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["mode"],
+                "properties": {
+                  "mode": { "type": "string", "enum": ["public", "personal_cloud", "private", "offline"] }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "Mode saved for the next start of ComfyUI." },
+          "409": { "description": "The workspace cannot write this instance's Manager settings." }
+        },
+        "security": [{ "session": [] }]
+      }
+    },
+    "/api/instances/{instance_id}/plugins/{plugin}/{action}": {
+      "post": {
+        "summary": "Change Plugin",
+        "description": "Installing or reinstalling Studio Manager automatically installs speech support on the instance.",
+        "operationId": "change_plugin_api_instances__instance_id__plugins__plugin___action__post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          },
+          {
+            "name": "plugin",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "comfyui-manager",
+                "comfyui-gguf-reboot",
+                "comfyui-studio-manager"
+              ],
+              "type": "string",
+              "title": "Plugin"
+            }
+          },
+          {
+            "name": "action",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "install",
+                "enable",
+                "reinstall",
+                "online_install",
+                "online_reinstall"
+              ],
+              "type": "string",
+              "title": "Action"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Updated plugin status.",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          },
+          "409": {
+            "description": "The instance is busy, the plugin is unavailable or setup failed.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ApiError" } } }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/details": {
+      "get": {
+        "summary": "Details",
+        "operationId": "details_api_instances__instance_id__details_get",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/files/{area}": {
+      "get": {
+        "summary": "List instance files",
+        "operationId": "listInstanceFiles",
+        "parameters": [
+          {"name": "instance_id", "in": "path", "required": true, "schema": {"type": "string"}},
+          {"name": "area", "in": "path", "required": true, "schema": {"type": "string", "enum": ["input", "output"]}},
+          {"name": "folder", "required": false, "schema": {"type": "string"}, "in": "query", "description": "Relative directory to browse."},
+          {
+            "name": "q",
+            "required": false,
+            "schema": {"type": "string", "maxLength": 256},
+            "in": "query",
+            "description": "Search across directories. Omit folders_only when searching."
+          },
+          {
+            "name": "folders_only",
+            "required": false,
+            "schema": {"type": "boolean"},
+            "in": "query",
+            "description": "Only list subfolders of this directory."
+          },
+          {
+            "name": "limit",
+            "required": false,
+            "schema": {"type": "integer", "minimum": 1, "maximum": 100, "default": 100},
+            "in": "query",
+            "description": "Number of results per page."
+          },
+          {
+            "name": "offset",
+            "required": false,
+            "schema": {"type": "integer", "minimum": 0, "default": 0},
+            "in": "query",
+            "description": "Use next_offset to continue."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["items", "total", "next_offset"],
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "path": {"type": "string"},
+                          "directory": {"type": "boolean"},
+                          "path_index": {"type": "integer"},
+                          "read_only": {"type": "boolean"},
+                          "size": {"type": ["integer", "null"]},
+                          "mtime": {"type": ["number", "null"]}
+                        }
+                      }
+                    },
+                    "total": {"type": "integer"},
+                    "next_offset": {"type": ["integer", "null"]},
+                    "revision": {"type": "string"},
+                    "limited": {"type": "boolean"},
+                    "destinations": {"type": "array", "items": {"type": "string"}},
+                    "features": {"type": "array", "items": {"type": "string"}}
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [{"session": []}]
+      },
+      "patch": {
+        "summary": "Rename an instance file",
+        "operationId": "renameInstanceFile",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "area",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "input",
+                "output"
+              ]
+            }
+          },
+          {
+            "name": "If-Match",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Use the revision returned by the file list."
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "path",
+                  "new_name"
+                ],
+                "properties": {
+                  "path": {
+                    "type": "string"
+                  },
+                  "new_name": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "File updated"
+          },
+          "412": {
+            "description": "Refresh the file list."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      },
+      "delete": {
+        "summary": "Delete an instance file",
+        "operationId": "deleteInstanceFile",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "area",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "input",
+                "output"
+              ]
+            }
+          },
+          {
+            "name": "If-Match",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Use the revision returned by the file list."
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "path"
+                ],
+                "properties": {
+                  "path": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "File updated"
+          },
+          "412": {
+            "description": "Refresh the file list."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/files/{area}/file": {
+      "get": {
+        "summary": "Preview or download an instance file",
+        "operationId": "readInstanceFile",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "area",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "input",
+                "output"
+              ]
+            }
+          },
+          {
+            "name": "path",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Use the file list revision to detect changes to the folder location.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "download",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          },
+          "206": {
+            "description": "Partial file content"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/files/input/upload": {
+      "post": {
+        "summary": "Upload an input file",
+        "operationId": "uploadInstanceInput",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "If-Match",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Use the revision returned by the file list."
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "file"
+                ],
+                "properties": {
+                  "folder": {
+                    "type": "string",
+                    "default": ""
+                  },
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "File updated"
+          },
+          "412": {
+            "description": "Refresh the file list."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/models": {
+      "get": {
+        "summary": "List Models",
+        "operationId": "list_models_api_instances__instance_id__models_get",
+        "parameters": [
+          {"name": "instance_id", "in": "path", "required": true, "schema": {"type": "string", "title": "Instance Id"}},
+          {"name": "folder", "required": false, "schema": {"type": "string"}, "in": "query", "description": "Relative directory to browse."},
+          {
+            "name": "q",
+            "required": false,
+            "schema": {"type": "string", "maxLength": 256},
+            "in": "query",
+            "description": "Search across directories. Omit folders_only when searching."
+          },
+          {
+            "name": "folders_only",
+            "required": false,
+            "schema": {"type": "boolean"},
+            "in": "query",
+            "description": "Only list subfolders of this directory."
+          },
+          {
+            "name": "limit",
+            "required": false,
+            "schema": {"type": "integer", "minimum": 1, "maximum": 100, "default": 100},
+            "in": "query",
+            "description": "Number of results per page."
+          },
+          {
+            "name": "offset",
+            "required": false,
+            "schema": {"type": "integer", "minimum": 0, "default": 0},
+            "in": "query",
+            "description": "Use next_offset to continue."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["items", "total", "next_offset"],
+                  "properties": {
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "path": {"type": "string"},
+                          "directory": {"type": "boolean"},
+                          "path_index": {"type": "integer"},
+                          "read_only": {"type": "boolean"},
+                          "size": {"type": ["integer", "null"]},
+                          "mtime": {"type": ["number", "null"]}
+                        }
+                      }
+                    },
+                    "total": {"type": "integer"},
+                    "next_offset": {"type": ["integer", "null"]},
+                    "revision": {"type": "string"},
+                    "limited": {"type": "boolean"},
+                    "destinations": {"type": "array", "items": {"type": "string"}},
+                    "features": {"type": "array", "items": {"type": "string"}}
+                  }
+                }
+              }
+            }
+          },
+          "422": {"description": "Validation Error", "content": {"application/json": {"schema": {"$ref": "#/components/schemas/ApiError"}}}}
+        },
+        "security": [{"session": []}]
+      },
+      "patch": {
+        "summary": "Rename Model",
+        "operationId": "rename_model_api_instances__instance_id__models_patch",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Rename"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      },
+      "delete": {
+        "summary": "Delete Model",
+        "operationId": "delete_model_api_instances__instance_id__models_delete",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelFile"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/models/upload": {
+      "post": {
+        "summary": "Upload Model",
+        "operationId": "upload_model_api_instances__instance_id__models_upload_post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_upload_model_api_instances__instance_id__models_upload_post"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/download-tokens": {
+      "get": {
+        "summary": "Get Tokens",
+        "operationId": "get_tokens_api_instances__instance_id__download_tokens_get",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      },
+      "post": {
+        "summary": "Update Tokens",
+        "operationId": "update_tokens_api_instances__instance_id__download_tokens_post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TokenChanges"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/model-files": {
+      "get": {
+        "summary": "Model Files",
+        "operationId": "model_files_api_instances__instance_id__model_files_get",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          },
+          {
+            "name": "workflow_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Workflow Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/model-paths": {
+      "patch": {
+        "summary": "Save Model Paths",
+        "operationId": "save_model_paths_api_instances__instance_id__model_paths_patch",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelPathChanges"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/model-files/voice": {
+      "get": {
+        "summary": "Voice Files",
+        "operationId": "voice_files_api_instances__instance_id__model_files_voice_get",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          },
+          {
+            "name": "workflow_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Workflow Id"
+            }
+          },
+          {
+            "name": "version",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Version"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/model-files/check": {
+      "post": {
+        "summary": "Check Model",
+        "operationId": "check_model_api_instances__instance_id__model_files_check_post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelCheck"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/model-files/completion": {
+      "post": {
+        "summary": "Completion",
+        "operationId": "completion_api_instances__instance_id__model_files_completion_post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelCheck"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "task": { "anyOf": [{ "$ref": "#/components/schemas/ModelTransfer" }, { "type": "null" }] }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/model-files/upload": {
+      "post": {
+        "summary": "Upload Archive",
+        "operationId": "upload_archive_api_instances__instance_id__model_files_upload_post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_upload_archive_api_instances__instance_id__model_files_upload_post"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelTransfer" }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/model-files/extract-public": {
+      "post": {
+        "summary": "Extract Public",
+        "operationId": "extract_public_api_instances__instance_id__model_files_extract_public_post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelCheck"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelTransfer" }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/model-files/download": {
+      "post": {
+        "summary": "Download",
+        "operationId": "download_api_instances__instance_id__model_files_download_post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DownloadRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelTransfer" }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/model-files/transfers/{task_id}/stop": {
+      "post": {
+        "summary": "Stop a model transfer",
+        "operationId": "stop_model_transfer",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          },
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Task Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelTransfer" }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/model-files/transfers/{task_id}/retry": {
+      "post": {
+        "summary": "Resume a stopped or failed model download",
+        "operationId": "retry_model_transfer",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          },
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Task Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelTransfer" }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/model-files/transfers/{task_id}": {
+      "get": {
+        "summary": "Get model transfer progress and available actions",
+        "operationId": "model_transfer_status",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          },
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Task Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ModelTransfer" }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_api_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/latest": {
+      "get": {
+        "summary": "Latest stable release",
+        "operationId": "latest_api_latest_get",
+        "responses": {
+          "200": {
+            "description": "Release manifest",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["version", "platforms"],
+                  "properties": {
+                    "version": { "type": "string" },
+                    "platforms": { "type": "object" }
+                  }
+                }
+              }
+            }
+          },
+          "502": { "description": "The release manifest is unavailable." }
+        }
+      }
+    },
+    "/api/instances": {
+      "get": {
+        "summary": "Instances",
+        "operationId": "instances_api_instances_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      },
+      "post": {
+        "summary": "Create Instance",
+        "operationId": "create_instance_api_instances_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstanceProfile"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}": {
+      "put": {
+        "summary": "Edit Instance",
+        "operationId": "edit_instance_api_instances__instance_id__put",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstanceProfile"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      },
+      "delete": {
+        "summary": "Delete Instance",
+        "operationId": "delete_instance_api_instances__instance_id__delete",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/activate": {
+      "post": {
+        "summary": "Activate Instance",
+        "operationId": "activate_instance_api_instances__instance_id__activate_post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/instances/{instance_id}/status": {
+      "get": {
+        "summary": "Instance Status",
+        "operationId": "instance_status_api_instances__instance_id__status_get",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/engine": {
+      "get": {
+        "summary": "Engine",
+        "operationId": "engine_api_engine_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/engine/start": {
+      "post": {
+        "summary": "Start",
+        "operationId": "start_api_engine_start_post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/engine/stop": {
+      "post": {
+        "summary": "Stop",
+        "operationId": "stop_api_engine_stop_post",
+        "parameters": [
+          {
+            "name": "instance_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Instance Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/workflows": {
+      "get": {
+        "summary": "List workflow menus with grouped precision choices",
+        "operationId": "workflows_api_workflows_get",
+        "parameters": [
+          {
+            "name": "mode",
+            "required": false,
+            "schema": {"type": "string"},
+            "in": "query",
+            "description": "Filter by creation mode, for example t2i."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {"type": "string"},
+                      "mode": {"type": "string"},
+                      "variants": {
+                        "type": "array",
+                        "items": {"type": "object", "properties": {"spec_id": {"type": "string"}, "preferred_for_bit": {"type": "integer"}}}
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {"description": "Validation Error", "content": {"application/json": {"schema": {"$ref": "#/components/schemas/ApiError"}}}}
+        },
+        "security": [{"session": []}]
+      }
+    },
+    "/api/workflows/detail": {
+      "get": {
+        "summary": "Get settings for one workflow without connecting to the instance",
+        "operationId": "workflowDetail",
+        "parameters": [
+          {
+            "name": "workflow_id",
+            "required": true,
+            "schema": {"type": "string"},
+            "in": "query",
+            "description": "Base ID or exact ID with precision."
+          },
+          {
+            "name": "instance_id",
+            "in": "query",
+            "required": false,
+            "schema": {"anyOf": [{"type": "string"}, {"type": "null"}], "title": "Instance Id"}
+          },
+          {"name": "scene", "in": "query", "required": false, "schema": {"anyOf": [{"type": "string"}, {"type": "null"}], "title": "Scene"}}
+        ],
+        "responses": {
+          "200": {"description": "Successful Response", "content": {"application/json": {"schema": {"type": "object"}}}},
+          "422": {"description": "Validation Error", "content": {"application/json": {"schema": {"$ref": "#/components/schemas/ApiError"}}}}
+        },
+        "security": [{"session": []}]
+      }
+    },
+    "/api/assets": {
+      "get": {
+        "summary": "Browse media summaries",
+        "operationId": "assets_api_assets_get",
+        "parameters": [
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "schema": {"anyOf": [{"enum": ["image", "audio", "video", "document"], "type": "string"}, {"type": "null"}], "title": "Kind"}
+          },
+          {
+            "name": "origin",
+            "in": "query",
+            "required": false,
+            "schema": {"anyOf": [{"enum": ["input", "generated"], "type": "string"}, {"type": "null"}], "title": "Origin"}
+          },
+          {"name": "q", "required": false, "schema": {"type": "string"}, "in": "query", "description": "Find a media filename."},
+          {
+            "name": "exclude",
+            "required": false,
+            "schema": {"type": "string"},
+            "in": "query",
+            "description": "Comma-separated media IDs already selected."
+          },
+          {
+            "name": "limit",
+            "required": false,
+            "schema": {"type": "integer", "minimum": 1, "maximum": 100, "default": 30},
+            "in": "query",
+            "description": "Number of results per page."
+          },
+          {
+            "name": "offset",
+            "required": false,
+            "schema": {"type": "integer", "minimum": 0, "default": 0},
+            "in": "query",
+            "description": "Use next_offset to continue."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["items", "total", "next_offset"],
+                  "properties": {
+                    "items": {"type": "array", "items": {"type": "object"}},
+                    "total": {"type": "integer"},
+                    "next_offset": {"type": ["integer", "null"]}
+                  }
+                }
+              }
+            }
+          },
+          "422": {"description": "Validation Error", "content": {"application/json": {"schema": {"$ref": "#/components/schemas/ApiError"}}}}
+        },
+        "security": [{"session": []}]
+      },
+      "post": {
+        "summary": "Upload",
+        "operationId": "upload_api_assets_post",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_upload_api_assets_post"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/assets/{asset_id}/file": {
+      "get": {
+        "summary": "Asset File",
+        "operationId": "asset_file_api_assets__asset_id__file_get",
+        "parameters": [
+          {
+            "name": "asset_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Asset Id"
+            }
+          },
+          {
+            "name": "download",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false,
+              "title": "Download"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/assets/{asset_id}/poster": {
+      "get": {
+        "summary": "Get a cached image thumbnail or video cover",
+        "operationId": "assetPreview",
+        "parameters": [{"name": "asset_id", "in": "path", "required": true, "schema": {"type": "string"}}],
+        "responses": {
+          "200": {"description": "A JPEG preview", "content": {"image/jpeg": {"schema": {"type": "string", "format": "binary"}}}},
+          "404": {"description": "Preview unavailable"},
+          "422": {"description": "Media could not be decoded"}
+        },
+        "security": [{"session": []}]
+      }
+    },
+    "/api/assets/{asset_id}": {
+      "get": {
+        "summary": "Get one media record with its original license",
+        "operationId": "assetDetails",
+        "parameters": [{"name": "asset_id", "in": "path", "required": true, "schema": {"type": "string", "title": "Asset Id"}}],
+        "responses": {
+          "200": {"description": "Successful Response", "content": {"application/json": {"schema": {"type": "object"}}}},
+          "422": {"description": "Validation Error", "content": {"application/json": {"schema": {"$ref": "#/components/schemas/ApiError"}}}}
+        },
+        "security": [{"session": []}]
+      },
+      "delete": {
+        "summary": "Delete Asset",
+        "operationId": "delete_asset_api_assets__asset_id__delete",
+        "parameters": [
+          {
+            "name": "asset_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Asset Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/jobs": {
+      "get": {
+        "summary": "Browse task summaries",
+        "operationId": "jobs_api_jobs_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["items", "total", "next_offset"],
+                  "properties": {
+                    "items": {"type": "array", "items": {"type": "object"}},
+                    "total": {"type": "integer"},
+                    "next_offset": {"type": ["integer", "null"]}
+                  }
+                }
+              }
+            }
+          },
+          "422": {"description": "Validation Error", "content": {"application/json": {"schema": {"$ref": "#/components/schemas/ApiError"}}}}
+        },
+        "security": [{"session": []}],
+        "parameters": [
+          {
+            "name": "q",
+            "required": false,
+            "schema": {"type": "string", "maxLength": 256},
+            "in": "query",
+            "description": "Find text in the full prompt, job ID or workflow ID."
+          },
+          {"name": "mode", "required": false, "schema": {"type": "string"}, "in": "query"},
+          {"name": "category", "required": false, "schema": {"type": "string", "enum": ["image", "video", "audio"]}, "in": "query"},
+          {
+            "name": "status",
+            "required": false,
+            "schema": {"type": "string", "enum": ["queued", "running", "cancelling", "completed", "failed", "cancelled"]},
+            "in": "query"
+          },
+          {
+            "name": "with_outputs",
+            "required": false,
+            "schema": {"type": "boolean"},
+            "in": "query",
+            "description": "Show only tasks with remaining outputs."
+          },
+          {
+            "name": "limit",
+            "required": false,
+            "schema": {"type": "integer", "minimum": 1, "maximum": 100, "default": 30},
+            "in": "query",
+            "description": "Number of results per page."
+          },
+          {
+            "name": "offset",
+            "required": false,
+            "schema": {"type": "integer", "minimum": 0, "default": 0},
+            "in": "query",
+            "description": "Use next_offset to continue."
+          }
+        ]
+      },
+      "post": {
+        "summary": "Submit",
+        "operationId": "submit_api_jobs_post",
+        "description": "The interactive workspace sends reviewed_licenses. If the selected license terms have changed, the server returns 409 with detail.code set to license_review and detail.license containing the current terms before creating the job.",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/JobRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/jobs/activity": {
+      "get": {
+        "summary": "Check task and media revisions, active tasks and progress",
+        "operationId": "jobActivity",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "revision": {"type": "integer"},
+                    "assets_revision": {"type": "integer"},
+                    "active": {"type": "boolean"},
+                    "current": {"type": "array", "items": {"type": "object"}},
+                    "progress": {"type": "object"}
+                  }
+                }
+              }
+            }
+          },
+          "422": {"description": "Validation Error", "content": {"application/json": {"schema": {"$ref": "#/components/schemas/ApiError"}}}}
+        },
+        "security": [{"session": []}]
+      }
+    },
+    "/api/jobs/validate": {
+      "post": {
+        "summary": "Validate",
+        "operationId": "validate_api_jobs_validate_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/JobRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/jobs/{job_id}": {
+      "get": {
+        "summary": "Job",
+        "operationId": "job_api_jobs__job_id__get",
+        "parameters": [
+          {
+            "name": "job_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Job Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      },
+      "delete": {
+        "summary": "Delete a finished job and keep its media",
+        "operationId": "delete_job",
+        "parameters": [
+          {
+            "name": "job_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Job Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Job deleted"
+          },
+          "404": {
+            "description": "Job not found"
+          },
+          "409": {
+            "description": "Job is still active"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ]
+      }
+    },
+    "/api/jobs/{job_id}/cancel": {
+      "post": {
+        "summary": "Cancel job",
+        "operationId": "cancel_job_api_jobs__job_id__cancel_post",
+        "parameters": [
+          {
+            "name": "job_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Job Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "404": {
+            "description": "Job not found"
+          },
+          "409": {
+            "description": "Job changed while cancelling"
+          },
+          "502": {
+            "description": "Engine could not confirm cancellation"
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "description": "Cancel a queued or running job on its assigned instance. Poll the job for the final status."
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Body_upload_api_assets_post": {
+        "properties": {
+          "file": {
+            "type": "string",
+            "format": "binary",
+            "contentMediaType": "application/octet-stream",
+            "title": "File"
+          }
+        },
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "title": "Body_upload_api_assets_post"
+      },
+      "Body_upload_archive_api_instances__instance_id__model_files_upload_post": {
+        "properties": {
+          "workflow_id": {
+            "type": "string",
+            "title": "Workflow Id"
+          },
+          "file_id": {
+            "type": "string",
+            "title": "File Id"
+          },
+          "path": {
+            "type": "string",
+            "title": "Path"
+          },
+          "file": {
+            "type": "string",
+            "format": "binary",
+            "contentMediaType": "application/octet-stream",
+            "title": "File"
+          },
+          "artifact_id": {
+            "type": "string",
+            "description": "Catalog file or archive to use for the selected voice model."
+          }
+        },
+        "type": "object",
+        "required": [
+          "workflow_id",
+          "file_id",
+          "path",
+          "file"
+        ],
+        "title": "Body_upload_archive_api_instances__instance_id__model_files_upload_post"
+      },
+      "Body_upload_model_api_instances__instance_id__models_upload_post": {
+        "properties": {
+          "folder": {
+            "type": "string",
+            "maxLength": 4096,
+            "title": "Folder"
+          },
+          "file": {
+            "type": "string",
+            "format": "binary",
+            "contentMediaType": "application/octet-stream",
+            "title": "File"
+          }
+        },
+        "type": "object",
+        "required": [
+          "folder",
+          "file"
+        ],
+        "title": "Body_upload_model_api_instances__instance_id__models_upload_post"
+      },
+      "Credentials": {
+        "properties": {
+          "username": {
+            "type": "string",
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Username"
+          },
+          "password": {
+            "type": "string",
+            "maxLength": 128,
+            "minLength": 8,
+            "format": "password",
+            "title": "Password",
+            "writeOnly": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "username",
+          "password"
+        ],
+        "title": "Credentials"
+      },
+      "DownloadRequest": {
+        "properties": {
+          "automatic": {
+            "type": "boolean",
+            "description": "Compare catalog sources and configured mirrors on the instance. Omit the URL and manual options when enabled."
+          },
+          "mirror_bases": {
+            "type": "array",
+            "items": { "type": "string", "maxLength": 16384 },
+            "description": "Saved Hugging Face mirrors to include in automatic selection."
+          },
+          "mirror_base": {
+            "type": "string",
+            "maxLength": 16384,
+            "description": "Mirror for a manually selected Hugging Face catalog URL."
+          },
+          "workflow_id": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Workflow Id"
+          },
+          "file_id": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "File Id"
+          },
+          "path": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 4096
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Path"
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 16384,
+            "minLength": 1,
+            "title": "Url"
+          },
+          "custom": {
+            "type": "boolean",
+            "title": "Custom",
+            "default": false
+          },
+          "single_file": {
+            "type": "boolean",
+            "default": false,
+            "description": "A custom URL points to the one model file required by this version."
+          },
+          "subdirectory": {
+            "type": "string",
+            "description": "The folder to extract, relative to the root of the custom archive."
+          },
+          "artifact_id": {
+            "type": "string",
+            "description": "Catalog file or archive to use for the selected voice model."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": ["workflow_id", "file_id"],
+        "oneOf": [
+          {
+            "required": ["automatic"],
+            "properties": {
+              "automatic": { "const": true },
+              "url": false, "custom": false, "single_file": false, "subdirectory": false, "mirror_base": false
+            }
+          },
+          {
+            "required": ["url"],
+            "properties": { "automatic": { "const": false }, "mirror_bases": false }
+          }
+        ],
+        "title": "DownloadRequest"
+      },
+      "InstanceProfile": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "local",
+              "remote"
+            ],
+            "title": "Kind"
+          },
+          "scene": {
+            "type": "string",
+            "title": "Scene",
+            "default": "standard"
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 2048,
+            "title": "Url"
+          },
+          "directory": {
+            "type": "string",
+            "maxLength": 4096,
+            "title": "Directory",
+            "default": ""
+          },
+          "launch_args": {
+            "type": "string",
+            "maxLength": 4096,
+            "default": "",
+            "title": "Local launch arguments"
+          },
+          "ssh": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SSHSettings"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "file_paths": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "maxProperties": 256,
+            "title": "File Paths"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "kind",
+          "url"
+        ],
+        "title": "InstanceProfile"
+      },
+      "JobInput": {
+        "properties": {
+          "role": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Role"
+          },
+          "asset_id": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Asset Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "role",
+          "asset_id"
+        ],
+        "title": "JobInput"
+      },
+      "JobRequest": {
+        "properties": {
+          "instance_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Instance Id"
+          },
+          "capability": {
+            "type": "string",
+            "enum": [
+              "image.generate",
+              "image.edit",
+              "video.generate",
+              "video.edit",
+              "audio.generate",
+              "audio.clone",
+              "audio.design"
+            ],
+            "title": "Capability"
+          },
+          "operation": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Operation"
+          },
+          "workflow_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Workflow Id"
+          },
+          "prompt": {
+            "type": "string",
+            "maxLength": 16000,
+            "title": "Prompt",
+            "default": ""
+          },
+          "inputs": {
+            "items": {
+              "$ref": "#/components/schemas/JobInput"
+            },
+            "type": "array",
+            "maxItems": 32,
+            "title": "Inputs"
+          },
+          "params": {
+            "additionalProperties": true,
+            "type": "object",
+            "maxProperties": 60,
+            "title": "Params"
+          },
+          "reviewed_licenses": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Policies reviewed in this browser, as id@version. Unverified policies append a colon and the file name."
+          },
+          "file_paths": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "maxProperties": 256,
+            "title": "File Paths"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "capability",
+          "operation"
+        ],
+        "title": "JobRequest"
+      },
+      "ModelTransfer": {
+        "type": "object",
+        "required": ["id", "kind", "root", "path", "name", "status", "phase", "received", "total", "error", "actions"],
+        "properties": {
+          "id": { "type": "string" },
+          "kind": { "type": "string", "enum": ["download", "install", "upload"] },
+          "root": { "type": "string" },
+          "path": { "type": "string", "description": "Destination folder relative to the storage root." },
+          "name": { "type": "string" },
+          "status": { "type": "string", "enum": ["queued", "running", "stopping", "stopped", "completed", "failed"] },
+          "phase": { "type": "string", "enum": ["testing", "download", "upload", "extract", "install", "publish"] },
+          "received": { "type": "integer", "minimum": 0 },
+          "total": { "type": ["integer", "null"], "minimum": 0 },
+          "error": { "type": ["string", "null"] },
+          "actions": {
+            "type": "array",
+            "description": "Available actions on the instance. Use the workspace to stop transfers and retry downloads, or remove records in Studio Manager.",
+            "items": { "type": "string", "enum": ["stop", "retry", "discard"] }
+          }
+        }
+      },
+      "ModelCheck": {
+        "properties": {
+          "workflow_id": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Workflow Id"
+          },
+          "file_id": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "File Id"
+          },
+          "path": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 4096
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Path"
+          },
+          "artifact_id": {
+            "type": "string",
+            "description": "Catalog file or archive to use for the selected voice model."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "workflow_id",
+          "file_id"
+        ],
+        "title": "ModelCheck"
+      },
+      "ModelFile": {
+        "properties": {
+          "path": {
+            "type": "string",
+            "maxLength": 4096,
+            "minLength": 1,
+            "title": "Path"
+          },
+          "path_index": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Path Index",
+            "default": 0
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "path"
+        ],
+        "title": "ModelFile"
+      },
+      "ModelPathChanges": {
+        "properties": {
+          "file_paths": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "maxProperties": 256,
+            "title": "File Paths"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "file_paths"
+        ],
+        "title": "ModelPathChanges"
+      },
+      "Rename": {
+        "properties": {
+          "path": {
+            "type": "string",
+            "maxLength": 4096,
+            "minLength": 1,
+            "title": "Path"
+          },
+          "path_index": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Path Index",
+            "default": 0
+          },
+          "new_name": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 1,
+            "title": "New Name"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "path",
+          "new_name"
+        ],
+        "title": "Rename"
+      },
+      "SSHSettings": {
+        "properties": {
+          "host": {
+            "type": "string",
+            "maxLength": 253,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9_.:-]+$",
+            "title": "Host"
+          },
+          "port": {
+            "type": "integer",
+            "maximum": 65535.0,
+            "minimum": 1.0,
+            "title": "Port",
+            "default": 22
+          },
+          "username": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 1,
+            "title": "Username"
+          },
+          "password": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2048,
+                "format": "password",
+                "writeOnly": true
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Password"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "host",
+          "username"
+        ],
+        "title": "SSHSettings"
+      },
+      "TokenChanges": {
+        "properties": {
+          "huggingface": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 4096,
+                "format": "password",
+                "writeOnly": true
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Huggingface"
+          },
+          "modelscope": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 4096,
+                "format": "password",
+                "writeOnly": true
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Modelscope"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "TokenChanges"
+      },
+      "ApiError": {
+        "type": "object",
+        "properties": {
+          "detail": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object"
+              }
+            ]
+          }
+        },
+        "required": [
+          "detail"
+        ]
+      }
+    },
+    "securitySchemes": {
+      "session": {
+        "type": "apiKey",
+        "in": "cookie",
+        "name": "studio_session"
+      }
+    }
+  }
+}

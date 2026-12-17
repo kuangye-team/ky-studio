@@ -1,0 +1,30 @@
+{
+    "models": [
+        {
+            "id": "loras:seedreamstyle-h3-resume-6k",
+            "family": "MiniMax",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:seedreamstyle-h3-resume-6k:bf16",
+                    "name": "Seedreamstyle_H3_Resume_6K.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 149194304,
+                    "sources": [
+                        {
+                            "project": "huggingface:Nebsh/Seedreamstyle-H3-6K",
+                            "url": "https://huggingface.co/Nebsh/Seedreamstyle-H3-6K/resolve/main/Seedreamstyle_H3_Resume_6K.safetensors",
+                            "sha256": "3e1d306c8a392d9cb53540c8f6b853042e008a1f604992a3800ecc99075e2fe8"
+                        },
+                        {
+                            "project": "modelscope:Nebsh/Seedreamstyle-H3-6K",
+                            "url": "https://modelscope.cn/models/Nebsh/Seedreamstyle-H3-6K/resolve/master/Seedreamstyle_H3_Resume_6K.safetensors",
+                            "sha256": "3e1d306c8a392d9cb53540c8f6b853042e008a1f604992a3800ecc99075e2fe8"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

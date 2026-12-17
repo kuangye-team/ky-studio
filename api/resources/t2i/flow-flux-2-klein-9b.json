@@ -1,0 +1,174 @@
+{
+  "1": {
+    "class_type": "PrimitiveStringMultiline",
+    "inputs": {
+      "value": "The pottery is sitting in a bright studio, with wet sponges in his right hand, holding a bowl of plaster just removed from the wheel. The mid-earth vision is visible with the eyes and hands of the person. The left window goes through soft and morning light, the finger marks on the clay and the fine texture of the cotton apron, with the background of a slightly defunct original plank. Natural colour, documentary film photography."
+    }
+  },
+  "2": {
+    "class_type": "ResolutionSelector",
+    "inputs": {
+      "aspect_ratio": "1:1 (Square)",
+      "megapixels": 1,
+      "multiple": 16
+    }
+  },
+  "3": {
+    "class_type": "PrimitiveInt",
+    "inputs": {
+      "value": 42
+    }
+  },
+  "20": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "21": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "11:211",
+        0
+      ],
+      "vae": [
+        "20",
+        0
+      ]
+    }
+  },
+  "22": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "t2i/flux-2-klein-9b",
+      "images": [
+        "21",
+        0
+      ]
+    }
+  },
+  "11:201": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "11:202": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen_3_8b_int8_convrot.safetensors",
+      "type": "flux2",
+      "device": "default"
+    }
+  },
+  "11:204": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": [
+        "1",
+        0
+      ],
+      "clip": [
+        "11:202",
+        0
+      ]
+    }
+  },
+  "11:205": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": [
+        "2",
+        0
+      ],
+      "height": [
+        "2",
+        1
+      ],
+      "batch_size": 1
+    }
+  },
+  "11:206": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "11:204",
+        0
+      ]
+    }
+  },
+  "11:207": {
+    "class_type": "CFGGuider",
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "11:201",
+        0
+      ],
+      "positive": [
+        "11:204",
+        0
+      ],
+      "negative": [
+        "11:206",
+        0
+      ]
+    }
+  },
+  "11:208": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler"
+    }
+  },
+  "11:209": {
+    "class_type": "Flux2Scheduler",
+    "inputs": {
+      "steps": 4,
+      "width": [
+        "2",
+        0
+      ],
+      "height": [
+        "2",
+        1
+      ]
+    }
+  },
+  "11:210": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": [
+        "3",
+        0
+      ]
+    }
+  },
+  "11:211": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "11:210",
+        0
+      ],
+      "guider": [
+        "11:207",
+        0
+      ],
+      "sampler": [
+        "11:208",
+        0
+      ],
+      "sigmas": [
+        "11:209",
+        0
+      ],
+      "latent_image": [
+        "11:205",
+        0
+      ]
+    }
+  }
+}

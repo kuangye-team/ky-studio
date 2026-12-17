@@ -1,0 +1,771 @@
+{
+    "models": [
+        {
+            "id": "text_encoders:qwen3vl-minimax-h3:32b",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen3vl-minimax-h3:32b:bf16",
+                    "name": "qwen3vl_32b_minimax_h3_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 51506295256,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4b53a35191437de05370da548e59aeabe2a5a09a/text_encoders/qwen3vl_32b_minimax_h3_bf16.safetensors",
+                            "sha256": "600d567f6a9629c8574e8e7041b199bdd9c59a986afa7906910a81919610607d"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/text_encoders/qwen3vl_32b_minimax_h3_bf16.safetensors",
+                            "sha256": "600d567f6a9629c8574e8e7041b199bdd9c59a986afa7906910a81919610607d"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/MiniMax-H3/text_encoders/qwen3vl_32b_minimax_h3_bf16.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl-minimax-h3:32b:int8_convrot",
+                    "name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 27141342152,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+                            "sha256": "bc2ced0fbea64757fa9acddccfc0b3f4819d1dcf1da6c124d690d368be283923"
+                        },
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+                            "sha256": "bc2ced0fbea64757fa9acddccfc0b3f4819d1dcf1da6c124d690d368be283923"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+                            "sha256": "bc2ced0fbea64757fa9acddccfc0b3f4819d1dcf1da6c124d690d368be283923"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3-Image/resolve/master/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+                            "sha256": "bc2ced0fbea64757fa9acddccfc0b3f4819d1dcf1da6c124d690d368be283923"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/MiniMax-H3/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl-minimax-h3:32b:nvfp4",
+                    "name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 15687142551,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+                            "sha256": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6"
+                        },
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+                            "sha256": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+                            "sha256": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3-Image/resolve/master/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+                            "sha256": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/MiniMax-H3/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl-minimax-h3:32b:int4_convrot",
+                    "name": "qwen3vl_32b_minimax_h3_int4_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int4_convrot",
+                    "size_bytes": 14952506709,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/text_encoders/qwen3vl_32b_minimax_h3_int4_convrot.safetensors",
+                            "sha256": "21fd2e2f06bc4fc422c6aa20893fe189edbbd9ab3068215f96e7a6cf2f6cb5bb"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/text_encoders/qwen3vl_32b_minimax_h3_int4_convrot.safetensors",
+                            "sha256": "21fd2e2f06bc4fc422c6aa20893fe189edbbd9ab3068215f96e7a6cf2f6cb5bb"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/text_encoders/qwen3vl_32b_minimax_h3_int4_convrot.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl-minimax-h3:32b:q4_k_m",
+                    "name": "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 14932211488,
+                    "sources": [
+                        {
+                            "project": "huggingface:nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF/resolve/e3f56c201c0fba57c2f6b635479ba749ae92c7b1/Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-Q4_K_M.gguf",
+                            "sha256": "af3f24155c2e3c700887876559442812f31b713acc928bcdd2500d8e1211facf"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl-minimax-h3:32b:iq4_xs",
+                    "name": "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-IQ4_XS.gguf",
+                    "format": "gguf",
+                    "spec": "iq4_xs",
+                    "size_bytes": 13438154528,
+                    "sources": [
+                        {
+                            "project": "huggingface:nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF/resolve/e3f56c201c0fba57c2f6b635479ba749ae92c7b1/Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-IQ4_XS.gguf",
+                            "sha256": "60743a6c167b4fc1be75f91e72dcf5491da365c56e7a1eca3c362209ecfe0d5c"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl-minimax-h3:32b:ud-iq3_xxs",
+                    "name": "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ3_XXS.gguf",
+                    "format": "gguf",
+                    "spec": "ud-iq3_xxs",
+                    "size_bytes": 9774717760,
+                    "sources": [
+                        {
+                            "project": "huggingface:nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF/resolve/e3f56c201c0fba57c2f6b635479ba749ae92c7b1/Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ3_XXS.gguf",
+                            "sha256": "2196906ddec29ffbe16db35a0687800859ae16bf0ee86f819bc7e5c6f26b346d"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl-minimax-h3:32b:ud-q2_k_xl",
+                    "name": "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-Q2_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q2_k_xl",
+                    "size_bytes": 9570506432,
+                    "sources": [
+                        {
+                            "project": "huggingface:nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF/resolve/e3f56c201c0fba57c2f6b635479ba749ae92c7b1/Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-Q2_K_XL.gguf",
+                            "sha256": "1ec1ff5754c465f4218ea799a26aaaf3911313550c95a1e77dbf0e45a4a100c5"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl-minimax-h3:32b:ud-iq2_xxs",
+                    "name": "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf",
+                    "format": "gguf",
+                    "spec": "ud-iq2_xxs",
+                    "size_bytes": 6914358080,
+                    "sources": [
+                        {
+                            "project": "huggingface:nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF/resolve/e3f56c201c0fba57c2f6b635479ba749ae92c7b1/Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf",
+                            "sha256": "e71a231f5fe68f06f8a1f52ad63147ceb977cc1a2e3c4c8bc6713de2d733d93d"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "32B"
+        },
+        {
+            "id": "text_encoders:qwen3vl:4b",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen3vl:4b:bf16",
+                    "name": "qwen3vl_4b_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 8875719384,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Krea-2",
+                            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_bf16.safetensors",
+                            "sha256": "36f3ff447ef59201722e8f9ce6020c9819fdcfba6aa2608c4e09b1c0ce114e34"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Krea-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Krea-2/resolve/master/text_encoders/qwen3vl_4b_bf16.safetensors",
+                            "sha256": "36f3ff447ef59201722e8f9ce6020c9819fdcfba6aa2608c4e09b1c0ce114e34"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:4b:int8_convrot",
+                    "name": "qwen3vl_4b_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 4858559240,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Krea-2",
+                            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_int8_convrot.safetensors",
+                            "sha256": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Krea-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Krea-2/resolve/master/text_encoders/qwen3vl_4b_int8_convrot.safetensors",
+                            "sha256": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/2f/56/c9/2f56c9fcf611872953379be20ab11197"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:4b:scaled_fp8",
+                    "name": "qwen3vl_4b_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 5242467968,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Krea-2",
+                            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors",
+                            "sha256": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Krea-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Krea-2/resolve/master/text_encoders/qwen3vl_4b_fp8_scaled.safetensors",
+                            "sha256": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/e4/bb/7e/e4bb7e5518fec2f8e3fd21a7f30d32fd"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:4b:q8_0",
+                    "name": "Qwen3-VL-4B-Instruct-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 4280406816,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/00c00da0690c4b14b5539b02c4ea5d7c9102b35e/Qwen3-VL-4B-Instruct-Q8_0.gguf",
+                            "sha256": "e30b41d2f2cc48149dfbba1b3fb2c023c7e6bf2def75833d4d43820df75efeb3"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/master/Qwen3-VL-4B-Instruct-Q8_0.gguf",
+                            "sha256": "e30b41d2f2cc48149dfbba1b3fb2c023c7e6bf2def75833d4d43820df75efeb3"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:4b:ud-q6_k_xl",
+                    "name": "Qwen3-VL-4B-Instruct-UD-Q6_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q6_k_xl",
+                    "size_bytes": 3658224416,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/00c00da0690c4b14b5539b02c4ea5d7c9102b35e/Qwen3-VL-4B-Instruct-UD-Q6_K_XL.gguf",
+                            "sha256": "2840c980742494481f06415a0e3fe53b34451293d15af67983d2deb64cc3a482"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/master/Qwen3-VL-4B-Instruct-UD-Q6_K_XL.gguf",
+                            "sha256": "2840c980742494481f06415a0e3fe53b34451293d15af67983d2deb64cc3a482"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:4b:ud-q5_k_xl",
+                    "name": "Qwen3-VL-4B-Instruct-UD-Q5_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q5_k_xl",
+                    "size_bytes": 2899222816,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/00c00da0690c4b14b5539b02c4ea5d7c9102b35e/Qwen3-VL-4B-Instruct-UD-Q5_K_XL.gguf",
+                            "sha256": "58bdbb002fb22e148a219c7464b272af714105381324a76b6e1e818b9995f356"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/master/Qwen3-VL-4B-Instruct-UD-Q5_K_XL.gguf",
+                            "sha256": "58bdbb002fb22e148a219c7464b272af714105381324a76b6e1e818b9995f356"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:4b:nvfp4",
+                    "name": "qwen3_vl_4b_instruct_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 4031376064,
+                    "sources": [
+                        {
+                            "project": "huggingface:InsecureErasure/Qwen3-VL-4B-Instruct-NVFP4",
+                            "url": "https://huggingface.co/InsecureErasure/Qwen3-VL-4B-Instruct-NVFP4/resolve/cf080d6af667f5f4949295bd09a1f72a218fe0ee/qwen3_vl_4b_instruct_nvfp4.safetensors",
+                            "sha256": "719906b435800757d22013d3d475a4853d59b779b022669fa8b8a193b85d0f41"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:4b:w4a8",
+                    "name": "qwen3vl_4b_w4a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 3657400024,
+                    "sources": [
+                        {
+                            "project": "huggingface:JoaoZaokk/Qwen3-VL-4B-W4A8-ConvRot",
+                            "url": "https://huggingface.co/JoaoZaokk/Qwen3-VL-4B-W4A8-ConvRot/resolve/ff313c86c9ccfe0283cb7d3bab3b0242e17120e0/qwen3vl_4b_w4a8.safetensors",
+                            "sha256": "aac574a63b8169061bce3f941b9641feac8e4dfa3e5d111eec3fa6eb2aae15e8"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:4b:ud-q4_k_xl",
+                    "name": "Qwen3-VL-4B-Instruct-UD-Q4_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q4_k_xl",
+                    "size_bytes": 2546342176,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/00c00da0690c4b14b5539b02c4ea5d7c9102b35e/Qwen3-VL-4B-Instruct-UD-Q4_K_XL.gguf",
+                            "sha256": "a5563711a524defc06d67438a497ce4ba9a0fb126f28456a9f207e2ad104eb75"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/master/Qwen3-VL-4B-Instruct-UD-Q4_K_XL.gguf",
+                            "sha256": "a5563711a524defc06d67438a497ce4ba9a0fb126f28456a9f207e2ad104eb75"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:4b:q4_k_m",
+                    "name": "Qwen3-VL-4B-Instruct-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 2497282336,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/00c00da0690c4b14b5539b02c4ea5d7c9102b35e/Qwen3-VL-4B-Instruct-Q4_K_M.gguf",
+                            "sha256": "d4dcd426bfba75752a312b266b80fec8136fbaca13c62d93b7ac41fa67f0492b"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/master/Qwen3-VL-4B-Instruct-Q4_K_M.gguf",
+                            "sha256": "d4dcd426bfba75752a312b266b80fec8136fbaca13c62d93b7ac41fa67f0492b"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:4b:ud-q3_k_xl",
+                    "name": "Qwen3-VL-4B-Instruct-UD-Q3_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q3_k_xl",
+                    "size_bytes": 2128386336,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/00c00da0690c4b14b5539b02c4ea5d7c9102b35e/Qwen3-VL-4B-Instruct-UD-Q3_K_XL.gguf",
+                            "sha256": "a1afcf1bd7e245215bf6b6fd81eb23403732f671efd5e1e309fb46b832ae5fbe"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/master/Qwen3-VL-4B-Instruct-UD-Q3_K_XL.gguf",
+                            "sha256": "a1afcf1bd7e245215bf6b6fd81eb23403732f671efd5e1e309fb46b832ae5fbe"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:4b:ud-q2_k_xl",
+                    "name": "Qwen3-VL-4B-Instruct-UD-Q2_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q2_k_xl",
+                    "size_bytes": 1695725856,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/00c00da0690c4b14b5539b02c4ea5d7c9102b35e/Qwen3-VL-4B-Instruct-UD-Q2_K_XL.gguf",
+                            "sha256": "d77a0bb9b82a79deff5aca2a1445cc619434664d18089f6c812cd49a3b921483"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/master/Qwen3-VL-4B-Instruct-UD-Q2_K_XL.gguf",
+                            "sha256": "d77a0bb9b82a79deff5aca2a1445cc619434664d18089f6c812cd49a3b921483"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "4B"
+        },
+        {
+            "id": "text_encoders:qwen3vl:8b",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen3vl:8b:bf16",
+                    "name": "qwen3vl_8b_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 17534334616,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3vl_8b_bf16.safetensors",
+                            "sha256": "68bdc82bc1b66851162ae656225e7e2068166b603db19bd5d5a3b90eb12669a9"
+                        },
+                        {
+                            "project": "huggingface:Comfy-Org/Qwen3-VL",
+                            "url": "https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_bf16.safetensors",
+                            "sha256": "68bdc82bc1b66851162ae656225e7e2068166b603db19bd5d5a3b90eb12669a9"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Qwen-Image-2.1/resolve/master/text_encoders/qwen3vl_8b_bf16.safetensors",
+                            "sha256": "68bdc82bc1b66851162ae656225e7e2068166b603db19bd5d5a3b90eb12669a9"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Qwen3-VL",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Qwen3-VL/resolve/master/text_encoders/qwen3vl_8b_bf16.safetensors",
+                            "sha256": "68bdc82bc1b66851162ae656225e7e2068166b603db19bd5d5a3b90eb12669a9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/6b/20/2d/6b202dae088cde09726ee08040902f0b"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:int8_convrot",
+                    "name": "qwen3vl_8b_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 9350798360,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+                            "sha256": "8bfd0f6e12abf2d2d697ecc888e5e90b0d6741d6708f05799f53afa560452e8f"
+                        },
+                        {
+                            "project": "huggingface:Comfy-Org/Qwen3-VL",
+                            "url": "https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+                            "sha256": "8bfd0f6e12abf2d2d697ecc888e5e90b0d6741d6708f05799f53afa560452e8f"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Qwen-Image-2.1/resolve/master/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+                            "sha256": "8bfd0f6e12abf2d2d697ecc888e5e90b0d6741d6708f05799f53afa560452e8f"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Qwen3-VL",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Qwen3-VL/resolve/master/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+                            "sha256": "8bfd0f6e12abf2d2d697ecc888e5e90b0d6741d6708f05799f53afa560452e8f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/6f/32/f9/6f32f9794879cea9e29830e9262c019c"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:scaled_fp8",
+                    "name": "qwen3vl_8b_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 10588637512,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Qwen3-VL",
+                            "url": "https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_fp8_scaled.safetensors",
+                            "sha256": "4ba424cf62e51392e4d1a39933e803706f4e823c1065f36aaf149c6453f66bcd"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Qwen3-VL",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Qwen3-VL/resolve/master/text_encoders/qwen3vl_8b_fp8_scaled.safetensors",
+                            "sha256": "4ba424cf62e51392e4d1a39933e803706f4e823c1065f36aaf149c6453f66bcd"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c4/8b/53/c48b53cdf21daddf153355b55ac5d9eb"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:q8_0",
+                    "name": "Qwen3-VL-8B-Instruct-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 8709520224,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-Q8_0.gguf",
+                            "sha256": "cb8616bf6ed228982d9e47d7b72b42195342efa26044b0ee1873e61d9e78d3d7"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/master/Qwen3-VL-8B-Instruct-Q8_0.gguf",
+                            "sha256": "cb8616bf6ed228982d9e47d7b72b42195342efa26044b0ee1873e61d9e78d3d7"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:ud-q6_k_xl",
+                    "name": "Qwen3-VL-8B-Instruct-UD-Q6_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q6_k_xl",
+                    "size_bytes": 7490550624,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-UD-Q6_K_XL.gguf",
+                            "sha256": "dc3cc983735542500f40c32c1a9dacdeff198a440fac541056dca6b550389130"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/master/Qwen3-VL-8B-Instruct-UD-Q6_K_XL.gguf",
+                            "sha256": "dc3cc983735542500f40c32c1a9dacdeff198a440fac541056dca6b550389130"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:q6_k",
+                    "name": "Qwen3-VL-8B-Instruct-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 6725901152,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-Q6_K.gguf",
+                            "sha256": "2f963d09b4c7485df9bfd4ac4d7ce192cc9cc004a45555b605eeb0a7a83f0057"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/master/Qwen3-VL-8B-Instruct-Q6_K.gguf",
+                            "sha256": "2f963d09b4c7485df9bfd4ac4d7ce192cc9cc004a45555b605eeb0a7a83f0057"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:ud-q5_k_xl",
+                    "name": "Qwen3-VL-8B-Instruct-UD-Q5_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q5_k_xl",
+                    "size_bytes": 5884767072,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-UD-Q5_K_XL.gguf",
+                            "sha256": "d138d047fe5736cdc678490d6ba16d2e42f690a6d648b5c8fbdac0e17789fac6"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/master/Qwen3-VL-8B-Instruct-UD-Q5_K_XL.gguf",
+                            "sha256": "d138d047fe5736cdc678490d6ba16d2e42f690a6d648b5c8fbdac0e17789fac6"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:q5_k_m",
+                    "name": "Qwen3-VL-8B-Instruct-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 5851114336,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-Q5_K_M.gguf",
+                            "sha256": "bb6d45711239c508c18b6a67f00dd094a41add64e8639f8554738bfeccf5a3bc"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/master/Qwen3-VL-8B-Instruct-Q5_K_M.gguf",
+                            "sha256": "bb6d45711239c508c18b6a67f00dd094a41add64e8639f8554738bfeccf5a3bc"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:nvfp4",
+                    "name": "qwen3vl_8b_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 6305221764,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Qwen3-VL",
+                            "url": "https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_nvfp4.safetensors",
+                            "sha256": "e462e9e0c3b9313ae17f82040d7c77beb92d7aef3e40692d7803228dab7c3b98"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Qwen3-VL",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Qwen3-VL/resolve/master/text_encoders/qwen3vl_8b_nvfp4.safetensors",
+                            "sha256": "e462e9e0c3b9313ae17f82040d7c77beb92d7aef3e40692d7803228dab7c3b98"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/a6/fc/07/a6fc073bc153cd2124a0d89060dc86e1"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:w4a8",
+                    "name": "qwen3vl_8b_w4a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 6312105364,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3vl_8b_w4a8.safetensors",
+                            "sha256": "7754425e55e7bea2bfde4dde59a4cc236cb44e5ee9c215ea66ef8d47012824eb"
+                        },
+                        {
+                            "project": "huggingface:Comfy-Org/Qwen3-VL",
+                            "url": "https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_w4a8.safetensors",
+                            "sha256": "7754425e55e7bea2bfde4dde59a4cc236cb44e5ee9c215ea66ef8d47012824eb"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Qwen-Image-2.1/resolve/master/text_encoders/qwen3vl_8b_w4a8.safetensors",
+                            "sha256": "7754425e55e7bea2bfde4dde59a4cc236cb44e5ee9c215ea66ef8d47012824eb"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Qwen3-VL",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Qwen3-VL/resolve/master/text_encoders/qwen3vl_8b_w4a8.safetensors",
+                            "sha256": "7754425e55e7bea2bfde4dde59a4cc236cb44e5ee9c215ea66ef8d47012824eb"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/f0/89/8a/f0898a128048643ae0f182c4622d58b3"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:ud-q4_k_xl",
+                    "name": "Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q4_k_xl",
+                    "size_bytes": 5148699488,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+                            "sha256": "e3d1a6e87c5cb31e054f2c3bc0dd82ffde052f613de5eef3665b7bd33c9b703e"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/master/Qwen3-VL-8B-Instruct-UD-Q4_K_XL.gguf",
+                            "sha256": "e3d1a6e87c5cb31e054f2c3bc0dd82ffde052f613de5eef3665b7bd33c9b703e"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:q4_k_m",
+                    "name": "Qwen3-VL-8B-Instruct-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 5027785568,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-Q4_K_M.gguf",
+                            "sha256": "108e7ff92b78eefd3db4741885104acba514255c11b617d3c7b197a5f46efe89"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/master/Qwen3-VL-8B-Instruct-Q4_K_M.gguf",
+                            "sha256": "108e7ff92b78eefd3db4741885104acba514255c11b617d3c7b197a5f46efe89"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:ud-q3_k_xl",
+                    "name": "Qwen3-VL-8B-Instruct-UD-Q3_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q3_k_xl",
+                    "size_bytes": 4313344864,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-UD-Q3_K_XL.gguf",
+                            "sha256": "d88cfc1e6eadb988bc0a8a4e087bf60124fb28a9d8f819b8f4c076c102ba4e0d"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/master/Qwen3-VL-8B-Instruct-UD-Q3_K_XL.gguf",
+                            "sha256": "d88cfc1e6eadb988bc0a8a4e087bf60124fb28a9d8f819b8f4c076c102ba4e0d"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:ud-q2_k_xl",
+                    "name": "Qwen3-VL-8B-Instruct-UD-Q2_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q2_k_xl",
+                    "size_bytes": 3501976416,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-UD-Q2_K_XL.gguf",
+                            "sha256": "2cd7f46781a634c4077271120f40564c1cde2c679b18a746ae542ca56e7ea9b2"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/master/Qwen3-VL-8B-Instruct-UD-Q2_K_XL.gguf",
+                            "sha256": "2cd7f46781a634c4077271120f40564c1cde2c679b18a746ae542ca56e7ea9b2"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3vl:8b:ud-iq1_m",
+                    "name": "Qwen3-VL-8B-Instruct-UD-IQ1_M.gguf",
+                    "format": "gguf",
+                    "spec": "ud-iq1_m",
+                    "size_bytes": 2401995616,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/Qwen3-VL-8B-Instruct-UD-IQ1_M.gguf",
+                            "sha256": "66c57a548388b708ca53f82c3f25dceb6c2faff26b7be11659d4bb169a9a51a8"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/master/Qwen3-VL-8B-Instruct-UD-IQ1_M.gguf",
+                            "sha256": "66c57a548388b708ca53f82c3f25dceb6c2faff26b7be11659d4bb169a9a51a8"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "8B"
+        }
+    ]
+}

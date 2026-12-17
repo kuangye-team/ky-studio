@@ -1,0 +1,177 @@
+{
+  "seconds": {
+    "class_type": "PrimitiveInt",
+    "inputs": {"value": 5}
+  },
+  "noise": {
+    "class_type": "RandomNoise",
+    "inputs": {"noise_seed": 271828}
+  },
+  "fps": {
+    "class_type": "PrimitiveFloat",
+    "inputs": {"value": 24.0}
+  },
+  "frame_count": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {"expression": "a * b", "values.a": ["seconds", 0], "values.b": ["fps", 0]}
+  },
+  "source_length": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {"expression": "a + 1", "values.a": ["frame_count", 1]}
+  },
+  "model": {
+    "class_type": "UNETLoader",
+    "inputs": {"unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors", "weight_dtype": "default"}
+  },
+  "text_encoder": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "type": "ltxv",
+      "device": "default"
+    }
+  },
+  "video_vae": {
+    "class_type": "VAELoader",
+    "inputs": {"vae_name": "ltx-2.5-video-vae-bf16.safetensors"}
+  },
+  "audio_vae": {
+    "class_type": "VAELoader",
+    "inputs": {"vae_name": "ltx-2.5-audio-vae-bf16.safetensors"}
+  },
+  "spatial_model": {
+    "class_type": "LatentUpscaleModelLoader",
+    "inputs": {"model_name": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"}
+  },
+  "prompt": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": ["text_encoder", 0],
+      "text": "Begin in the original framing. The camera inches forward in a single smooth take. A light breeze stirs the fine details in the foreground and then settles. Keep the main subject and lighting consistent. A faint rustle rises with the motion over quiet ambient sound."
+    }
+  },
+  "timing": {
+    "class_type": "LTXVConditioning",
+    "inputs": {"positive": ["prompt", 0], "negative": ["prompt", 0], "frame_rate": ["fps", 0]}
+  },
+  "guide": {
+    "class_type": "BasicGuider",
+    "inputs": {"model": ["model", 0], "conditioning": ["timing", 0]}
+  },
+  "sampler": {
+    "class_type": "KSamplerSelect",
+    "inputs": {"sampler_name": "euler"}
+  },
+  "schedule": {
+    "class_type": "ManualSigmas",
+    "inputs": {"sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"}
+  },
+  "refine_schedule": {
+    "class_type": "SplitSigmas",
+    "inputs": {"sigmas": ["schedule", 0], "step": 5}
+  },
+  "resolution": {
+    "class_type": "ResolutionSelector",
+    "inputs": {"aspect_ratio": "16:9 (Widescreen)", "megapixels": 0.87, "multiple": 64}
+  },
+  "draft_width": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {"expression": "a / 2", "values.a": ["resolution", 0]}
+  },
+  "draft_height": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {"expression": "a / 2", "values.a": ["resolution", 1]}
+  },
+  "draft_video": {
+    "class_type": "EmptyLTXVLatentVideo",
+    "inputs": {"width": ["draft_width", 1], "height": ["draft_height", 1], "length": ["source_length", 1], "batch_size": 1}
+  },
+  "draft_audio": {
+    "class_type": "LTXVEmptyLatentAudio",
+    "inputs": {
+      "frames_number": ["source_length", 1],
+      "frame_rate": ["fps", 0],
+      "batch_size": 1,
+      "audio_vae": ["audio_vae", 0]
+    }
+  },
+  "first_frame": {
+    "class_type": "LoadImage",
+    "inputs": {"image": "first-frame.png"}
+  },
+  "still": {
+    "class_type": "ImageFromBatch",
+    "inputs": {"image": ["first_frame", 0], "batch_index": 0, "length": 1}
+  },
+  "draft_anchor": {
+    "class_type": "LTXVImgToVideoInplace",
+    "inputs": {"vae": ["video_vae", 0], "image": ["still", 0], "latent": ["draft_video", 0], "strength": 1.0, "bypass": false}
+  },
+  "draft_tracks": {
+    "class_type": "LTXVConcatAVLatent",
+    "inputs": {"video_latent": ["draft_anchor", 0], "audio_latent": ["draft_audio", 0]}
+  },
+  "draft": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "latent_image": ["draft_tracks", 0],
+      "noise": ["noise", 0],
+      "guider": ["guide", 0],
+      "sampler": ["sampler", 0],
+      "sigmas": ["schedule", 0]
+    }
+  },
+  "separate": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {"av_latent": ["draft", 0]}
+  },
+  "enlarge": {
+    "class_type": "LTXVLatentUpsampler",
+    "inputs": {"samples": ["separate", 0], "upscale_model": ["spatial_model", 0], "vae": ["video_vae", 0]}
+  },
+  "refine_anchor": {
+    "class_type": "LTXVImgToVideoInplace",
+    "inputs": {"vae": ["video_vae", 0], "image": ["still", 0], "latent": ["enlarge", 0], "strength": 1.0, "bypass": false}
+  },
+  "refine_tracks": {
+    "class_type": "LTXVConcatAVLatent",
+    "inputs": {"video_latent": ["refine_anchor", 0], "audio_latent": ["separate", 1]}
+  },
+  "refine": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "latent_image": ["refine_tracks", 0],
+      "noise": ["noise", 0],
+      "guider": ["guide", 0],
+      "sampler": ["sampler", 0],
+      "sigmas": ["refine_schedule", 1]
+    }
+  },
+  "decode_frames": {
+    "class_type": "VAEDecodeTiled",
+    "inputs": {
+      "samples": ["refine", 0],
+      "vae": ["video_vae", 0],
+      "tile_size": 640,
+      "overlap": 128,
+      "temporal_size": 64,
+      "temporal_overlap": 16
+    }
+  },
+  "decode_audio": {
+    "class_type": "LTXVAudioVAEDecode",
+    "inputs": {"samples": ["refine", 0], "audio_vae": ["audio_vae", 0]}
+  },
+  "trim_frames": {
+    "class_type": "ImageFromBatch",
+    "inputs": {"image": ["decode_frames", 0], "batch_index": 0, "length": ["frame_count", 1]}
+  },
+  "video": {
+    "class_type": "CreateVideo",
+    "inputs": {"images": ["trim_frames", 0], "audio": ["decode_audio", 0], "fps": ["fps", 0]}
+  },
+  "save": {
+    "class_type": "SaveVideo",
+    "inputs": {"video": ["video", 0], "format": "mp4", "format.codec": "h264", "filename_prefix": "i2v/ltx-2.5-standard"}
+  }
+}

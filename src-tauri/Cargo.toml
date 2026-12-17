@@ -1,0 +1,36 @@
+[package]
+name = "ky-studio"
+version = "0.1.0"
+license = "GPL-3.0-only"
+edition = "2024"
+rust-version = "1.91"
+publish = false
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+axum = "0.8"
+open = "5"
+rustls = { version = "0.23", default-features = false, features = ["ring"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+studio-api = { path = "../api" }
+tauri = { version = "2", features = [] }
+tauri-plugin-deep-link = "2"
+tauri-plugin-single-instance = { version = "2", features = ["deep-link"] }
+tauri-plugin-updater = "2"
+tokio = { version = "1", features = ["sync", "net"] }
+uuid = { version = "1", features = ["v4"] }
+
+[target.'cfg(windows)'.dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Graphics_Dwm"] }
+
+[dev-dependencies]
+tauri = { version = "2", features = ["test"] }
+reqwest = { version = "0.12", default-features = false, features = ["json"] }
+tempfile = "3"
+
+[profile.dev.package.ring]
+opt-level = 3

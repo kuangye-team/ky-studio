@@ -1,0 +1,253 @@
+{
+  "minimax-music-3": {
+    "series": "minimax-music-3",
+    "model_parameters": "2.46B",
+    "operation": "text_to_music",
+    "weights": {"set": "minimax-music-3", "bind": {"main": [["6", "unet_name"]]}},
+    "files": {
+      "text_encoders:minimax-music-3-text-encoder-pruned:int8_convrot": [["3", "clip_name"]],
+      "vae:minimax-music-3-dav:fp32": [["7", "vae_name"]]
+    },
+    "prompt": [["13", "caption"]],
+    "parameters": {
+      "lyrics": {"bind": [["13", "lyrics"]]},
+      "duration": {"bind": [["13", "max_duration"]], "min": 1, "max": 300, "step": 1},
+      "seed": {"bind": [["38", "seed"]], "default": -1}
+    }
+  },
+  "yue2": {
+    "series": "yue2",
+    "model_parameters": "3B",
+    "operation": "text_to_music",
+    "weights": {"set": "yue2-3b", "bind": {"main": [["15", "ckpt_name"]]}},
+    "prompt": [["36", "value"]],
+    "parameters": {
+      "lyrics": {"bind": [["37", "value"]]},
+      "duration": {"bind": [["25", "max_duration"]], "min": 1, "max": 900, "step": 1},
+      "seed": {"bind": [["34", "seed"]], "default": -1}
+    }
+  },
+  "yue2-cover": {
+    "series": "yue2",
+    "model_parameters": "3B",
+    "operation": "music_cover",
+    "weights": {"set": "yue2-3b", "bind": {"main": [["15", "ckpt_name"]]}},
+    "files": {"audio_encoders:sheetsage2:bf16": [["43", "audio_encoder_name"]]},
+    "inputs": [{"kind": "audio", "role": "reference_audio", "label": "Reference song", "node": "45"}],
+    "prompt": [["25", "style"]],
+    "parameters": {
+      "lyrics": {"bind": [["25", "lyrics"]]},
+      "duration": {"bind": [["25", "max_duration"]], "min": 1, "max": 900, "step": 1},
+      "seed": {"bind": [["34", "seed"]], "default": -1}
+    }
+  },
+  "stable-audio-3-small-music": {
+    "series": "stable-audio-3",
+    "weights": {"set": "stable-audio-3-small-music", "bind": {"main": [["25", "ckpt_name"]]}},
+    "model_parameters": "433M",
+    "operation": "text_to_music",
+    "files": {
+      "text_encoders:t5gemma-b-b-ul2:bf16": [["26", "clip_name"]]
+    },
+    "prompt": [["6", "text"]],
+    "parameters": {
+      "duration": {"bind": [["11", "seconds"]], "min": 1, "max": 120, "step": 1},
+      "seed": {"bind": [["3", "seed"]], "default": -1}
+    },
+    "hint": "For music up to two minutes. Describe the instruments, tempo, and mood in English."
+  },
+  "stable-audio-3-medium": {
+    "series": "stable-audio-3",
+    "weights": {"set": "stable-audio-3-medium", "bind": {"main": [["25", "ckpt_name"]]}},
+    "model_parameters": "1.4B",
+    "operation": "text_to_music",
+    "files": {
+      "text_encoders:qwen3.5:2b:bf16": [["29", "clip_name"]],
+      "text_encoders:t5gemma-b-b-ul2:bf16": [["26", "clip_name"]]
+    },
+    "prompt": [["28", "prompt"]],
+    "parameters": {
+      "duration": {"bind": [["11", "seconds"]], "min": 1, "max": 380, "step": 1},
+      "seed": {"bind": [["3", "seed"], ["28", "sampling_mode.seed"]], "default": -1}
+    },
+    "hint": "Describe the genre and mood. The model expands your idea into a music prompt."
+  },
+  "stable-audio-3-medium-base": {
+    "series": "stable-audio-3",
+    "model_name": "Stable Audio 3 Base",
+    "weights": {"set": "stable-audio-3-medium-base", "bind": {"main": [["25", "ckpt_name"]]}},
+    "model_parameters": "1.4B",
+    "operation": "text_to_music",
+    "files": {
+      "text_encoders:t5gemma-b-b-ul2:bf16": [["26", "clip_name"]]
+    },
+    "prompt": [["6", "text"]],
+    "parameters": {
+      "duration": {"bind": [["11", "seconds"]], "min": 1, "max": 380, "step": 1},
+      "seed": {"bind": [["3", "seed"]], "default": -1}
+    },
+    "hint": "For longer soundtracks, describe the genre, instruments, and changes between sections in English."
+  },
+  "ace-step-1.5": {
+    "series": "ace-step-1.5",
+    "model_name": "ACE-Step 1.5 Turbo (All-in-one)",
+    "model_parameters": "2B",
+    "operation": "text_to_music",
+    "weights": {"set": "ace-step-1.5-turbo-aio", "bind": {"main": [["97", "ckpt_name"]]}},
+    "prompt": [["94", "tags"]],
+    "parameters": {
+      "lyrics": {"bind": [["94", "lyrics"]]},
+      "duration": {"bind": [["99", "value"]], "min": 10, "max": 600, "step": 1},
+      "bpm": {"bind": [["94", "bpm"]], "min": 10, "max": 300, "step": 1},
+      "language": {
+        "bind": [["94", "language"]],
+        "choices": [
+          "ar",
+          "az",
+          "bg",
+          "bn",
+          "ca",
+          "cs",
+          "da",
+          "de",
+          "el",
+          "en",
+          "es",
+          "fa",
+          "fi",
+          "fr",
+          "he",
+          "hi",
+          "hr",
+          "ht",
+          "hu",
+          "id",
+          "is",
+          "it",
+          "ja",
+          "ko",
+          "la",
+          "lt",
+          "ms",
+          "ne",
+          "nl",
+          "no",
+          "pa",
+          "pl",
+          "pt",
+          "ro",
+          "ru",
+          "sa",
+          "sk",
+          "sr",
+          "sv",
+          "sw",
+          "ta",
+          "te",
+          "th",
+          "tl",
+          "tr",
+          "uk",
+          "ur",
+          "vi",
+          "yue",
+          "zh",
+          "unknown"
+        ]
+      },
+      "seed": {"bind": [["102", "value"]], "default": -1}
+    },
+    "hint": "Describe the genre, instruments, and mood. Add your own lyrics or leave them blank for an instrumental."
+  },
+  "ace-step-1.5-split": {
+    "series": "ace-step-1.5",
+    "model_name": "ACE-Step 1.5 Turbo",
+    "model_parameters": "2B",
+    "operation": "text_to_music",
+    "weights": {"set": "ace-step-1.5-turbo", "parameter_sets": {"4B": "ace-step-1.5-xl-turbo"}, "bind": {"main": [["104", "unet_name"]]}},
+    "files": {
+      "text_encoders:qwen-ace-step-1.5:0.6b:bf16": [["105", "clip_name1"]],
+      "text_encoders:qwen-ace-step-1.5:1.7b:bf16": [["105", "clip_name2"]],
+      "vae:ace-step-1.5:bf16": [["106", "vae_name"]]
+    },
+    "prompt": [["94", "tags"]],
+    "parameters": {
+      "lyrics": {"bind": [["94", "lyrics"]]},
+      "duration": {"bind": [["99", "value"]], "min": 10, "max": 600, "step": 1},
+      "bpm": {"bind": [["94", "bpm"]], "min": 10, "max": 300, "step": 1},
+      "language": {
+        "bind": [["94", "language"]],
+        "choices": [
+          "ar",
+          "az",
+          "bg",
+          "bn",
+          "ca",
+          "cs",
+          "da",
+          "de",
+          "el",
+          "en",
+          "es",
+          "fa",
+          "fi",
+          "fr",
+          "he",
+          "hi",
+          "hr",
+          "ht",
+          "hu",
+          "id",
+          "is",
+          "it",
+          "ja",
+          "ko",
+          "la",
+          "lt",
+          "ms",
+          "ne",
+          "nl",
+          "no",
+          "pa",
+          "pl",
+          "pt",
+          "ro",
+          "ru",
+          "sa",
+          "sk",
+          "sr",
+          "sv",
+          "sw",
+          "ta",
+          "te",
+          "th",
+          "tl",
+          "tr",
+          "uk",
+          "ur",
+          "vi",
+          "yue",
+          "zh",
+          "unknown"
+        ]
+      },
+      "seed": {"bind": [["102", "value"]], "default": -1}
+    },
+    "hint": "Describe the genre, instruments, and mood. Add your own lyrics or leave them blank for an instrumental."
+  },
+  "stable-audio-3-small-music-base": {
+    "template": "stable-audio-3-small-music",
+    "model_name": "Stable Audio 3 Base",
+    "weights": {"set": "stable-audio-3-small-music-base", "bind": {"main": [["25", "ckpt_name"]]}}
+  },
+  "ace-step-1.5-base": {
+    "template": "ace-step-1.5-split",
+    "model_name": "ACE-Step 1.5 Base",
+    "weights": {"set": "ace-step-1.5-base", "parameter_sets": {"4B": "ace-step-1.5-xl-base"}, "bind": {"main": [["104", "unet_name"]]}}
+  },
+  "ace-step-1.5-sft": {
+    "template": "ace-step-1.5-split",
+    "model_name": "ACE-Step 1.5 SFT",
+    "weights": {"set": "ace-step-1.5-sft", "parameter_sets": {"4B": "ace-step-1.5-xl-sft"}, "bind": {"main": [["104", "unet_name"]]}}
+  }
+}

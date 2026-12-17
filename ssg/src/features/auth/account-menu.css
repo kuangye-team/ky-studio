@@ -1,0 +1,57 @@
+.account-menu {
+  position: relative;
+  flex: none;
+}
+.account-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  width: 44px;
+  min-height: 44px;
+  border-radius: var(--radius-control);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+.account-trigger:is(:hover, [aria-expanded='true']) { background: var(--surface); }
+.account-avatar {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+.account-name, .account-trigger svg { display: none; }
+.account-menu .select-list {
+  inset: calc(100% + 8px) 0 auto auto;
+  width: 208px;
+  max-height: calc(100dvh - var(--bar-height) - 16px);
+}
+.account-menu .select-group {
+  overflow-wrap: anywhere;
+  padding-bottom: var(--space-2);
+  margin-bottom: var(--space-1);
+  border-bottom: 1px solid var(--line);
+}
+.account-menu .select-list button { justify-content: flex-start; }
+.account-menu .select-list svg { color: var(--muted); }
+@media (min-width: 960px) {
+  .account-trigger {
+    width: auto;
+    min-height: 36px;
+    padding: 4px 8px 4px 4px;
+  }
+  .account-avatar { width: 28px; height: 28px; }
+  .account-name {
+    display: block;
+    max-width: 120px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .account-trigger svg { display: block; color: var(--muted); }
+  .account-trigger[aria-expanded='true'] svg { transform: rotate(180deg); }
+}

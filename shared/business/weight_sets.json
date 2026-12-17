@@ -1,0 +1,257 @@
+{
+  "qwen-image-2.1": {
+    "components": {"main": "diffusion_models:qwen-image-2.1:7b"},
+    "default_bit": 8
+  },
+  "flux-2-klein-4b": {
+    "components": {"main": "diffusion_models:flux-2-klein:4b"},
+    "default_bit": 16
+  },
+  "flux-2-klein-9b": {
+    "components": {"main": "diffusion_models:flux-2-klein:9b"},
+    "default_bit": 8
+  },
+  "flux-3-image-klein-5.6b": {
+    "components": {"main": "diffusion_models:flux-3-image-klein"},
+    "default_bit": 8
+  },
+  "krea-2-turbo": {
+    "components": {"main": "diffusion_models:krea-2-turbo"},
+    "default_bit": 8
+  },
+  "minimax-h3-image": {
+    "components": {"main": "diffusion_models:minimax-h3-image-pruned:20.1b"},
+    "default_bit": 8
+  },
+  "z-image-turbo": {
+    "components": {"main": "diffusion_models:z-image-turbo"},
+    "default_bit": 16
+  },
+  "z-image-base": {
+    "components": {"main": "diffusion_models:z-image"},
+    "default_bit": 16
+  },
+  "moss-image-sft": {
+    "components": {"main": "diffusion_models:moss-image-sft"},
+    "default_bit": 8
+  },
+  "moss-image-base": {
+    "components": {"main": "diffusion_models:moss-image-base"},
+    "default_bit": 8
+  },
+  "anima-base-v1": {
+    "components": {"main": "diffusion_models:anima-base-v1-0"},
+    "default_bit": 16
+  },
+  "anima-preview": {
+    "components": {"main": "diffusion_models:anima-preview3-base"},
+    "default_bit": 16
+  },
+  "wan2.2-ti2v-5b": {
+    "components": {"main": "diffusion_models:wan2.2-ti2v:5b"},
+    "default_bit": 16
+  },
+  "wan2.2-i2v-14b": {
+    "components": {
+      "high_noise": "diffusion_models:wan2.2-i2v-high-noise:14b",
+      "low_noise": "diffusion_models:wan2.2-i2v-low-noise:14b"
+    },
+    "default_bit": 8
+  },
+  "wan2.2-fun-inpaint-14b": {
+    "components": {
+      "high_noise": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b",
+      "low_noise": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b"
+    },
+    "default_bit": 8
+  },
+  "wan2.2-animate": {
+    "components": {"main": "diffusion_models:wan2.2-animate:14b"},
+    "default_bit": 8
+  },
+  "wan-animate-2": {
+    "components": {"main": "diffusion_models:wan-animate-2"},
+    "default_bit": 8
+  },
+  "bernini-r-1.3b": {
+    "components": {"main": "diffusion_models:wan2.1-bernini:1.3b"},
+    "default_bit": 16,
+    "layout": {
+      "bind": {"main": [["270", "unet_name"]]},
+      "omit_nodes": ["272", "271", "266", "268", "277"],
+      "omit_files": ["loras:lightx2v-t2v-cfg-step-distill-v2-lora-rank64:14b:bf16"],
+      "inputs": {
+        "276": {"model": ["270", 0], "steps": 40},
+        "269": {"sampler_name": "euler"},
+        "275": {"model": ["270", 0], "cfg": 5, "sigmas": ["276", 0]},
+        "273": {"samples": ["275", 0]}
+      }
+    }
+  },
+  "bernini-r": {
+    "components": {
+      "high_noise": "diffusion_models:wan2-2-bernini-r-high-noise",
+      "low_noise": "diffusion_models:wan2-2-bernini-r-low-noise"
+    },
+    "default_bit": 8
+  },
+  "viggle-remake-swap": {
+    "components": {"main": "diffusion_models:minimax-h3-fl2va:33.1b", "adapter": "loras:viggle-remake-swap"},
+    "default_bit": 16
+  },
+  "viggle-remake-swap-20b": {
+    "components": {"main": "diffusion_models:viggle-remake-swap-pruned"},
+    "default_bit": 8,
+    "layout": {
+      "omit_nodes": ["adapter"],
+      "inputs": {"condition": {"model": ["model", 0]}},
+      "bind": {"main": [["model", "unet_name"]]}
+    }
+  },
+  "viggle-remake-edit": {
+    "components": {"main": "diffusion_models:minimax-h3-fl2va:33.1b", "adapter": "loras:viggle-remake-edit"},
+    "default_bit": 16
+  },
+  "viggle-remake-edit-20b": {
+    "components": {"main": "diffusion_models:viggle-remake-edit-pruned"},
+    "default_bit": 8,
+    "layout": {
+      "omit_nodes": ["adapter"],
+      "inputs": {"condition": {"model": ["model", 0]}},
+      "bind": {"main": [["model", "unet_name"]]}
+    }
+  },
+  "minimax-h3-fl2va": {
+    "components": {"main": "diffusion_models:minimax-h3-fl2va-pruned"},
+    "default_bit": 8
+  },
+  "minimax-h3-fl2va-33b": {
+    "components": {"main": "diffusion_models:minimax-h3-fl2va:33.1b"},
+    "default_bit": 8
+  },
+  "minimax-h3-ref2va": {
+    "components": {"main": "diffusion_models:minimax-h3-ref2va-pruned"},
+    "default_bit": 8
+  },
+  "minimax-h3-ref2va-33b": {
+    "components": {"main": "diffusion_models:minimax-h3-ref2va:33.1b"},
+    "default_bit": 8
+  },
+  "fasth3-omniref": {
+    "components": {"main": "diffusion_models:fasth3-omniref-8step-pruned"},
+    "default_bit": 8
+  },
+  "fasth3-omniref-edit": {
+    "components": {"main": "diffusion_models:fasth3-omniref-8step-pruned"},
+    "default_bit": 8,
+    "layout": {
+      "nodes": {
+        "shift": {"class_type": "MiniMaxH3SigmaShift", "inputs": {"shift_video": 12, "shift_audio": 3, "model": ["model", 0]}},
+        "attention": {"class_type": "BlockSparseAttention", "inputs": {"selection": "vsa", "selection.keep_percent": 10, "start_percent": 0, "end_percent": 1, "dense_blocks": "", "min_tokens": 12288, "extra_tokens": 256, "sink_conditioning": "exact_kv_and_rows", "verbose": false, "model": ["shift", 0]}}
+      },
+      "inputs": {"guider": {"model": ["attention", 0]}, "schedule": {"model": ["attention", 0], "steps": 8}, "sampler": {"sampler_name": "euler"}}
+    }
+  },
+  "fasth3-8step-v2": {
+    "components": {"main": "diffusion_models:fastvideo-fasth3-8step-v2-pruned"},
+    "default_bit": 8
+  },
+  "yue2-3b": {
+    "components": {"main": "checkpoints:yue2:3b"},
+    "default_bit": 8
+  },
+  "scail-2": {
+    "components": {"main": "diffusion_models:wan2.1-scail-2:14b"},
+    "default_bit": 16
+  },
+  "hunyuan-1080p-sr": {
+    "components": {"main": "diffusion_models:hunyuanvideo1-5-1080p-sr-distilled"},
+    "default_bit": 16
+  },
+  "ltx-2.5-distilled": {
+    "components": {"main": "diffusion_models:ltx-2.5-distilled-transformer:22b"},
+    "default_bit": 8
+  },
+  "ltx-2.3-dev": {
+    "components": {"main": "checkpoints:ltx-2.3-dev:22b"},
+    "default_bit": 8,
+    "split_checkpoint": {
+      "component": "diffusion_models:ltx-2.3-dev:22b",
+      "audio_vae": "vae:ltx-2.3-dev-audio-vae:bf16",
+      "video_vae": "vae:ltx-2.3-dev-video-vae:bf16",
+      "projection": "text_encoders:ltx-2.3-dev-projection:bf16"
+    }
+  },
+  "ltx-2.3-distilled": {
+    "components": {"main": "checkpoints:ltx-2.3-distilled:22b"},
+    "default_bit": 8,
+    "split_checkpoint": {
+      "component": "diffusion_models:ltx-2.3-distilled:22b",
+      "audio_vae": "vae:ltx-2.3-distilled-audio-vae:bf16",
+      "video_vae": "vae:ltx-2.3-distilled-video-vae:bf16",
+      "projection": "text_encoders:ltx-2.3-distilled-projection:bf16"
+    }
+  },
+  "minimax-music-3": {
+    "components": {"main": "diffusion_models:minimax-music-3-dit"},
+    "default_bit": 16
+  },
+  "hunyuan-720p-t2v": {
+    "components": {"main": "diffusion_models:hunyuanvideo1-5-720p-t2v"},
+    "default_bit": 16
+  },
+  "hunyuan-720p-i2v": {
+    "components": {"main": "diffusion_models:hunyuanvideo1-5-720p-i2v"},
+    "default_bit": 16
+  },
+  "stable-audio-3-small-music": {
+    "components": {"main": "checkpoints:stable-audio-3-small-music"},
+    "default_bit": 32
+  },
+  "stable-audio-3-medium": {
+    "components": {"main": "checkpoints:stable-audio-3-medium"},
+    "default_bit": 32
+  },
+  "stable-audio-3-medium-base": {
+    "components": {"main": "checkpoints:stable-audio-3-medium-base"},
+    "default_bit": 32
+  },
+  "stable-audio-3-small-music-base": {
+    "components": {"main": "checkpoints:stable-audio-3-small-music-base"},
+    "default_bit": 32,
+    "layout": {"inputs": {"3": {"steps": 50, "cfg": 7}}}
+  },
+  "ace-step-1.5-turbo-aio": {
+    "components": {"main": "checkpoints:ace-step-1.5-turbo-aio"},
+    "default_bit": 16
+  },
+  "ace-step-1.5-turbo": {
+    "components": {"main": "diffusion_models:ace-step-1.5-turbo"},
+    "default_bit": 16
+  },
+  "ace-step-1.5-base": {
+    "components": {"main": "diffusion_models:ace-step-1.5-base"},
+    "default_bit": 16,
+    "layout": {"inputs": {"3": {"steps": 50, "cfg": 6}}}
+  },
+  "ace-step-1.5-xl-turbo": {
+    "components": {"main": "diffusion_models:ace-step-1.5-xl-turbo"},
+    "default_bit": 16,
+    "layout": {"replace_files": {"text_encoders:qwen-ace-step-1.5:1.7b:bf16": "text_encoders:qwen-ace-step-1.5:4b:bf16"}}
+  },
+  "ace-step-1.5-xl-base": {
+    "components": {"main": "diffusion_models:ace-step-1.5-xl-base"},
+    "default_bit": 16,
+    "layout": {"replace_files": {"text_encoders:qwen-ace-step-1.5:1.7b:bf16": "text_encoders:qwen-ace-step-1.5:4b:bf16"}, "inputs": {"3": {"steps": 50, "cfg": 6}}}
+  },
+  "ace-step-1.5-sft": {
+    "components": {"main": "diffusion_models:ace-step-1.5-sft"},
+    "default_bit": 16,
+    "layout": {"inputs": {"3": {"steps": 50, "cfg": 7}}}
+  },
+  "ace-step-1.5-xl-sft": {
+    "components": {"main": "diffusion_models:ace-step-1.5-xl-sft"},
+    "default_bit": 16,
+    "layout": {"replace_files": {"text_encoders:qwen-ace-step-1.5:1.7b:bf16": "text_encoders:qwen-ace-step-1.5:4b:bf16"}, "inputs": {"3": {"steps": 50, "cfg": 7}}}
+  }
+}

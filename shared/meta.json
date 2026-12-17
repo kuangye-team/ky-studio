@@ -1,0 +1,1707 @@
+{
+    "families": [
+        "Qwen",
+        "FLUX",
+        "Krea",
+        "MiniMax",
+        "Z-Image",
+        "MOSS",
+        "Anima",
+        "LTX",
+        "Wan",
+        "Hunyuan",
+        "Cosmos",
+        "Real-ESRGAN",
+        "VoxCPM",
+        "Breeze",
+        "YuE",
+        "Stable Audio",
+        "ACE-Step",
+        "ByT5",
+        "CLIP",
+        "Gemma",
+        "MoGe",
+        "SAM",
+        "SDPose",
+        "SheetSage",
+        "SigLIP",
+        "T5",
+        "T5Gemma",
+        "UMT5",
+        "P-Image"
+    ],
+    "directories": [
+        "diffusion_models",
+        "text_encoders",
+        "vae",
+        "loras",
+        "checkpoints",
+        "audio_encoders",
+        "clip_vision",
+        "geometry_estimation",
+        "model_patches",
+        "latent_upscale_models",
+        "upscale_models",
+        "TTS"
+    ],
+    "projects": [
+        {
+            "id": "autodl",
+            "provider": "autodl",
+            "url": "https://www.autodl.art/app/common/model"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Qwen-Image-2.1",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Qwen-Image-2.1",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Qwen-Image-2.1"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Qwen3-VL",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Qwen3-VL"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Qwen3-VL",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Qwen3-VL"
+        },
+        {
+            "id": "huggingface:chfm/Qwen-Image-2.1-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/chfm/Qwen-Image-2.1-GGUF"
+        },
+        {
+            "id": "modelscope:Abiray/Qwen-Image-2.1-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Abiray/Qwen-Image-2.1-GGUF"
+        },
+        {
+            "id": "huggingface:BennyDaBall/Qwen-Image-2.1-NVFP4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/BennyDaBall/Qwen-Image-2.1-NVFP4"
+        },
+        {
+            "id": "modelscope:hf/BennyDaBall-Qwen-Image-2.1-NVFP4",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/hf/BennyDaBall-Qwen-Image-2.1-NVFP4"
+        },
+        {
+            "id": "huggingface:leejet/Qwen-Image-2.1-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/leejet/Qwen-Image-2.1-GGUF"
+        },
+        {
+            "id": "modelscope:leejet/Qwen-Image-2.1-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/leejet/Qwen-Image-2.1-GGUF"
+        },
+        {
+            "id": "huggingface:Comfy-Org/MiniMax-H3-Image",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image"
+        },
+        {
+            "id": "modelscope:Comfy-Org/MiniMax-H3-Image",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3-Image"
+        },
+        {
+            "id": "huggingface:unsloth/MiniMax-H3-Image-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/MiniMax-H3-Image-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/MiniMax-H3-Image-GGUF"
+        },
+        {
+            "id": "huggingface:LSDJesus/MiniMax-H3-Image-fp8-nvfp4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/LSDJesus/MiniMax-H3-Image-fp8-nvfp4"
+        },
+        {
+            "id": "huggingface:Viggle/Viggle-Remake",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Viggle/Viggle-Remake"
+        },
+        {
+            "id": "huggingface:Comfy-Org/MiniMax-H3",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3"
+        },
+        {
+            "id": "modelscope:Comfy-Org/MiniMax-H3",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3"
+        },
+        {
+            "id": "huggingface:Comfy-Org/MOSS-Image",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/MOSS-Image"
+        },
+        {
+            "id": "modelscope:Comfy-Org/MOSS-Image",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/MOSS-Image"
+        },
+        {
+            "id": "huggingface:Nebsh/Seedreamstyle-H3-6K",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Nebsh/Seedreamstyle-H3-6K"
+        },
+        {
+            "id": "modelscope:Nebsh/Seedreamstyle-H3-6K",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Nebsh/Seedreamstyle-H3-6K"
+        },
+        {
+            "id": "huggingface:Comfy-Org/ace_step_1.5_ComfyUI_files",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files"
+        },
+        {
+            "id": "modelscope:Comfy-Org/ace_step_1.5_ComfyUI_files",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/ace_step_1.5_ComfyUI_files"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Z-Image-Turbo",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo"
+        },
+        {
+            "id": "modelscope:Comfy-Org/z_image_turbo",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/z_image_turbo"
+        },
+        {
+            "id": "modelscope:Tongyi-MAI/Z-Image-Turbo",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Tongyi-MAI/Z-Image-Turbo"
+        },
+        {
+            "id": "huggingface:Abiray/Anima-base-v1.0-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Abiray/Anima-base-v1.0-GGUF"
+        },
+        {
+            "id": "modelscope:Abiray/Anima-base-v1.0-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Abiray/Anima-base-v1.0-GGUF"
+        },
+        {
+            "id": "huggingface:circlestone-labs/Anima",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/circlestone-labs/Anima"
+        },
+        {
+            "id": "modelscope:circlestone-labs/Anima",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/circlestone-labs/Anima"
+        },
+        {
+            "id": "huggingface:Bedovyy/Anima-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Bedovyy/Anima-GGUF"
+        },
+        {
+            "id": "huggingface:LyliaEngine/Anima_Detail_Tweaker",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/LyliaEngine/Anima_Detail_Tweaker"
+        },
+        {
+            "id": "huggingface:Comfy-Org/HunyuanVideo_1.5_repackaged",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged"
+        },
+        {
+            "id": "modelscope:Comfy-Org/HunyuanVideo_1.5_repackaged",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/HunyuanVideo_1.5_repackaged"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.1_ComfyUI_repackaged"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Cosmos_Predict2_repackaged",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Cosmos_Predict2_repackaged"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Cosmos_Predict2_repackaged",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Cosmos_Predict2_repackaged"
+        },
+        {
+            "id": "huggingface:INFOMSG/detail_slider_krea2_loraholic",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/INFOMSG/detail_slider_krea2_loraholic"
+        },
+        {
+            "id": "huggingface:FastVideo/FastH3-OmniRef-Comfy",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/FastVideo/FastH3-OmniRef-Comfy"
+        },
+        {
+            "id": "huggingface:FastVideo/FastVideo-FastH3-Comfy",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/FastVideo/FastVideo-FastH3-Comfy"
+        },
+        {
+            "id": "modelscope:FastVideo/FastVideo-FastH3-Comfy",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/FastVideo/FastVideo-FastH3-Comfy"
+        },
+        {
+            "id": "huggingface:black-forest-labs/FLUX.2-klein-4b-fp8",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8"
+        },
+        {
+            "id": "modelscope:black-forest-labs/FLUX.2-klein-4b-fp8",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4b-fp8"
+        },
+        {
+            "id": "huggingface:wraps/FLUX.2-klein-4B-INT8-ConvRot-ComfyUI",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/wraps/FLUX.2-klein-4B-INT8-ConvRot-ComfyUI"
+        },
+        {
+            "id": "huggingface:black-forest-labs/FLUX.2-klein-4b-nvfp4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-nvfp4"
+        },
+        {
+            "id": "modelscope:black-forest-labs/FLUX.2-klein-4b-nvfp4",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4b-nvfp4"
+        },
+        {
+            "id": "huggingface:unsloth/FLUX.2-klein-4B-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/FLUX.2-klein-4B-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-4B-GGUF"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Flux-2-Klein-4B",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Flux-2-Klein-4B",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Flux-2-Klein-4B"
+        },
+        {
+            "id": "huggingface:black-forest-labs/FLUX.2-klein-9b-fp8",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-fp8"
+        },
+        {
+            "id": "modelscope:black-forest-labs/FLUX.2-klein-9b-fp8",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-9b-fp8"
+        },
+        {
+            "id": "huggingface:Winnougan/Klein9b-Distilled-Base-INT8-Convrot",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Winnougan/Klein9b-Distilled-Base-INT8-Convrot"
+        },
+        {
+            "id": "huggingface:black-forest-labs/FLUX.2-klein-9b-nvfp4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-nvfp4"
+        },
+        {
+            "id": "modelscope:black-forest-labs/FLUX.2-klein-9b-nvfp4",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-9b-nvfp4"
+        },
+        {
+            "id": "huggingface:unsloth/FLUX.2-klein-9B-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/FLUX.2-klein-9B-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/FLUX.2-klein-9B-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-9B-GGUF"
+        },
+        {
+            "id": "huggingface:black-forest-labs/FLUX.2-klein-9B",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9B"
+        },
+        {
+            "id": "modelscope:black-forest-labs/FLUX.2-klein-9B",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-9B"
+        },
+        {
+            "id": "huggingface:moonbox-dev/flux-3-image-klein-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/moonbox-dev/flux-3-image-klein-GGUF"
+        },
+        {
+            "id": "huggingface:ausboss/FLUX-3-Image-Klein-Restore-LoRA",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/ausboss/FLUX-3-Image-Klein-Restore-LoRA"
+        },
+        {
+            "id": "modelscope:ausboss/FLUX-3-Image-Klein-Restore-LoRA",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/ausboss/FLUX-3-Image-Klein-Restore-LoRA"
+        },
+        {
+            "id": "huggingface:black-forest-labs/flux-3-image-klein-comfy",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
+        },
+        {
+            "id": "modelscope:black-forest-labs/flux-3-image-klein-comfy",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/black-forest-labs/flux-3-image-klein-comfy"
+        },
+        {
+            "id": "huggingface:Lightricks/LTX-2.5",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5"
+        },
+        {
+            "id": "modelscope:Lightricks/LTX-2.5",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5"
+        },
+        {
+            "id": "huggingface:Comfy-Org/ltx-2",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/ltx-2"
+        },
+        {
+            "id": "modelscope:Comfy-Org/ltx-2",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/ltx-2"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Krea-2",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Krea-2",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Krea-2"
+        },
+        {
+            "id": "huggingface:vantagewithai/Krea-2-Turbo-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/vantagewithai/Krea-2-Turbo-GGUF"
+        },
+        {
+            "id": "modelscope:vantagewithai/Krea-2-Turbo-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/vantagewithai/Krea-2-Turbo-GGUF"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Wan-Animate-2",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Wan-Animate-2"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Wan-Animate-2",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Wan-Animate-2"
+        },
+        {
+            "id": "huggingface:Kijai/WanVideo_comfy",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Kijai/WanVideo_comfy"
+        },
+        {
+            "id": "modelscope:Kijai/WanVideo_comfy",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Kijai/WanVideo_comfy"
+        },
+        {
+            "id": "huggingface:Lightricks/LTX-2.3-fp8",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Lightricks/LTX-2.3-fp8"
+        },
+        {
+            "id": "modelscope:Lightricks/LTX-2.3-fp8",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3-fp8"
+        },
+        {
+            "id": "huggingface:Lightricks/LTX-2.3",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Lightricks/LTX-2.3"
+        },
+        {
+            "id": "modelscope:Lightricks/LTX-2.3",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3"
+        },
+        {
+            "id": "huggingface:Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control"
+        },
+        {
+            "id": "modelscope:Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control"
+        },
+        {
+            "id": "huggingface:Comfy-Org/ltx-2.3",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/ltx-2.3"
+        },
+        {
+            "id": "modelscope:Comfy-Org/ltx-2.3",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/ltx-2.3"
+        },
+        {
+            "id": "huggingface:Lightricks/LTX-2.5-22b-IC-LoRA-Deblur",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Deblur"
+        },
+        {
+            "id": "modelscope:Lightricks/LTX-2.5-22b-IC-LoRA-Deblur",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5-22b-IC-LoRA-Deblur"
+        },
+        {
+            "id": "huggingface:Lightricks/LTX-2.5-22b-IC-LoRA-Restore",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Restore"
+        },
+        {
+            "id": "modelscope:Lightricks/LTX-2.5-22b-IC-LoRA-Restore",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5-22b-IC-LoRA-Restore"
+        },
+        {
+            "id": "huggingface:Lightricks/LTX-2.3-22b-IC-LoRA-In-Outpainting",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-In-Outpainting"
+        },
+        {
+            "id": "modelscope:Lightricks/LTX-2.3-22b-IC-LoRA-In-Outpainting",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3-22b-IC-LoRA-In-Outpainting"
+        },
+        {
+            "id": "huggingface:Lightricks/LTX-2.5-22b-IC-LoRA-Ingredients",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Ingredients"
+        },
+        {
+            "id": "modelscope:Lightricks/LTX-2.5-22b-IC-LoRA-Ingredients",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5-22b-IC-LoRA-Ingredients"
+        },
+        {
+            "id": "huggingface:Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler"
+        },
+        {
+            "id": "modelscope:Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler"
+        },
+        {
+            "id": "huggingface:unsloth/MiniMax-H3-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/MiniMax-H3-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/MiniMax-H3-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/MiniMax-H3-GGUF"
+        },
+        {
+            "id": "huggingface:Comfy-Org/MiniMax-Music-3",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3"
+        },
+        {
+            "id": "modelscope:Comfy-Org/MiniMax-Music-3",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-Music-3"
+        },
+        {
+            "id": "huggingface:Comfy-Org/MoGe",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/MoGe"
+        },
+        {
+            "id": "modelscope:Comfy-Org/MoGe",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/MoGe"
+        },
+        {
+            "id": "huggingface:unsloth/MOSS-Image-Base-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/MOSS-Image-Base-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/MOSS-Image-Base-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/MOSS-Image-Base-GGUF"
+        },
+        {
+            "id": "huggingface:axiomofmind/Moss-image-gouache-lora",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/axiomofmind/Moss-image-gouache-lora"
+        },
+        {
+            "id": "huggingface:Kandoo/MOSS-Image-Impressionism-LoRA",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Kandoo/MOSS-Image-Impressionism-LoRA"
+        },
+        {
+            "id": "huggingface:unsloth/MOSS-Image-SFT-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/MOSS-Image-SFT-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/MOSS-Image-SFT-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/MOSS-Image-SFT-GGUF"
+        },
+        {
+            "id": "huggingface:RedRayz/my-anima-lora",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/RedRayz/my-anima-lora"
+        },
+        {
+            "id": "huggingface:comfyanonymous/cosmos_1.0_text_encoder_and_VAE_ComfyUI",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/comfyanonymous/cosmos_1.0_text_encoder_and_VAE_ComfyUI"
+        },
+        {
+            "id": "modelscope:comfyanonymous/cosmos_1.0_text_encoder_and_VAE_ComfyUI",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/comfyanonymous/cosmos_1.0_text_encoder_and_VAE_ComfyUI"
+        },
+        {
+            "id": "huggingface:PrunaAI/P-Image-OSS-Comfy",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/PrunaAI/P-Image-OSS-Comfy"
+        },
+        {
+            "id": "modelscope:PrunaAI/P-H3-Image-Comfy",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/PrunaAI/P-H3-Image-Comfy"
+        },
+        {
+            "id": "huggingface:tarn59/pixel_art_style_lora_z_image_turbo",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/tarn59/pixel_art_style_lora_z_image_turbo"
+        },
+        {
+            "id": "huggingface:prithivMLmods/Qwen-Image-2.1-Natural-Exposure-LoRA",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/prithivMLmods/Qwen-Image-2.1-Natural-Exposure-LoRA"
+        },
+        {
+            "id": "modelscope:prithivMLmods/Qwen-Image-2.1-Natural-Exposure-LoRA",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/prithivMLmods/Qwen-Image-2.1-Natural-Exposure-LoRA"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Qwen3.5",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Qwen3.5"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Qwen3.5",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Qwen3.5"
+        },
+        {
+            "id": "huggingface:Comfy-Org/flux2-klein-9B",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/flux2-klein-9B"
+        },
+        {
+            "id": "modelscope:Comfy-Org/flux2-klein-9B",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/flux2-klein-9B"
+        },
+        {
+            "id": "github:xinntao/Real-ESRGAN",
+            "provider": "github",
+            "url": "https://github.com/xinntao/Real-ESRGAN"
+        },
+        {
+            "id": "huggingface:2kpr/Real-ESRGAN",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/2kpr/Real-ESRGAN"
+        },
+        {
+            "id": "modelscope:muse/RealESRGAN_x2plus",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/muse/RealESRGAN_x2plus"
+        },
+        {
+            "id": "huggingface:Comfy-Org/sam3.1",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/sam3.1"
+        },
+        {
+            "id": "modelscope:Comfy-Org/sam3.1",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/sam3.1"
+        },
+        {
+            "id": "huggingface:Comfy-Org/SDPose",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/SDPose"
+        },
+        {
+            "id": "modelscope:Comfy-Org/SDPose",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/SDPose"
+        },
+        {
+            "id": "huggingface:Comfy-Org/YuE2",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/YuE2"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Yue2",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Yue2"
+        },
+        {
+            "id": "huggingface:Comfy-Org/sigclip_vision_384",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/sigclip_vision_384"
+        },
+        {
+            "id": "modelscope:Comfy-Org/sigclip_vision_384",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/sigclip_vision_384"
+        },
+        {
+            "id": "huggingface:Comfy-Org/stable-audio-3",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/stable-audio-3"
+        },
+        {
+            "id": "modelscope:Comfy-Org/stable-audio-3",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/stable-audio-3"
+        },
+        {
+            "id": "huggingface:eric-venti-seeds/Sun-Direction-Lora-Flux2Klein4B",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/eric-venti-seeds/Sun-Direction-Lora-Flux2Klein4B"
+        },
+        {
+            "id": "modelscope:hf/eric-venti-seeds-Sun-Direction-Lora-Flux2Klein4B",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/hf/eric-venti-seeds-Sun-Direction-Lora-Flux2Klein4B"
+        },
+        {
+            "id": "huggingface:eric-venti-seeds/Sun-Direction-Lora-Flux2Klein9B",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/eric-venti-seeds/Sun-Direction-Lora-Flux2Klein9B"
+        },
+        {
+            "id": "modelscope:hf/eric-venti-seeds-Sun-Direction-Lora-Flux2Klein9B",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/hf/eric-venti-seeds-Sun-Direction-Lora-Flux2Klein9B"
+        },
+        {
+            "id": "huggingface:Comfy-Org/SCAIL-2",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/SCAIL-2"
+        },
+        {
+            "id": "modelscope:Comfy-Org/SCAIL-2",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/SCAIL-2"
+        },
+        {
+            "id": "huggingface:QuantStack/Wan2.2-TI2V-5B-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF"
+        },
+        {
+            "id": "modelscope:QuantStack/Wan2.2-TI2V-5B-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-TI2V-5B-GGUF"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Bernini-R",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Bernini-R"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Bernini-R",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Bernini-R"
+        },
+        {
+            "id": "huggingface:Kijai/WanVideo_comfy_fp8_scaled",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled"
+        },
+        {
+            "id": "huggingface:bunnycore/Z-Art-2.1",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/bunnycore/Z-Art-2.1"
+        },
+        {
+            "id": "huggingface:unsloth/Z-Image-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/Z-Image-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/Z-Image-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/Z-Image-GGUF"
+        },
+        {
+            "id": "huggingface:alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union"
+        },
+        {
+            "id": "modelscope:PAI/Z-Image-Turbo-Fun-Controlnet-Union",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/PAI/Z-Image-Turbo-Fun-Controlnet-Union"
+        },
+        {
+            "id": "huggingface:unsloth/Z-Image-Turbo-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/Z-Image-Turbo-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/Z-Image-Turbo-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/Z-Image-Turbo-GGUF"
+        },
+        {
+            "id": "huggingface:Kijai/Z-Image_comfy_fp8_scaled",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Kijai/Z-Image_comfy_fp8_scaled"
+        },
+        {
+            "id": "modelscope:Kijai/Z-Image_comfy_fp8_scaled",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Kijai/Z-Image_comfy_fp8_scaled"
+        },
+        {
+            "id": "huggingface:Comfy-Org/z_image",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/z_image"
+        },
+        {
+            "id": "modelscope:Comfy-Org/z_image",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/z_image"
+        },
+        {
+            "id": "huggingface:Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+        },
+        {
+            "id": "huggingface:Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice"
+        },
+        {
+            "id": "modelscope:runningfrog/qwen3-TTS",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/runningfrog/qwen3-TTS"
+        },
+        {
+            "id": "modelscope:borealis/oh-my-word-voxcpm2-runtime",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/borealis/oh-my-word-voxcpm2-runtime"
+        },
+        {
+            "id": "huggingface:BreezeBlue/Breeze-TTS-2",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+        },
+        {
+            "id": "huggingface:city96/umt5-xxl-encoder-gguf",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf"
+        },
+        {
+            "id": "modelscope:city96/umt5-xxl-encoder-gguf",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/city96/umt5-xxl-encoder-gguf"
+        },
+        {
+            "id": "huggingface:rst220/UMT5_XXL_NVFP4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/rst220/UMT5_XXL_NVFP4"
+        },
+        {
+            "id": "huggingface:yeqiu168182/clip_vision_h_fp8_e4m3fn",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/yeqiu168182/clip_vision_h_fp8_e4m3fn"
+        },
+        {
+            "id": "modelscope:calcuis/wan-gguf",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/calcuis/wan-gguf"
+        },
+        {
+            "id": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF"
+        },
+        {
+            "id": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF"
+        },
+        {
+            "id": "huggingface:QuantStack/Wan2.2-Animate-14B-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF"
+        },
+        {
+            "id": "modelscope:QuantStack/Wan2.2-Animate-14B-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Animate-14B-GGUF"
+        },
+        {
+            "id": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF"
+        },
+        {
+            "id": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF"
+        },
+        {
+            "id": "huggingface:Winnougan/Wan2.2-INT8-Convrot",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Winnougan/Wan2.2-INT8-Convrot"
+        },
+        {
+            "id": "huggingface:rockerBOO/wan2.2-I2V-A14B-nvfp4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/rockerBOO/wan2.2-I2V-A14B-nvfp4"
+        },
+        {
+            "id": "modelscope:rockerBOO/wan2.2-I2V-A14B-nvfp4",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/rockerBOO/wan2.2-I2V-A14B-nvfp4"
+        },
+        {
+            "id": "huggingface:isfs/wan2.2_ti2v_5B_int8_convrot-fies",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/isfs/wan2.2_ti2v_5B_int8_convrot-fies"
+        },
+        {
+            "id": "huggingface:jorismak/wan2.2-ti2v-5b-nvfp4mixed",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/jorismak/wan2.2-ti2v-5b-nvfp4mixed"
+        },
+        {
+            "id": "huggingface:hugguser231/wan2.2_animate_14b_fp16_learned_nvfp4mixed",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/hugguser231/wan2.2_animate_14b_fp16_learned_nvfp4mixed"
+        },
+        {
+            "id": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF"
+        },
+        {
+            "id": "huggingface:unsloth/Qwen-Image-2.1-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/Qwen-Image-2.1-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/Qwen-Image-2.1-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/Qwen-Image-2.1-GGUF"
+        },
+        {
+            "id": "huggingface:AtomicChat/MiniMax-H3-Image-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/AtomicChat/MiniMax-H3-Image-GGUF"
+        },
+        {
+            "id": "modelscope:AtomicChat/MiniMax-H3-Image-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/AtomicChat/MiniMax-H3-Image-GGUF"
+        },
+        {
+            "id": "huggingface:MiniMaxAI/MiniMax-H3-Image",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+        },
+        {
+            "id": "modelscope:MiniMax/MiniMax-H3-Image",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/MiniMax/MiniMax-H3-Image"
+        },
+        {
+            "id": "huggingface:Abiray/flux-3-image-klein-sd-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Abiray/flux-3-image-klein-sd-GGUF"
+        },
+        {
+            "id": "modelscope:Abiray/flux-3-image-klein-sd-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Abiray/flux-3-image-klein-sd-GGUF"
+        },
+        {
+            "id": "huggingface:supermind/int8_convrot_models",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/supermind/int8_convrot_models"
+        },
+        {
+            "id": "huggingface:unsloth/Qwen3-4B-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/Qwen3-4B-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/Qwen3-4B-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/Qwen3-4B-GGUF"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Flux-2-Klein-9B",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-9B"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Flux-2-Klein-9B",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Flux-2-Klein-9B"
+        },
+        {
+            "id": "huggingface:unsloth/Qwen3-8B-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/Qwen3-8B-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/Qwen3-8B-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/Qwen3-8B-GGUF"
+        },
+        {
+            "id": "huggingface:InsecureErasure/Qwen3-VL-4B-Instruct-NVFP4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/InsecureErasure/Qwen3-VL-4B-Instruct-NVFP4"
+        },
+        {
+            "id": "huggingface:JoaoZaokk/Qwen3-VL-4B-W4A8-ConvRot",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/JoaoZaokk/Qwen3-VL-4B-W4A8-ConvRot"
+        },
+        {
+            "id": "huggingface:lilcheaty/MiniMax-H3-NVFP4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/lilcheaty/MiniMax-H3-NVFP4"
+        },
+        {
+            "id": "huggingface:Kijai/MiniMax-H3-experimental",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Kijai/MiniMax-H3-experimental"
+        },
+        {
+            "id": "modelscope:Kijai/MiniMax-H3-experimental",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Kijai/MiniMax-H3-experimental"
+        },
+        {
+            "id": "huggingface:Abiray/MiniMax-H3-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF"
+        },
+        {
+            "id": "modelscope:Abiray/MiniMax-H3-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF"
+        },
+        {
+            "id": "huggingface:FastVideo/FastVideo-FastH3-8-Step-V2-NVFP4-Comfy",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/FastVideo/FastVideo-FastH3-8-Step-V2-NVFP4-Comfy"
+        },
+        {
+            "id": "modelscope:FastVideo/FastVideo-FastH3-8-Step-V2-NVFP4-Comfy",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/FastVideo/FastVideo-FastH3-8-Step-V2-NVFP4-Comfy"
+        },
+        {
+            "id": "huggingface:vantagewithai/FastVideo-FastH3-8-Step-V2-ComfyUI-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/vantagewithai/FastVideo-FastH3-8-Step-V2-ComfyUI-GGUF"
+        },
+        {
+            "id": "modelscope:vantagewithai/FastVideo-FastH3-8-Step-V2-ComfyUI-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/vantagewithai/FastVideo-FastH3-8-Step-V2-ComfyUI-GGUF"
+        },
+        {
+            "id": "huggingface:FastVideo/FastH3-Omni-NVFP4-QAD-Comfy",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/FastVideo/FastH3-Omni-NVFP4-QAD-Comfy"
+        },
+        {
+            "id": "modelscope:FastVideo/FastH3-Omni-NVFP4-QAD-Comfy",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/FastVideo/FastH3-Omni-NVFP4-QAD-Comfy"
+        },
+        {
+            "id": "huggingface:berryber09/FastH3-OmniRef-8step-pruned-w4a8",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/berryber09/FastH3-OmniRef-8step-pruned-w4a8"
+        },
+        {
+            "id": "huggingface:MiniMaxAI/MiniMax-H3",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+        },
+        {
+            "id": "modelscope:MiniMax/MiniMax-H3",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/MiniMax/MiniMax-H3"
+        },
+        {
+            "id": "huggingface:nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF"
+        },
+        {
+            "id": "huggingface:tsqn/Z-Image-Turbo_fp32-fp16-bf16_comfyui",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/tsqn/Z-Image-Turbo_fp32-fp16-bf16_comfyui"
+        },
+        {
+            "id": "huggingface:nif0/MOSS-Image-SFT-ComfyUI",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/nif0/MOSS-Image-SFT-ComfyUI"
+        },
+        {
+            "id": "huggingface:notaneimu/z-image-base-comfy-fp32",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/notaneimu/z-image-base-comfy-fp32"
+        },
+        {
+            "id": "huggingface:marcorez8/Z-image-aka-Base-nvfp4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/marcorez8/Z-image-aka-Base-nvfp4"
+        },
+        {
+            "id": "huggingface:realrebelai/MOSS-Image_GGUFs",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/realrebelai/MOSS-Image_GGUFs"
+        },
+        {
+            "id": "modelscope:realrebelai/MOSS-Image_GGUFs",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/realrebelai/MOSS-Image_GGUFs"
+        },
+        {
+            "id": "huggingface:BennyDaBall/MOSS-Image-SFT-NVFP4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/BennyDaBall/MOSS-Image-SFT-NVFP4"
+        },
+        {
+            "id": "modelscope:hf/BennyDaBall-MOSS-Image-SFT-NVFP4",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/hf/BennyDaBall-MOSS-Image-SFT-NVFP4"
+        },
+        {
+            "id": "huggingface:unsloth/Qwen3.5-9B-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/Qwen3.5-9B-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/Qwen3.5-9B-GGUF"
+        },
+        {
+            "id": "huggingface:Bedovyy/Anima-INT8",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Bedovyy/Anima-INT8"
+        },
+        {
+            "id": "huggingface:Bedovyy/Anima-FP8",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Bedovyy/Anima-FP8"
+        },
+        {
+            "id": "huggingface:mradermacher/Qwen3-0.6B-Base-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/mradermacher/Qwen3-0.6B-Base-GGUF"
+        },
+        {
+            "id": "huggingface:Lightricks/LTX-2.3-nvfp4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Lightricks/LTX-2.3-nvfp4"
+        },
+        {
+            "id": "modelscope:Lightricks/LTX-2.3-nvfp4",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3-nvfp4"
+        },
+        {
+            "id": "huggingface:Kijai/LTX2.3_comfy",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Kijai/LTX2.3_comfy"
+        },
+        {
+            "id": "modelscope:Kijai/LTX2.3_comfy",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Kijai/LTX2.3_comfy"
+        },
+        {
+            "id": "huggingface:unsloth/LTX-2.3-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/LTX-2.3-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/LTX-2.3-GGUF"
+        },
+        {
+            "id": "huggingface:ohsogol/LTX-2.3-NVFP4-checkpoints",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/ohsogol/LTX-2.3-NVFP4-checkpoints"
+        },
+        {
+            "id": "huggingface:joeygambino/LTX-2.5-Quantized",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/joeygambino/LTX-2.5-Quantized"
+        },
+        {
+            "id": "huggingface:unsloth/LTX-2.5-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/LTX-2.5-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/LTX-2.5-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/LTX-2.5-GGUF"
+        },
+        {
+            "id": "huggingface:jayn7/HunyuanVideo-1.5_T2V_720p-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/jayn7/HunyuanVideo-1.5_T2V_720p-GGUF"
+        },
+        {
+            "id": "modelscope:jayn7/HunyuanVideo-1.5_T2V_720p-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/jayn7/HunyuanVideo-1.5_T2V_720p-GGUF"
+        },
+        {
+            "id": "huggingface:jayn7/HunyuanVideo-1.5_I2V_720p-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/jayn7/HunyuanVideo-1.5_I2V_720p-GGUF"
+        },
+        {
+            "id": "modelscope:jayn7/HunyuanVideo-1.5_I2V_720p-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/jayn7/HunyuanVideo-1.5_I2V_720p-GGUF"
+        },
+        {
+            "id": "huggingface:Comfy-Org/Hunyuan-Video-1.5",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/Hunyuan-Video-1.5"
+        },
+        {
+            "id": "modelscope:Comfy-Org/Hunyuan-Video-1.5",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/Hunyuan-Video-1.5"
+        },
+        {
+            "id": "huggingface:unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/Qwen2.5-VL-7B-Instruct-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/Qwen2.5-VL-7B-Instruct-GGUF"
+        },
+        {
+            "id": "huggingface:rzgar/Bernini-R-nvfp4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/rzgar/Bernini-R-nvfp4"
+        },
+        {
+            "id": "modelscope:rzgar/Bernini-R-nvfp4",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/rzgar/Bernini-R-nvfp4"
+        },
+        {
+            "id": "huggingface:vantagewithai/Bernini-R-GGUF-ComfyUI",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/vantagewithai/Bernini-R-GGUF-ComfyUI"
+        },
+        {
+            "id": "modelscope:vantagewithai/Bernini-R-GGUF-ComfyUI",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/vantagewithai/Bernini-R-GGUF-ComfyUI"
+        },
+        {
+            "id": "huggingface:zefie/HunyuanVideo-1.5-NVFP4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/zefie/HunyuanVideo-1.5-NVFP4"
+        },
+        {
+            "id": "huggingface:Deadshot699/ltx-2.5-gemma4-12b-comfy-nvfp4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Deadshot699/ltx-2.5-gemma4-12b-comfy-nvfp4"
+        },
+        {
+            "id": "huggingface:JoaoZaokk/Gemma-3-12B-it-W4A8-ConvRot",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/JoaoZaokk/Gemma-3-12B-it-W4A8-ConvRot"
+        },
+        {
+            "id": "huggingface:Stick9190/gemma-3-12b-it-int8-convrot",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Stick9190/gemma-3-12b-it-int8-convrot"
+        },
+        {
+            "id": "huggingface:ansteinhuynh/Qwen2.5-VL-7B-Instruct-int8-convrot-comfyui",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/ansteinhuynh/Qwen2.5-VL-7B-Instruct-int8-convrot-comfyui"
+        },
+        {
+            "id": "huggingface:rekuen/Qwen2.5-VL-7B-Instruct-W4A8-ConvRot",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/rekuen/Qwen2.5-VL-7B-Instruct-W4A8-ConvRot"
+        },
+        {
+            "id": "huggingface:realrebelai/MiniMax-Music-3_GGUFs",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/realrebelai/MiniMax-Music-3_GGUFs"
+        },
+        {
+            "id": "modelscope:realrebelai/MiniMax-Music-3_GGUFs",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/realrebelai/MiniMax-Music-3_GGUFs"
+        },
+        {
+            "id": "huggingface:molbal/Minimax-Music3-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/molbal/Minimax-Music3-GGUF"
+        },
+        {
+            "id": "huggingface:AEmotionStudio/stable-audio-3-mirrors",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/AEmotionStudio/stable-audio-3-mirrors"
+        },
+        {
+            "id": "huggingface:AnosVoldigoad1/Qwen3.5-2B-INT8-ConvRot",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/AnosVoldigoad1/Qwen3.5-2B-INT8-ConvRot"
+        },
+        {
+            "id": "huggingface:unsloth/Qwen3.5-2B-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/Qwen3.5-2B-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/Qwen3.5-2B-GGUF"
+        },
+        {
+            "id": "huggingface:Comfy-Org/ACE-Step-1.5",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5"
+        },
+        {
+            "id": "modelscope:Comfy-Org/ACE-Step-1.5",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Comfy-Org/ACE-Step-1.5"
+        },
+        {
+            "id": "huggingface:kakkkarotto/qwen_4b_ace15_fp8",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/kakkkarotto/qwen_4b_ace15_fp8"
+        },
+        {
+            "id": "huggingface:hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot"
+        },
+        {
+            "id": "huggingface:sjoe1244/ACE-Step-v1.5-turbo-nvfp4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/sjoe1244/ACE-Step-v1.5-turbo-nvfp4"
+        },
+        {
+            "id": "huggingface:naxneri/Ace_Step_1.5_XL_Turbo_nvfp4_Comfyui",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/naxneri/Ace_Step_1.5_XL_Turbo_nvfp4_Comfyui"
+        },
+        {
+            "id": "huggingface:naxneri/Ace_Step_1.5_XL_base_nvfp4_Comfyui",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/naxneri/Ace_Step_1.5_XL_base_nvfp4_Comfyui"
+        },
+        {
+            "id": "huggingface:sjoe1244/ACE-Step-v1.5-xl-sft-nvfp4",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/sjoe1244/ACE-Step-v1.5-xl-sft-nvfp4"
+        },
+        {
+            "id": "huggingface:rolex0775/ace_step_1.5_turbo_aio_fp8",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/rolex0775/ace_step_1.5_turbo_aio_fp8"
+        },
+        {
+            "id": "huggingface:ACE-Music/acestep-v15-sft",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/ACE-Music/acestep-v15-sft"
+        },
+        {
+            "id": "modelscope:ACE-Step/acestep-v15-sft",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/ACE-Step/acestep-v15-sft"
+        },
+        {
+            "id": "huggingface:molbal/MiniMax-H3-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/molbal/MiniMax-H3-GGUF"
+        },
+        {
+            "id": "huggingface:molbal/LTX-2.5-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/molbal/LTX-2.5-GGUF"
+        },
+        {
+            "id": "huggingface:molbal/krea2-gguf",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/molbal/krea2-gguf"
+        },
+        {
+            "id": "huggingface:molbal/FLUX.2-klein-9B-Q4_CR-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/molbal/FLUX.2-klein-9B-Q4_CR-GGUF"
+        },
+        {
+            "id": "huggingface:molbal/Qwen-Image-2.1-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/molbal/Qwen-Image-2.1-GGUF"
+        },
+        {
+            "id": "huggingface:molbal/Flux-3-Klein-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/molbal/Flux-3-Klein-GGUF"
+        },
+        {
+            "id": "huggingface:molbal/MOSS-Image-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/molbal/MOSS-Image-GGUF"
+        },
+        {
+            "id": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF"
+        },
+        {
+            "id": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF"
+        },
+        {
+            "id": "huggingface:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+            "provider": "huggingface",
+            "url": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-GGUF"
+        },
+        {
+            "id": "modelscope:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+            "provider": "modelscope",
+            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-4B-Instruct-GGUF"
+        }
+    ],
+    "specs": [
+        {
+            "id": "fp32",
+            "name": "FP32",
+            "bit": 32
+        },
+        {
+            "id": "bf16",
+            "name": "BF16",
+            "bit": 16
+        },
+        {
+            "id": "f16",
+            "name": "FP16",
+            "bit": 16
+        },
+        {
+            "id": "int8_convrot",
+            "name": "INT8",
+            "bit": 8
+        },
+        {
+            "id": "ud-q8_k_xl",
+            "name": "UD-Q8_K_XL",
+            "bit": 8
+        },
+        {
+            "id": "scaled_fp8",
+            "name": "FP8",
+            "bit": 8
+        },
+        {
+            "id": "mxfp8",
+            "name": "MXFP8",
+            "bit": 8
+        },
+        {
+            "id": "fp8_e4m3fn",
+            "name": "FP8",
+            "bit": 8
+        },
+        {
+            "id": "fp8",
+            "name": "FP8",
+            "bit": 8
+        },
+        {
+            "id": "q8_0",
+            "name": "Q8_0",
+            "bit": 8
+        },
+        {
+            "id": "q8_cr",
+            "name": "Q8_CR",
+            "bit": 8
+        },
+        {
+            "id": "bnb_int8",
+            "name": "INT8",
+            "bit": 8
+        },
+        {
+            "id": "w6a8",
+            "name": "W6A8",
+            "bit": 6
+        },
+        {
+            "id": "ud-q6_k_xl",
+            "name": "UD-Q6_K_XL",
+            "bit": 6
+        },
+        {
+            "id": "ad-q6_k",
+            "name": "AD-Q6_K",
+            "bit": 6
+        },
+        {
+            "id": "q6_k",
+            "name": "Q6_K",
+            "bit": 6
+        },
+        {
+            "id": "u16g",
+            "name": "U16G",
+            "bit": 6
+        },
+        {
+            "id": "ud-q5_k_xl",
+            "name": "UD-Q5_K_XL",
+            "bit": 5
+        },
+        {
+            "id": "ad-q5_k",
+            "name": "AD-Q5_K",
+            "bit": 5
+        },
+        {
+            "id": "q5_k_m",
+            "name": "Q5_K_M",
+            "bit": 5
+        },
+        {
+            "id": "q5_k_s",
+            "name": "Q5_K_S",
+            "bit": 5
+        },
+        {
+            "id": "q5_1",
+            "name": "Q5_1",
+            "bit": 5
+        },
+        {
+            "id": "q5_0",
+            "name": "Q5_0",
+            "bit": 5
+        },
+        {
+            "id": "nvfp4",
+            "name": "NVFP4",
+            "separate_choice": true,
+            "bit": 4
+        },
+        {
+            "id": "fp4_mixed",
+            "name": "FP4",
+            "bit": 4
+        },
+        {
+            "id": "w4a8",
+            "name": "W4A8",
+            "bit": 4
+        },
+        {
+            "id": "int4_convrot",
+            "name": "INT4",
+            "bit": 4
+        },
+        {
+            "id": "ud-q4_k_xl",
+            "name": "UD-Q4_K_XL",
+            "bit": 4
+        },
+        {
+            "id": "q4_k_m",
+            "name": "Q4_K_M",
+            "bit": 4
+        },
+        {
+            "id": "q4_k_s",
+            "name": "Q4_K_S",
+            "bit": 4
+        },
+        {
+            "id": "q4_k",
+            "name": "Q4_K",
+            "bit": 4
+        },
+        {
+            "id": "q4_cr_l",
+            "name": "Q4_CR_L",
+            "bit": 4
+        },
+        {
+            "id": "q4_cr",
+            "name": "Q4_CR",
+            "bit": 4
+        },
+        {
+            "id": "q4_1",
+            "name": "Q4_1",
+            "bit": 4
+        },
+        {
+            "id": "q4_0",
+            "name": "Q4_0",
+            "bit": 4
+        },
+        {
+            "id": "bnb_nf4",
+            "name": "NF4",
+            "bit": 4
+        },
+        {
+            "id": "iq4_xs",
+            "name": "IQ4_XS",
+            "bit": 4
+        },
+        {
+            "id": "ud-q3_k_xl",
+            "name": "UD-Q3_K_XL",
+            "bit": 3
+        },
+        {
+            "id": "ad-q3_k",
+            "name": "AD-Q3_K",
+            "bit": 3
+        },
+        {
+            "id": "q3_k_m",
+            "name": "Q3_K_M",
+            "bit": 3
+        },
+        {
+            "id": "q3_k_s",
+            "name": "Q3_K_S",
+            "bit": 3
+        },
+        {
+            "id": "ud-iq3_xxs",
+            "name": "UD-IQ3_XXS",
+            "bit": 3
+        },
+        {
+            "id": "ud-q2_k_xl",
+            "name": "UD-Q2_K_XL",
+            "bit": 2
+        },
+        {
+            "id": "ad-q2_k",
+            "name": "AD-Q2_K",
+            "bit": 2
+        },
+        {
+            "id": "q2_k",
+            "name": "Q2_K",
+            "bit": 2
+        },
+        {
+            "id": "ud-iq2_xxs",
+            "name": "UD-IQ2_XXS",
+            "bit": 2
+        },
+        {
+            "id": "ud-iq1_m",
+            "name": "UD-IQ1_M",
+            "bit": 1
+        }
+    ]
+}

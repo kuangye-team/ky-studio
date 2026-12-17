@@ -1,0 +1,49 @@
+/* Scroll the cover with the form while keeping the window controls accessible. */
+:root[data-desktop] {
+  .account-screen { scroll-padding-top: var(--header-height); }
+  .account-header { position: sticky; top: 0; }
+  .account-screen[data-scrolled] .account-header { background-color: var(--page, var(--canvas)); }
+}
+
+/* The native Windows caption uses --canvas, even on illustrated screens. */
+:root[data-desktop="windows"] {
+  .account-header { background-image: linear-gradient(var(--canvas), transparent); }
+  .sidebar, .topbar { background-image: linear-gradient(var(--canvas), transparent var(--bar-height)); }
+}
+
+:root[data-desktop="macos"] [data-tauri-drag-region] {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* The native controls are centered at (48, 36) in the window's top left corner. */
+:root[data-desktop="macos"]:not([data-fullscreen]) {
+  --window-controls: 96px;
+  --window-bar: 72px;
+
+  .account-screen { --header-height: var(--window-bar); }
+  .account-header { padding-left: max(6.95vw, var(--window-controls) + 16px); }
+
+  .shell { --bar-height: var(--window-bar); }
+  .brand-row { padding-left: var(--window-controls); }
+  @media (max-width: 760px) {
+    .topbar { padding-left: var(--window-controls); }
+  }
+  @media (min-width: 761px) {
+    .sidebar:not(.collapsed) { min-width: 228px; }
+    .sidebar.collapsed { --rail-width: var(--window-controls); }
+    .collapsed .brand-row {
+      height: auto;
+      padding: var(--bar-height) var(--space-3) 0;
+    }
+  }
+
+  /* Keep dialog headings and back buttons clear of the native controls. */
+  .modal.expanded > header { padding-left: var(--window-controls); }
+  @media (max-width: 1120px) {
+    .modal:not(.expanded) {
+      inset-block-start: 44px;
+      max-height: min(880px, 100dvh - 68px);
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+    "models": [
+        {
+            "id": "upscale_models:realesrgan-x2plus",
+            "family": "Real-ESRGAN",
+            "directory": "upscale_models",
+            "files": [
+                {
+                    "id": "upscale_models:realesrgan-x2plus:fp32",
+                    "name": "RealESRGAN_x2plus.pth",
+                    "format": "pth",
+                    "spec": "fp32",
+                    "size_bytes": 67061725,
+                    "sources": [
+                        {
+                            "project": "huggingface:2kpr/Real-ESRGAN",
+                            "url": "https://huggingface.co/2kpr/Real-ESRGAN/resolve/d43aff1f1c922c1d974ae3d9ee9be86580428231/RealESRGAN_x2plus.pth",
+                            "sha256": "49fafd45f8fd7aa8d31ab2a22d14d91b536c34494a5cfe31eb5d89c2fa266abb"
+                        },
+                        {
+                            "project": "modelscope:muse/RealESRGAN_x2plus",
+                            "url": "https://modelscope.cn/models/muse/RealESRGAN_x2plus/resolve/master/RealESRGAN_x2plus.pth",
+                            "sha256": "49fafd45f8fd7aa8d31ab2a22d14d91b536c34494a5cfe31eb5d89c2fa266abb"
+                        },
+                        {
+                            "project": "github:xinntao/Real-ESRGAN",
+                            "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/f2/a8/17/f2a8176bb1c58ede774b27bdfebbf2c7"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

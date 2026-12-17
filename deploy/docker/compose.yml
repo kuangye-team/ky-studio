@@ -1,0 +1,38 @@
+name: ky
+
+x-studio: &studio
+  init: true
+  ports:
+    - "127.0.0.1:${STUDIO_PORT:-7860}:8000"
+  environment: &environment
+    LATEST_JSON_URLS: "${LATEST_JSON_URLS:-}"
+    STUDIO_MAX_FILE_BYTES: "${STUDIO_MAX_FILE_BYTES:-1073741824}"
+  volumes:
+    - &data "${STUDIO_DATA_PATH:-./data}:/data"
+  restart: unless-stopped
+
+services:
+  studio:
+    <<: *studio
+    profiles: [external]
+    image: "${IMAGE_NAME:-kyteam/ky-studio}:${IMAGE_TAG:-latest}"
+    environment:
+      <<: *environment
+      COMFYUI_URL: "${COMFYUI_URL:-http://host.docker.internal:8188}"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  studio-gpu:
+    <<: *studio
+    profiles: [gpu]
+    image: "${IMAGE_NAME:-kyteam/ky-studio}:${IMAGE_TAG:-latest-gpu}"
+    volumes:
+      - *data
+      - "${COMFYUI_MODELS_PATH:-./models}:/opt/ComfyUI/models:${COMFYUI_MODELS_MODE:-rw}"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

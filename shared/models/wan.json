@@ -1,0 +1,110 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:wan-animate-2",
+            "family": "Wan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:wan-animate-2:bf16",
+                    "name": "wan_animate_2_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 32789894104,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan-Animate-2",
+                            "url": "https://huggingface.co/Comfy-Org/Wan-Animate-2/resolve/main/diffusion_models/wan_animate_2_bf16.safetensors",
+                            "sha256": "642e906c7deaa27072a90ea433319b18f274da438ba75e350373467a0421f177"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Wan-Animate-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Wan-Animate-2/resolve/master/diffusion_models/wan_animate_2_bf16.safetensors",
+                            "sha256": "642e906c7deaa27072a90ea433319b18f274da438ba75e350373467a0421f177"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/43/3f/9c/433f9c41c4ad4f6d54c90131ba7c2a21"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan-animate-2:int8_convrot",
+                    "name": "wan_animate_2_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 16653175528,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan-Animate-2",
+                            "url": "https://huggingface.co/Comfy-Org/Wan-Animate-2/resolve/main/diffusion_models/wan_animate_2_int8_convrot.safetensors",
+                            "sha256": "0580ecdd65e47e97c30df9670d13a6c4a131d26de5a1faf2ccc78392d5167584"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Wan-Animate-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Wan-Animate-2/resolve/master/diffusion_models/wan_animate_2_int8_convrot.safetensors",
+                            "sha256": "0580ecdd65e47e97c30df9670d13a6c4a131d26de5a1faf2ccc78392d5167584"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/27/40/45/274045a94d5e2e72bd918b860ec18f05"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:wan-2-1-vae",
+            "family": "Wan",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:wan-2-1-vae:fp32",
+                    "name": "Wan2_1_VAE_fp32.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 507591244,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/WanVideo_comfy",
+                            "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/8260d429d19fd7a72304cad059160b95d843913f/Wan2_1_VAE_fp32.safetensors",
+                            "sha256": "fd1531e31cdd20af005a9fb66e69afe4ea481a6db9b07cd889ece2e1ca2e67b9"
+                        },
+                        {
+                            "project": "modelscope:Kijai/WanVideo_comfy",
+                            "url": "https://modelscope.cn/models/Kijai/WanVideo_comfy/resolve/master/Wan2_1_VAE_fp32.safetensors",
+                            "sha256": "fd1531e31cdd20af005a9fb66e69afe4ea481a6db9b07cd889ece2e1ca2e67b9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/a1/97/17/a19717d656bc7b0d7f682c2d2595b116"
+                        }
+                    ]
+                },
+                {
+                    "id": "vae:wan-2-1-vae:bf16",
+                    "name": "wan_2.1_vae.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 253815318,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors",
+                            "sha256": "2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/master/split_files/vae/wan_2.1_vae.safetensors",
+                            "sha256": "2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/0d/d0/84/0dd084bcf4728fe874a9e3b18110af74"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

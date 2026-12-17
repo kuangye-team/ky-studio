@@ -1,0 +1,25 @@
+{
+    "models": [
+        {
+            "id": "loras:wananimate-relight-lora",
+            "family": "Wan",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:wananimate-relight-lora:f16",
+                    "name": "WanAnimate_relight_lora_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 1436672440,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/WanVideo_comfy",
+                            "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/LoRAs/Wan22_relight/WanAnimate_relight_lora_fp16.safetensors",
+                            "sha256": "48a206fd23480343b52cb58c810714e055656b654de9288cbe93ad9f6e6d08db"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

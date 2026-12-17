@@ -1,0 +1,29 @@
+{
+    "models": [
+        {
+            "id": "loras:detail-slider-krea2-loraholic",
+            "family": "Krea",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:detail-slider-krea2-loraholic:bf16",
+                    "name": "detail_slider_krea2_loraholic.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 21486992,
+                    "sources": [
+                        {
+                            "project": "huggingface:INFOMSG/detail_slider_krea2_loraholic",
+                            "url": "https://huggingface.co/INFOMSG/detail_slider_krea2_loraholic/resolve/main/detail_slider_krea2_loraholic.safetensors",
+                            "sha256": "0a2f68b45d4eba11b47e6381bf44446d561e70510cbdd6454365304c0881aa3b"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/47/bb/7b/47bb7b56ff91fb20cbd879eca70c3399"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

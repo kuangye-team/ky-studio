@@ -1,0 +1,32 @@
+{
+  "1": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": "reference.wav"
+    }
+  },
+  "3": {
+    "class_type": "StudioQwenClone",
+    "inputs": {
+      "model": "qwen3_tts/Qwen3-TTS-12Hz-1.7B-Base",
+      "text": "The sweet osmanthus in the courtyard is blooming. Next time you pass by, come and smell it with me.",
+      "seed": 42,
+      "reference_audio": [
+        "1",
+        0
+      ],
+      "reference_text": ""
+    }
+  },
+  "5": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "filename_prefix": "vc/qwen3-tts",
+      "format": "flac",
+      "audio": [
+        "3",
+        0
+      ]
+    }
+  }
+}

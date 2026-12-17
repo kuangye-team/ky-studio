@@ -1,0 +1,82 @@
+{
+  "profiles": {
+    "qwen-image": {"examples": {"text": "A minimalist travel poster. Set “TIDELANDS” in large white letters across the blue sky above a lone red sailboat. Leave the lower edge clear."}, "generation_mp": 4, "edit_mp": 4, "step": 32, "r2i": "multimodal", "i2i": "instruction"},
+    "flux-2-klein": {"step": 16, "r2i": "multimodal"},
+    "flux-3-image-klein": {"step": 16, "r2i": "multimodal"},
+    "minimax-h3-image": {"generation_mp": 16, "edit_mp": 16, "step": 32, "r2i": "multimodal", "i2i": "instruction"},
+    "p-h3-image": {"edit_mp": 8, "step": 32, "r2i": "multimodal", "i2i": "instruction"},
+    "moss-image": {"edit_mp": 1, "step": 16, "r2i": "depth", "i2i": "adapter"},
+    "krea-2": {"examples": {"style": "A hilltop observatory under a crescent moon, painted with the same colors, grain and brushwork as <Picture 1>."}, "generation_mp": 4, "step": 16, "r2i": "style"},
+    "z-image": {"examples": {"sketch": "A finished architectural photograph of a sunlit reading room with a wide window, an oak chair and soft linen cushions. Follow the drawn outlines."}, "step": 16, "r2i": "edges"},
+    "anima": {"examples": {"text": "Anime illustration, soft shading, wide shot. A courier in a green raincoat cycles past a hillside bakery. Morning sun catches the puddles."}, "step": 16}
+  },
+  "groups": {
+    "multimodal": ["reference", "sketch", "style"],
+    "style": ["style"],
+    "edges": ["sketch"],
+    "depth": ["composition"],
+    "instruction": ["edit", "outfit", "replace", "colorize", "restore", "erase", "outpaint"],
+    "adapter": ["edit", "outfit", "replace", "colorize", "restore", "erase"]
+  },
+  "scenes": {
+    "text": {
+      "name": "Text to Image",
+      "example": "A kingfisher perches on a reed above a still pond. A single drop falls from its beak. Close-up wildlife photograph, soft sunrise reflected in the water."
+    },
+    "reference": {
+      "name": "General reference",
+      "example": "Place the teapot from <Picture 1> on a walnut table beside a rain-streaked window. Keep its silhouette and painted pattern. Soft afternoon light, close-up."
+    },
+    "sketch": {
+      "name": "Sketch to image",
+      "instruction": "Follow the sketch's outlines, proportions and layout. Render a finished image.",
+      "example": "Turn the sketch in <Picture 1> into a sunlit reading room. Keep the window and chair in place. Use pale oak, warm linen and soft shadows."
+    },
+    "composition": {
+      "name": "Match composition",
+      "example": "A winding path through a hillside tea garden, layered terraces fading into morning mist, soft documentary photography."
+    },
+    "style": {
+      "name": "Style transfer",
+      "instruction": "Borrow the palette, texture and lighting of the style reference for the new subject.",
+      "example": "Use the style of <Picture 1> for a hilltop observatory under a crescent moon. Echo its brushwork and colors, with a new composition.",
+      "pair_example": "Render the street in <Picture 1> in the style of <Picture 2>. Keep the street layout and borrow only the palette and brushwork."
+    },
+    "edit": {
+      "name": "General edit",
+      "example": "Change the time of day in <Picture 1> to blue hour. Light the windows in warm amber. Keep the buildings and camera position unchanged."
+    },
+    "outfit": {
+      "name": "Change outfit",
+      "instruction": "Change only the clothing. Preserve identity, body proportions, pose and background.",
+      "example": "Dress the person in <Picture 1> in a belted navy trench coat. Match the folds and shadows to their stance.",
+      "pair_example": "Dress the person in <Picture 1> in the outfit from <Picture 2>. Match its collar, seams and fabric to the original pose."
+    },
+    "replace": {
+      "name": "Replace subject",
+      "instruction": "Replace only the specified subject. Match its scale, perspective and contact shadows to the original scene.",
+      "example": "Replace the vase in <Picture 1> with a small blue glass lamp. Keep the tabletop and its reflections.",
+      "pair_example": "Replace the bag in <Picture 1> with the bag from <Picture 2>. Preserve the buckle detail and the original hand position."
+    },
+    "colorize": {
+      "name": "Colorize",
+      "instruction": "Add natural color without changing the original shapes, luminance or fine details.",
+      "example": "Colorize <Picture 1> with warm skin tones, a faded blue jacket and muted greens. Keep the fine film grain."
+    },
+    "restore": {
+      "name": "Restore details",
+      "instruction": "Repair damage and improve clarity while preserving faces, lettering, composition and original colors.",
+      "example": "Clean up the scratches and dust in <Picture 1>. Restore the hair and fabric detail gently, keeping the natural skin texture."
+    },
+    "erase": {
+      "name": "Remove objects",
+      "instruction": "Erase the specified objects and their shadows. Reconstruct the background seamlessly and preserve everything else.",
+      "example": "Remove the orange traffic cone at the lower left of <Picture 1>. Continue the paving stones and their joints across the gap."
+    },
+    "outpaint": {
+      "name": "Expand image",
+      "instruction": "Fill the blank gray margins of <Picture 1> with a seamless continuation of the scene. Match perspective, lighting and texture. Keep the existing image fixed.",
+      "example": "Continue the shoreline beyond the frame, extending the clouds and reflections while keeping the horizon level."
+    }
+  }
+}

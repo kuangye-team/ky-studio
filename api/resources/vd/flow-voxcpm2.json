@@ -1,0 +1,22 @@
+{
+  "3": {
+    "class_type": "StudioVoxDesign",
+    "inputs": {
+      "model": "VoxCPM2",
+      "text": "The bookshop is about to close for the night. She closes the last book and hears the first snowfall of the year outside.",
+      "seed": 42,
+      "voice_description": "A middle-aged female voice with a slightly lower pitch and a relaxed pace."
+    }
+  },
+  "5": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "filename_prefix": "vd/voxcpm2",
+      "format": "flac",
+      "audio": [
+        "3",
+        0
+      ]
+    }
+  }
+}

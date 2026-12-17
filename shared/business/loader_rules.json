@@ -1,0 +1,101 @@
+[
+  {
+    "node": "UNETLoader",
+    "field": "unet_name",
+    "format": "gguf",
+    "use_node": "UnetLoaderGGUF",
+    "omit_inputs": ["weight_dtype"],
+    "requires_plugin": "comfyui-gguf-reboot"
+  },
+  {
+    "node": "CLIPLoader",
+    "components": ["text_encoders:umt5-xxl", "text_encoders:qwen3:0.6b", "text_encoders:qwen3:4b", "text_encoders:qwen3:8b", "text_encoders:minimax-music-3-text-encoder-pruned"],
+    "field": "clip_name",
+    "format": "gguf",
+    "use_node": "CLIPLoaderGGUF",
+    "omit_inputs": ["device"],
+    "requires_plugin": "comfyui-gguf-reboot"
+  },
+  {
+    "node": "CLIPLoader",
+    "components": ["text_encoders:qwen3vl:4b"],
+    "field": "clip_name",
+    "format": "gguf",
+    "use_node": "CLIPLoaderGGUF",
+    "omit_inputs": ["device"],
+    "requires_plugin": "comfyui-gguf-reboot",
+    "companion": {
+      "file": "text_encoders:qwen3-vl-4b-vision-projector:bf16",
+      "filename": "mmproj-Qwen3-VL-4B-Instruct-BF16.gguf"
+    }
+  },
+  {
+    "node": "CLIPLoader",
+    "components": ["text_encoders:qwen3vl:8b"],
+    "field": "clip_name",
+    "format": "gguf",
+    "use_node": "CLIPLoaderGGUF",
+    "omit_inputs": ["device"],
+    "requires_plugin": "comfyui-gguf-reboot",
+    "companion": {
+      "file": "text_encoders:qwen3-vl-8b-vision-projector:bf16",
+      "filename": "mmproj-Qwen3-VL-8B-Instruct-BF16.gguf"
+    }
+  },
+  {
+    "node": "CLIPLoader",
+    "components": ["text_encoders:qwen3.5:2b"],
+    "field": "clip_name",
+    "format": "gguf",
+    "use_node": "CLIPLoaderGGUF",
+    "omit_inputs": ["device"],
+    "requires_plugin": "comfyui-gguf-reboot",
+    "companion": {
+      "file": "text_encoders:qwen3.5-2b-vision-projector:bf16",
+      "filename": "mmproj-Qwen3.5-2B-BF16.gguf"
+    }
+  },
+  {
+    "node": "CLIPLoader",
+    "components": ["text_encoders:qwen3.5:9b"],
+    "field": "clip_name",
+    "format": "gguf",
+    "use_node": "CLIPLoaderGGUF",
+    "omit_inputs": ["device"],
+    "requires_plugin": "comfyui-gguf-reboot",
+    "companion": {
+      "file": "text_encoders:qwen3.5-9b-vision-projector:bf16",
+      "filename": "mmproj-Qwen3.5-9B-BF16.gguf"
+    }
+  },
+  {
+    "node": "CLIPLoader",
+    "components": ["text_encoders:qwen3vl-minimax-h3:32b"],
+    "field": "clip_name",
+    "format": "gguf",
+    "use_node": "CLIPLoaderGGUF",
+    "omit_inputs": ["device"],
+    "requires_plugin": "comfyui-gguf-reboot",
+    "companion": {
+      "file": "text_encoders:qwen3vl-minimax-h3-vision-projector:bf16",
+      "filename": "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-mmproj-BF16.gguf"
+    }
+  },
+  {
+    "node": "DualCLIPLoader",
+    "components": [
+      "text_encoders:qwen2.5-vl:7b"
+    ],
+    "field": "clip_name1",
+    "format": "gguf",
+    "use_node": "DualCLIPLoaderGGUF",
+    "omit_inputs": [
+      "device"
+    ],
+    "requires_plugin": "comfyui-gguf-reboot",
+    "companion": {
+      "file": "text_encoders:qwen2.5-vl-7b-vision-projector:bf16",
+      "filename": "mmproj-Qwen2.5-VL-7B-Instruct-BF16.gguf"
+    }
+  }
+]

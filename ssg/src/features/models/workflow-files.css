@@ -1,0 +1,116 @@
+.workflow-files {
+  min-width: 0;
+  margin: 6px 0 28px;
+}
+.file-heading,
+.file-label,
+.path-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.file-heading {
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+.file-heading h3 {
+  color: var(--ink);
+  font-size: 14px;
+}
+.model-file {
+  margin-top: 13px;
+}
+.optional-models {
+  margin-top: 17px;
+  padding-top: 13px;
+}
+.optional-models > .file-heading {
+  justify-content: space-between;
+}
+.optional-models .field-help {
+  overflow-wrap: anywhere;
+}
+.file-label {
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+.file-label > span {
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 580;
+}
+.file-category {
+  color: var(--muted);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+.path-control .select {
+  flex: 1;
+}
+.path-control .select-toggle,
+.path-control [role='option'] {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.path-control .select svg {
+  flex-shrink: 0;
+}
+.model-file-option {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+  font-size: 12px;
+}
+.model-file-option > span:first-child {
+  font-variant-numeric: tabular-nums;
+  font-weight: 550;
+}
+.model-file-option b {
+  display: inline-block;
+  margin-right: 8px;
+  color: var(--accent);
+  font-size: 13px;
+}
+.model-file-option > span:last-child {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.path-control [role='option'] > span {
+  min-width: 0;
+}
+.check-file {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  gap: 5px;
+  min-width: 62px;
+  padding: 0 9px;
+  border-radius: 9px;
+  color: var(--accent);
+  background: var(--surface);
+  font-size: 12px;
+}
+.check-file:hover:enabled {
+  background: var(--accent-soft);
+}
+.path-result {
+  margin-top: 5px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.complete-file {
+  min-height: 28px;
+  padding: 2px 0;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.complete-file:lang(en) { margin-inline-start: 4px; }
+.path-result.found {
+  color: var(--success-ink);
+}
+.path-result.warning {
+  color: var(--warning-ink);
+}

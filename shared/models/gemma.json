@@ -1,0 +1,109 @@
+{
+    "models": [
+        {
+            "id": "text_encoders:gemma-3-it:12b",
+            "family": "Gemma",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:gemma-3-it:12b:bf16",
+                    "name": "gemma_3_12B_it.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 24379468890,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ltx-2",
+                            "url": "https://huggingface.co/Comfy-Org/ltx-2/resolve/ccde4ba417d7900669fd56dd292a883cee11ff37/split_files/text_encoders/gemma_3_12B_it.safetensors",
+                            "sha256": "56eaa964a0d9325d2dc9ecaf7759bfaf0fac78ae36c789bed6e03e275a3729ec"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ltx-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ltx-2/resolve/master/split_files/text_encoders/gemma_3_12B_it.safetensors",
+                            "sha256": "56eaa964a0d9325d2dc9ecaf7759bfaf0fac78ae36c789bed6e03e275a3729ec"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/4d/ef/61/4def61e76e2ff10a0df45bbd8713d9ba"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:gemma-3-it:12b:int8_convrot",
+                    "name": "gemma_3_12B_it_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 14078055996,
+                    "sources": [
+                        {
+                            "project": "huggingface:Stick9190/gemma-3-12b-it-int8-convrot",
+                            "url": "https://huggingface.co/Stick9190/gemma-3-12b-it-int8-convrot/resolve/0b33eabeceae205af9f5fc2b1db5f60183260e09/gemma_3_12B_it_int8_convrot.safetensors",
+                            "sha256": "e548992c9d2fc2015f563703d2163ad7352fef1b2f16d9c16e1394cdcab935c3"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:gemma-3-it:12b:scaled_fp8",
+                    "name": "gemma_3_12B_it_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 13205434827,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ltx-2",
+                            "url": "https://huggingface.co/Comfy-Org/ltx-2/resolve/ccde4ba417d7900669fd56dd292a883cee11ff37/split_files/text_encoders/gemma_3_12B_it_fp8_scaled.safetensors",
+                            "sha256": "60216ce97c01c3a8753c2dfd0a89fc76e16fbe446d1a32ef8f1b528ac8bae466"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ltx-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ltx-2/resolve/master/split_files/text_encoders/gemma_3_12B_it_fp8_scaled.safetensors",
+                            "sha256": "60216ce97c01c3a8753c2dfd0a89fc76e16fbe446d1a32ef8f1b528ac8bae466"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/6c/24/76/6c24768a024f451f909b2f9310d66fcd"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:gemma-3-it:12b:nvfp4",
+                    "name": "gemma_3_12B_it_fp4_mixed.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 9447702218,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ltx-2",
+                            "url": "https://huggingface.co/Comfy-Org/ltx-2/resolve/main/split_files/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors",
+                            "sha256": "aaca463d11e6d8d2a4bdb0d6299214c15ef78a3f73e0ef8113d5a9d0219b3f6d"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ltx-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ltx-2/resolve/master/split_files/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors",
+                            "sha256": "aaca463d11e6d8d2a4bdb0d6299214c15ef78a3f73e0ef8113d5a9d0219b3f6d"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/d7/02/41/d7024190abae8d99014d5bf60f2c0087"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:gemma-3-it:12b:w4a8",
+                    "name": "gemma_3_12B_it_w4a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 8923405898,
+                    "sources": [
+                        {
+                            "project": "huggingface:JoaoZaokk/Gemma-3-12B-it-W4A8-ConvRot",
+                            "url": "https://huggingface.co/JoaoZaokk/Gemma-3-12B-it-W4A8-ConvRot/resolve/1b05ff04d6459e2923bb338fcfced4a192b750a3/gemma_3_12B_it_w4a8.safetensors",
+                            "sha256": "3c778c23d9dafbb7fbe9ca0ab46cd5a1f4a286952c008aeadb05a054e49645de"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "12B"
+        }
+    ]
+}

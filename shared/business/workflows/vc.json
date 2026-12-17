@@ -1,0 +1,40 @@
+{
+  "qwen3-tts": {
+    "series": "qwen3-tts",
+    "model_name": "Qwen3-TTS Base",
+    "operation": "voice_clone",
+    "engine_model": {"set": "qwen3-tts-base", "bind": ["3", "model"]},
+    "inputs": [{"node": "1", "kind": "audio", "role": "reference_audio", "label": "Reference recording"}],
+    "prompt": [["3", "text"]],
+    "parameters": {
+      "seed": {"bind": [["3", "seed"]], "min": -1, "max": 4294967295, "step": 1, "default": -1},
+      "reference_text": {"bind": [["3", "reference_text"]]}
+    },
+    "hint": "Add a transcript of the reference recording to match the original voice more closely."
+  },
+  "voxcpm2": {
+    "series": "voxcpm2",
+    "operation": "voice_clone",
+    "engine_model": {"set": "voxcpm-model", "bind": ["3", "model"]},
+    "inputs": [{"node": "1", "kind": "audio", "role": "reference_audio", "label": "Reference recording"}],
+    "prompt": [["3", "text"]],
+    "parameters": {
+      "seed": {"bind": [["3", "seed"]], "min": -1, "max": 4294967295, "step": 1, "default": -1},
+      "reference_text": {"bind": [["3", "reference_text"]]}
+    },
+    "reference_duration": {"min": 0, "max": 50, "total": 50}
+  },
+  "breeze-tts-2": {
+    "series": "breeze-tts-2",
+    "operation": "voice_clone",
+    "engine_model": {"set": "breeze-tts-2", "bind": ["3", "model"]},
+    "inputs": [{"node": "1", "kind": "audio", "role": "reference_audio", "label": "Reference recording"}],
+    "prompt": [["3", "text"]],
+    "parameters": {
+      "seed": {"bind": [["3", "seed"]], "min": -1, "max": 4294967295, "step": 1, "default": -1},
+      "reference_text": {"bind": [["3", "reference_text"]], "default": "", "required": true},
+      "voice_description": {"bind": [["3", "voice_description"]]}
+    },
+    "hint": "Transcribe the recording word for word. To change the delivery, describe the tone or pace you want."
+  }
+}

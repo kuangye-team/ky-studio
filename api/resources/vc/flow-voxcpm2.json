@@ -1,0 +1,32 @@
+{
+  "1": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": "reference.wav"
+    }
+  },
+  "3": {
+    "class_type": "StudioVoxClone",
+    "inputs": {
+      "model": "VoxCPM2",
+      "text": "I finished work early. I bought fresh oranges and will bring you some on my way home.",
+      "seed": 42,
+      "reference_audio": [
+        "1",
+        0
+      ],
+      "reference_text": ""
+    }
+  },
+  "5": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "filename_prefix": "vc/voxcpm2",
+      "format": "flac",
+      "audio": [
+        "3",
+        0
+      ]
+    }
+  }
+}

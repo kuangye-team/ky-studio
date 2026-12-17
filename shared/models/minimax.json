@@ -1,0 +1,2184 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:viggle-remake-swap-pruned",
+            "family": "MiniMax",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:viggle-remake-swap-pruned:int8_convrot",
+                    "name": "viggle_remake_swap_pruned_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 20970379616,
+                    "sources": [
+                        {
+                            "project": "huggingface:Viggle/Viggle-Remake",
+                            "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/main/int8/viggle_remake_swap_pruned_int8_convrot.safetensors",
+                            "sha256": "7ba8cf79f8f09944f743f99b69d85300a70a4bc9493156cb1fff3a68a9716a47"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:viggle-remake-edit-pruned",
+            "family": "MiniMax",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:viggle-remake-edit-pruned:int8_convrot",
+                    "name": "viggle_remake_edit_pruned_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 20970379616,
+                    "sources": [
+                        {
+                            "project": "huggingface:Viggle/Viggle-Remake",
+                            "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/main/int8/viggle_remake_edit_pruned_int8_convrot.safetensors",
+                            "sha256": "ff13b0b61d1e0e702e21de6a2bbc284b9e0006a31f3cd047daec303dab6b3155"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "model_patches:minimax-h3-fun-controlnet-union-2",
+            "family": "MiniMax",
+            "directory": "model_patches",
+            "files": [
+                {
+                    "id": "model_patches:minimax-h3-fun-controlnet-union-2:bf16",
+                    "name": "minimax_h3_fun_controlnet_union_2.0_pruned_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 8382288792,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/model_patches/minimax_h3_fun_controlnet_union_2.0_pruned_bf16.safetensors",
+                            "sha256": "cd48bdc11b1f1a3b934746c898d25123754b335c13d37d5c421f8373079282b4"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/7f/be/74/7fbe74e276c4d9e91a09d3f3b3ec7008"
+                        }
+                    ]
+                },
+                {
+                    "id": "model_patches:minimax-h3-fun-controlnet-union-2:int8_convrot",
+                    "name": "minimax_h3_fun_controlnet_union_2.0_pruned_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 4531220608,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/model_patches/minimax_h3_fun_controlnet_union_2.0_pruned_int8_convrot.safetensors",
+                            "sha256": "890af58bb350f0c2f6c409b1c67ea8f4196654297d037769b72de1e6f504c612"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/1d/5a/10/1d5a108256d815ea4f5f2dbd1578c5ed"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:viggle-remake-edit",
+            "family": "MiniMax",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:viggle-remake-edit:bf16",
+                    "name": "viggle_remake_edit_comfyui.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 3773044920,
+                    "sources": [
+                        {
+                            "project": "huggingface:Viggle/Viggle-Remake",
+                            "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/main/comfyui/viggle_remake_edit_comfyui.safetensors",
+                            "sha256": "98709d3f1c1a7a8b524d373868b245138e658e2e44ab47bc61ffb40b3dd545f9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/96/7c/8c/967c8c5022fe44bf33a8ebd30377545e"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:viggle-remake-swap",
+            "family": "MiniMax",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:viggle-remake-swap:bf16",
+                    "name": "viggle_remake_swap_comfyui.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 3773044920,
+                    "sources": [
+                        {
+                            "project": "huggingface:Viggle/Viggle-Remake",
+                            "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/main/comfyui/viggle_remake_swap_comfyui.safetensors",
+                            "sha256": "9967f1cd71a81d9263d1148e3eebb951e24579d9388b9ae671b966ca1f0a1c3b"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/e4/98/fb/e498fb9ad767d5c5c6c19ebac3cfc49a"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:minimax-h3-fl2va-pruned",
+            "family": "MiniMax",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:bf16",
+                    "name": "minimax_h3_fl2va_pruned_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 40225724176,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_bf16.safetensors",
+                            "sha256": "a32572fb90b5508b201ec7c2eddcc184b13ddfd3c6f6d2cf06a0b46535d541b4"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_fl2va_pruned_bf16.safetensors",
+                            "sha256": "a32572fb90b5508b201ec7c2eddcc184b13ddfd3c6f6d2cf06a0b46535d541b4"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/57/4d/3f/574d3fdbbb442f5a3403b25a87acb22b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:int8_convrot",
+                    "name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 20970379616,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+                            "sha256": "e889202c41dafb67b10d67b97f0d8541508036a6090af23425a5c2615d03c47a"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+                            "sha256": "e889202c41dafb67b10d67b97f0d8541508036a6090af23425a5c2615d03c47a"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/MiniMax-H3/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:scaled_fp8",
+                    "name": "minimax_h3_fl2va_pruned_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 20958205608,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_fp8_scaled.safetensors",
+                            "sha256": "12944c1f7791637e7de12208aef04da82bd26b95271b1b47d817364315ade993"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_fl2va_pruned_fp8_scaled.safetensors",
+                            "sha256": "12944c1f7791637e7de12208aef04da82bd26b95271b1b47d817364315ade993"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/6b/99/9d/6b999db4b19a91347910add52fed5880"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:q8_0",
+                    "name": "minimax_h3_fl2va_pruned-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 21437786208,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/unsloth/MiniMax-H3-GGUF/resolve/main/minimax_h3_fl2va_pruned-Q8_0.gguf",
+                            "sha256": "1c77759fd30e4b41dd4fb341d684518177f544428c6186fd9f5fd96f8ebf55d4"
+                        },
+                        {
+                            "project": "modelscope:unsloth/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/MiniMax-H3-GGUF/resolve/master/minimax_h3_fl2va_pruned-Q8_0.gguf",
+                            "sha256": "1c77759fd30e4b41dd4fb341d684518177f544428c6186fd9f5fd96f8ebf55d4"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:q8_cr",
+                    "name": "minimax_h3_fl2va_pruned_fp8_Q8_CR.gguf",
+                    "format": "gguf",
+                    "spec": "q8_cr",
+                    "size_bytes": 20160044352,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/molbal/MiniMax-H3-GGUF/resolve/b45874371c61c49bf04096602f5527aac71b360b/minimax_h3_fl2va_pruned_fp8_Q8_CR.gguf",
+                            "sha256": "eb556e76fc75394cadfa0e7674ac2381cbada9a8b0bb34099db35989e663f5e7"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:w6a8",
+                    "name": "minimax_h3_fl2va_pruned_w6a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w6a8",
+                    "size_bytes": 15983746636,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_w6a8.safetensors",
+                            "sha256": "ac746a2e41628ab25afd44d2b22a7fab8d7e66cd07a01bf89ed9d74b0d3f0c35"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_fl2va_pruned_w6a8.safetensors",
+                            "sha256": "ac746a2e41628ab25afd44d2b22a7fab8d7e66cd07a01bf89ed9d74b0d3f0c35"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:q6_k",
+                    "name": "MiniMax-H3-FL2VA-Pruned-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 16730301536,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-FL2VA-Pruned-Q6_K.gguf",
+                            "sha256": "a4f8efd15b24b0a83f4aacb6c4e6cdc5abd777c1cec548114bcff1aa77fa95e4"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-FL2VA-Pruned-Q6_K.gguf",
+                            "sha256": "a4f8efd15b24b0a83f4aacb6c4e6cdc5abd777c1cec548114bcff1aa77fa95e4"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-FL2VA-Pruned-Q6_K.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:u16g",
+                    "name": "minimax_h3_fl2va_pruned_fp8_U16G.gguf",
+                    "format": "gguf",
+                    "spec": "u16g",
+                    "size_bytes": 15027417664,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/molbal/MiniMax-H3-GGUF/resolve/b45874371c61c49bf04096602f5527aac71b360b/minimax_h3_fl2va_pruned_fp8_U16G.gguf",
+                            "sha256": "424ed56bd4ce71ecf9cfdabb74428970bdd1359f5f5e128e6ea66d529ad1301b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:q5_k_m",
+                    "name": "MiniMax-H3-FL2VA-Pruned-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 14068966496,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-FL2VA-Pruned-Q5_K_M.gguf",
+                            "sha256": "abe739ac98bc14d6e4e56987198765b02899da632ad254c820f559b6dc4d1171"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-FL2VA-Pruned-Q5_K_M.gguf",
+                            "sha256": "abe739ac98bc14d6e4e56987198765b02899da632ad254c820f559b6dc4d1171"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-FL2VA-Pruned-Q5_K_M.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:q5_k_s",
+                    "name": "MiniMax-H3-FL2VA-Pruned-Q5_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_s",
+                    "size_bytes": 14068966496,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-FL2VA-Pruned-Q5_K_S.gguf",
+                            "sha256": "16a773d7e906b9d6a4bc161934bb9fc2e45af328818d1d2df550b615ed730da8"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-FL2VA-Pruned-Q5_K_S.gguf",
+                            "sha256": "16a773d7e906b9d6a4bc161934bb9fc2e45af328818d1d2df550b615ed730da8"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-FL2VA-Pruned-Q5_K_S.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:nvfp4",
+                    "name": "minimax_h3_fl2va_pruned_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 12528636800,
+                    "sources": [
+                        {
+                            "project": "huggingface:lilcheaty/MiniMax-H3-NVFP4",
+                            "url": "https://huggingface.co/lilcheaty/MiniMax-H3-NVFP4/resolve/8c5abfed61e1b6a170240792b65253fba1a65b7b/minimax_h3_fl2va_pruned_nvfp4.safetensors",
+                            "sha256": "72fa9269ce551fb63ff42a32d9b46d0c122e84b4b2c511e22fa698287b088f70"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/lilcheaty/MiniMax-H3-NVFP4/minimax_h3_fl2va_pruned_nvfp4.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:w4a8",
+                    "name": "minimax_h3_fl2va_pruned_w4a8_mixed.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 12540858008,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/MiniMax-H3-experimental",
+                            "url": "https://huggingface.co/Kijai/MiniMax-H3-experimental/resolve/43680538b2fc75274b1852b41b1e9cc7956b5dfb/minimax_h3_fl2va_pruned_w4a8_mixed.safetensors",
+                            "sha256": "01aa7b92c007c599890461c325f9b7e3c96fb06c36f242f95b62f7f20e538dec"
+                        },
+                        {
+                            "project": "modelscope:Kijai/MiniMax-H3-experimental",
+                            "url": "https://modelscope.cn/models/Kijai/MiniMax-H3-experimental/resolve/master/minimax_h3_fl2va_pruned_w4a8_mixed.safetensors",
+                            "sha256": "01aa7b92c007c599890461c325f9b7e3c96fb06c36f242f95b62f7f20e538dec"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Kijai/MiniMax-H3-experimental/minimax_h3_fl2va_pruned_w4a8_mixed.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:q4_k_m",
+                    "name": "MiniMax-H3-FL2VA-Pruned-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 11564180576,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-FL2VA-Pruned-Q4_K_M.gguf",
+                            "sha256": "d74e644906fe95b8c7bf4837ba9d3f9392925f7301675a0993d419b62a4824a3"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-FL2VA-Pruned-Q4_K_M.gguf",
+                            "sha256": "d74e644906fe95b8c7bf4837ba9d3f9392925f7301675a0993d419b62a4824a3"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-FL2VA-Pruned-Q4_K_M.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:q4_k_s",
+                    "name": "MiniMax-H3-FL2VA-Pruned-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 11564180576,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-FL2VA-Pruned-Q4_K_S.gguf",
+                            "sha256": "5f1c73f8dca332e048deecc4d11c2b247bfb3e47732936e5602c608b03e638bb"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-FL2VA-Pruned-Q4_K_S.gguf",
+                            "sha256": "5f1c73f8dca332e048deecc4d11c2b247bfb3e47732936e5602c608b03e638bb"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-FL2VA-Pruned-Q4_K_S.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:q4_k",
+                    "name": "minimax_h3_fl2va_pruned-Q4_K.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k",
+                    "size_bytes": 11420663904,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/unsloth/MiniMax-H3-GGUF/resolve/main/minimax_h3_fl2va_pruned-Q4_K.gguf",
+                            "sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+                        },
+                        {
+                            "project": "modelscope:unsloth/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/MiniMax-H3-GGUF/resolve/master/minimax_h3_fl2va_pruned-Q4_K.gguf",
+                            "sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:q4_0",
+                    "name": "minimax_h3_fl2va_pruned_fp8_Q4_0.gguf",
+                    "format": "gguf",
+                    "spec": "q4_0",
+                    "size_bytes": 11377542880,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/molbal/MiniMax-H3-GGUF/resolve/b45874371c61c49bf04096602f5527aac71b360b/minimax_h3_fl2va_pruned_fp8_Q4_0.gguf",
+                            "sha256": "50891b806d6d700f4f20931791ca42a083dd9148609838268ccdc782bf899c1c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:q3_k_m",
+                    "name": "MiniMax-H3-FL2VA-Pruned-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 8902845536,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-FL2VA-Pruned-Q3_K_M.gguf",
+                            "sha256": "c844d70dbb4df67b7d9605c669bff35d9c631bd0507143cf0276f984de32247d"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-FL2VA-Pruned-Q3_K_M.gguf",
+                            "sha256": "c844d70dbb4df67b7d9605c669bff35d9c631bd0507143cf0276f984de32247d"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-FL2VA-Pruned-Q3_K_M.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va-pruned:ud-q2_k_xl",
+                    "name": "minimax_h3_fl2va_pruned-UD-Q2_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q2_k_xl",
+                    "size_bytes": 8063029344,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/minimax_h3_fl2va_pruned-UD-Q2_K_XL.gguf",
+                            "sha256": "cfe0795c00ab6e6ebf8c64fe4574f45a828e8a93e0876bca704e055662a9d7b8"
+                        },
+                        {
+                            "project": "modelscope:unsloth/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/MiniMax-H3-GGUF/resolve/master/minimax_h3_fl2va_pruned-UD-Q2_K_XL.gguf",
+                            "sha256": "cfe0795c00ab6e6ebf8c64fe4574f45a828e8a93e0876bca704e055662a9d7b8"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:minimax-h3-image-pruned:20.1b",
+            "family": "MiniMax",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:bf16",
+                    "name": "minimax_h3_image_pruned_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 40234657162,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/main/diffusion_models/minimax_h3_image_pruned_bf16.safetensors",
+                            "sha256": "a767f5325db019588b3491a93d80288d336c826a7aeb87bec67675e554367222"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3-Image/resolve/master/diffusion_models/minimax_h3_image_pruned_bf16.safetensors",
+                            "sha256": "a767f5325db019588b3491a93d80288d336c826a7aeb87bec67675e554367222"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/2c/a0/cf/2ca0cff4d22b19899c4e5c7cd7aaf5b2"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:int8_convrot",
+                    "name": "minimax_h3_image_pruned_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 20979314802,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/main/diffusion_models/minimax_h3_image_pruned_int8_convrot.safetensors",
+                            "sha256": "83eb140f1ff95c068f8a6886e6d3f3d0d4ab2e07bb2fe6d2ef992a51146ee622"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3-Image/resolve/master/diffusion_models/minimax_h3_image_pruned_int8_convrot.safetensors",
+                            "sha256": "83eb140f1ff95c068f8a6886e6d3f3d0d4ab2e07bb2fe6d2ef992a51146ee622"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/e8/07/8a/e8078ad3bbe7c590efc2fef677f8ac7f"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:scaled_fp8",
+                    "name": "minimax_h3_image_pruned_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 20967158288,
+                    "sources": [
+                        {
+                            "project": "huggingface:LSDJesus/MiniMax-H3-Image-fp8-nvfp4",
+                            "url": "https://huggingface.co/LSDJesus/MiniMax-H3-Image-fp8-nvfp4/resolve/main/minimax_h3_image_pruned_fp8_scaled.safetensors",
+                            "sha256": "c2596b13530846ff0088e6c4a97e18cb9e39925786c810e027e2deb08a916dba"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/3c/e1/d7/3ce1d7ec296074e55d5fc64c2d35d2e8"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:q8_0",
+                    "name": "minimax_h3_image_pruned-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 22026760928,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/MiniMax-H3-Image-GGUF",
+                            "url": "https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF/resolve/main/minimax_h3_image_pruned-Q8_0.gguf",
+                            "sha256": "ff5ed88d968e9fc3c3352101592ba83f963879ae3118ce9ab9eb7946aad70255"
+                        },
+                        {
+                            "project": "modelscope:unsloth/MiniMax-H3-Image-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/MiniMax-H3-Image-GGUF/resolve/master/minimax_h3_image_pruned-Q8_0.gguf",
+                            "sha256": "ff5ed88d968e9fc3c3352101592ba83f963879ae3118ce9ab9eb7946aad70255"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:ad-q6_k",
+                    "name": "MiniMax-H3-Image-AD-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "ad-q6_k",
+                    "size_bytes": 16670986464,
+                    "sources": [
+                        {
+                            "project": "huggingface:AtomicChat/MiniMax-H3-Image-GGUF",
+                            "url": "https://huggingface.co/AtomicChat/MiniMax-H3-Image-GGUF/resolve/5da8538f0b9a7a8a0afd1ff6ed22ade4b0134094/MiniMax-H3-Image-AD-Q6_K.gguf",
+                            "sha256": "b46c32a127b7ad343c902caa8a2ff015c58b4455c836e67bc16e9eeb32c836c3"
+                        },
+                        {
+                            "project": "modelscope:AtomicChat/MiniMax-H3-Image-GGUF",
+                            "url": "https://modelscope.cn/models/AtomicChat/MiniMax-H3-Image-GGUF/resolve/master/MiniMax-H3-Image-AD-Q6_K.gguf",
+                            "sha256": "b46c32a127b7ad343c902caa8a2ff015c58b4455c836e67bc16e9eeb32c836c3"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:ad-q5_k",
+                    "name": "MiniMax-H3-Image-AD-Q5_K.gguf",
+                    "format": "gguf",
+                    "spec": "ad-q5_k",
+                    "size_bytes": 13841060064,
+                    "sources": [
+                        {
+                            "project": "huggingface:AtomicChat/MiniMax-H3-Image-GGUF",
+                            "url": "https://huggingface.co/AtomicChat/MiniMax-H3-Image-GGUF/resolve/5da8538f0b9a7a8a0afd1ff6ed22ade4b0134094/MiniMax-H3-Image-AD-Q5_K.gguf",
+                            "sha256": "84dee5e23df0424736682820aed0e0256f2b450f93a9261f6a88927a47de3984"
+                        },
+                        {
+                            "project": "modelscope:AtomicChat/MiniMax-H3-Image-GGUF",
+                            "url": "https://modelscope.cn/models/AtomicChat/MiniMax-H3-Image-GGUF/resolve/master/MiniMax-H3-Image-AD-Q5_K.gguf",
+                            "sha256": "84dee5e23df0424736682820aed0e0256f2b450f93a9261f6a88927a47de3984"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:q5_k_m",
+                    "name": "minimax_h3_image_pruned-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 14599107296,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/MiniMax-H3-Image-GGUF",
+                            "url": "https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF/resolve/main/minimax_h3_image_pruned-Q5_K_M.gguf",
+                            "sha256": "356b59a267c10bcb11c3379ade194ab4589749fb4ff3b341dc69382bded2ba89"
+                        },
+                        {
+                            "project": "modelscope:unsloth/MiniMax-H3-Image-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/MiniMax-H3-Image-GGUF/resolve/master/minimax_h3_image_pruned-Q5_K_M.gguf",
+                            "sha256": "356b59a267c10bcb11c3379ade194ab4589749fb4ff3b341dc69382bded2ba89"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:nvfp4",
+                    "name": "minimax_h3_image_pruned_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 12537612944,
+                    "sources": [
+                        {
+                            "project": "huggingface:LSDJesus/MiniMax-H3-Image-fp8-nvfp4",
+                            "url": "https://huggingface.co/LSDJesus/MiniMax-H3-Image-fp8-nvfp4/resolve/main/minimax_h3_image_pruned_nvfp4.safetensors",
+                            "sha256": "9afd227d6cf8594db996b7feafb4b1c6dc3ca4df2fd5b9d6bc2ebb212b8b7703"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/79/1c/40/791c402df187ddb9889a375454c41214"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:w4a8",
+                    "name": "minimax_h3_image_pruned_w4a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 12549794530,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/main/diffusion_models/minimax_h3_image_pruned_w4a8.safetensors",
+                            "sha256": "517cc19b85348386f4df7c806dce80d839d0899e7cdaa3e1dbb09de964381dbb"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3-Image/resolve/master/diffusion_models/minimax_h3_image_pruned_w4a8.safetensors",
+                            "sha256": "517cc19b85348386f4df7c806dce80d839d0899e7cdaa3e1dbb09de964381dbb"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/66/b9/79/66b979f783e923d555efba52af09227a"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:q4_k_m",
+                    "name": "minimax_h3_image_pruned-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 12721119968,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/MiniMax-H3-Image-GGUF",
+                            "url": "https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF/resolve/main/minimax_h3_image_pruned-Q4_K_M.gguf",
+                            "sha256": "ef784687ff25a974191d00f941388060ef971286fbd2e98b2769fa78c8d599a8"
+                        },
+                        {
+                            "project": "modelscope:unsloth/MiniMax-H3-Image-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/MiniMax-H3-Image-GGUF/resolve/master/minimax_h3_image_pruned-Q4_K_M.gguf",
+                            "sha256": "ef784687ff25a974191d00f941388060ef971286fbd2e98b2769fa78c8d599a8"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:ad-q3_k",
+                    "name": "MiniMax-H3-Image-AD-Q3_K.gguf",
+                    "format": "gguf",
+                    "spec": "ad-q3_k",
+                    "size_bytes": 8726118624,
+                    "sources": [
+                        {
+                            "project": "huggingface:AtomicChat/MiniMax-H3-Image-GGUF",
+                            "url": "https://huggingface.co/AtomicChat/MiniMax-H3-Image-GGUF/resolve/5da8538f0b9a7a8a0afd1ff6ed22ade4b0134094/MiniMax-H3-Image-AD-Q3_K.gguf",
+                            "sha256": "fc1e22aecb7443cd1eaadf76916718dca6a9421ea3c2955cd868dfbb31f35b36"
+                        },
+                        {
+                            "project": "modelscope:AtomicChat/MiniMax-H3-Image-GGUF",
+                            "url": "https://modelscope.cn/models/AtomicChat/MiniMax-H3-Image-GGUF/resolve/master/MiniMax-H3-Image-AD-Q3_K.gguf",
+                            "sha256": "fc1e22aecb7443cd1eaadf76916718dca6a9421ea3c2955cd868dfbb31f35b36"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-image-pruned:20.1b:ad-q2_k",
+                    "name": "MiniMax-H3-Image-AD-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "ad-q2_k",
+                    "size_bytes": 7567053024,
+                    "sources": [
+                        {
+                            "project": "huggingface:AtomicChat/MiniMax-H3-Image-GGUF",
+                            "url": "https://huggingface.co/AtomicChat/MiniMax-H3-Image-GGUF/resolve/5da8538f0b9a7a8a0afd1ff6ed22ade4b0134094/MiniMax-H3-Image-AD-Q2_K.gguf",
+                            "sha256": "7e94438c704c2520ccddf664b3c8f59da49af76c30f7a052560f68c19f355d92"
+                        },
+                        {
+                            "project": "modelscope:AtomicChat/MiniMax-H3-Image-GGUF",
+                            "url": "https://modelscope.cn/models/AtomicChat/MiniMax-H3-Image-GGUF/resolve/master/MiniMax-H3-Image-AD-Q2_K.gguf",
+                            "sha256": "7e94438c704c2520ccddf664b3c8f59da49af76c30f7a052560f68c19f355d92"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "20.1B"
+        },
+        {
+            "id": "diffusion_models:minimax-h3-ref2va-pruned",
+            "family": "MiniMax",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:bf16",
+                    "name": "minimax_h3_ref2va_pruned_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 40225724176,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_bf16.safetensors",
+                            "sha256": "37c0da793e20ca735272ec2be655f08a2e10f97a3ec8fdfb40f5b39a736ed6fe"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_ref2va_pruned_bf16.safetensors",
+                            "sha256": "37c0da793e20ca735272ec2be655f08a2e10f97a3ec8fdfb40f5b39a736ed6fe"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/dd/b7/93/ddb793be9f0a6c1794a24f68e1f3b652"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:int8_convrot",
+                    "name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 20970379616,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+                            "sha256": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+                            "sha256": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/MiniMax-H3/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:scaled_fp8",
+                    "name": "minimax_h3_ref2va_pruned_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 20958205608,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_fp8_scaled.safetensors",
+                            "sha256": "f86f2f79ebd2d76eb8eeb46091e83982e6ff51d255747e7b16e92834b392b8e9"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_ref2va_pruned_fp8_scaled.safetensors",
+                            "sha256": "f86f2f79ebd2d76eb8eeb46091e83982e6ff51d255747e7b16e92834b392b8e9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/0d/42/c8/0d42c8f48a36e8361d90463a1ee6d83a"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:q8_0",
+                    "name": "MiniMax-H3-Ref2VA-Pruned-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 21583324256,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-Ref2VA-Pruned-Q8_0.gguf",
+                            "sha256": "d42b22f417a3d37be06ba1a1a96d6eae0ac643a6296b05bd5c9b1f3de6164c77"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-Ref2VA-Pruned-Q8_0.gguf",
+                            "sha256": "d42b22f417a3d37be06ba1a1a96d6eae0ac643a6296b05bd5c9b1f3de6164c77"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-Ref2VA-Pruned-Q8_0.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:q8_cr",
+                    "name": "minimax-h3-ref2va-Q8_CR.gguf",
+                    "format": "gguf",
+                    "spec": "q8_cr",
+                    "size_bytes": 20160044352,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/molbal/MiniMax-H3-GGUF/resolve/b45874371c61c49bf04096602f5527aac71b360b/minimax-h3-ref2va-Q8_CR.gguf",
+                            "sha256": "b5a37bddcc2b33207f5ac8ca9118ce04fef42a4f27d0f90b69da90477fcf96ae"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:w6a8",
+                    "name": "minimax_h3_ref2va_pruned_w6a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w6a8",
+                    "size_bytes": 15983746636,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_w6a8.safetensors",
+                            "sha256": "ece96bbbce76670ec782de84acc888fd9d9b210bd2ab97c1957b39896734f9f1"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_ref2va_pruned_w6a8.safetensors",
+                            "sha256": "ece96bbbce76670ec782de84acc888fd9d9b210bd2ab97c1957b39896734f9f1"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:q6_k",
+                    "name": "MiniMax-H3-Ref2VA-Pruned-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 16730301536,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-Ref2VA-Pruned-Q6_K.gguf",
+                            "sha256": "78eb118329679557c78d528dd3274aa1cae1536653895403bb1c07590a585c2e"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-Ref2VA-Pruned-Q6_K.gguf",
+                            "sha256": "78eb118329679557c78d528dd3274aa1cae1536653895403bb1c07590a585c2e"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-Ref2VA-Pruned-Q6_K.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:u16g",
+                    "name": "minimax-h3-ref2va-U16G.gguf",
+                    "format": "gguf",
+                    "spec": "u16g",
+                    "size_bytes": 15027417664,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/molbal/MiniMax-H3-GGUF/resolve/b45874371c61c49bf04096602f5527aac71b360b/minimax-h3-ref2va-U16G.gguf",
+                            "sha256": "01f77fb8e48f60201211e5beb02aeeff3c20dc74e2203fa421c3f5432906e442"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:q5_k_m",
+                    "name": "MiniMax-H3-Ref2VA-Pruned-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 14068966496,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-Ref2VA-Pruned-Q5_K_M.gguf",
+                            "sha256": "dd220ed3888317740af9cc9b84baaf14c4d2e330ec89f2f445a758c21f4e98c5"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-Ref2VA-Pruned-Q5_K_M.gguf",
+                            "sha256": "dd220ed3888317740af9cc9b84baaf14c4d2e330ec89f2f445a758c21f4e98c5"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-Ref2VA-Pruned-Q5_K_M.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:q5_k_s",
+                    "name": "MiniMax-H3-Ref2VA-Pruned-Q5_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_s",
+                    "size_bytes": 14068966496,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-Ref2VA-Pruned-Q5_K_S.gguf",
+                            "sha256": "bcc259231840da7d5291d9cc960b1d2aa1423aac27ae7161594ba93c316d642c"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-Ref2VA-Pruned-Q5_K_S.gguf",
+                            "sha256": "bcc259231840da7d5291d9cc960b1d2aa1423aac27ae7161594ba93c316d642c"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-Ref2VA-Pruned-Q5_K_S.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:q5_0",
+                    "name": "minimax-h3-ref2va-Q5_0.gguf",
+                    "format": "gguf",
+                    "spec": "q5_0",
+                    "size_bytes": 13885941472,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/molbal/MiniMax-H3-GGUF/resolve/b45874371c61c49bf04096602f5527aac71b360b/minimax-h3-ref2va-Q5_0.gguf",
+                            "sha256": "f5b5973eef3b7f4180a3dbe6b0246599e22deb8d94363c9238264d788ded8fad"
+                        }
+                    ],
+                    "install_name": "minimax-h3-ref2va-pruned-Q5_0.gguf"
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:nvfp4",
+                    "name": "minimax_h3_ref2va_pruned_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 12528636800,
+                    "sources": [
+                        {
+                            "project": "huggingface:lilcheaty/MiniMax-H3-NVFP4",
+                            "url": "https://huggingface.co/lilcheaty/MiniMax-H3-NVFP4/resolve/8c5abfed61e1b6a170240792b65253fba1a65b7b/minimax_h3_ref2va_pruned_nvfp4.safetensors",
+                            "sha256": "c813c5eabd85e275daccbf45e6f8ac4d9d14a1827d425e5be5070c92c60b78ac"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/lilcheaty/MiniMax-H3-NVFP4/minimax_h3_ref2va_pruned_nvfp4.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:w4a8",
+                    "name": "minimax_h3_ref2va_pruned_w4a8_mixed.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 11770657048,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/MiniMax-H3-experimental",
+                            "url": "https://huggingface.co/Kijai/MiniMax-H3-experimental/resolve/43680538b2fc75274b1852b41b1e9cc7956b5dfb/minimax_h3_ref2va_pruned_w4a8_mixed.safetensors",
+                            "sha256": "de2c6c29c4ee702b45e48e40daae3834aeee58ab681c732d9152589a87c89910"
+                        },
+                        {
+                            "project": "modelscope:Kijai/MiniMax-H3-experimental",
+                            "url": "https://modelscope.cn/models/Kijai/MiniMax-H3-experimental/resolve/master/minimax_h3_ref2va_pruned_w4a8_mixed.safetensors",
+                            "sha256": "de2c6c29c4ee702b45e48e40daae3834aeee58ab681c732d9152589a87c89910"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Kijai/MiniMax-H3-experimental/minimax_h3_ref2va_pruned_w4a8_mixed.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:q4_k_m",
+                    "name": "MiniMax-H3-Ref2VA-Pruned-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 11564180576,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-Ref2VA-Pruned-Q4_K_M.gguf",
+                            "sha256": "a67ff28c56f0bcf05f7a5edb2d215f2dce5c302587d4caf748e2e61e1ffea736"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-Ref2VA-Pruned-Q4_K_M.gguf",
+                            "sha256": "a67ff28c56f0bcf05f7a5edb2d215f2dce5c302587d4caf748e2e61e1ffea736"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-Ref2VA-Pruned-Q4_K_M.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:q4_k_s",
+                    "name": "MiniMax-H3-Ref2VA-Pruned-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 11564180576,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-Ref2VA-Pruned-Q4_K_S.gguf",
+                            "sha256": "8744d71ce13a02aa6c2406c57f7339fcb2906612862bc28c3769b4e1bcf522db"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-Ref2VA-Pruned-Q4_K_S.gguf",
+                            "sha256": "8744d71ce13a02aa6c2406c57f7339fcb2906612862bc28c3769b4e1bcf522db"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-Ref2VA-Pruned-Q4_K_S.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:q4_0",
+                    "name": "minimax-h3-ref2va-Q4_0.gguf",
+                    "format": "gguf",
+                    "spec": "q4_0",
+                    "size_bytes": 11377542880,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/molbal/MiniMax-H3-GGUF/resolve/b45874371c61c49bf04096602f5527aac71b360b/minimax-h3-ref2va-Q4_0.gguf",
+                            "sha256": "737463c522b0f78ebe157df918c272935c2b61047ba7ae303008cfc84ba81644"
+                        }
+                    ],
+                    "install_name": "minimax-h3-ref2va-pruned-Q4_0.gguf"
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:q3_k_m",
+                    "name": "MiniMax-H3-Ref2VA-Pruned-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 8902845536,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF/resolve/76061e7fe4866dbc68903bfdf852430f0f1b2487/MiniMax-H3-Ref2VA-Pruned-Q3_K_M.gguf",
+                            "sha256": "6e22b83e7c2213018ab0e66542633564fc6ffc05df25ed6fce2285716f335e58"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-Pruned-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-Pruned-GGUF/resolve/master/MiniMax-H3-Ref2VA-Pruned-Q3_K_M.gguf",
+                            "sha256": "6e22b83e7c2213018ab0e66542633564fc6ffc05df25ed6fce2285716f335e58"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-Pruned-GGUF/MiniMax-H3-Ref2VA-Pruned-Q3_K_M.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va-pruned:q2_k",
+                    "name": "minimax_h3_ref2va_pruned-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 6678171744,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/unsloth/MiniMax-H3-GGUF/resolve/babc040eff0084465460ead58fdb8ec44296f8dd/minimax_h3_ref2va_pruned-Q2_K.gguf",
+                            "sha256": "12089d0a9935b3616c19e430a2e9e0e14e4b391f773363a167619ad245c1ab6f"
+                        },
+                        {
+                            "project": "modelscope:unsloth/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/MiniMax-H3-GGUF/resolve/master/minimax_h3_ref2va_pruned-Q2_K.gguf",
+                            "sha256": "12089d0a9935b3616c19e430a2e9e0e14e4b391f773363a167619ad245c1ab6f"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:minimax-music-3-dit",
+            "family": "MiniMax",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:minimax-music-3-dit:fp32",
+                    "name": "minimax_music3_dit_fp32.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 9828345396,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/main/diffusion_models/minimax_music3_dit_fp32.safetensors",
+                            "sha256": "ab54b44bcc40ea49c44bd65fd86cade12adf1c5bd9a5aba63f0c68f438554d2d"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-Music-3/resolve/master/diffusion_models/minimax_music3_dit_fp32.safetensors",
+                            "sha256": "ab54b44bcc40ea49c44bd65fd86cade12adf1c5bd9a5aba63f0c68f438554d2d"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/1c/f3/cc/1cf3cc10673109224b66e5ffee476d5d"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-music-3-dit:f16",
+                    "name": "minimax_music3_dit_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 4914197682,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/main/diffusion_models/minimax_music3_dit_fp16.safetensors",
+                            "sha256": "45494a2b6b69af115902ff28eaf54118d19067aa54da01000f3e3efce7ba0e34"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-Music-3/resolve/master/diffusion_models/minimax_music3_dit_fp16.safetensors",
+                            "sha256": "45494a2b6b69af115902ff28eaf54118d19067aa54da01000f3e3efce7ba0e34"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/05/f8/9d/05f89dd243f92ec779f1e2aa57979d99"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-music-3-dit:int8_convrot",
+                    "name": "minimax_music3_dit_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 2502161682,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/main/diffusion_models/minimax_music3_dit_int8_convrot.safetensors",
+                            "sha256": "d6b959633e69899f99f3a92d6741c0fe79f26958a30811e50e372ef978b24d5f"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-Music-3/resolve/master/diffusion_models/minimax_music3_dit_int8_convrot.safetensors",
+                            "sha256": "d6b959633e69899f99f3a92d6741c0fe79f26958a30811e50e372ef978b24d5f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/23/ef/d4/23efd49d8f9126b98b252f1644e0310b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-music-3-dit:q8_0",
+                    "name": "minimax_music3_dit_Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 2703076608,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/Minimax-Music3-GGUF",
+                            "url": "https://huggingface.co/molbal/Minimax-Music3-GGUF/resolve/d6ab7b871d22a050aa734e8669f25427fbdae153/minimax_music3_dit_Q8_0.gguf",
+                            "sha256": "da156a7d404e0b35ce9dcfa045bc584be2d36209e98911b31baeab71466440f4"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-music-3-dit:q8_cr",
+                    "name": "minimax_music3_dit_Q8_CR.gguf",
+                    "format": "gguf",
+                    "spec": "q8_cr",
+                    "size_bytes": 2555382048,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/Minimax-Music3-GGUF",
+                            "url": "https://huggingface.co/molbal/Minimax-Music3-GGUF/resolve/d6ab7b871d22a050aa734e8669f25427fbdae153/minimax_music3_dit_Q8_CR.gguf",
+                            "sha256": "3c35f396b2dd7c1836738b4112085542b0c25c76bb14a116b75bbb7f995acaf6"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-music-3-dit:q4_k_m",
+                    "name": "MiniMax-Music-3-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 1486400512,
+                    "sources": [
+                        {
+                            "project": "huggingface:realrebelai/MiniMax-Music-3_GGUFs",
+                            "url": "https://huggingface.co/realrebelai/MiniMax-Music-3_GGUFs/resolve/d9c27768c09abae0ee6c905c588833d55cb5c7a6/MiniMax-Music-3-Q4_K_M.gguf",
+                            "sha256": "247e83199ab6403dee29a1f5ffbb831d14f78d41a38e873b255da8f62b7c3a71"
+                        },
+                        {
+                            "project": "modelscope:realrebelai/MiniMax-Music-3_GGUFs",
+                            "url": "https://modelscope.cn/models/realrebelai/MiniMax-Music-3_GGUFs/resolve/master/MiniMax-Music-3-Q4_K_M.gguf",
+                            "sha256": "247e83199ab6403dee29a1f5ffbb831d14f78d41a38e873b255da8f62b7c3a71"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-music-3-dit:q4_0",
+                    "name": "minimax_music3_dit_Q4_0.gguf",
+                    "format": "gguf",
+                    "spec": "q4_0",
+                    "size_bytes": 1490267392,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/Minimax-Music3-GGUF",
+                            "url": "https://huggingface.co/molbal/Minimax-Music3-GGUF/resolve/d6ab7b871d22a050aa734e8669f25427fbdae153/minimax_music3_dit_Q4_0.gguf",
+                            "sha256": "808010c9e35f5fe1996fda2469d56969d2977517e820ca7a3c0a6b47b5042062"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-music-3-dit:q2_k",
+                    "name": "MiniMax-Music-3-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 919002112,
+                    "sources": [
+                        {
+                            "project": "huggingface:realrebelai/MiniMax-Music-3_GGUFs",
+                            "url": "https://huggingface.co/realrebelai/MiniMax-Music-3_GGUFs/resolve/d9c27768c09abae0ee6c905c588833d55cb5c7a6/MiniMax-Music-3-Q2_K.gguf",
+                            "sha256": "3b2d5ba4bc1d7151b1b16632e78dbd79c575605881f94d8800a44e012e55c970"
+                        },
+                        {
+                            "project": "modelscope:realrebelai/MiniMax-Music-3_GGUFs",
+                            "url": "https://modelscope.cn/models/realrebelai/MiniMax-Music-3_GGUFs/resolve/master/MiniMax-Music-3-Q2_K.gguf",
+                            "sha256": "3b2d5ba4bc1d7151b1b16632e78dbd79c575605881f94d8800a44e012e55c970"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "text_encoders:minimax-music-3-text-encoder-pruned",
+            "family": "MiniMax",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:minimax-music-3-text-encoder-pruned:bf16",
+                    "name": "minimax_music3_text_encoder_pruned_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 16706629398,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/9e364ccd290a401561091fb441ed19cd7de92550/text_encoders/minimax_music3_text_encoder_pruned_bf16.safetensors",
+                            "sha256": "e81e469c92af324dc69b77e5a11179e22542a6d628f2b205c8cf6143e510d976"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-Music-3/resolve/master/text_encoders/minimax_music3_text_encoder_pruned_bf16.safetensors",
+                            "sha256": "e81e469c92af324dc69b77e5a11179e22542a6d628f2b205c8cf6143e510d976"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/57/61/dc/5761dc536790580797bf9f02db1ec365"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:minimax-music-3-text-encoder-pruned:int8_convrot",
+                    "name": "minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 9196611886,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/main/text_encoders/minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+                            "sha256": "010b7416d2336a08c711bc22ee65849c9623069ddb7d89bec011a75699e52014"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-Music-3/resolve/master/text_encoders/minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+                            "sha256": "010b7416d2336a08c711bc22ee65849c9623069ddb7d89bec011a75699e52014"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/88/d6/a8/88d6a88e115eea7ffd317d439a34dad4"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:minimax-music-3-text-encoder-pruned:q8_0",
+                    "name": "minimax_music3_text_encoder_pruned_Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 9588974752,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/Minimax-Music3-GGUF",
+                            "url": "https://huggingface.co/molbal/Minimax-Music3-GGUF/resolve/d6ab7b871d22a050aa734e8669f25427fbdae153/minimax_music3_text_encoder_pruned_Q8_0.gguf",
+                            "sha256": "d6b304bf54accbb4f33b8e82381cf120824534c46aabc5e7c465d801dd5cd99f"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:minimax-music-3-text-encoder-pruned:q8_cr",
+                    "name": "minimax_music3_text_encoder_pruned_Q8_CR.gguf",
+                    "format": "gguf",
+                    "spec": "q8_cr",
+                    "size_bytes": 9118419296,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/Minimax-Music3-GGUF",
+                            "url": "https://huggingface.co/molbal/Minimax-Music3-GGUF/resolve/d6ab7b871d22a050aa734e8669f25427fbdae153/minimax_music3_text_encoder_pruned_Q8_CR.gguf",
+                            "sha256": "2c6acb8815320d3f1c2d94ab9af9f9f80711a5de2f77e1541318060e574f728a"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:minimax-music-3-text-encoder-pruned:q4_0",
+                    "name": "minimax_music3_text_encoder_pruned_Q4_0.gguf",
+                    "format": "gguf",
+                    "spec": "q4_0",
+                    "size_bytes": 5774253216,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/Minimax-Music3-GGUF",
+                            "url": "https://huggingface.co/molbal/Minimax-Music3-GGUF/resolve/d6ab7b871d22a050aa734e8669f25427fbdae153/minimax_music3_text_encoder_pruned_Q4_0.gguf",
+                            "sha256": "5aca4e32e105ac2aeabf4c1014b7a484cb5effe4c50a00283279fd0f910f193b"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:minimax-h3-audio-vae",
+            "family": "MiniMax",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:minimax-h3-audio-vae:fp32",
+                    "name": "minimax_h3_audio_vae_fp32.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 605254808,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors",
+                            "sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/vae/minimax_h3_audio_vae_fp32.safetensors",
+                            "sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/MiniMax-H3/vae/minimax_h3_audio_vae_fp32.safetensors"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:minimax-h3-image",
+            "family": "MiniMax",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:minimax-h3-image:fp32",
+                    "name": "diffusion_pytorch_model.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 2336964672,
+                    "sources": [
+                        {
+                            "project": "huggingface:MiniMaxAI/MiniMax-H3-Image",
+                            "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/resolve/8ced60068623def5b74b4d10558117cb61d6482d/vae/diffusion_pytorch_model.safetensors",
+                            "sha256": "a7c8bb1e181865e7cf87c29d3d6bc728d944ce4862b92d0e1cbdcc36b3b180b2"
+                        },
+                        {
+                            "project": "modelscope:MiniMax/MiniMax-H3-Image",
+                            "url": "https://modelscope.cn/models/MiniMax/MiniMax-H3-Image/resolve/master/vae/diffusion_pytorch_model.safetensors",
+                            "sha256": "a7c8bb1e181865e7cf87c29d3d6bc728d944ce4862b92d0e1cbdcc36b3b180b2"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/90/b5/f1/90b5f103982be3abb89b1c438c4e95c0"
+                        }
+                    ],
+                    "install_name": "minimax_h3_image_vae_fp32.safetensors"
+                },
+                {
+                    "id": "vae:minimax-h3-image:f16",
+                    "name": "minimax_h3_image_vae_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 1168505312,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/main/vae/minimax_h3_image_vae_fp16.safetensors",
+                            "sha256": "d80e9c2e5cfc9844869961ff5a58c9a9e52182df6bfb30b26018dd7f348721af"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3-Image/resolve/master/vae/minimax_h3_image_vae_fp16.safetensors",
+                            "sha256": "d80e9c2e5cfc9844869961ff5a58c9a9e52182df6bfb30b26018dd7f348721af"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/f3/0e/e3/f30ee3edb1b41c7799833bbd92556a62"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:minimax-h3-video-vae",
+            "family": "MiniMax",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:minimax-h3-video-vae:fp32",
+                    "name": "model.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 10415548320,
+                    "sources": [
+                        {
+                            "project": "huggingface:MiniMaxAI/MiniMax-H3",
+                            "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/resolve/12253298adb81e36757eabebb81d2ba1c0cc70cc/FL2VA/video_vae/source/model.safetensors",
+                            "sha256": "5f0c2e161d895a9fee7645ca32d4a7e3a22b90cacfcbeba62ec999cdbbefe0d3"
+                        },
+                        {
+                            "project": "modelscope:MiniMax/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/MiniMax/MiniMax-H3/resolve/master/FL2VA/video_vae/source/model.safetensors",
+                            "sha256": "5f0c2e161d895a9fee7645ca32d4a7e3a22b90cacfcbeba62ec999cdbbefe0d3"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/MiniMax/MiniMax-H3/FL2VA/video_vae/source/model.safetensors"
+                        }
+                    ],
+                    "install_name": "minimax_h3_video_vae_fp32.safetensors"
+                },
+                {
+                    "id": "vae:minimax-h3-video-vae:f16",
+                    "name": "minimax_h3_video_vae_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 5207808496,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4b53a35191437de05370da548e59aeabe2a5a09a/vae/minimax_h3_video_vae_fp16.safetensors",
+                            "sha256": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/vae/minimax_h3_video_vae_fp16.safetensors",
+                            "sha256": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/MiniMax-H3/vae/minimax_h3_video_vae_fp16.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "vae:minimax-h3-video-vae:int8_convrot",
+                    "name": "minimax_h3_video_vae_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 2811065184,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors",
+                            "sha256": "52a2c8c73583c86e4f41cdcce3a6ad0ea562987bc0bf3d60a0cef5f5c8e60c0e"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/vae/minimax_h3_video_vae_int8_convrot.safetensors",
+                            "sha256": "52a2c8c73583c86e4f41cdcce3a6ad0ea562987bc0bf3d60a0cef5f5c8e60c0e"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Kijai/MiniMax-H3-experimental/minimax_h3_video_vae_int8_convrot.safetensors"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:minimax-music-3-dav",
+            "family": "MiniMax",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:minimax-music-3-dav:fp32",
+                    "name": "minimax_music3_dav.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 216696128,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/main/vae/minimax_music3_dav.safetensors",
+                            "sha256": "2a32155b769be01445fcc2a8663b910fc9e1751e18dc1c3ec528064512d9ef0c"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-Music-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-Music-3/resolve/master/vae/minimax_music3_dav.safetensors",
+                            "sha256": "2a32155b769be01445fcc2a8663b910fc9e1751e18dc1c3ec528064512d9ef0c"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/a4/e1/65/a4e1656ad34c0bd588e1af9bb9f19708"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:minimax-h3-fl2va:33.1b",
+            "family": "MiniMax",
+            "directory": "diffusion_models",
+            "parameter": "33.1B",
+            "files": [
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:bf16",
+                    "name": "minimax_h3_fl2va_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 66280487368,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4b53a35191437de05370da548e59aeabe2a5a09a/diffusion_models/minimax_h3_fl2va_bf16.safetensors",
+                            "sha256": "907d4add438438ec1544f5240c3b38532ed934fe6be75677a6bbda2a6fdd6182"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_fl2va_bf16.safetensors",
+                            "sha256": "907d4add438438ec1544f5240c3b38532ed934fe6be75677a6bbda2a6fdd6182"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/MiniMax-H3/diffusion_models/minimax_h3_fl2va_bf16.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:int8_convrot",
+                    "name": "minimax_h3_fl2va_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 34038892334,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4b53a35191437de05370da548e59aeabe2a5a09a/diffusion_models/minimax_h3_fl2va_int8_convrot.safetensors",
+                            "sha256": "7ad4c73e6e378b822ffd1629f27f632d3787d95f5e468e3af958f98c58df96a5"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_fl2va_int8_convrot.safetensors",
+                            "sha256": "7ad4c73e6e378b822ffd1629f27f632d3787d95f5e468e3af958f98c58df96a5"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/MiniMax-H3/diffusion_models/minimax_h3_fl2va_int8_convrot.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:q8_0",
+                    "name": "MiniMax-H3-FL2VA-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 36035216640,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-FL2VA-Q8_0.gguf",
+                            "sha256": "e81c3220dd632b0e0b4dfdf58416877d8df64ff21b448e96b335b05ada45d536"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-FL2VA-Q8_0.gguf",
+                            "sha256": "e81c3220dd632b0e0b4dfdf58416877d8df64ff21b448e96b335b05ada45d536"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:q6_k",
+                    "name": "MiniMax-H3-FL2VA-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 28219050240,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-FL2VA-Q6_K.gguf",
+                            "sha256": "728e341a8bf6f90eb87f0391c4e9f9cdc8a4714b9e8ffb5e5e43cfa032e9269d"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-FL2VA-Q6_K.gguf",
+                            "sha256": "728e341a8bf6f90eb87f0391c4e9f9cdc8a4714b9e8ffb5e5e43cfa032e9269d"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:q5_k_m",
+                    "name": "MiniMax-H3-FL2VA-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 23887484192,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-FL2VA-Q5_K_M.gguf",
+                            "sha256": "487b03808e79b2244318179adf0ae095f29e295ad91ee60063485717b947ee21"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-FL2VA-Q5_K_M.gguf",
+                            "sha256": "487b03808e79b2244318179adf0ae095f29e295ad91ee60063485717b947ee21"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/unet/MiniMax-H3-FL2VA-Q5_K_M.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:q5_k_s",
+                    "name": "MiniMax-H3-FL2VA-Q5_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_s",
+                    "size_bytes": 23887484192,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-FL2VA-Q5_K_S.gguf",
+                            "sha256": "0e58c7c3e83c1c8ca51acf53dd3040f348d119773d925397733e962e746a9cdc"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-FL2VA-Q5_K_S.gguf",
+                            "sha256": "0e58c7c3e83c1c8ca51acf53dd3040f348d119773d925397733e962e746a9cdc"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/unet/MiniMax-H3-FL2VA-Q5_K_S.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:q5_0",
+                    "name": "MiniMax-H3-FL2VA-Q5_0.gguf",
+                    "format": "gguf",
+                    "spec": "q5_0",
+                    "size_bytes": 22779297056,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-FL2VA-Q5_0.gguf",
+                            "sha256": "8d6edb5322d090d89bb4f0103e579cd742a0b6d0acea6f3c7f143d54300d87e7"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-FL2VA-Q5_0.gguf",
+                            "sha256": "8d6edb5322d090d89bb4f0103e579cd742a0b6d0acea6f3c7f143d54300d87e7"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:q4_k_m",
+                    "name": "MiniMax-H3-FL2VA-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 19864208217,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-FL2VA-Q4_K_M.gguf",
+                            "sha256": "d66125a46c9bee7de3586420843263d9c5185a8d5516949f13b21cd85516e37b"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-FL2VA-Q4_K_M.gguf",
+                            "sha256": "d66125a46c9bee7de3586420843263d9c5185a8d5516949f13b21cd85516e37b"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/unet/MiniMax-H3-FL2VA-Q4_K_M.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:q4_k_s",
+                    "name": "MiniMax-H3-FL2VA-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 19853333792,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-FL2VA-Q4_K_S.gguf",
+                            "sha256": "90b27343ea47aca32809639a272fb859da04b1b69c94531ade67c1028e84ccc6"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-FL2VA-Q4_K_S.gguf",
+                            "sha256": "90b27343ea47aca32809639a272fb859da04b1b69c94531ade67c1028e84ccc6"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/unet/MiniMax-H3-FL2VA-Q4_K_S.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:q4_0",
+                    "name": "MiniMax-H3-FL2VA-Q4_0.gguf",
+                    "format": "gguf",
+                    "spec": "q4_0",
+                    "size_bytes": 18639605024,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-FL2VA-Q4_0.gguf",
+                            "sha256": "90f4dabdf0f3f8fc80c01bfb150789e92b14ccc92953d8d3c0006b7f516cef1b"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-FL2VA-Q4_0.gguf",
+                            "sha256": "90f4dabdf0f3f8fc80c01bfb150789e92b14ccc92953d8d3c0006b7f516cef1b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:q3_k_m",
+                    "name": "MiniMax-H3-FL2VA-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 15567048992,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-FL2VA-Q3_K_M.gguf",
+                            "sha256": "5cf5285fbedf870ce4e74b49cd3d14b8d508a59ea5be8fa8699a4d4f728c41df"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-FL2VA-Q3_K_M.gguf",
+                            "sha256": "5cf5285fbedf870ce4e74b49cd3d14b8d508a59ea5be8fa8699a4d4f728c41df"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-fl2va:33.1b:q3_k_s",
+                    "name": "MiniMax-H3-FL2VA-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 15567048992,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-FL2VA-Q3_K_S.gguf",
+                            "sha256": "8674e8253636db25f7d6a19de0e0dcb16a6cae7238f8bf5dea21d54e4ceef0a0"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-FL2VA-Q3_K_S.gguf",
+                            "sha256": "8674e8253636db25f7d6a19de0e0dcb16a6cae7238f8bf5dea21d54e4ceef0a0"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:minimax-h3-ref2va:33.1b",
+            "family": "MiniMax",
+            "directory": "diffusion_models",
+            "parameter": "33.1B",
+            "files": [
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:bf16",
+                    "name": "minimax_h3_ref2va_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 66280487368,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4b53a35191437de05370da548e59aeabe2a5a09a/diffusion_models/minimax_h3_ref2va_bf16.safetensors",
+                            "sha256": "e32c54c1a7b4f5f397f195cea267ccb18806303bb665678c4bee60953bdf3026"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_ref2va_bf16.safetensors",
+                            "sha256": "e32c54c1a7b4f5f397f195cea267ccb18806303bb665678c4bee60953bdf3026"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/MiniMax-H3/diffusion_models/minimax_h3_ref2va_bf16.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:int8_convrot",
+                    "name": "minimax_h3_ref2va_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 34038894550,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4b53a35191437de05370da548e59aeabe2a5a09a/diffusion_models/minimax_h3_ref2va_int8_convrot.safetensors",
+                            "sha256": "9eef934046a0671bc8a5daf87100705e1478419c574cfde70c50fbe6885f76a9"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/diffusion_models/minimax_h3_ref2va_int8_convrot.safetensors",
+                            "sha256": "9eef934046a0671bc8a5daf87100705e1478419c574cfde70c50fbe6885f76a9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/MiniMax-H3/diffusion_models/minimax_h3_ref2va_int8_convrot.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:q8_0",
+                    "name": "MiniMax-H3-Ref2VA-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 36035216640,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-Ref2VA-Q8_0.gguf",
+                            "sha256": "cf93fb0191eb12d76dce2a89627a667f088f36dec3e62b8298f592eb73f5cb42"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-Ref2VA-Q8_0.gguf",
+                            "sha256": "cf93fb0191eb12d76dce2a89627a667f088f36dec3e62b8298f592eb73f5cb42"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:q6_k",
+                    "name": "MiniMax-H3-Ref2VA-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 28219050240,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-Ref2VA-Q6_K.gguf",
+                            "sha256": "47032be02e6efcafb0e643249276f4d702d6cfad7c91a091497bcd0ed88b84a0"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-Ref2VA-Q6_K.gguf",
+                            "sha256": "47032be02e6efcafb0e643249276f4d702d6cfad7c91a091497bcd0ed88b84a0"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:q5_k_m",
+                    "name": "MiniMax-H3-Ref2VA-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 23887484192,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-Ref2VA-Q5_K_M.gguf",
+                            "sha256": "e054075d3cb6e41cd769bd3964f3dea1b16f7a9842a194a8bf302439f5db290e"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-Ref2VA-Q5_K_M.gguf",
+                            "sha256": "e054075d3cb6e41cd769bd3964f3dea1b16f7a9842a194a8bf302439f5db290e"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/unet/MiniMax-H3-Ref2VA-Q5_K_M.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:q5_k_s",
+                    "name": "MiniMax-H3-Ref2VA-Q5_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_s",
+                    "size_bytes": 23887484192,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-Ref2VA-Q5_K_S.gguf",
+                            "sha256": "80857caabdfc21edc8f7591ac89bfe06cf7fd5d17c54e50d7b665f6fb1c18c9d"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-Ref2VA-Q5_K_S.gguf",
+                            "sha256": "80857caabdfc21edc8f7591ac89bfe06cf7fd5d17c54e50d7b665f6fb1c18c9d"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/unet/MiniMax-H3-Ref2VA-Q5_K_S.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:q5_0",
+                    "name": "MiniMax-H3-Ref2VA-Q5_0.gguf",
+                    "format": "gguf",
+                    "spec": "q5_0",
+                    "size_bytes": 22779297056,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-Ref2VA-Q5_0.gguf",
+                            "sha256": "e465d9304932048cde7790149f9130c70ca08beee51265b66594fada47f24223"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-Ref2VA-Q5_0.gguf",
+                            "sha256": "e465d9304932048cde7790149f9130c70ca08beee51265b66594fada47f24223"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/unet/MiniMax-H3-Ref2VA-Q5_0.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:nvfp4",
+                    "name": "minimax_h3_ref2va_nvfp4_mixed.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 24435437368,
+                    "sources": [
+                        {
+                            "project": "huggingface:lilcheaty/MiniMax-H3-NVFP4",
+                            "url": "https://huggingface.co/lilcheaty/MiniMax-H3-NVFP4/resolve/8c5abfed61e1b6a170240792b65253fba1a65b7b/minimax_h3_ref2va_nvfp4_mixed.safetensors",
+                            "sha256": "7a810cecf28317e17c7009e4e33c2d547a298db12ac14bb9f2a79bac7e65a9b2"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/lilcheaty/MiniMax-H3-NVFP4/minimax_h3_ref2va_nvfp4_mixed.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:q4_k_m",
+                    "name": "MiniMax-H3-Ref2VA-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 19853333792,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-Ref2VA-Q4_K_M.gguf",
+                            "sha256": "1471161b5039bc26fcb425f4a8ad415ef6b36bab79e9066c1fa4444342b8bf18"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-Ref2VA-Q4_K_M.gguf",
+                            "sha256": "1471161b5039bc26fcb425f4a8ad415ef6b36bab79e9066c1fa4444342b8bf18"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:q4_k_s",
+                    "name": "MiniMax-H3-Ref2VA-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 19853333792,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-Ref2VA-Q4_K_S.gguf",
+                            "sha256": "132ba7222242d4f5058f0c3495f3ab901831c0594f8138646639f5dbdf527b94"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-Ref2VA-Q4_K_S.gguf",
+                            "sha256": "132ba7222242d4f5058f0c3495f3ab901831c0594f8138646639f5dbdf527b94"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/unet/MiniMax-H3-Ref2VA-Q4_K_S.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:q4_0",
+                    "name": "MiniMax-H3-Ref2VA-Q4_0.gguf",
+                    "format": "gguf",
+                    "spec": "q4_0",
+                    "size_bytes": 18639605024,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-Ref2VA-Q4_0.gguf",
+                            "sha256": "2c895025b05310d73cec2172a168c3ce8e2c69bdec4c4d0d091e312fcfb474ce"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-Ref2VA-Q4_0.gguf",
+                            "sha256": "2c895025b05310d73cec2172a168c3ce8e2c69bdec4c4d0d091e312fcfb474ce"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/unet/MiniMax-H3-Ref2VA-Q4_0.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:q3_k_m",
+                    "name": "MiniMax-H3-Ref2VA-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 15567048992,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-Ref2VA-Q3_K_M.gguf",
+                            "sha256": "efb4fbd62816f7f1ec0dc3fad5ecc0c297205a4f05ac651b8771a748e87401a7"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-Ref2VA-Q3_K_M.gguf",
+                            "sha256": "efb4fbd62816f7f1ec0dc3fad5ecc0c297205a4f05ac651b8771a748e87401a7"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/unet/MiniMax-H3-Ref2VA-Q3_K_M.gguf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:minimax-h3-ref2va:33.1b:q3_k_s",
+                    "name": "MiniMax-H3-Ref2VA-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 15567048992,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF/resolve/9fc3454d3ebe1be1bade862cd4a5011f325a22cb/unet/MiniMax-H3-Ref2VA-Q3_K_S.gguf",
+                            "sha256": "01dc304e6656419f48dd76453cec9e2c527c100b4413b94806f1aa27a166e1b8"
+                        },
+                        {
+                            "project": "modelscope:Abiray/MiniMax-H3-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/MiniMax-H3-GGUF/resolve/master/unet/MiniMax-H3-Ref2VA-Q3_K_S.gguf",
+                            "sha256": "01dc304e6656419f48dd76453cec9e2c527c100b4413b94806f1aa27a166e1b8"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Abiray/MiniMax-H3-GGUF/unet/MiniMax-H3-Ref2VA-Q3_K_S.gguf"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:pika-h3-flex-fl2va-v1",
+            "family": "MiniMax",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:pika-h3-flex-fl2va-v1:bf16",
+                    "name": "pika_h3_flex_fl2va_v1_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1956172304,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/pika_h3_flex_fl2va_v1_bf16.safetensors",
+                            "sha256": "cc5453aeecd6189468409003fe4cf1b57e52ff3a830a0a154b87decbe07358b7"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/loras/pika_h3_flex_fl2va_v1_bf16.safetensors",
+                            "sha256": "cc5453aeecd6189468409003fe4cf1b57e52ff3a830a0a154b87decbe07358b7"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/4b/03/d4/4b03d411da610a3b6c5f4b361cadc59f"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:pika-h3-flex-ref2va-v1",
+            "family": "MiniMax",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:pika-h3-flex-ref2va-v1:bf16",
+                    "name": "pika_h3_flex_ref2va_v1_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1956172304,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MiniMax-H3",
+                            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/pika_h3_flex_ref2va_v1_bf16.safetensors",
+                            "sha256": "de3745ceb7d8d5c20898dd8fa3a05f1c0b00089ccd55297b2a8bab95c766b0e0"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MiniMax-H3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MiniMax-H3/resolve/master/loras/pika_h3_flex_ref2va_v1_bf16.safetensors",
+                            "sha256": "de3745ceb7d8d5c20898dd8fa3a05f1c0b00089ccd55297b2a8bab95c766b0e0"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/18/b6/39/18b639dd4eefb21d416317698978f296"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

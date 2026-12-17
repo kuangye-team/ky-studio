@@ -1,0 +1,49 @@
+{
+    "models": [
+        {
+            "id": "TTS:voxcpm2",
+            "family": "VoxCPM",
+            "directory": "TTS",
+            "packages": [
+                {
+                    "install_path": "VoxCPM2",
+                    "weight_bytes": 4957031714,
+                    "required_files": [
+                        [
+                            "model.safetensors"
+                        ],
+                        [
+                            "config.json"
+                        ],
+                        [
+                            "tokenizer.json"
+                        ],
+                        [
+                            "tokenizer_config.json"
+                        ],
+                        [
+                            "audiovae.safetensors",
+                            "audiovae.pth"
+                        ]
+                    ],
+                    "archives": [
+                        {
+                            "id": "TTS:voxcpm2:archive:cu130-r2-zip",
+                            "name": "voxcpm2-model-cu130-r2.zip",
+                            "format": "zip",
+                            "size_bytes": 3975449325,
+                            "subdirectory": "models/VoxCPM2-local",
+                            "sources": [
+                                {
+                                    "project": "modelscope:borealis/oh-my-word-voxcpm2-runtime",
+                                    "url": "https://modelscope.cn/models/borealis/oh-my-word-voxcpm2-runtime/resolve/master/voxcpm2-model-cu130-r2.zip",
+                                    "sha256": "4ca2cc2d1c28d78690dab158d2456b04b39678d558b8eb0c0aea7b49c362e168"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

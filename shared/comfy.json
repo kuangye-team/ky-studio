@@ -1,0 +1,103 @@
+{
+  "comfyui": {
+    "default_port": 8188,
+    "archive_urls": [
+      "https://cdn.kuangye.team/github/Comfy-Org/ComfyUI/archive/refs/tags/v0.49.0.tar.gz",
+      "https://github.com/Comfy-Org/ComfyUI/archive/refs/tags/v0.49.0.tar.gz"
+    ]
+  },
+  "plugin_probe_nodes": ["UnetLoaderGGUF", "StudioQwenTTS", "SaveImageWebsocket"],
+  "plugins": [
+    {
+      "id": "comfyui-manager",
+      "name": "comfyui-manager",
+      "label": "ComfyUI-Manager",
+      "package": "comfyui-manager",
+      "requirements": "manager_requirements.txt",
+      "launch_arg": "--enable-manager"
+    },
+    {
+      "id": "comfyui-gguf-reboot",
+      "name": "comfyui-gguf-reboot",
+      "registry_id": "comfyui-gguf-reboot",
+      "label": "comfyui-gguf-reboot",
+      "probe_node": "UnetLoaderGGUFDynamicVRAM",
+      "required_files": [
+        "pyproject.toml",
+        "nodes.py",
+        "loader.py",
+        "ops.py",
+        "dequant.py",
+        "quant_ops.py",
+        "kquant_backend.py",
+        "patch_state.py",
+        "lora.py",
+        "tools/convert.py"
+      ],
+      "archive_urls": [
+        "https://github.com/molbal/ComfyUI-GGUF/archive/refs/tags/v26-12-09.tar.gz",
+        "https://cdn.kuangye.team/github/molbal/ComfyUI-GGUF/archive/refs/tags/v26-12-09.tar.gz"
+      ]
+    },
+    {
+      "id": "comfyui-studio-manager",
+      "name": "ComfyUI-Studio-Manager",
+      "label": "ComfyUI-Studio-Manager",
+      "required_files": [
+        "install.py",
+        "pyproject.toml",
+        "video/h3_video.py",
+        "video/h3_edit.py",
+        "speech/nodes.py",
+        "speech/packages.json",
+        "speech/qwen.py",
+        "speech/vox.py",
+        "speech/breeze.py",
+        "speech/breeze_infer/runtime.py",
+        "speech/breeze_infer/models/breeze.py",
+        "speech/worker.py"
+      ],
+      "archive_urls": [
+        "https://github.com/kuangye-team/ComfyUI-Studio-Manager/releases/download/v1.0.3/dist.tar.gz",
+        "https://cdn.kuangye.team/github/kuangye-team/ComfyUI-Studio-Manager/releases/download/v1.0.3/dist.tar.gz"
+      ]
+    }
+  ],
+  "pip": {
+    "default": "auto",
+    "sample": "../packages/44/3c/d717024885424591d5376220b5e836c2d5293ce2011523c9de23ff7bf068/pip-25.3-py3-none-any.whl",
+    "sources": [
+      { "id": "official", "label": "Official", "url": "https://pypi.org/simple/" },
+      { "id": "aliyun", "label": "Alibaba Cloud", "url": "https://mirrors.aliyun.com/pypi/simple/" },
+      { "id": "huawei", "label": "Huawei", "url": "https://repo.huaweicloud.com/repository/pypi/simple/" }
+    ]
+  },
+  "python": {
+    "supported": ["3.13", "3.12", "3.11"],
+    "version": "3.13.18",
+    "release": "20261211",
+    "sources": [
+      { "id": "npmmirror", "label": "npmmirror", "url": "https://registry.npmmirror.com/-/binary/python-build-standalone" },
+      { "id": "nju", "label": "Nanjing University", "url": "https://mirror.nju.edu.cn/github-release/astral-sh/python-build-standalone" },
+      { "id": "official", "label": "GitHub", "url": "https://github.com/astral-sh/python-build-standalone/releases/download" }
+    ],
+    "archives": {
+      "macos-aarch64": { "target": "aarch64-apple-darwin", "sha256": "137a78fae17e63f1e099bb4efb721bcdd71325ad56bb2d548611a641e794f26f" },
+      "macos-x86_64": { "target": "x86_64-apple-darwin", "sha256": "12948b9d71fc1e7818bb5087dd17a0a04fd8e293eab2d9a6603ad97c557c1430" },
+      "windows-aarch64": { "target": "aarch64-pc-windows-msvc", "sha256": "a489701a8a51e443cff2c6251f2d56c12b443703d80c132ac340bc284b28bb72" },
+      "windows-x86_64": { "target": "x86_64-pc-windows-msvc", "sha256": "b2beeb6595d743546592a04c476f80b0f840073c04f281993b07499f7c80fa9e" },
+      "linux-aarch64": { "target": "aarch64-unknown-linux-gnu", "sha256": "59aac76a6fee75a5f3cfc02176f345cd1b92c2efface53d172c44844cb698d7a" },
+      "linux-x86_64": { "target": "x86_64-unknown-linux-gnu", "sha256": "edb354775570823a7f1e9beb417e53fa74463e194540178808eb6392bce02277" }
+    }
+  },
+  "torch": {
+    "packages": ["torch==2.10.0", "torchvision==0.25.0", "torchaudio==2.10.0"],
+    "cuda_version": "12.8",
+    "sample": "torch-2.10.0%2B{channel}-cp313-cp313-manylinux_2_28_x86_64.whl",
+    "sources": [
+      { "id": "official", "label": "Official", "url": "https://download.pytorch.org/whl" },
+      { "id": "nju", "label": "Nanjing University", "url": "https://mirror.nju.edu.cn/pytorch/whl" },
+      { "id": "sjtu", "label": "Shanghai Jiao Tong University", "url": "https://mirror.sjtu.edu.cn/pytorch-wheels" }
+    ]
+  }
+}

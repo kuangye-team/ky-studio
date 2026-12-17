@@ -1,0 +1,301 @@
+[data-theme="hill"] {
+  color-scheme: light;
+  --canvas: #f6f5e9;
+  --panel: #fffdf4;
+  --nav-base: #fffbed;
+  --surface: #f3efdc;
+  --surface-hover: #ede8d2;
+  --ink: #253f35;
+  --muted: #586755;
+  --line: #e4dfca;
+  --line-strong: #d4ceb6;
+  --accent: #2b694f;
+  --accent-hover: #194c3a;
+  --accent-soft: #e5efdc;
+  --on-accent: #fffdf1;
+  --spot: #2a674e;
+  --primary-fill: linear-gradient(110deg, #397957, #2b674f);
+  --shadow-panel: 0 1px 3px #53451c03, 0 7px 17px #56421208;
+
+  --landscape: var(--art-hill-land, none);
+  --theme-preview: var(--art-hill-preview, none);
+  --cover: var(--art-hill-cover, none);
+  --companion: var(--art-hill-buddy, none);
+  --ornament: var(--art-hill-mark, none);
+  --sky: #fffbee;
+  --horizon: 60%;
+  --heading: #1a463d;
+  --date: #315349;
+  --tab-background: #fffcf0ea;
+
+  .dashboard-section[data-kind="image"] {
+    --art: var(--art-hill-image, none);
+    --tone: #367358;
+    --tint: #e4f0da;
+    --wash: #eef2d8;
+  }
+  .dashboard-section[data-kind="video"] {
+    --art: var(--art-hill-video, none);
+    --tone: #ad502c;
+    --tint: #fae7d4;
+    --wash: #ffead3;
+  }
+  .dashboard-section[data-kind="audio"] {
+    --art: var(--art-hill-audio, none);
+    --tone: #366b87;
+    --tint: #e1eef1;
+    --wash: #dfedf2;
+  }
+}
+
+[data-theme="harbor"] {
+  --canvas: #0b1929;
+  --panel: #13273a;
+  --nav-base: #102234;
+  --surface: #1d374d;
+  --surface-hover: #1b374c;
+  --ink: #fff3d9;
+  --muted: #b2c3d0;
+  --line: #2c4357;
+  --line-strong: #446078;
+  --accent: #ffda8b;
+  --accent-hover: #ffe5aa;
+  --accent-soft: #3c3b35;
+  --on-accent: #202f39;
+  --spot: #ffda8b;
+  --primary-fill: linear-gradient(120deg, #ffe5a3, #ffca72);
+  --shadow-panel: 0 10px 25px #020d1b25;
+
+  --landscape: var(--art-harbor-land, none);
+  --theme-preview: var(--art-harbor-preview, none);
+  --cover: var(--art-harbor-cover, none);
+  --companion: var(--art-harbor-buddy, none);
+  --ornament: var(--art-harbor-mark, none);
+  --ornament-size: .89em;
+  --sky: #0f2036;
+  --horizon: 42%;
+  --heading: #fff2c9;
+  --date: #e1e8ed;
+  --tab-background: #142a42ef;
+
+  .dashboard-section[data-kind="image"] {
+    --art: var(--art-harbor-image, none);
+    --tone: #83d9cb;
+    --tint: #1b4149;
+    --wash: #14404a;
+  }
+  .dashboard-section[data-kind="video"] {
+    --art: var(--art-harbor-video, none);
+    --tone: #ffcc80;
+    --tint: #433b32;
+    --wash: #264161;
+  }
+  .dashboard-section[data-kind="audio"] {
+    --art: var(--art-harbor-audio, none);
+    --tone: #b6caff;
+    --tint: #2b3855;
+    --wash: #383862;
+  }
+
+  .account-avatar { background: var(--accent); color: var(--on-accent); }
+}
+
+:root:is([data-theme="hill"], [data-theme="harbor"]) {
+  --font-display: 'Skiff Title', 'Songti SC', 'STSong', Georgia, serif;
+  --radius-control: 12px;
+
+  .skiff-brand { gap: .45em; }
+  .skiff-brand b:lang(zh) { letter-spacing: .06em; }
+  .skiff-seal { display: none; }
+  .topbar { background: var(--nav-base); }
+  .nav-group a.active { background: var(--accent-soft); color: var(--accent); }
+  .new-creation, .account-submit { box-shadow: 0 3px 8px #122b2410; }
+  .sidebar-body::after {
+    margin: auto 0 0;
+    max-height: 158px;
+    background: var(--companion) center bottom / contain no-repeat;
+    mask-image: none;
+    opacity: 1;
+  }
+  .dashboard-heading h1, .account-content h1 {
+    display: flex;
+    align-items: center;
+    gap: .32em;
+  }
+  .dashboard-heading h1::after, .account-content h1::after {
+    content: '';
+    flex: none;
+    width: var(--ornament-size, 1.1em);
+    aspect-ratio: 1;
+    background: var(--ornament) center / contain no-repeat;
+    transform: translateY(-.08em) rotate(7deg);
+  }
+
+  /* Keep the full panorama above the title until there is room beside the artwork. */
+  .content-inner:has(> .dashboard) {
+    --scene-height: clamp(160px, 46vw, 265px);
+    position: relative;
+    isolation: isolate;
+    padding-block: 0 30px;
+  }
+  .content-inner:has(> .dashboard)::before {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    z-index: -1;
+    inset: 0 0 auto;
+    height: var(--scene-height);
+    background: var(--landscape) 94% center / cover;
+    mask-image: linear-gradient(black 72%, transparent);
+  }
+  .dashboard-heading { padding: calc(var(--scene-height) + 3px) 0 15px; gap: 5px; }
+  .dashboard-heading h1 { color: var(--heading); font-size: clamp(22px, 6.6vw, 30px); }
+  .dashboard-heading h1:lang(zh) { letter-spacing: .055em; }
+  .dashboard-date { font-weight: 500; }
+  .dashboard-date:lang(zh) { letter-spacing: .04em; }
+  .dashboard .dashboard-filters {
+    gap: 3px;
+    padding: 3px;
+    margin: 0 0 17px;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    background: var(--tab-background);
+    box-shadow: 0 2px 5px #1c372611;
+  }
+  .dashboard-filters button[aria-pressed="false"] { color: var(--ink); }
+  .dashboard-section { border-radius: 20px; }
+  .dashboard-section h2 {
+    min-height: clamp(98px, 34cqi, 136px);
+    padding: 6px 7% 14px;
+    border: 0;
+    font-size: clamp(18px, 6.65cqi, 26px);
+    background: linear-gradient(125deg, color-mix(in srgb, var(--wash) 54%, var(--panel)), var(--wash));
+  }
+  .dashboard-section h2:lang(zh) { letter-spacing: .08em; }
+  .dashboard-section h2:lang(en) { padding-right: 48%; }
+  .dashboard-section h2::before {
+    inset: 11% 5% 10% 49%;
+    mask-image: none;
+    background: var(--art) 68% center / contain no-repeat;
+  }
+  .dashboard-section h2:lang(zh)::after {
+    content: '';
+    position: absolute;
+    bottom: 26%;
+    left: 7%;
+    height: 3px;
+    width: 24px;
+    background: var(--tone);
+    opacity: .8;
+    border-radius: 100% 30% 90% 30%;
+    transform: rotate(-2deg);
+  }
+  .tool-link { min-height: 78px; }
+  .tool-symbol { background: var(--tint); color: var(--tone); border-radius: 13px; }
+  .tool-description strong { font-weight: 600; letter-spacing: .04em; }
+  .tool-description small { font-size: var(--text-sm); }
+
+  @container dashboard (width >= 540px) {
+    .dashboard-filters { width: fit-content; }
+    .tool-list { min-height: clamp(376px, 28.4vw, 440px); }
+    .tool-link { min-height: 92px; padding-inline: 6%; }
+    .tool-symbol { width: clamp(37px, 12cqi, 45px); }
+  }
+
+  /* Single-category and tablet layouts put the illustration below the heading. */
+  @container (width >= 538px) {
+    .dashboard-section h2 { padding: 26px 20px; justify-content: center; text-align: center; }
+    .dashboard-section h2:lang(en) { padding-right: 20px; }
+    .dashboard-section h2::before { inset: 21% 9% 8%; background-position: center; }
+    .dashboard-section h2:lang(zh)::after { content: none; }
+  }
+
+  @media (min-width: 761px) {
+    .shell { --bar-height: 68px; }
+  }
+  @media (min-width: 761px) and (pointer: fine) {
+    .sidebar-body { padding-bottom: 12px; }
+    .sidebar:not(.collapsed) :is(nav > a, .nav-parent) { min-height: 38px; }
+    .sidebar:not(.collapsed) .nav-children a { min-height: 29px; padding-block: 4px; }
+    .nav-group + .nav-group { margin-top: 20px; }
+    .new-creation { margin-bottom: 20px; }
+  }
+  @media (min-width: 1000px) {
+    .content-inner:has(> .dashboard)::before {
+      height: clamp(292px, 26vw, 395px);
+      background: linear-gradient(85deg, var(--sky) -3%, color-mix(in srgb, var(--sky) 72%, transparent) 16%, transparent 45%),
+        var(--landscape) 60% var(--horizon) / cover no-repeat;
+      mask-image: linear-gradient(black 67%, transparent);
+    }
+    .dashboard-heading {
+      height: clamp(144px, 13vw, 198px);
+      padding: 18px 0 0;
+      flex-direction: column-reverse;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 12px;
+    }
+    .dashboard-heading h1 { font-size: clamp(34px, 3.05vw, 50px); }
+    .dashboard-heading h1:lang(en) { font-size: clamp(23px, 2.25vw, 38px); }
+    .dashboard-date { gap: 9px; color: var(--date); font-size: var(--text-body); }
+    .dashboard .dashboard-filters { padding: 5px; gap: 4px; margin-bottom: 26px; }
+    .dashboard .dashboard-filters button { min-width: 72px; padding-inline: 18px; }
+  }
+}
+
+/* The taller cover keeps the main subjects clear of the account form. */
+:root:is([data-theme="hill"], [data-theme="harbor"]) .account-screen {
+  --page: color-mix(in srgb, var(--panel) 40%, var(--nav-base));
+  --veil: color-mix(in srgb, var(--nav-base) 95%, transparent);
+  --cover-height: clamp(180px, 46dvh, min(106vw, 480px));
+  background: var(--page);
+  isolation: isolate;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: -1;
+    pointer-events: none;
+    height: var(--cover-height);
+    background: linear-gradient(var(--veil), transparent 27%), var(--cover) 92% center / cover;
+    mask-image: linear-gradient(black 80%, transparent);
+  }
+  .account-frame { padding: max(0px, var(--cover-height) - var(--header-height) + 6px) 0 32px; }
+  .account-frame::after { content: none; }
+  .account-kicker { color: var(--accent); font-size: var(--text-xs); }
+  .account-kicker::before { width: 18px; height: 2px; border-radius: 4px; }
+  .account-content { width: min(100% - 50px, 400px); }
+  .account-content h1 { font-size: 36px; margin: 9px 0; }
+  .account-content h1:lang(en) { font-size: clamp(29px, 8.3vw, 36px); }
+  .account-lead { margin-bottom: 22px; }
+  .account-input input:not([aria-invalid="true"]) { background: var(--panel); }
+  .account-input input { border-radius: 14px; }
+
+  @media (min-width: 800px) and (orientation: landscape), (min-width: 1200px) {
+    &::before {
+      position: fixed;
+      inset: 0;
+      height: auto;
+      mask-image: none;
+      background: linear-gradient(90deg, var(--page) 16%, var(--veil) 27%, color-mix(in srgb, var(--page) 76%, transparent) 33%, transparent 46%),
+        var(--cover) 46% 50% / cover;
+    }
+    .account-language .select-toggle {
+      border: 1px solid var(--line);
+      background: var(--veil);
+      border-radius: 99px;
+      min-height: 40px;
+      padding-inline: 14px;
+    }
+    .account-language .select-toggle:is(:hover, [aria-expanded=true]) { background: var(--surface-hover); }
+    .account-frame { padding: 0 0 58px; }
+    .account-content { width: min(32vw, 398px); margin-left: 7.5vw; }
+    .account-content h1 { font-size: clamp(40px, 3.8vw, 60px); margin: 12px 0; }
+    .account-content h1:lang(en) { font-size: clamp(29px, 3.45vw, 46px); }
+    .account-kicker { font-size: var(--text-body); }
+    .account-kicker::before { width: 28px; }
+    .account-lead { margin-bottom: 34px; }
+    .account-submit { letter-spacing: .1em; }
+  }
+}

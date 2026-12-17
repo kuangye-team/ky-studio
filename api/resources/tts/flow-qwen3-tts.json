@@ -1,0 +1,23 @@
+{
+  "3": {
+    "class_type": "StudioQwenTTS",
+    "inputs": {
+      "model": "qwen3_tts/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+      "text": "The rain has stopped. Let’s walk along the river and see when the first ferry comes in.",
+      "seed": 42,
+      "speaker": "Vivian",
+      "voice_description": ""
+    }
+  },
+  "5": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "filename_prefix": "tts/qwen3-tts",
+      "format": "flac",
+      "audio": [
+        "3",
+        0
+      ]
+    }
+  }
+}

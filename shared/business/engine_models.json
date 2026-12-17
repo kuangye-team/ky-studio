@@ -1,0 +1,68 @@
+{
+  "qwen3-tts-customvoice": {
+    "default": "1.7b",
+    "options": {
+      "1.7b": {
+        "model_parameters": "1.7B",
+        "package": {
+          "component": "TTS:qwen3-tts-12hz-customvoice:1.7b",
+          "install_path": "qwen3_tts/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+        }
+      },
+      "0.6b": {
+        "model_parameters": "0.6B",
+        "omit_parameters": ["voice_description"],
+        "hint": "Choose a preset voice.",
+        "package": {
+          "component": "TTS:qwen3-tts-12hz-customvoice:0.6b",
+          "install_path": "qwen3_tts/Qwen3-TTS-12Hz-0.6B-CustomVoice"
+        }
+      }
+    }
+  },
+  "voxcpm-model": {
+    "default": "full",
+    "options": {
+      "full": {
+        "model_parameters": "2B",
+        "label": "2B · BF16",
+        "package": {"component": "TTS:voxcpm2", "install_path": "VoxCPM2"}
+      }
+    }
+  },
+  "breeze-tts-2": {
+    "default": "3.5b",
+    "options": {
+      "3.5b": {
+        "model_parameters": "3.5B",
+        "label": "3.5B · BF16",
+        "package": {"component": "TTS:breeze-tts-2:3.5b", "install_path": "Breeze-TTS-2"}
+      }
+    }
+  },
+  "qwen3-tts-base": {
+    "default": "1.7b",
+    "options": {
+      "1.7b": {
+        "model_parameters": "1.7B",
+        "package": {"component": "TTS:qwen3-tts-12hz-base:1.7b", "install_path": "qwen3_tts/Qwen3-TTS-12Hz-1.7B-Base"}
+      },
+      "0.6b": {
+        "model_parameters": "0.6B",
+        "package": {"component": "TTS:qwen3-tts-12hz-base:0.6b", "install_path": "qwen3_tts/Qwen3-TTS-12Hz-0.6B-Base"}
+      }
+    }
+  },
+  "qwen3-tts-voicedesign": {
+    "default": "1.7b",
+    "options": {
+      "1.7b": {
+        "model_parameters": "1.7B",
+        "package": {
+          "component": "TTS:qwen3-tts-12hz-voicedesign:1.7b",
+          "install_path": "qwen3_tts/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+        }
+      }
+    }
+  }
+}

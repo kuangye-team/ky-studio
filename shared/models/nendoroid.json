@@ -1,0 +1,25 @@
+{
+    "models": [
+        {
+            "id": "loras:nendoroid-anima",
+            "family": "Anima",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:nendoroid-anima:bf16",
+                    "name": "nendoroid_anima.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 11567096,
+                    "sources": [
+                        {
+                            "project": "huggingface:RedRayz/my-anima-lora",
+                            "url": "https://huggingface.co/RedRayz/my-anima-lora/resolve/main/nendoroid_anima.safetensors",
+                            "sha256": "af9fcd2e19d330dfc6ed8d1be7ef9a6ccc62f606faed47bb469ffe450356db3b"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

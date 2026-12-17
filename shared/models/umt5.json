@@ -1,0 +1,242 @@
+{
+    "models": [
+        {
+            "id": "text_encoders:umt5-xxl",
+            "family": "UMT5",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:umt5-xxl:fp32",
+                    "name": "umt5-xxl-encoder-F32.gguf",
+                    "format": "gguf",
+                    "spec": "fp32",
+                    "size_bytes": 22730008416,
+                    "sources": [
+                        {
+                            "project": "huggingface:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-F32.gguf",
+                            "sha256": "8bc12d80bc0413573fa58a93626117440b4528f640dd9cb310732e05fa9e6c3e"
+                        },
+                        {
+                            "project": "modelscope:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://modelscope.cn/models/city96/umt5-xxl-encoder-gguf/resolve/master/umt5-xxl-encoder-F32.gguf",
+                            "sha256": "8bc12d80bc0413573fa58a93626117440b4528f640dd9cb310732e05fa9e6c3e"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:umt5-xxl:f16",
+                    "name": "umt5_xxl_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 11366399385,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp16.safetensors",
+                            "sha256": "7b8850f1961e1cf8a77cca4c964a358d303f490833c6c087d0cff4b2f99db2af"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/master/split_files/text_encoders/umt5_xxl_fp16.safetensors",
+                            "sha256": "7b8850f1961e1cf8a77cca4c964a358d303f490833c6c087d0cff4b2f99db2af"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/16/be/08/16be08e20138b375793ac98ff18b63bc"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:umt5-xxl:int8_convrot",
+                    "name": "umt5_xxl_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 5690749617,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/text_encoders/umt5_xxl_int8_convrot.safetensors",
+                            "sha256": "79e9ab4946df522669350682a59efd9d9cf4f5db84b2e6f7e4e56d3647247c57"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/text_encoders/umt5_xxl_int8_convrot.safetensors",
+                            "sha256": "79e9ab4946df522669350682a59efd9d9cf4f5db84b2e6f7e4e56d3647247c57"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:umt5-xxl:scaled_fp8",
+                    "name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 6735906897,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+                            "sha256": "c3355d30191f1f066b26d93fba017ae9809dce6c627dda5f6a66eaa651204f68"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/master/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+                            "sha256": "c3355d30191f1f066b26d93fba017ae9809dce6c627dda5f6a66eaa651204f68"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/4b/ad/50/4bad5031eb889beddcfb6e1b9b12cccc"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:umt5-xxl:q8_0",
+                    "name": "umt5-xxl-encoder-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 6043068256,
+                    "sources": [
+                        {
+                            "project": "huggingface:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q8_0.gguf",
+                            "sha256": "2521d4de0bf9e1cc6549866463ceae85e4ec3239bc6063f7488810be39033bbc"
+                        },
+                        {
+                            "project": "modelscope:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://modelscope.cn/models/city96/umt5-xxl-encoder-gguf/resolve/master/umt5-xxl-encoder-Q8_0.gguf",
+                            "sha256": "2521d4de0bf9e1cc6549866463ceae85e4ec3239bc6063f7488810be39033bbc"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:umt5-xxl:q6_k",
+                    "name": "umt5-xxl-encoder-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 4667283296,
+                    "sources": [
+                        {
+                            "project": "huggingface:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q6_K.gguf",
+                            "sha256": "9209b4c77b34ad8cf3f06b04c6eaa27e7beeebb348a31f85e3b38a1d719b09ed"
+                        },
+                        {
+                            "project": "modelscope:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://modelscope.cn/models/city96/umt5-xxl-encoder-gguf/resolve/master/umt5-xxl-encoder-Q6_K.gguf",
+                            "sha256": "9209b4c77b34ad8cf3f06b04c6eaa27e7beeebb348a31f85e3b38a1d719b09ed"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:umt5-xxl:q5_k_m",
+                    "name": "umt5-xxl-encoder-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 4145878880,
+                    "sources": [
+                        {
+                            "project": "huggingface:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q5_K_M.gguf",
+                            "sha256": "eaea358bb438c5d211721a4feecc162000e3636e9cb96f51e216f1f44ebd12ce"
+                        },
+                        {
+                            "project": "modelscope:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://modelscope.cn/models/city96/umt5-xxl-encoder-gguf/resolve/master/umt5-xxl-encoder-Q5_K_M.gguf",
+                            "sha256": "eaea358bb438c5d211721a4feecc162000e3636e9cb96f51e216f1f44ebd12ce"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:umt5-xxl:nvfp4",
+                    "name": "UMT5_XXL_NVFP4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 4710143585,
+                    "sources": [
+                        {
+                            "project": "huggingface:rst220/UMT5_XXL_NVFP4",
+                            "url": "https://huggingface.co/rst220/UMT5_XXL_NVFP4/resolve/2ae584c8370d19190c56a00112c0360df34d8483/UMT5_XXL_NVFP4.safetensors",
+                            "sha256": "ec0cce561bba2700e28882a982e9ef39edcc3a9f5e8c73ae922d318ac41542eb"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:umt5-xxl:q4_k_m",
+                    "name": "umt5-xxl-encoder-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 3655145312,
+                    "sources": [
+                        {
+                            "project": "huggingface:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q4_K_M.gguf",
+                            "sha256": "17cf97a5bbbc60a646d6105b832b6f657ce904a8a1ad970e4b59df0c67584a40"
+                        },
+                        {
+                            "project": "modelscope:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://modelscope.cn/models/city96/umt5-xxl-encoder-gguf/resolve/master/umt5-xxl-encoder-Q4_K_M.gguf",
+                            "sha256": "17cf97a5bbbc60a646d6105b832b6f657ce904a8a1ad970e4b59df0c67584a40"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:umt5-xxl:q4_k_s",
+                    "name": "umt5-xxl-encoder-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 3497596768,
+                    "sources": [
+                        {
+                            "project": "huggingface:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q4_K_S.gguf",
+                            "sha256": "4a3176f32fd70c0a335b4419fcbf8c86cc875e23498c0fc06f5b4aa0930889e0"
+                        },
+                        {
+                            "project": "modelscope:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://modelscope.cn/models/city96/umt5-xxl-encoder-gguf/resolve/master/umt5-xxl-encoder-Q4_K_S.gguf",
+                            "sha256": "4a3176f32fd70c0a335b4419fcbf8c86cc875e23498c0fc06f5b4aa0930889e0"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:umt5-xxl:q3_k_m",
+                    "name": "umt5-xxl-encoder-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 3055097696,
+                    "sources": [
+                        {
+                            "project": "huggingface:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q3_K_M.gguf",
+                            "sha256": "b7e2ca4c493c9d51fa951005e8ceba2f4b6b6877cfb4c36a8955c6cd68a1dba7"
+                        },
+                        {
+                            "project": "modelscope:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://modelscope.cn/models/city96/umt5-xxl-encoder-gguf/resolve/master/umt5-xxl-encoder-Q3_K_M.gguf",
+                            "sha256": "b7e2ca4c493c9d51fa951005e8ceba2f4b6b6877cfb4c36a8955c6cd68a1dba7"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:umt5-xxl:q3_k_s",
+                    "name": "umt5-xxl-encoder-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 2858489696,
+                    "sources": [
+                        {
+                            "project": "huggingface:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf/resolve/b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7/umt5-xxl-encoder-Q3_K_S.gguf",
+                            "sha256": "f64f8d6dc4d8a24276df69d0ccea789aae686f7417950a41e6568c30cb478a5c"
+                        },
+                        {
+                            "project": "modelscope:city96/umt5-xxl-encoder-gguf",
+                            "url": "https://modelscope.cn/models/city96/umt5-xxl-encoder-gguf/resolve/master/umt5-xxl-encoder-Q3_K_S.gguf",
+                            "sha256": "f64f8d6dc4d8a24276df69d0ccea789aae686f7417950a41e6568c30cb478a5c"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

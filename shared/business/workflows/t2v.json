@@ -1,0 +1,203 @@
+{
+  "wan2.2": {
+    "series": "wan2.2",
+    "model_parameters": "5B",
+    "operation": "text_to_video",
+    "weights": {"set": "wan2.2-ti2v-5b", "bind": {"main": [["3", "unet_name"]]}},
+    "files": {"text_encoders:umt5-xxl:int8_convrot": [["4", "clip_name"]], "vae:wan2-2-vae:bf16": [["5", "vae_name"]]},
+    "prompt": [["6", "text"]],
+    "parameters": {
+      "frames": {"bind": [["8", "length"]], "min": 1, "max": 16384, "step": 4},
+      "width": {"bind": [["8", "width"]], "min": 32, "max": 8192, "step": 32},
+      "height": {"bind": [["8", "height"]], "min": 32, "max": 8192, "step": 32},
+      "seed": {"bind": [["10", "seed"]], "default": -1}
+    }
+  },
+  "ltx-2.5": {
+    "series": "ltx-2.5",
+    "model_parameters": "22B",
+    "operation": "text_to_video",
+    "weights": {"set": "ltx-2.5-distilled", "bind": {"main": [["3", "unet_name"]]}},
+    "files": {
+      "text_encoders:gemma4-with-proj-ltx-2-5:12b:int8_convrot": [["4", "clip_name"]],
+      "vae:ltx-2.5-video-vae:bf16": [["5", "vae_name"]],
+      "vae:ltx-2.5-audio-vae:bf16": [["6", "vae_name"]]
+    },
+    "prompt": [["7", "text"]],
+    "parameters": {
+      "duration": {"bind": [["seconds", "value"]], "min": 1, "max": 41, "step": 1},
+      "width": {"bind": [["12", "width"]], "min": 64, "max": 8192, "step": 32},
+      "height": {"bind": [["12", "height"]], "min": 64, "max": 8192, "step": 32},
+      "seed": {"bind": [["16", "noise_seed"]], "default": -1}
+    },
+    "quality": "Fast",
+    "output_fps": 24,
+    "multishot": true
+  },
+  "ltx-2.5-standard": {
+    "series": "ltx-2.5",
+    "model_parameters": "22B",
+    "operation": "text_to_video",
+    "weights": {"set": "ltx-2.5-distilled", "bind": {"main": [["model", "unet_name"]]}},
+    "files": {
+      "text_encoders:gemma4-with-proj-ltx-2-5:12b:int8_convrot": [["text_encoder", "clip_name"]],
+      "vae:ltx-2.5-video-vae:bf16": [["video_vae", "vae_name"]],
+      "vae:ltx-2.5-audio-vae:bf16": [["audio_vae", "vae_name"]],
+      "latent_upscale_models:ltx-2.5-latent-spatial-upscaler-x2-1.0:bf16": [["spatial_model", "model_name"]]
+    },
+    "prompt": [["prompt", "text"]],
+    "parameters": {
+      "duration": {"bind": [["seconds", "value"]], "min": 1, "max": 41, "step": 1},
+      "seed": {"bind": [["noise", "noise_seed"]], "default": -1}
+    },
+    "quality": "Standard",
+    "output_fps": 24,
+    "multishot": true
+  },
+  "pika-h3-flex": {
+    "series": "pika-h3-flex",
+    "model_parameters": "20B",
+    "operation": "text_to_video",
+    "weights": {"set": "minimax-h3-fl2va", "parameter_sets": {"33B": "minimax-h3-fl2va-33b"}, "bind": {"main": [["127", "unet_name"]]}},
+    "files": {
+      "vae:minimax-h3-video-vae:int8_convrot": [["119", "vae_name"]],
+      "vae:minimax-h3-audio-vae:fp32": [["120", "vae_name"]],
+      "text_encoders:qwen3vl-minimax-h3:32b:nvfp4": [["128", "clip_name"]],
+      "loras:pika-h3-flex-fl2va-v1:bf16": [["134", "lora_name"]]
+    },
+    "prompt": [["131", "prompt"]],
+    "parameters": {
+      "duration": {"bind": [["133", "value"]], "min": 5, "max": 15, "step": 1},
+      "seed": {"bind": [["129", "noise_seed"]], "default": -1}
+    }
+  },
+  "ltx-2.3": {
+    "series": "ltx-2.3",
+    "model_name": "LTX-2.3 Dev",
+    "model_parameters": "22B",
+    "operation": "text_to_video",
+    "weights": {"set": "ltx-2.3-dev", "bind": {"main": [["221", "ckpt_name"], ["236", "ckpt_name"], ["243", "ckpt_name"]]}},
+    "files": {
+      "loras:ltx-2-3-distilled-1-1-lora-dynamic-fro09-avg-rank-111:22b:bf16": [["232", "lora_name"]],
+      "latent_upscale_models:ltx-2.3-spatial-upscaler-x2-1.1:bf16": [["233", "model_name"]],
+      "text_encoders:gemma-3-it:12b:nvfp4": [["243", "text_encoder"]]
+    },
+    "prompt": [["266", "value"]],
+    "parameters": {
+      "duration": {"bind": [["225", "value"]], "min": 1, "max": 39, "step": 1},
+      "width": {"bind": [["257", "value"]], "min": 128, "max": 8192, "step": 16},
+      "height": {"bind": [["258", "value"]], "min": 128, "max": 8192, "step": 16},
+      "seed": {"bind": [["216", "noise_seed"], ["237", "noise_seed"]], "default": -1}
+    }
+  },
+  "ltx-2.5-dfr-24": {
+    "template": "ltx-2.5-dfr",
+    "output_fps": 24,
+    "parameters": {
+      "duration": {"bind": [["5918", "value"]], "min": 1, "max": 41, "step": 1},
+      "seed": {"bind": [["5808", "noise_seed"], ["5843", "noise_seed"]], "default": -1}
+    },
+    "layout": {
+      "inputs": {"5906": {"samples": ["5844", 2]}, "5895": {"fps": ["5917", 0]}},
+      "omit_nodes": ["5747", "5871", "5873", "5886", "5874", "5887", "5875", "5876", "5877", "5878", "5880", "5881", "5879", "5882", "5883", "5884"],
+      "omit_files": ["latent_upscale_models:ltx-2.5-latent-temporal-upscaler-x2-1.0:bf16"]
+    }
+  },
+  "ltx-2.5-dfr": {
+    "series": "ltx-2.5",
+    "model_parameters": "22B",
+    "operation": "text_to_video",
+    "weights": {"set": "ltx-2.5-distilled", "bind": {"main": [["5742", "unet_name"]]}},
+    "files": {
+      "latent_upscale_models:ltx-2.5-latent-spatial-upscaler-x2-1.0:bf16": [["5743", "model_name"]],
+      "text_encoders:gemma4-with-proj-ltx-2-5:12b:bf16": [["5745", "clip_name"]],
+      "vae:ltx-2.5-audio-vae:bf16": [["5740", "vae_name"]],
+      "vae:ltx-2.5-video-vae:bf16": [["5741", "vae_name"]],
+      "latent_upscale_models:ltx-2.5-latent-temporal-upscaler-x2-1.0:bf16": [["5747", "model_name"]],
+      "loras:ltx-2.5-ic-lora-pixel-spatial-upscaler-x2-1.0:22b:bf16": [["5903", "lora_name"]]
+    },
+    "prompt": [["5508", "value"]],
+    "parameters": {
+      "duration": {"bind": [["5918", "value"]], "min": 1, "max": 41, "step": 1},
+      "seed": {"bind": [["5808", "noise_seed"], ["5843", "noise_seed"], ["5878", "noise_seed"]], "default": -1}
+    },
+    "quality": "Detailed",
+    "output_fps": 48,
+    "multishot": true,
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/ltx/ltx-2-5-dfr"
+  },
+  "hunyuan-video-1.5": {
+    "series": "hunyuan-video-1.5",
+    "model_parameters": "8.3B",
+    "operation": "text_to_video",
+    "weights": {"set": "hunyuan-720p-t2v", "bind": {"main": [["12", "unet_name"]]}},
+    "files": {
+      "vae:hunyuanvideo15-vae:f16": [["10", "vae_name"]],
+      "text_encoders:qwen2.5-vl:7b:int8_convrot": [["11", "clip_name1"]],
+      "text_encoders:byt5-small-glyphxl:f16": [["11", "clip_name2"]]
+    },
+    "prompt": [["44", "text"]],
+    "parameters": {
+      "steps": {"bind": [["128", "steps"]]},
+      "cfg": {"bind": [["131", "cfg"]]},
+      "negative_prompt": {"bind": [["93", "text"]]},
+      "frames": {"bind": [["124", "length"]], "min": 121, "max": 241, "step": 4},
+      "width": {"bind": [["124", "width"]], "min": 16, "max": 8192, "step": 16},
+      "height": {"bind": [["124", "height"]], "min": 16, "max": 8192, "step": 16},
+      "seed": {"bind": [["129", "noise_seed"]], "default": -1}
+    }
+  },
+  "bernini-r": {
+    "series": "bernini-r",
+    "model_parameters": "14B",
+    "operation": "text_to_video",
+    "weights": {"set": "bernini-r", "parameter_sets": {"1.3B": "bernini-r-1.3b"}, "bind": {"high_noise": [["270", "unet_name"]], "low_noise": [["272", "unet_name"]]}},
+    "files": {
+      "text_encoders:umt5-xxl:int8_convrot": [["264", "clip_name"]],
+      "vae:wan2.1-vae:bf16": [["265", "vae_name"]],
+      "loras:lightx2v-t2v-cfg-step-distill-v2-lora-rank64:14b:bf16": [["271", "lora_name"], ["266", "lora_name"]]
+    },
+    "prompt": [["284", "string_b"]],
+    "parameters": {
+      "seed": {"bind": [["275", "noise_seed"]], "default": -1},
+      "negative_prompt": {"bind": [["267", "text"]]},
+      "width": {"bind": [["278", "width"]], "min": 16, "max": 8192, "step": 16},
+      "height": {"bind": [["278", "height"]], "min": 16, "max": 8192, "step": 16},
+      "frames": {"bind": [["278", "length"]], "min": 5, "max": 81, "step": 4}
+    }
+  },
+  "minimax-h3": {
+    "series": "minimax-h3",
+    "model_parameters": "20B",
+    "operation": "text_to_video",
+    "weights": {"set": "minimax-h3-fl2va", "parameter_sets": {"33B": "minimax-h3-fl2va-33b"}, "bind": {"main": [["1010", "unet_name"]]}},
+    "files": {
+      "vae:minimax-h3-video-vae:int8_convrot": [["1002", "vae_name"]],
+      "vae:minimax-h3-audio-vae:fp32": [["1003", "vae_name"]],
+      "text_encoders:qwen3vl-minimax-h3:32b:nvfp4": [["1011", "clip_name"]]
+    },
+    "prompt": [["1014", "prompt"]],
+    "parameters": {
+      "duration": {"bind": [["1016", "value"]], "min": 1, "max": 15, "step": 1},
+      "seed": {"bind": [["1012", "noise_seed"]], "default": -1}
+    }
+  },
+  "minimax-h3-fast": {
+    "series": "minimax-h3",
+    "model_name": "FastH3",
+    "model_parameters": "22B",
+    "operation": "text_to_video",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/minimax/minimax-h3-fastvideo",
+    "weights": {"set": "fasth3-8step-v2", "bind": {"main": [["1010", "unet_name"]]}},
+    "files": {
+      "vae:minimax-h3-video-vae:int8_convrot": [["1002", "vae_name"]],
+      "vae:minimax-h3-audio-vae:fp32": [["1003", "vae_name"]],
+      "text_encoders:qwen3vl-minimax-h3:32b:nvfp4": [["1011", "clip_name"]]
+    },
+    "prompt": [["1014", "prompt"]],
+    "parameters": {
+      "duration": {"bind": [["1016", "value"]], "min": 1, "max": 15, "step": 1},
+      "seed": {"bind": [["1012", "noise_seed"]], "default": -1}
+    }
+  }
+}

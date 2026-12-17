@@ -1,0 +1,297 @@
+name: Publish server and desktop releases
+
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag to build (for example v1.2.3)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+env:
+  SIGNPATH_ENABLED: ${{ vars.SIGNPATH_ENABLED || 'false' }}
+  RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+  RELEASE_VERSION: ${{ inputs.tag || github.ref_name }}
+  LATEST_JSON_URLS: ${{ vars.LATEST_JSON_URLS }}
+
+jobs:
+  frontend:
+    runs-on: ubuntu-24.04
+    outputs:
+      commit: ${{ steps.source.outputs.commit }}
+    steps:
+      - name: Validate release tag
+        run: |
+          [[ "$RELEASE_TAG" =~ ^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]] || exit 1
+      - uses: actions/checkout@v6
+        id: source
+        with:
+          ref: refs/tags/${{ env.RELEASE_TAG }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            ssg/package-lock.json
+      - name: Validate optional SignPath configuration
+        if: env.SIGNPATH_ENABLED != 'false'
+        env:
+          SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+          SIGNPATH_ORGANIZATION_ID: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          SIGNPATH_PROJECT_SLUG: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          SIGNPATH_SIGNING_POLICY_SLUG: ${{ vars.SIGNPATH_SIGNING_POLICY_SLUG }}
+        run: node --input-type=module -e "import { signPathEnabled } from './scripts/desktop-config.mjs'; signPathEnabled(process.env)"
+      - run: npm ci
+      - run: npm run test:release
+      - run: npm --prefix ssg test
+      - run: npm --prefix ssg run build
+      - uses: actions/upload-artifact@v6
+        with:
+          name: release-dist
+          path: ssg/dist/
+          if-no-files-found: error
+          retention-days: 7
+
+  native:
+    needs: frontend
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-15-intel
+            target: x86_64-apple-darwin
+            filename: server_darwin_amd64
+          - os: macos-15
+            target: aarch64-apple-darwin
+            filename: server_darwin_arm64
+          - os: ubuntu-24.04
+            target: x86_64-unknown-linux-musl
+            filename: server_linux_amd64
+          - os: ubuntu-24.04-arm
+            target: aarch64-unknown-linux-musl
+            filename: server_linux_arm64
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+            filename: server_windows_amd64.exe
+    runs-on: ${{ matrix.os }}
+    env:
+      CC_x86_64_unknown_linux_musl: musl-gcc
+      CC_aarch64_unknown_linux_musl: musl-gcc
+      CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER: musl-gcc
+      CARGO_TARGET_AARCH64_UNKNOWN_LINUX_MUSL_LINKER: musl-gcc
+      CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_RUSTFLAGS: '-C target-feature=+crt-static'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.frontend.outputs.commit }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: api -> ../temp/cache/cargo-target
+          key: native-${{ matrix.target }}
+      - name: Install musl linker
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y musl-tools
+      - name: Build native server
+        shell: bash
+        run: |
+          cargo build --locked --release --manifest-path api/Cargo.toml --bin studio-server --target ${{ matrix.target }}
+          mkdir -p deploy/release/bin
+          cp "temp/cache/cargo-target/${{ matrix.target }}/release/studio-server${{ runner.os == 'Windows' && '.exe' || '' }}" "deploy/release/bin/${{ matrix.filename }}"
+      - uses: actions/download-artifact@v7
+        with:
+          name: release-dist
+          path: deploy/release/dist/
+      - name: Test launcher and workspace
+        run: node scripts/test-release.mjs
+      - uses: actions/upload-artifact@v6
+        with:
+          name: native-${{ matrix.filename }}
+          path: deploy/release/bin/${{ matrix.filename }}
+          if-no-files-found: error
+          retention-days: 7
+
+  desktop:
+    needs: frontend
+    permissions:
+      contents: read
+      actions: read
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-15
+            target: universal-apple-darwin
+            rust-targets: aarch64-apple-darwin,x86_64-apple-darwin
+            bundles: app,dmg
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+            rust-targets: x86_64-pc-windows-msvc
+            bundles: nsis
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.frontend.outputs.commit }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            ssg/package-lock.json
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.rust-targets }}
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri -> ../temp/cache/cargo-target
+          key: ${{ matrix.target }}
+      - run: npm ci
+      - name: Import Apple distribution certificate
+        if: runner.os == 'macOS'
+        env:
+          CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
+          CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+        run: |
+          if [ -z "$CERTIFICATE" ]; then exit 0; fi
+          keychain="$RUNNER_TEMP/desktop.keychain-db"
+          password="$(openssl rand -hex 24)"
+          printf '%s' "$CERTIFICATE" | base64 --decode > "$RUNNER_TEMP/desktop.p12"
+          security create-keychain -p "$password" "$keychain"
+          security set-keychain-settings -lut 21600 "$keychain"
+          security unlock-keychain -p "$password" "$keychain"
+          security import "$RUNNER_TEMP/desktop.p12" -k "$keychain" -P "$CERTIFICATE_PASSWORD" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$password" "$keychain" >/dev/null
+          security list-keychains -d user -s "$keychain" login.keychain-db
+          rm "$RUNNER_TEMP/desktop.p12"
+      - name: Build signed update and installer
+        env:
+          TAURI_UPDATER_PUBLIC_KEY: ${{ secrets.TAURI_UPDATER_PUBLIC_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+          APPLE_SIGNING_IDENTITY: ${{ runner.os == 'macOS' && secrets.APPLE_SIGNING_IDENTITY || '-' }}
+          APPLE_ID: ${{ runner.os == 'macOS' && secrets.APPLE_ID || '' }}
+          APPLE_PASSWORD: ${{ runner.os == 'macOS' && secrets.APPLE_PASSWORD || '' }}
+          APPLE_TEAM_ID: ${{ runner.os == 'macOS' && secrets.APPLE_TEAM_ID || '' }}
+        shell: bash
+        run: npm run desktop:build -- --ci --target ${{ matrix.target }} --bundles ${{ matrix.bundles }} -- --locked
+      - name: Upload Windows installer for SignPath
+        if: runner.os == 'Windows' && env.SIGNPATH_ENABLED == 'true'
+        id: signpath-unsigned
+        uses: actions/upload-artifact@v6
+        with:
+          name: signpath-unsigned-windows
+          path: temp/artifacts/desktop-release/dist/ky-studio-*-windows-x64-setup.exe
+          if-no-files-found: error
+          retention-days: 1
+      - name: Sign Windows installer with SignPath
+        if: runner.os == 'Windows' && env.SIGNPATH_ENABLED == 'true'
+        uses: signpath/github-action-submit-signing-request@v3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: ${{ vars.SIGNPATH_SIGNING_POLICY_SLUG }}
+          artifact-configuration-slug: ${{ vars.SIGNPATH_ARTIFACT_CONFIGURATION_SLUG }}
+          github-artifact-id: ${{ steps.signpath-unsigned.outputs.artifact-id }}
+          wait-for-completion: true
+          wait-for-completion-timeout-in-seconds: 3600
+          output-artifact-directory: temp/artifacts/signpath-signed
+      - name: Verify Windows signature and regenerate updater signature
+        if: runner.os == 'Windows' && env.SIGNPATH_ENABLED == 'true'
+        shell: pwsh
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        run: |
+          $version = $env:RELEASE_TAG -replace '^v', ''
+          $installer = "temp/artifacts/signpath-signed/ky-studio-$version-windows-x64-setup.exe"
+          $signature = Get-AuthenticodeSignature -LiteralPath $installer
+          if ($signature.Status -ne 'Valid') {
+            throw "SignPath installer signature is not valid: $($signature.Status)"
+          }
+          node scripts/finalize-windows-signing.mjs temp/artifacts/signpath-signed
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v6
+        with:
+          name: ky-studio-${{ matrix.target }}
+          path: temp/artifacts/desktop-release/dist/
+          if-no-files-found: error
+
+  publish:
+    needs: [frontend, native, desktop]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.frontend.outputs.commit }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@v7
+        with:
+          name: release-dist
+          path: deploy/release/dist/
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: native-*
+          merge-multiple: true
+          path: deploy/release/bin/
+      - name: Package and test the extracted server
+        env:
+          IMAGE_NAME: ${{ secrets.DOCKERHUB_IMAGE || 'kyteam/ky-studio' }}
+        run: |
+          node scripts/package-release.mjs "$RELEASE_TAG"
+          (
+            cd temp/artifacts/server-release
+            sha256sum -c ./*.sha256
+            tar -xzf "ky-studio-${RELEASE_TAG#v}-bin.tar.gz"
+          )
+          node scripts/test-release.mjs temp/artifacts/server-release/release
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: ky-studio-*
+          merge-multiple: true
+          path: temp/artifacts/desktop-release/dist
+      - name: Verify both updates with the client public key
+        env:
+          TAURI_UPDATER_PUBLIC_KEY: ${{ secrets.TAURI_UPDATER_PUBLIC_KEY }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y minisign
+          printf '%s' "$TAURI_UPDATER_PUBLIC_KEY" | base64 -d > "$RUNNER_TEMP/updater.pub"
+          for signature in temp/artifacts/desktop-release/dist/*.sig; do
+            base64 -d "$signature" > "$RUNNER_TEMP/update.minisig"
+            minisign -Vm "${signature%.sig}" -p "$RUNNER_TEMP/updater.pub" -x "$RUNNER_TEMP/update.minisig"
+          done
+      - run: node scripts/desktop-release.mjs
+      - name: Upload all assets before promoting the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_AUTO_LATEST: ${{ vars.RELEASE_AUTO_LATEST || 'true' }}
+        run: bash scripts/publish-release.sh

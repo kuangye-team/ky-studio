@@ -1,0 +1,64 @@
+{
+    "models": [
+        {
+            "id": "vae:hunyuanvideo15-vae",
+            "family": "Hunyuan",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:hunyuanvideo15-vae:f16",
+                    "name": "hunyuanvideo15_vae_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 2521292758,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/vae/hunyuanvideo15_vae_fp16.safetensors",
+                            "sha256": "e7c3091949c27e2d55ae6d5df917b99dadfebbf308e5a50d0ade0d16c90297ae"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/master/split_files/vae/hunyuanvideo15_vae_fp16.safetensors",
+                            "sha256": "e7c3091949c27e2d55ae6d5df917b99dadfebbf308e5a50d0ade0d16c90297ae"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/e2/44/25/e244255c7d6a8212dc28ad8c0329d054"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "latent_upscale_models:hunyuanvideo15-latent-upsampler-1080p",
+            "family": "Hunyuan",
+            "directory": "latent_upscale_models",
+            "files": [
+                {
+                    "id": "latent_upscale_models:hunyuanvideo15-latent-upsampler-1080p:bf16",
+                    "name": "hunyuanvideo15_latent_upsampler_1080p.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 201404760,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/latent_upscale_models/hunyuanvideo15_latent_upsampler_1080p.safetensors",
+                            "sha256": "a3630a7e0ab21084aa69e5a649f59fba34a7110733c9ca3d4fee781323758198"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/master/split_files/latent_upscale_models/hunyuanvideo15_latent_upsampler_1080p.safetensors",
+                            "sha256": "a3630a7e0ab21084aa69e5a649f59fba34a7110733c9ca3d4fee781323758198"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/39/47/bd/3947bdb3048b52c06b96375e445a3359"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

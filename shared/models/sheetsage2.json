@@ -1,0 +1,49 @@
+{
+    "models": [
+        {
+            "id": "audio_encoders:sheetsage2",
+            "family": "SheetSage",
+            "directory": "audio_encoders",
+            "files": [
+                {
+                    "id": "audio_encoders:sheetsage2:fp32",
+                    "name": "sheetsage2.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 2773081020,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/YuE2",
+                            "url": "https://huggingface.co/Comfy-Org/YuE2/resolve/e650d6c64a8530f2ab06262fb0c3ec8651ba2df1/split_files/audio_encoders/sheetsage2.safetensors",
+                            "sha256": "a382dd7ed1499cbdfcd473fd7eb375fe213d7d2524c809ddae993ed0693429ba"
+                        }
+                    ],
+                    "install_name": "sheetsage2_fp32.safetensors"
+                },
+                {
+                    "id": "audio_encoders:sheetsage2:bf16",
+                    "name": "sheetsage2_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1386868122,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/YuE2",
+                            "url": "https://huggingface.co/Comfy-Org/YuE2/resolve/main/audio_encoders/sheetsage2_bf16.safetensors",
+                            "sha256": "5fd960ce3df281e3f3a889d174584d88f96247711480cf96377b12d7e8b6adc5"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Yue2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Yue2/resolve/master/audio_encoders/sheetsage2_bf16.safetensors",
+                            "sha256": "5fd960ce3df281e3f3a889d174584d88f96247711480cf96377b12d7e8b6adc5"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/a2/e7/86/a2e7869350f4f9f4eacc373b6e50ed8f"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

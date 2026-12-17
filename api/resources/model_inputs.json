@@ -1,0 +1,55 @@
+{
+  "UnetLoaderGGUF": {"unet_name": "diffusion_models"},
+  "UNETLoader": {
+    "unet_name": "diffusion_models"
+  },
+  "CLIPLoaderGGUF": {"clip_name": "text_encoders"},
+  "CLIPLoader": {
+    "clip_name": "text_encoders"
+  },
+  "DualCLIPLoaderGGUF": {"clip_name1": "text_encoders", "clip_name2": "text_encoders"},
+  "DualCLIPLoader": {
+    "clip_name1": "text_encoders",
+    "clip_name2": "text_encoders"
+  },
+  "VAELoader": {
+    "vae_name": "vae"
+  },
+  "AudioEncoderLoader": {
+    "audio_encoder_name": "audio_encoders"
+  },
+  "CLIPVisionLoader": {
+    "clip_name": "clip_vision"
+  },
+  "LoraLoaderBypassModelOnly": {
+    "lora_name": "loras"
+  },
+  "LoraLoaderModelOnly": {
+    "lora_name": "loras"
+  },
+  "LoraLoader": {
+    "lora_name": "loras"
+  },
+  "CheckpointLoaderSimple": {
+    "ckpt_name": "checkpoints"
+  },
+  "LTXVAudioVAELoader": {
+    "ckpt_name": "checkpoints"
+  },
+  "LTXAVTextEncoderLoader": {
+    "text_encoder": "text_encoders",
+    "ckpt_name": "checkpoints"
+  },
+  "LoadMoGeModel": {
+    "model_name": "geometry_estimation"
+  },
+  "ModelPatchLoader": {
+    "name": "model_patches"
+  },
+  "LatentUpscaleModelLoader": {
+    "model_name": "latent_upscale_models"
+  },
+  "UpscaleModelLoader": {
+    "model_name": "upscale_models"
+  }
+}

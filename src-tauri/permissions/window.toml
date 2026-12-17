@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "allow-set-window-theme"
+description = "Match the native window to the workspace theme."
+commands.allow = ["set_window_theme"]

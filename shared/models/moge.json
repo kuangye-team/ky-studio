@@ -1,0 +1,60 @@
+{
+    "models": [
+        {
+            "id": "geometry_estimation:moge-2-vitl-normal",
+            "family": "MoGe",
+            "directory": "geometry_estimation",
+            "files": [
+                {
+                    "id": "geometry_estimation:moge-2-vitl-normal:f16",
+                    "name": "moge_2_vitl_normal_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 661859924,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MoGe",
+                            "url": "https://huggingface.co/Comfy-Org/MoGe/resolve/main/geometry_estimation/moge_2_vitl_normal_fp16.safetensors",
+                            "sha256": "cb1a692d03235671e959e81360d7b4d9f44aefadb1f852d6ca6aa17799d5e31f"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MoGe",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MoGe/resolve/master/geometry_estimation/moge_2_vitl_normal_fp16.safetensors",
+                            "sha256": "cb1a692d03235671e959e81360d7b4d9f44aefadb1f852d6ca6aa17799d5e31f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/23/aa/23/23aa237bb23eb9a2deb58de06caea457"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "geometry_estimation:moge-3-vitg",
+            "family": "MoGe",
+            "directory": "geometry_estimation",
+            "files": [
+                {
+                    "id": "geometry_estimation:moge-3-vitg:f16",
+                    "name": "moge_3_vitg_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 2501605198,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MoGe",
+                            "url": "https://huggingface.co/Comfy-Org/MoGe/resolve/main/geometry_estimation/moge_3_vitg_fp16.safetensors",
+                            "sha256": "a587e42936ae7080b419df4c047b0f0b075d3492418f76ce81fb0779925a1fe6"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MoGe",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MoGe/resolve/master/geometry_estimation/moge_3_vitg_fp16.safetensors",
+                            "sha256": "a587e42936ae7080b419df4c047b0f0b075d3492418f76ce81fb0779925a1fe6"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

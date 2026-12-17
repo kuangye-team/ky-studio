@@ -1,0 +1,217 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:hunyuanvideo1-5-1080p-sr-distilled",
+            "family": "Hunyuan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:hunyuanvideo1-5-1080p-sr-distilled:f16",
+                    "name": "hunyuanvideo1.5_1080p_sr_distilled_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 16662949080,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/diffusion_models/hunyuanvideo1.5_1080p_sr_distilled_fp16.safetensors",
+                            "sha256": "e706673b109ea7d041fd2cff1fd2008f0ea960f386ced5aa024246ec2ce5ead1"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/master/split_files/diffusion_models/hunyuanvideo1.5_1080p_sr_distilled_fp16.safetensors",
+                            "sha256": "e706673b109ea7d041fd2cff1fd2008f0ea960f386ced5aa024246ec2ce5ead1"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/0b/ad/9b/0bad9b217a820f474dad24e25243c2b8"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:hunyuanvideo1-5-1080p-sr-distilled:scaled_fp8",
+                    "name": "hunyuanvideo1.5_1080p_sr_distilled_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 8335262258,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/diffusion_models/hunyuanvideo1.5_1080p_sr_distilled_fp8_scaled.safetensors",
+                            "sha256": "242642db5bb227389724e4c0b20a2224534ac4087597246175421492319698eb"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/master/split_files/diffusion_models/hunyuanvideo1.5_1080p_sr_distilled_fp8_scaled.safetensors",
+                            "sha256": "242642db5bb227389724e4c0b20a2224534ac4087597246175421492319698eb"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:hunyuanvideo1-5-720p-i2v",
+            "family": "Hunyuan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:hunyuanvideo1-5-720p-i2v:f16",
+                    "name": "hunyuanvideo1.5_720p_i2v_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 16653368128,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/diffusion_models/hunyuanvideo1.5_720p_i2v_fp16.safetensors",
+                            "sha256": "96883b154e4231e6106515bdef53a091085d5821518c387eb28609fde77e4bf1"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/master/split_files/diffusion_models/hunyuanvideo1.5_720p_i2v_fp16.safetensors",
+                            "sha256": "96883b154e4231e6106515bdef53a091085d5821518c387eb28609fde77e4bf1"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/cc/bb/52/ccbb52523d1faed9c2f155d9db0b301c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:hunyuanvideo1-5-720p-i2v:q8_0",
+                    "name": "hunyuanvideo1.5_720p_i2v-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 8995313888,
+                    "sources": [
+                        {
+                            "project": "huggingface:jayn7/HunyuanVideo-1.5_I2V_720p-GGUF",
+                            "url": "https://huggingface.co/jayn7/HunyuanVideo-1.5_I2V_720p-GGUF/resolve/f672cf282319e1c5174da16041c3d97ab4262f2c/720p/hunyuanvideo1.5_720p_i2v-Q8_0.gguf",
+                            "sha256": "d5c4ac4185ad7126cc7611a5d49085a2710f61aa473ed889466adaff434df151"
+                        },
+                        {
+                            "project": "modelscope:jayn7/HunyuanVideo-1.5_I2V_720p-GGUF",
+                            "url": "https://modelscope.cn/models/jayn7/HunyuanVideo-1.5_I2V_720p-GGUF/resolve/master/720p/hunyuanvideo1.5_720p_i2v-Q8_0.gguf",
+                            "sha256": "d5c4ac4185ad7126cc7611a5d49085a2710f61aa473ed889466adaff434df151"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:hunyuanvideo1-5-720p-i2v:nvfp4",
+                    "name": "hunyuanvideo1.5_720p_i2v_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 4689355436,
+                    "sources": [
+                        {
+                            "project": "huggingface:zefie/HunyuanVideo-1.5-NVFP4",
+                            "url": "https://huggingface.co/zefie/HunyuanVideo-1.5-NVFP4/resolve/4859aeb890023fd0d6814ba385b7dfb22a709627/diffusion_models/hunyuanvideo1.5_720p_i2v_nvfp4.safetensors",
+                            "sha256": "2a7e42e88c21d20d0f5c98ba62c64af2d75375adc6f6abd21bbe78b8669f3a46"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:hunyuanvideo1-5-720p-i2v:q4_k_m",
+                    "name": "hunyuanvideo1.5_720p_i2v-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 5090407648,
+                    "sources": [
+                        {
+                            "project": "huggingface:jayn7/HunyuanVideo-1.5_I2V_720p-GGUF",
+                            "url": "https://huggingface.co/jayn7/HunyuanVideo-1.5_I2V_720p-GGUF/resolve/f672cf282319e1c5174da16041c3d97ab4262f2c/720p/hunyuanvideo1.5_720p_i2v-Q4_K_M.gguf",
+                            "sha256": "1fa98ac6657313406194be0f7e255f418cd632834bb878072e5e8ed0526e021b"
+                        },
+                        {
+                            "project": "modelscope:jayn7/HunyuanVideo-1.5_I2V_720p-GGUF",
+                            "url": "https://modelscope.cn/models/jayn7/HunyuanVideo-1.5_I2V_720p-GGUF/resolve/master/720p/hunyuanvideo1.5_720p_i2v-Q4_K_M.gguf",
+                            "sha256": "1fa98ac6657313406194be0f7e255f418cd632834bb878072e5e8ed0526e021b"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:hunyuanvideo1-5-720p-t2v",
+            "family": "Hunyuan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:hunyuanvideo1-5-720p-t2v:f16",
+                    "name": "hunyuanvideo1.5_720p_t2v_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 16653368128,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/diffusion_models/hunyuanvideo1.5_720p_t2v_fp16.safetensors",
+                            "sha256": "4f05e2a31b51b7ddee3ef336d234e0932001cbdc85887da15451069fda3e1d05"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/master/split_files/diffusion_models/hunyuanvideo1.5_720p_t2v_fp16.safetensors",
+                            "sha256": "4f05e2a31b51b7ddee3ef336d234e0932001cbdc85887da15451069fda3e1d05"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/2b/93/ab/2b93aba57041d846537e5aa5c5ac1bb1"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:hunyuanvideo1-5-720p-t2v:q8_0",
+                    "name": "hunyuanvideo1.5_720p_t2v-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 8995313888,
+                    "sources": [
+                        {
+                            "project": "huggingface:jayn7/HunyuanVideo-1.5_T2V_720p-GGUF",
+                            "url": "https://huggingface.co/jayn7/HunyuanVideo-1.5_T2V_720p-GGUF/resolve/dc7af6eabf064a3ac74576ba73c172e5c15d3b55/720p/hunyuanvideo1.5_720p_t2v-Q8_0.gguf",
+                            "sha256": "776c3e6b8a4cb508e29cabd4c872a7903aa0d67fcdb767a91c473ad8144e2adb"
+                        },
+                        {
+                            "project": "modelscope:jayn7/HunyuanVideo-1.5_T2V_720p-GGUF",
+                            "url": "https://modelscope.cn/models/jayn7/HunyuanVideo-1.5_T2V_720p-GGUF/resolve/master/720p/hunyuanvideo1.5_720p_t2v-Q8_0.gguf",
+                            "sha256": "776c3e6b8a4cb508e29cabd4c872a7903aa0d67fcdb767a91c473ad8144e2adb"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:hunyuanvideo1-5-720p-t2v:nvfp4",
+                    "name": "hunyuanvideo1.5_720p_t2v_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 4689355436,
+                    "sources": [
+                        {
+                            "project": "huggingface:zefie/HunyuanVideo-1.5-NVFP4",
+                            "url": "https://huggingface.co/zefie/HunyuanVideo-1.5-NVFP4/resolve/4859aeb890023fd0d6814ba385b7dfb22a709627/diffusion_models/hunyuanvideo1.5_720p_t2v_nvfp4.safetensors",
+                            "sha256": "8d06af9d83032bd9c8b555733aa998d295b25b57d8a36ec1aafdfde0695ce38a"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:hunyuanvideo1-5-720p-t2v:q4_k_m",
+                    "name": "hunyuanvideo1.5_720p_t2v-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 5090407648,
+                    "sources": [
+                        {
+                            "project": "huggingface:jayn7/HunyuanVideo-1.5_T2V_720p-GGUF",
+                            "url": "https://huggingface.co/jayn7/HunyuanVideo-1.5_T2V_720p-GGUF/resolve/dc7af6eabf064a3ac74576ba73c172e5c15d3b55/720p/hunyuanvideo1.5_720p_t2v-Q4_K_M.gguf",
+                            "sha256": "2f56112283f024532435d24e65052422a01185416deb5cf337fe8e040d5abf1f"
+                        },
+                        {
+                            "project": "modelscope:jayn7/HunyuanVideo-1.5_T2V_720p-GGUF",
+                            "url": "https://modelscope.cn/models/jayn7/HunyuanVideo-1.5_T2V_720p-GGUF/resolve/master/720p/hunyuanvideo1.5_720p_t2v-Q4_K_M.gguf",
+                            "sha256": "2f56112283f024532435d24e65052422a01185416deb5cf337fe8e040d5abf1f"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

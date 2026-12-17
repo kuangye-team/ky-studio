@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main, 'feature-*', 'release-*']
+
+permissions:
+  contents: read
+
+jobs:
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            ssg/package-lock.json
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri -> ../temp/cache/cargo-target
+      - run: npm ci
+      - run: npm run test:release
+      - run: npm --prefix ssg test
+      - run: npm --prefix ssg run build
+      - run: cargo test --manifest-path src-tauri/Cargo.toml --locked
+      - if: runner.os == 'Windows'
+        run: npm run desktop:build -- --debug --ci --bundles nsis -- --locked
+      - if: runner.os == 'macOS'
+        run: |
+          command -v ffmpeg >/dev/null || brew install ffmpeg
+          npm run test:api

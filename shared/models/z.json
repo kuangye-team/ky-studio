@@ -1,0 +1,405 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:z-image",
+            "family": "Z-Image",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:z-image:fp32",
+                    "name": "z_image_base_comfy_fp32.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 24619683816,
+                    "sources": [
+                        {
+                            "project": "huggingface:notaneimu/z-image-base-comfy-fp32",
+                            "url": "https://huggingface.co/notaneimu/z-image-base-comfy-fp32/resolve/2cc99f841b4eb909dec385c20992ac4745e027d9/z_image_base_comfy_fp32.safetensors",
+                            "sha256": "69c6b4f3521a55981337048fbcdb82bcd57f3b8b83ca34014969ac80ced70f82"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image:bf16",
+                    "name": "z_image_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 12309866400,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/z_image",
+                            "url": "https://huggingface.co/Comfy-Org/z_image/resolve/main/split_files/diffusion_models/z_image_bf16.safetensors",
+                            "sha256": "996a67d3ff666946b1c25cbc16d1b1918b6cc0ac166309e23fe3b3d830263dee"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/z_image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/z_image/resolve/master/split_files/diffusion_models/z_image_bf16.safetensors",
+                            "sha256": "996a67d3ff666946b1c25cbc16d1b1918b6cc0ac166309e23fe3b3d830263dee"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/z_image/split_files/diffusion_models/z_image_bf16.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image:int8_convrot",
+                    "name": "z_image_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 6201001296,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/z_image",
+                            "url": "https://huggingface.co/Comfy-Org/z_image/resolve/main/split_files/diffusion_models/z_image_int8_convrot.safetensors",
+                            "sha256": "eb2b470694fbd9778f15efd309000ea0091312c018c10a352c120b1da9bf4279"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/z_image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/z_image/resolve/master/split_files/diffusion_models/z_image_int8_convrot.safetensors",
+                            "sha256": "eb2b470694fbd9778f15efd309000ea0091312c018c10a352c120b1da9bf4279"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/9c/28/28/9c2828348da28defa90c622791059413"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image:q8_0",
+                    "name": "z-image-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 7224707136,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Z-Image-GGUF",
+                            "url": "https://huggingface.co/unsloth/Z-Image-GGUF/resolve/main/z-image-Q8_0.gguf",
+                            "sha256": "a51d4e36f84caa972e0eff65e8bd2961add14374d8a7038a51eefea2fe45f2c9"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Z-Image-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Z-Image-GGUF/resolve/master/z-image-Q8_0.gguf",
+                            "sha256": "a51d4e36f84caa972e0eff65e8bd2961add14374d8a7038a51eefea2fe45f2c9"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image:q5_k_m",
+                    "name": "z-image-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 5576771136,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Z-Image-GGUF",
+                            "url": "https://huggingface.co/unsloth/Z-Image-GGUF/resolve/main/z-image-Q5_K_M.gguf",
+                            "sha256": "632265e4765fbb6cae7a3f95de3d90802ae74c5511f61855e42ec2672e07d3df"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Z-Image-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Z-Image-GGUF/resolve/master/z-image-Q5_K_M.gguf",
+                            "sha256": "632265e4765fbb6cae7a3f95de3d90802ae74c5511f61855e42ec2672e07d3df"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image:nvfp4",
+                    "name": "z-image-base-nvfp4_ultra.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 8918400296,
+                    "sources": [
+                        {
+                            "project": "huggingface:marcorez8/Z-image-aka-Base-nvfp4",
+                            "url": "https://huggingface.co/marcorez8/Z-image-aka-Base-nvfp4/resolve/a290fc7dd06fb5395c72b3f0649bfa8e531dbcda/z-image-base-nvfp4_ultra.safetensors",
+                            "sha256": "9d3f86e200bf3d0df8e2f70ae06cbc0714cd5d46359a32b1289faa7173b682e5"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/6c/6b/f5/6c6bf5f7c0cfdc3de28e1b28dfcbf3dc"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image:q4_k_m",
+                    "name": "z-image-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 3850115136,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Z-Image-GGUF",
+                            "url": "https://huggingface.co/unsloth/Z-Image-GGUF/resolve/main/z-image-Q4_K_M.gguf",
+                            "sha256": "e7fe0cd70917d8f266df936672210b5397bca8092a22608cf2c1fdc266f78a8c"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Z-Image-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Z-Image-GGUF/resolve/master/z-image-Q4_K_M.gguf",
+                            "sha256": "e7fe0cd70917d8f266df936672210b5397bca8092a22608cf2c1fdc266f78a8c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image:q2_k",
+                    "name": "z-image-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 2311657536,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Z-Image-GGUF",
+                            "url": "https://huggingface.co/unsloth/Z-Image-GGUF/resolve/a84a5f4e7dcff6bc446c0a54a477a4a21aa800b0/z-image-Q2_K.gguf",
+                            "sha256": "e8dd7a5d36bc85c986f666d8e381b453a23b2af07fb611619d8e8b655b4187f3"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Z-Image-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Z-Image-GGUF/resolve/master/z-image-Q2_K.gguf",
+                            "sha256": "e8dd7a5d36bc85c986f666d8e381b453a23b2af07fb611619d8e8b655b4187f3"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:z-image-turbo",
+            "family": "Z-Image",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:z-image-turbo:fp32",
+                    "name": "z_image_turbo_fp32.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 24619683816,
+                    "sources": [
+                        {
+                            "project": "huggingface:tsqn/Z-Image-Turbo_fp32-fp16-bf16_comfyui",
+                            "url": "https://huggingface.co/tsqn/Z-Image-Turbo_fp32-fp16-bf16_comfyui/resolve/6d363d6be84bc1c09da8d8392cd2df1d79da8fad/z_image_turbo_fp32.safetensors",
+                            "sha256": "92e8e1e63f676ad83187057fdd4f1baef3fff6087bff781da58c8cd495ab449c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image-turbo:bf16",
+                    "name": "z_image_turbo_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 12309866400,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Z-Image-Turbo",
+                            "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/main/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+                            "sha256": "2407613050b809ffdff18a4ac99af83ea6b95443ecebdf80e064a79c825574a6"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/z_image_turbo",
+                            "url": "https://modelscope.cn/models/Comfy-Org/z_image_turbo/resolve/master/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+                            "sha256": "2407613050b809ffdff18a4ac99af83ea6b95443ecebdf80e064a79c825574a6"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/d7/f6/0a/d7f60a81306d9b8edeae4577d3779561"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image-turbo:int8_convrot",
+                    "name": "z_image_turbo_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 6201001296,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Z-Image-Turbo",
+                            "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/main/split_files/diffusion_models/z_image_turbo_int8_convrot.safetensors",
+                            "sha256": "be517ebd47c912a5626a588e1aeea43e6be4a43c0cdcd2b48a2a780d9f358635"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/z_image_turbo",
+                            "url": "https://modelscope.cn/models/Comfy-Org/z_image_turbo/resolve/master/split_files/diffusion_models/z_image_turbo_int8_convrot.safetensors",
+                            "sha256": "be517ebd47c912a5626a588e1aeea43e6be4a43c0cdcd2b48a2a780d9f358635"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/9b/51/9e/9b519e35ccc092134b2601387b3299e1"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image-turbo:scaled_fp8",
+                    "name": "z-image-turbo_fp8_scaled_e4m3fn_KJ.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 6158115074,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/Z-Image_comfy_fp8_scaled",
+                            "url": "https://huggingface.co/Kijai/Z-Image_comfy_fp8_scaled/resolve/main/z-image-turbo_fp8_scaled_e4m3fn_KJ.safetensors",
+                            "sha256": "59610861d46ae8d5d1d371ab7b2532ce64c0835052b395551a8550fa0e3eb3cf"
+                        },
+                        {
+                            "project": "modelscope:Kijai/Z-Image_comfy_fp8_scaled",
+                            "url": "https://modelscope.cn/models/Kijai/Z-Image_comfy_fp8_scaled/resolve/master/z-image-turbo_fp8_scaled_e4m3fn_KJ.safetensors",
+                            "sha256": "59610861d46ae8d5d1d371ab7b2532ce64c0835052b395551a8550fa0e3eb3cf"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/89/2b/40/892b40f243d1d255f25b6d1bf6fa0146"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image-turbo:q8_0",
+                    "name": "z-image-turbo-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 7224707136,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Z-Image-Turbo-GGUF",
+                            "url": "https://huggingface.co/unsloth/Z-Image-Turbo-GGUF/resolve/main/z-image-turbo-Q8_0.gguf",
+                            "sha256": "f163d60b0eb427469510b8226243d196574a18139a2e40c017409cfbda95ecfe"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Z-Image-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Z-Image-Turbo-GGUF/resolve/master/z-image-turbo-Q8_0.gguf",
+                            "sha256": "f163d60b0eb427469510b8226243d196574a18139a2e40c017409cfbda95ecfe"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image-turbo:q5_k_m",
+                    "name": "z-image-turbo-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 4619474496,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Z-Image-Turbo-GGUF",
+                            "url": "https://huggingface.co/unsloth/Z-Image-Turbo-GGUF/resolve/main/z-image-turbo-Q5_K_M.gguf",
+                            "sha256": "53b6f401c922192403e362e342d84e80b39703a4debd93a45191b4dcee9a1bff"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Z-Image-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Z-Image-Turbo-GGUF/resolve/master/z-image-turbo-Q5_K_M.gguf",
+                            "sha256": "53b6f401c922192403e362e342d84e80b39703a4debd93a45191b4dcee9a1bff"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image-turbo:nvfp4",
+                    "name": "z_image_turbo_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 4509509600,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Z-Image-Turbo",
+                            "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/main/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors",
+                            "sha256": "a553c889dbcb910de4c98293237573219a37007c1074a3f04576646a088bd5c8"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/z_image_turbo",
+                            "url": "https://modelscope.cn/models/Comfy-Org/z_image_turbo/resolve/master/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors",
+                            "sha256": "a553c889dbcb910de4c98293237573219a37007c1074a3f04576646a088bd5c8"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/a2/c8/3b/a2c83b77a75d0a418842574ab2c4bb2f"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image-turbo:q4_k_m",
+                    "name": "z-image-turbo-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 3850130496,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Z-Image-Turbo-GGUF",
+                            "url": "https://huggingface.co/unsloth/Z-Image-Turbo-GGUF/resolve/main/z-image-turbo-Q4_K_M.gguf",
+                            "sha256": "4ab6bceb1f0b82c9e725f123848018eac662a6fc1d467c019e13e701afb7b55c"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Z-Image-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Z-Image-Turbo-GGUF/resolve/master/z-image-turbo-Q4_K_M.gguf",
+                            "sha256": "4ab6bceb1f0b82c9e725f123848018eac662a6fc1d467c019e13e701afb7b55c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:z-image-turbo:q2_k",
+                    "name": "z-image-turbo-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 2311895616,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Z-Image-Turbo-GGUF",
+                            "url": "https://huggingface.co/unsloth/Z-Image-Turbo-GGUF/resolve/b40f712c569ecfff42f2307dcc43399ae1d71318/z-image-turbo-Q2_K.gguf",
+                            "sha256": "84e9fc7512a783b07b86fa7f096ed0a27d33b1649e3da352bf5303775e6571b3"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Z-Image-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Z-Image-Turbo-GGUF/resolve/master/z-image-turbo-Q2_K.gguf",
+                            "sha256": "84e9fc7512a783b07b86fa7f096ed0a27d33b1649e3da352bf5303775e6571b3"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:z-aesthetic-2.25",
+            "family": "Z-Image",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:z-aesthetic-2.25:bf16",
+                    "name": "Z-Aesthetic-2_25.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 317580192,
+                    "sources": [
+                        {
+                            "project": "huggingface:bunnycore/Z-Art-2.1",
+                            "url": "https://huggingface.co/bunnycore/Z-Art-2.1/resolve/main/Z-Aesthetic-2_25.safetensors",
+                            "sha256": "1dd2cf11d1fefd83ed83e4a709e74d7b21d5e5c9a92ac008b1d8ce7b5b453c50"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "model_patches:z-image-turbo-fun-controlnet-union",
+            "family": "Z-Image",
+            "directory": "model_patches",
+            "files": [
+                {
+                    "id": "model_patches:z-image-turbo-fun-controlnet-union:bf16",
+                    "name": "Z-Image-Turbo-Fun-Controlnet-Union.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 3101572408,
+                    "sources": [
+                        {
+                            "project": "huggingface:alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union",
+                            "url": "https://huggingface.co/alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union/resolve/main/Z-Image-Turbo-Fun-Controlnet-Union.safetensors",
+                            "sha256": "86c085c0d7853f12ce5183499934b54d08371c60f549c5a6b20615cd23989388"
+                        },
+                        {
+                            "project": "modelscope:PAI/Z-Image-Turbo-Fun-Controlnet-Union",
+                            "url": "https://modelscope.cn/models/PAI/Z-Image-Turbo-Fun-Controlnet-Union/resolve/master/Z-Image-Turbo-Fun-Controlnet-Union.safetensors",
+                            "sha256": "86c085c0d7853f12ce5183499934b54d08371c60f549c5a6b20615cd23989388"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c3/e8/64/c3e864f0380d445fc4a19e15e2a84896"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,119 @@
+.instance-directories {
+  container-type: inline-size;
+}
+.instance-directories h2 {
+  margin-bottom: 14px;
+  font-size: 18px;
+}
+.instance-paths,
+.instance-runtime-fields {
+  display: grid;
+  margin: 0;
+}
+.instance-paths {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 22px;
+}
+.instance-path {
+  position: relative;
+  min-width: 0;
+  padding: 12px 34px 12px 0;
+}
+.instance-path.root {
+  grid-column: 1 / -1;
+  margin-bottom: 3px;
+  padding-right: 40px;
+}
+.instance-path dt {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 550;
+}
+.instance-path dt svg {
+  color: var(--muted);
+}
+.instance-path dd,
+.instance-runtime-fields dd {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+.instance-path code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  user-select: all;
+}
+.instance-path dd .field-help {
+  display: block;
+}
+.instance-path .icon-button {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+}
+.instance-path.root .icon-button {
+  right: 0;
+}
+.instance-path .copied {
+  color: var(--success-ink);
+}
+.instance-runtime {
+  margin-top: 32px;
+}
+.instance-runtime-fields {
+  grid-template-columns: repeat(auto-fit, minmax(min(134px, 100%), 1fr));
+  gap: 13px 16px;
+}
+.instance-runtime-fields dt,
+.instance-runtime-device span {
+  color: var(--muted);
+  font-size: 12px;
+}
+.instance-runtime-fields dd,
+.instance-runtime-device strong {
+  font-size: 13px;
+  font-weight: 550;
+}
+.instance-runtime-device {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 4px 0;
+}
+.instance-runtime-device > svg {
+  color: var(--muted);
+}
+.instance-runtime-device > div {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@container (max-width: 460px) {
+  .instance-paths {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.launch-args {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+.launch-args code {
+  max-width: 100%;
+  padding: 4px 7px;
+  border-radius: 5px;
+  background: var(--surface);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}

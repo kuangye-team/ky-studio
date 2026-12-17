@@ -1,0 +1,541 @@
+{
+  "bernini-r": {
+    "series": "bernini-r",
+    "model_parameters": "14B",
+    "operation": "edit_video",
+    "weights": {"set": "bernini-r", "parameter_sets": {"1.3B": "bernini-r-1.3b"}, "bind": {"high_noise": [["270", "unet_name"]], "low_noise": [["272", "unet_name"]]}},
+    "files": {
+      "text_encoders:umt5-xxl:int8_convrot": [["264", "clip_name"]],
+      "vae:wan2.1-vae:bf16": [["265", "vae_name"]],
+      "loras:lightx2v-t2v-cfg-step-distill-v2-lora-rank64:14b:bf16": [["271", "lora_name"], ["266", "lora_name"]]
+    },
+    "inputs": [{"node": "47", "kind": "video", "role": "source_video", "label": "Original video"}],
+    "prompt": [["284", "string_b"]],
+    "parameters": {"seed": {"bind": [["275", "noise_seed"]], "default": -1}, "negative_prompt": {"bind": [["267", "text"]]}},
+    "video_input": {"clip_source": "47", "source_resize": "50"}
+  },
+  "bernini-r-erase": {
+    "template": "bernini-r",
+    "operation": "erase",
+    "prompt_template": "Remove the specified object throughout the clip. {prompt} Reconstruct the background and preserve other objects, motion and framing.",
+    "hint": "Describe what to remove, where it is and what should appear behind it."
+  },
+  "bernini-r-replace": {
+    "series": "bernini-r",
+    "model_parameters": "14B",
+    "operation": "replace_subject",
+    "weights": {"set": "bernini-r", "parameter_sets": {"1.3B": "bernini-r-1.3b"}, "bind": {"high_noise": [["270", "unet_name"]], "low_noise": [["272", "unet_name"]]}},
+    "files": {
+      "text_encoders:umt5-xxl:int8_convrot": [["264", "clip_name"]],
+      "vae:wan2.1-vae:bf16": [["265", "vae_name"]],
+      "loras:lightx2v-t2v-cfg-step-distill-v2-lora-rank64:14b:bf16": [["271", "lora_name"], ["266", "lora_name"]]
+    },
+    "inputs": [
+      {"node": "47", "kind": "video", "role": "source_video", "label": "Original video"},
+      {"node": "104", "kind": "image", "role": "subject_reference", "label": "New subject"}
+    ],
+    "prompt": [["284", "string_b"]],
+    "parameters": {"seed": {"bind": [["275", "noise_seed"]], "default": -1}, "negative_prompt": {"bind": [["267", "text"]]}},
+    "video_input": {"clip_source": "47", "source_resize": "50"},
+    "prompt_template": "Replace the specified subject with the one in image0. {prompt} Follow its original path, scale, lighting and shadows.",
+    "hint": "Add a picture of the new subject and describe what to replace."
+  },
+  "bernini-r-outfit": {
+    "template": "bernini-r-replace",
+    "operation": "change_outfit",
+    "prompt_template": "Dress the specified person in the clothing from image0. {prompt} Preserve their face, build, gestures and surroundings.",
+    "hint": "Add a picture of the outfit and describe who should wear it.",
+    "inputs": [
+      {"node": "47", "kind": "video", "role": "source_video", "label": "Original video"},
+      {"node": "104", "kind": "image", "role": "outfit_reference", "label": "Outfit reference"}
+    ]
+  },
+  "wan2.2-animate-replace": {
+    "series": "wan2.2-animate",
+    "model_parameters": "14B",
+    "operation": "replace_subject",
+    "weights": {"set": "wan2.2-animate", "bind": {"main": [["17", "unet_name"]]}},
+    "files": {
+      "text_encoders:umt5-xxl:int8_convrot": [["11", "clip_name"]],
+      "clip_vision:clip-vision-h:f16": [["14", "clip_name"]],
+      "vae:wan-2-1-vae:bf16": [["16", "vae_name"]],
+      "loras:wananimate-relight-lora:f16": [["18", "lora_name"]],
+      "loras:lightx2v-i2v-480p-cfg-step-distill-rank64:14b:bf16": [["19", "lora_name"]],
+      "checkpoints:sam3-1-multiplex:f16": [["21", "ckpt_name"]],
+      "checkpoints:sdpose-wholebody:f16": [["30", "ckpt_name"]]
+    },
+    "inputs": [
+      {"node": "1", "kind": "video", "role": "source_video", "label": "Original video"},
+      {"node": "2", "kind": "image", "role": "subject_reference", "label": "Character image"}
+    ],
+    "prompt": [["12", "text"]],
+    "parameters": {"seed": {"bind": [["41", "seed"]], "default": -1}},
+    "video_input": {"clip_crop": "3", "source_resize": "5"}
+  },
+  "scail-2-replace": {
+    "series": "scail-2",
+    "model_parameters": "14B",
+    "operation": "replace_subject",
+    "weights": {"set": "scail-2", "bind": {"main": [["17", "unet_name"]]}},
+    "files": {
+      "text_encoders:umt5-xxl:scaled_fp8": [["11", "clip_name"]],
+      "clip_vision:clip-vision-h:f16": [["14", "clip_name"]],
+      "vae:wan2.1-vae:bf16": [["16", "vae_name"]],
+      "loras:wan2.1-scail-2-dpo:bf16": [["18", "lora_name"]],
+      "loras:lightx2v-i2v-480p-cfg-step-distill-rank64:14b:bf16": [["19", "lora_name"]],
+      "checkpoints:sam3-1-multiplex:f16": [["21", "ckpt_name"]]
+    },
+    "inputs": [
+      {"node": "1", "kind": "video", "role": "source_video", "label": "Original video"},
+      {"node": "2", "kind": "image", "role": "subject_reference", "label": "Character image"}
+    ],
+    "prompt": [["12", "text"]],
+    "parameters": {"seed": {"bind": [["41", "seed"]], "default": -1}},
+    "video_input": {"clip_crop": "3", "source_resize": "5"}
+  },
+  "ltx-2.3-outfit": {
+    "series": "ltx-2.3",
+    "model_name": "LTX-2.3 Distilled",
+    "model_parameters": "22B",
+    "operation": "change_outfit",
+    "video_input": {"source_resize": "scale"},
+    "weights": {"set": "ltx-2.3-distilled", "bind": {"main": [["model", "ckpt_name"], ["audio_vae", "ckpt_name"], ["encoder", "ckpt_name"]]}},
+    "files": {
+      "text_encoders:gemma-3-it:12b:nvfp4": [["encoder", "text_encoder"]],
+      "loras:ltx-2.3-ic-lora-in-outpainting-0.9:22b:bf16": [["inpaint", "lora_name"]]
+    },
+    "inputs": [{"node": "original", "kind": "video", "role": "source_video", "label": "Original video"}],
+    "prompt": [["prompt", "text"]],
+    "tracked_fill": true,
+    "parameters": {
+      "duration": {"bind": [["clip", "duration"]]},
+      "seed": {"bind": [["noise", "noise_seed"]], "default": -1},
+      "target": {"bind": [["target", "text"]], "default": "", "required": true}
+    },
+    "hint": "Name the clothing to change, then describe the new garment and how it moves.",
+    "placeholder": "Describe the new fabric, color and fit.",
+    "prompt_template": "{prompt} The fabric bends and folds naturally with the wearer throughout the shot.",
+    "documentation": "https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-In-Outpainting"
+  },
+  "ltx-2.3-erase": {
+    "template": "ltx-2.3-outfit",
+    "operation": "erase",
+    "parameters": {"duration": {"bind": [["clip", "duration"]]}, "seed": {"bind": [["noise", "noise_seed"]], "default": -1}},
+    "hint": "Start with what to remove, then describe what should appear behind it. Put the object in quotes for a precise match.",
+    "placeholder": "Remove the traffic cone and continue the paving stones behind it.",
+    "prompt_template": "{prompt} Continuous background texture, steady lighting and the original camera motion.",
+    "erase_target": ["target", "text"]
+  },
+  "ltx-2.5-outfit": {
+    "series": "ltx-2.5",
+    "model_parameters": "22B",
+    "operation": "change_outfit",
+    "video_input": {"source_resize": "scale"},
+    "weights": {"set": "ltx-2.5-distilled", "bind": {"main": [["model", "unet_name"]]}},
+    "files": {
+      "text_encoders:gemma4-with-proj-ltx-2-5:12b:int8_convrot": [["encoder", "clip_name"]],
+      "vae:ltx-2.5-video-vae:bf16": [["video_vae", "vae_name"]],
+      "vae:ltx-2.5-audio-vae:bf16": [["audio_vae", "vae_name"]],
+      "loras:ltx-2.3-ic-lora-in-outpainting-0.9:22b:bf16": [["inpaint", "lora_name"]]
+    },
+    "inputs": [{"node": "original", "kind": "video", "role": "source_video", "label": "Original video"}],
+    "prompt": [["prompt", "text"]],
+    "tracked_fill": true,
+    "parameters": {
+      "duration": {"bind": [["clip", "duration"]]},
+      "seed": {"bind": [["noise", "noise_seed"]], "default": -1},
+      "target": {"bind": [["target", "text"]], "default": "", "required": true}
+    },
+    "hint": "Name the clothing to change, then describe the new garment and how it moves.",
+    "placeholder": "Describe the new fabric, color and fit.",
+    "prompt_template": "{prompt} The fabric bends and folds naturally with the wearer throughout the shot.",
+    "documentation": "https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-In-Outpainting"
+  },
+  "ltx-2.5-erase": {
+    "template": "ltx-2.5-outfit",
+    "operation": "erase",
+    "parameters": {"duration": {"bind": [["clip", "duration"]]}, "seed": {"bind": [["noise", "noise_seed"]], "default": -1}},
+    "hint": "Start with what to remove, then describe what should appear behind it. Put the object in quotes for a precise match.",
+    "placeholder": "Remove the traffic cone and continue the paving stones behind it.",
+    "prompt_template": "{prompt} Continuous background texture, steady lighting and the original camera motion.",
+    "erase_target": ["target", "text"]
+  },
+  "ltx-2.5-replace": {
+    "graph_mode": "r2v",
+    "template": "ltx-2.5-move",
+    "series": "ltx-2.5",
+    "model_parameters": "22B",
+    "operation": "replace_subject",
+    "weights": {"set": "ltx-2.5-distilled", "bind": {"main": [["40", "unet_name"]]}},
+    "files": {
+      "text_encoders:gemma4-with-proj-ltx-2-5:12b:int8_convrot": [["3", "clip_name"]],
+      "vae:ltx-2.5-video-vae:bf16": [["43", "vae_name"]],
+      "vae:ltx-2.5-audio-vae:bf16": [["44", "vae_name"]],
+      "loras:ltx-2.3-ic-lora-union-control-ref0.5:22b:bf16": [["41", "lora_name"]],
+      "checkpoints:sdpose-wholebody:f16": [["25", "ckpt_name"]],
+      "checkpoints:sam3-1-multiplex:f16": [["sam", "ckpt_name"]],
+      "loras:ltx-2.3-ic-lora-in-outpainting-0.9:22b:bf16": [["repair_model", "lora_name"]]
+    },
+    "inputs": [
+      {"node": "12", "kind": "video", "role": "source_video", "label": "Original video"},
+      {"node": "start", "kind": "image", "role": "subject_reference", "label": "Character image"}
+    ],
+    "prompt": [["4", "text"]],
+    "parameters": {"duration": {"bind": [["20", "duration"]], "min": 0, "step": 1}, "seed": {"bind": [["63", "noise_seed"], ["repair_sample", "noise_seed"]], "default": -1}},
+    "hint": "Use a clip with one person and a full-body photo in a similar pose. Tracking and background repair take extra time. Original audio is kept.",
+    "video_input": {"source_resize": "11"},
+    "documentation": "https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-In-Outpainting",
+    "placeholder": "Describe the new character, clothing and movement.",
+    "layout": {
+      "omit_nodes": ["13", "22", "sound"],
+      "inputs": {
+        "11": {"image": ["21", 0]},
+        "23": {"image": ["11", 0]},
+        "26": {"image": ["11", 0]},
+        "38": {"images": ["finish", 0], "audio": ["21", 1]},
+        "76": {"filename_prefix": "v2v/ltx-2.5-replace"}
+      },
+      "nodes": {
+        "sam": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": "sam3.1_multiplex_fp16.safetensors"}},
+        "person": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["sam", 1], "text": "person"}},
+        "original_track": {"class_type": "SAM3_VideoTrack", "inputs": {"images": ["11", 0], "model": ["sam", 0], "conditioning": ["person", 0], "detection_threshold": 0.5, "max_objects": 1, "detect_interval": 1}},
+        "original_mask": {"class_type": "SAM3_TrackToMask", "inputs": {"track_data": ["original_track", 0], "object_indices": "0"}},
+        "original_edge": {"class_type": "GrowMask", "inputs": {"mask": ["original_mask", 0], "expand": 10, "tapered_corners": true}},
+        "original_rgb": {"class_type": "MaskToImage", "inputs": {"mask": ["original_edge", 0]}},
+        "original_blur": {"class_type": "ImageBlur", "inputs": {"image": ["original_rgb", 0], "blur_radius": 4, "sigma": 1.6}},
+        "original_matte": {"class_type": "ImageToMask", "inputs": {"image": ["original_blur", 0], "channel": "red"}},
+        "key": {"class_type": "EmptyImage", "inputs": {"width": ["14", 0], "height": ["14", 1], "batch_size": 1, "color": 6749952}},
+        "keyed": {"class_type": "ImageCompositeMasked", "inputs": {"destination": ["11", 0], "source": ["key", 0], "mask": ["original_edge", 0], "x": 0, "y": 0, "resize_source": false}},
+        "last": {"class_type": "ImageFromBatch", "inputs": {"image": ["keyed", 0], "batch_index": -1, "length": 1}},
+        "hold": {"class_type": "RepeatImageBatch", "inputs": {"image": ["last", 0], "amount": 8}},
+        "padded": {"class_type": "BatchImagesNode", "inputs": {"images.image0": ["keyed", 0], "images.image1": ["hold", 0]}},
+        "repair_clip": {"class_type": "ImageFromBatch", "inputs": {"image": ["padded", 0], "batch_index": 0, "length": ["24", 1]}},
+        "repair_model": {"class_type": "LoraLoaderModelOnly", "inputs": {"model": ["40", 0], "lora_name": "ltx-2.3-22b-ic-lora-in-outpainting-0.9.safetensors", "strength_model": 1}},
+        "backdrop": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["3", 0], "text": "Continue the background behind the performer. Keep the surrounding textures, perspective, lighting and camera motion consistent."}},
+        "repair_timing": {"class_type": "LTXVConditioning", "inputs": {"positive": ["backdrop", 0], "negative": ["backdrop", 0], "frame_rate": ["21", 2]}},
+        "repair_guide": {"class_type": "LTXVAddGuide", "inputs": {"positive": ["repair_timing", 0], "negative": ["repair_timing", 1], "latent": ["47", 0], "image": ["repair_clip", 0], "vae": ["43", 0], "frame_idx": 0, "strength": 1}},
+        "repair_pair": {"class_type": "LTXVConcatAVLatent", "inputs": {"video_latent": ["repair_guide", 2], "audio_latent": ["48", 0]}},
+        "repair_sample": {"class_type": "SamplerCustom", "inputs": {"model": ["repair_model", 0], "cfg": 1, "positive": ["repair_guide", 0], "negative": ["repair_guide", 1], "sampler": ["61", 0], "sigmas": ["62", 0], "add_noise": true, "noise_seed": 704193, "latent_image": ["repair_pair", 0]}},
+        "repair_video": {"class_type": "LTXVSeparateAVLatent", "inputs": {"av_latent": ["repair_sample", 0]}},
+        "repair_crop": {"class_type": "LTXVCropGuides", "inputs": {"positive": ["repair_guide", 0], "negative": ["repair_guide", 1], "latent": ["repair_video", 0]}},
+        "repair_decode": {"class_type": "VAEDecodeTiled", "inputs": {"samples": ["repair_crop", 2], "vae": ["43", 0], "tile_size": 512, "overlap": 64, "temporal_size": 64, "temporal_overlap": 16}},
+        "repair_trim": {"class_type": "ImageFromBatch", "inputs": {"image": ["repair_decode", 0], "batch_index": 0, "length": ["23", 2]}},
+        "background": {"class_type": "ImageCompositeMasked", "inputs": {"destination": ["11", 0], "source": ["repair_trim", 0], "mask": ["original_matte", 0], "x": 0, "y": 0, "resize_source": false}},
+        "actor_track": {"class_type": "SAM3_VideoTrack", "inputs": {"images": ["73", 0], "model": ["sam", 0], "conditioning": ["person", 0], "detection_threshold": 0.5, "max_objects": 1, "detect_interval": 1}},
+        "actor_mask": {"class_type": "SAM3_TrackToMask", "inputs": {"track_data": ["actor_track", 0], "object_indices": "0"}},
+        "actor_edge": {"class_type": "GrowMask", "inputs": {"mask": ["actor_mask", 0], "expand": 1, "tapered_corners": true}},
+        "actor_rgb": {"class_type": "MaskToImage", "inputs": {"mask": ["actor_edge", 0]}},
+        "actor_blur": {"class_type": "ImageBlur", "inputs": {"image": ["actor_rgb", 0], "blur_radius": 4, "sigma": 1.6}},
+        "actor_matte": {"class_type": "ImageToMask", "inputs": {"image": ["actor_blur", 0], "channel": "red"}},
+        "finish": {"class_type": "ImageCompositeMasked", "inputs": {"destination": ["background", 0], "source": ["73", 0], "mask": ["actor_matte", 0], "x": 0, "y": 0, "resize_source": false}}
+      }
+    }
+  },
+  "ltx-2.5-restore": {
+    "template": "ltx-2.5-deblur",
+    "operation": "restore",
+    "documentation": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Restore",
+    "prompt_template": "Restore this archive footage of {prompt} with natural color, clear textures and consistent light. Remove scratches, dirt, flicker and compression damage. Preserve original movement and period details.",
+    "hint": "Describe the footage and any damage. Mention if it is out of focus.",
+    "placeholder": "For example, a family picnic with scratches and faded colors.",
+    "layout": {
+      "replace_files": {"loras:ltx-2.5-ic-lora-deblur-0.9:22b:bf16": "loras:ltx-2.5-ic-lora-restore-1.0:22b:bf16"},
+      "inputs": {"39": {"filename_prefix": "v2v/ltx-2.5-restore"}}
+    },
+    "repair_type": "Damaged footage"
+  },
+  "ltx-2.5-deblur": {
+    "series": "ltx-2.5",
+    "model_parameters": "22B",
+    "operation": "restore",
+    "weights": {"set": "ltx-2.5-distilled", "bind": {"main": [["3", "unet_name"]]}},
+    "files": {
+      "text_encoders:gemma4-with-proj-ltx-2-5:12b:int8_convrot": [["4", "clip_name"]],
+      "vae:ltx-2.5-video-vae:bf16": [["5", "vae_name"]],
+      "vae:ltx-2.5-audio-vae:bf16": [["6", "vae_name"]],
+      "loras:ltx-2.5-ic-lora-deblur-0.9:22b:bf16": [["10", "lora_name"]]
+    },
+    "inputs": [{"node": "12", "kind": "video", "role": "source_video", "label": "Original video"}],
+    "prompt": [["7", "text"]],
+    "parameters": {"duration": {"bind": [["13", "duration"]], "min": 0, "step": 1}, "seed": {"bind": [["30", "noise_seed"]], "default": -1}},
+    "hint": "Describe the footage and any damage. Mention if it is out of focus.",
+    "documentation": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Deblur",
+    "optional_prompt": true,
+    "prompt_template": "Reference shows {prompt} with defocused edges and soft detail. Edited shows the same view in precise focus. DEBLUR {prompt}. Keep all subjects, motion and framing unchanged.",
+    "prompt_default": "the original scene",
+    "placeholder": "For example, a family picnic with scratches and faded colors.",
+    "repair_type": "Out of focus"
+  },
+  "minimax-h3-fast-extend": {
+    "template": "minimax-h3-extend",
+    "model_name": "FastH3",
+    "model_parameters": "22B",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/minimax/minimax-h3-fastvideo",
+    "weights": {"set": "fasth3-8step-v2", "bind": {"main": [["model", "unet_name"]]}},
+    "prompt_template": "Continue the opening footage as one uninterrupted shot. Match the movement, lighting, camera and sound at the join. {prompt}",
+    "layout": {
+      "nodes": {
+        "shift": {"class_type": "MiniMaxH3SigmaShift", "inputs": {"shift_video": 10, "shift_audio": 3, "model": ["model", 0]}},
+        "attention": {"class_type": "BlockSparseAttention", "inputs": {"selection": "vsa", "selection.keep_percent": 10, "start_percent": 0.2, "end_percent": 1, "dense_blocks": "", "min_tokens": 12288, "extra_tokens": 256, "sink_conditioning": "exact_kv_and_rows", "verbose": false, "model": ["shift", 0]}}
+      },
+      "inputs": {
+        "guider": {"model": ["attention", 0]},
+        "schedule": {"model": ["attention", 0], "steps": 8},
+        "sampler": {"sampler_name": "res_multistep"},
+        "save": {"filename_prefix": "v2v/minimax-h3-fast-extend"}
+      }
+    }
+  },
+  "minimax-h3-fast-edit": {
+    "template": "minimax-h3-redraw",
+    "model_name": "FastH3 OmniRef",
+    "model_parameters": "22B",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/minimax/minimax-h3-fastvideo",
+    "weights": {"set": "fasth3-omniref-edit", "bind": {"main": [["model", "unet_name"]]}},
+    "operation": "edit_video",
+    "inputs": [
+      {"node": "original", "kind": "video", "role": "source_video", "label": "Original video"},
+      {
+        "node": "reference",
+        "kind": "image",
+        "role": "reference_image",
+        "label": "Reference image",
+        "prompt_prefix": "Match the new appearance to <Picture 1>. "
+      }
+    ],
+    "min_inputs": 1,
+    "prompt_template": "[video editing] Apply the requested changes to <Video 1>. {prompt} Preserve unaffected details, original action, framing and camera timing.",
+    "placeholder": "Describe the changes you want",
+    "hint": "Describe what to change and where. Add a reference image if you want to show the new look. The original sound is kept.",
+    "layout": {
+      "nodes": {"reference": {"class_type": "LoadImage", "inputs": {"image": "reference.png"}}},
+      "inputs": {"condition": {"ref_images.ref_image_0": ["reference", 0]}, "save": {"filename_prefix": "v2v/minimax-h3-fast-edit"}}
+    }
+  },
+  "minimax-h3-fast-swap": {
+    "template": "minimax-h3-redraw",
+    "model_name": "FastH3 OmniRef",
+    "model_parameters": "22B",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/minimax/minimax-h3-fastvideo",
+    "weights": {"set": "fasth3-omniref-edit", "bind": {"main": [["model", "unet_name"]]}},
+    "operation": "replace_subject",
+    "inputs": [
+      {"node": "original", "kind": "video", "role": "source_video", "label": "Original video"},
+      {"node": "reference", "kind": "image", "role": "subject_reference", "label": "Character image"}
+    ],
+    "prompt_template": "[video editing] Replace the specified person in <Video 1> with the character from <Picture 1>. {prompt}. Keep the original performance, camera, setting and other people. Maintain the new character's appearance throughout.",
+    "placeholder": "For example, replace the dancer on the left and keep her movements.",
+    "hint": "Add a photo of the new character and describe who to replace. The original sound is kept.",
+    "layout": {
+      "nodes": {"reference": {"class_type": "LoadImage", "inputs": {"image": "character.png"}}},
+      "inputs": {"condition": {"ref_images.ref_image_0": ["reference", 0]}, "save": {"filename_prefix": "v2v/minimax-h3-fast-swap"}}
+    }
+  },
+  "minimax-h3-redraw": {
+    "series": "minimax-h3",
+    "model_parameters": "20B",
+    "operation": "edit_video",
+    "weights": {"set": "minimax-h3-ref2va", "parameter_sets": {"33B": "minimax-h3-ref2va-33b"}, "bind": {"main": [["model", "unet_name"]]}},
+    "files": {
+      "vae:minimax-h3-video-vae:int8_convrot": [["vae", "vae_name"]],
+      "text_encoders:qwen3vl-minimax-h3:32b:nvfp4": [["text", "clip_name"]]
+    },
+    "inputs": [{"node": "original", "kind": "video", "role": "source_video", "label": "Original video"}],
+    "prompt": [["condition", "prompt"]],
+    "parameters": {
+      "duration": {"bind": [["clip", "duration"]], "min": 1, "max": 14, "step": 0.1},
+      "seed": {"bind": [["noise", "noise_seed"]], "default": -1}
+    },
+    "prompt_template": "[video editing] Apply this change to <Video 1>: {prompt}. Keep the original timing, action and camera movement.",
+    "hint": "Describe the new look. The edited clip keeps the original sound."
+  },
+  "minimax-h3-outfit": {
+    "template": "minimax-h3-redraw",
+    "operation": "change_outfit",
+    "inputs": [
+      {"node": "original", "kind": "video", "role": "source_video", "label": "Original video"},
+      {
+        "node": "outfit",
+        "kind": "image",
+        "role": "outfit_reference",
+        "label": "Outfit reference",
+        "prompt_prefix": "Use the clothing from <Picture 1>. "
+      }
+    ],
+    "min_inputs": 1,
+    "prompt_template": "[video editing] Change only the clothing in <Video 1>. {prompt} Keep faces, bodies, gestures and surroundings unchanged. Match folds, shadows and movement.",
+    "hint": "Describe the new clothes or add a picture of the outfit.",
+    "layout": {
+      "nodes": {"outfit": {"class_type": "LoadImage", "inputs": {"image": "outfit.png"}}},
+      "inputs": {"condition": {"ref_images.ref_image_0": ["outfit", 0]}, "save": {"filename_prefix": "v2v/minimax-h3-outfit"}}
+    }
+  },
+  "minimax-h3-fast-outfit": {
+    "template": "minimax-h3-redraw",
+    "operation": "change_outfit",
+    "inputs": [
+      {"node": "original", "kind": "video", "role": "source_video", "label": "Original video"},
+      {
+        "node": "outfit",
+        "kind": "image",
+        "role": "outfit_reference",
+        "label": "Outfit reference",
+        "prompt_prefix": "Use the clothing from <Picture 1>. "
+      }
+    ],
+    "min_inputs": 1,
+    "prompt_template": "[video editing] Change only the clothing in <Video 1>. {prompt} Keep faces, bodies, gestures and surroundings unchanged. Match folds, shadows and movement.",
+    "hint": "Describe the new clothes or add a picture of the outfit.",
+    "layout": {
+      "nodes": {"outfit": {"class_type": "LoadImage", "inputs": {"image": "outfit.png"}}},
+      "inputs": {"condition": {"ref_images.ref_image_0": ["outfit", 0]}, "save": {"filename_prefix": "v2v/minimax-h3-fast-outfit"}}
+    },
+    "model_name": "FastH3 OmniRef",
+    "model_parameters": "22B",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/minimax/minimax-h3-fastvideo",
+    "weights": {"set": "fasth3-omniref-edit", "bind": {"main": [["model", "unet_name"]]}}
+  },
+  "minimax-h3-replace": {
+    "template": "minimax-h3-redraw",
+    "operation": "replace_subject",
+    "inputs": [
+      {"node": "original", "kind": "video", "role": "source_video", "label": "Original video"},
+      {"node": "reference", "kind": "image", "role": "subject_reference", "label": "Character image"}
+    ],
+    "prompt_template": "[video editing] Replace the specified person in <Video 1> with the character from <Picture 1>. {prompt}. Keep the original performance, camera, setting and other people. Maintain the new character's appearance throughout.",
+    "placeholder": "For example, replace the dancer on the left and keep her movements.",
+    "hint": "Add a photo of the new character and describe who to replace. The original sound is kept.",
+    "layout": {
+      "nodes": {"reference": {"class_type": "LoadImage", "inputs": {"image": "character.png"}}},
+      "inputs": {"condition": {"ref_images.ref_image_0": ["reference", 0]}, "save": {"filename_prefix": "v2v/minimax-h3-replace"}}
+    }
+  },
+  "minimax-h3-erase": {
+    "series": "minimax-h3",
+    "model_parameters": "20B",
+    "operation": "erase",
+    "weights": {"set": "minimax-h3-ref2va", "parameter_sets": {"33B": "minimax-h3-ref2va-33b"}, "bind": {"main": [["model", "unet_name"]]}},
+    "files": {
+      "vae:minimax-h3-video-vae:int8_convrot": [["vae", "vae_name"]],
+      "text_encoders:qwen3vl-minimax-h3:32b:nvfp4": [["text", "clip_name"]],
+      "model_patches:minimax-h3-fun-controlnet-union-2:int8_convrot": [["patch", "name"]],
+      "checkpoints:sam3-1-multiplex:f16": [["sam", "ckpt_name"]]
+    },
+    "inputs": [{"node": "original", "kind": "video", "role": "source_video", "label": "Original video"}],
+    "prompt": [["condition", "prompt"]],
+    "parameters": {
+      "duration": {"bind": [["clip", "duration"]], "min": 1, "max": 14, "step": 0.1},
+      "seed": {"bind": [["noise", "noise_seed"]], "default": -1},
+      "strength": {"bind": [["control", "strength"]], "min": 0.1, "max": 2, "step": 0.1}
+    },
+    "documentation": "https://huggingface.co/alibaba-pai/MiniMax-H3-Fun-Controlnet-Union-2.0",
+    "prompt_template": "[video editing] Remove the tracked object and its shadow from <Video 1>. {prompt} Reconstruct the revealed background consistently throughout the shot. Preserve everything else.",
+    "hint": "Start with what to remove, then describe what should appear behind it. Put the object in quotes for a precise match.",
+    "placeholder": "Remove the traffic cone and continue the paving stones behind it.",
+    "erase_target": ["person", "text"]
+  },
+  "minimax-h3-swap": {
+    "series": "minimax-h3",
+    "model_parameters": "33B",
+    "operation": "replace_subject",
+    "weights": {"set": "viggle-remake-swap", "parameter_sets": {"20B": "viggle-remake-swap-20b"}, "bind": {"main": [["model", "unet_name"]], "adapter": [["adapter", "lora_name"]]}},
+    "files": {
+      "vae:minimax-h3-video-vae:int8_convrot": [["vae", "vae_name"]],
+      "text_encoders:qwen3vl-minimax-h3:32b:nvfp4": [["text", "clip_name"]],
+      "vae:minimax-h3-audio-vae:fp32": [["sound", "vae_name"]]
+    },
+    "inputs": [
+      {"node": "original", "kind": "video", "role": "source_video", "label": "Original video"},
+      {"node": "paint", "kind": "image", "role": "edited_frame", "label": "Edited frame"}
+    ],
+    "prompt": [["condition", "prompt"]],
+    "parameters": {
+      "duration": {"bind": [["clip", "duration"]], "min": 1, "max": 14, "step": 0.1},
+      "seed": {"bind": [["noise", "noise_seed"]], "default": -1},
+      "frame_time": {"bind": [["condition", "frame_time"]], "min": 0, "max": 14, "step": 0.01}
+    },
+    "model_name": "MiniMax H3 · Viggle Remake",
+    "documentation": "https://huggingface.co/Viggle/Viggle-Remake",
+    "hint": "Edit a frame from the original clip, upload it here and set its time. The clip keeps its original sound.",
+    "placeholder": "Describe the new character and clothing."
+  },
+  "minimax-h3-edit": {
+    "template": "minimax-h3-swap",
+    "operation": "edit_video",
+    "weights": {"set": "viggle-remake-edit", "parameter_sets": {"20B": "viggle-remake-edit-20b"}, "bind": {"main": [["model", "unet_name"]], "adapter": [["adapter", "lora_name"]]}},
+    "placeholder": "Describe the changes to objects, scenery or lighting.",
+    "layout": {"inputs": {"condition": {"mode": "edit"}, "save": {"filename_prefix": "v2v/minimax-h3-edit"}}}
+  },
+  "viggle-outfit": {
+    "template": "minimax-h3-swap",
+    "operation": "change_outfit",
+    "weights": {"set": "viggle-remake-edit", "parameter_sets": {"20B": "viggle-remake-edit-20b"}, "bind": {"main": [["model", "unet_name"]], "adapter": [["adapter", "lora_name"]]}},
+    "placeholder": "Describe the changes you want",
+    "layout": {"inputs": {"condition": {"mode": "edit"}, "save": {"filename_prefix": "v2v/viggle-outfit"}}},
+    "prompt_template": "Apply the painted outfit from <Picture 1> to the same person in <Video 1>. Preserve the face and body movement. {prompt}"
+  },
+  "viggle-erase": {
+    "template": "minimax-h3-swap",
+    "operation": "erase",
+    "weights": {"set": "viggle-remake-edit", "parameter_sets": {"20B": "viggle-remake-edit-20b"}, "bind": {"main": [["model", "unet_name"]], "adapter": [["adapter", "lora_name"]]}},
+    "placeholder": "Describe the changes you want",
+    "layout": {"inputs": {"condition": {"mode": "edit"}, "save": {"filename_prefix": "v2v/viggle-erase"}}},
+    "prompt_template": "Carry the removal shown in <Picture 1> through <Video 1>. Keep the revealed background continuous. {prompt}"
+  },
+  "minimax-h3-extend": {
+    "series": "minimax-h3",
+    "model_parameters": "20B",
+    "operation": "extend_video",
+    "weights": {"set": "minimax-h3-fl2va", "parameter_sets": {"33B": "minimax-h3-fl2va-33b"}, "bind": {"main": [["model", "unet_name"]]}},
+    "files": {
+      "vae:minimax-h3-video-vae:int8_convrot": [["vae", "vae_name"]],
+      "text_encoders:qwen3vl-minimax-h3:32b:nvfp4": [["text", "clip_name"]],
+      "vae:minimax-h3-audio-vae:fp32": [["sound", "vae_name"]]
+    },
+    "inputs": [{"node": "original", "kind": "video", "role": "source_video", "label": "Original video"}],
+    "prompt": [["condition", "prompt"]],
+    "parameters": {
+      "duration": {"bind": [["clip", "duration"]], "min": 0.5, "max": 10, "step": 0.1},
+      "seed": {"bind": [["noise", "noise_seed"]], "default": -1}
+    },
+    "placeholder": "Describe the action and sounds in the new footage.",
+    "hint": "Describe what happens next. The new scene is added to the end of your video."
+  },
+  "realesrgan-x2plus-upscale": {
+    "series": "realesrgan-x2plus",
+    "model_parameters": "Upscale 2×",
+    "operation": "upscale",
+    "hint": "The width and height will double.",
+    "files": {"upscale_models:realesrgan-x2plus:fp32": [["3", "model_name"]]},
+    "inputs": [{"node": "1", "kind": "video", "role": "source_video", "label": "Original video"}]
+  },
+  "ltx-2.5-upscale": {
+    "series": "ltx-2.5",
+    "model_parameters": "22B",
+    "operation": "upscale",
+    "hint": "The width and height will double.",
+    "weights": {"set": "ltx-2.5-distilled", "bind": {"main": [["14", "unet_name"]]}},
+    "files": {
+      "vae:ltx-2.5-video-vae-conv:bf16": [["10", "vae_name"]],
+      "latent_upscale_models:ltx-2.5-latent-spatial-upscaler-x2-1.0:bf16": [["12", "model_name"]],
+      "text_encoders:gemma4-with-proj-ltx-2-5:12b:int8_convrot": [["15", "clip_name"]]
+    },
+    "inputs": [{"node": "1", "kind": "video", "role": "source_video", "label": "Original video"}],
+    "parameters": {"seed": {"bind": [["20", "noise_seed"]], "default": -1}}
+  },
+  "hunyuan-video-1.5-upscale": {
+    "series": "hunyuan-video-1.5",
+    "model_parameters": "8.3B",
+    "operation": "upscale",
+    "hint": "The long edge will be 1920 pixels.",
+    "weights": {"set": "hunyuan-1080p-sr", "bind": {"main": [["111", "unet_name"]]}},
+    "files": {
+      "vae:hunyuanvideo15-vae:f16": [["10", "vae_name"]],
+      "text_encoders:qwen2.5-vl:7b:int8_convrot": [["11", "clip_name1"]],
+      "text_encoders:byt5-small-glyphxl:f16": [["11", "clip_name2"]],
+      "latent_upscale_models:hunyuanvideo15-latent-upsampler-1080p:bf16": [["108", "model_name"]]
+    },
+    "inputs": [{"node": "1", "kind": "video", "role": "source_video", "label": "Original video"}],
+    "parameters": {"seed": {"bind": [["133", "noise_seed"]], "default": -1}}
+  }
+}

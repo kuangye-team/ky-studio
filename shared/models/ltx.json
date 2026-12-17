@@ -1,0 +1,994 @@
+{
+    "models": [
+        {
+            "id": "checkpoints:ltx-2.3-dev:22b",
+            "family": "LTX",
+            "directory": "checkpoints",
+            "files": [
+                {
+                    "id": "checkpoints:ltx-2.3-dev:22b:bf16",
+                    "name": "ltx-2.3-22b-dev.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 46149344974,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.3",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.3/resolve/main/ltx-2.3-22b-dev.safetensors",
+                            "sha256": "7ab7225325bc403448ea84b6db2269811a880e5118cd2ee2b6282a93d585016f"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.3",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3/resolve/master/ltx-2.3-22b-dev.safetensors",
+                            "sha256": "7ab7225325bc403448ea84b6db2269811a880e5118cd2ee2b6282a93d585016f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/lightricks/ltx-2.3/ltx-2.3-22b-dev.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkpoints:ltx-2.3-dev:22b:fp8",
+                    "name": "ltx-2.3-22b-dev-fp8.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8",
+                    "size_bytes": 29145431166,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.3-fp8",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.3-fp8/resolve/main/ltx-2.3-22b-dev-fp8.safetensors",
+                            "sha256": "28606c5b5a06ce56f896d4dfcb20f212739e07a68fbe48e53638188449d26450"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.3-fp8",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3-fp8/resolve/master/ltx-2.3-22b-dev-fp8.safetensors",
+                            "sha256": "28606c5b5a06ce56f896d4dfcb20f212739e07a68fbe48e53638188449d26450"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/1a/46/a5/1a46a5f48a532e83f6528a61f784f589"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkpoints:ltx-2.3-dev:22b:nvfp4",
+                    "name": "ltx-2.3-22b-dev-nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 21701367310,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.3-nvfp4",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.3-nvfp4/resolve/56fc3df605829ba0661904440604cc69a54bd572/ltx-2.3-22b-dev-nvfp4.safetensors",
+                            "sha256": "9d0a66035d5eb9bd5d2b3bd5c1dd01cea1bdab4a0c6d3db6d62b12995741905f"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.3-nvfp4",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3-nvfp4/resolve/master/ltx-2.3-22b-dev-nvfp4.safetensors",
+                            "sha256": "9d0a66035d5eb9bd5d2b3bd5c1dd01cea1bdab4a0c6d3db6d62b12995741905f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/21/59/5f/21595f1e058fb276921fa8f85adebe93"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "checkpoints:ltx-2.3-distilled:22b",
+            "family": "LTX",
+            "directory": "checkpoints",
+            "files": [
+                {
+                    "id": "checkpoints:ltx-2.3-distilled:22b:bf16",
+                    "name": "ltx-2.3-22b-distilled.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 46149345038,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.3",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.3/resolve/main/ltx-2.3-22b-distilled.safetensors",
+                            "sha256": "14409a4d1337a8ded02fa87fb895b17a91ab2c6588f7cc3352e624ff18a689bf"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.3",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3/resolve/master/ltx-2.3-22b-distilled.safetensors",
+                            "sha256": "14409a4d1337a8ded02fa87fb895b17a91ab2c6588f7cc3352e624ff18a689bf"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/lightricks/ltx-2.3/ltx-2.3-22b-distilled.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkpoints:ltx-2.3-distilled:22b:fp8",
+                    "name": "ltx-2.3-22b-distilled-fp8.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8",
+                    "size_bytes": 29531884062,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.3-fp8",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.3-fp8/resolve/main/ltx-2.3-22b-distilled-fp8.safetensors",
+                            "sha256": "d9646b6f2d5c42d337b23671634c43bfeece6989644f51b4a3aa088465ccd3b2"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.3-fp8",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3-fp8/resolve/master/ltx-2.3-22b-distilled-fp8.safetensors",
+                            "sha256": "d9646b6f2d5c42d337b23671634c43bfeece6989644f51b4a3aa088465ccd3b2"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/f3/77/f2/f377f223fc7f15ee6fc129a0778ba54c"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkpoints:ltx-2.3-distilled:22b:nvfp4",
+                    "name": "ltx-2.3-22b-distilled-nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 19489121534,
+                    "sources": [
+                        {
+                            "project": "huggingface:ohsogol/LTX-2.3-NVFP4-checkpoints",
+                            "url": "https://huggingface.co/ohsogol/LTX-2.3-NVFP4-checkpoints/resolve/34777705a665e27e0412dcd5b311cacaaa97979d/ltx-2.3-22b-distilled-nvfp4.safetensors",
+                            "sha256": "a89b21358a0e87c4f85e0b8d90569e6dc753bec4a78d88f96f2f501b4d22eea8"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "diffusion_models:ltx-2.5-distilled-transformer:22b",
+            "family": "LTX",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:ltx-2.5-distilled-transformer:22b:bf16",
+                    "name": "ltx-2.5-22b-distilled-transformer-bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 42018190584,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/diffusion_models/ltx-2.5-22b-distilled-transformer-bf16.safetensors"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5/resolve/master/diffusion_models/ltx-2.5-22b-distilled-transformer-bf16.safetensors",
+                            "sha256": "31eb3cad89b9e54e99dd3baf286f70825ac4f6c660a70d9184d895be76d7bff4"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Lightricks/LTX-2.5/diffusion_models/ltx-2.5-22b-distilled-transformer-bf16.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ltx-2.5-distilled-transformer:22b:int8_convrot",
+                    "name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 21504034224,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5/resolve/master/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+                            "sha256": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Lightricks/LTX-2.5/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ltx-2.5-distilled-transformer:22b:q8_0",
+                    "name": "ltx-2.5-22b-distilled-transformer-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 22779620064,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/LTX-2.5-GGUF",
+                            "url": "https://huggingface.co/molbal/LTX-2.5-GGUF/resolve/879172c54c1fd2181eb4acfb4fe7181981a00b5a/diffusion_models/ltx-2.5-22b-distilled-transformer-Q8_0.gguf",
+                            "sha256": "ce8f259334f94d216f3c2cf9852dfc99b59144d17958402d1ad32f97b34b933c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ltx-2.5-distilled-transformer:22b:q8_cr",
+                    "name": "ltx-2.5-22b-distilled-transformer-Q8_CR.gguf",
+                    "format": "gguf",
+                    "spec": "q8_cr",
+                    "size_bytes": 21517225600,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/LTX-2.5-GGUF",
+                            "url": "https://huggingface.co/molbal/LTX-2.5-GGUF/resolve/879172c54c1fd2181eb4acfb4fe7181981a00b5a/diffusion_models/ltx-2.5-22b-distilled-transformer-Q8_CR.gguf",
+                            "sha256": "a9189a880d5ca74ef2f6776d1077339d4020af3f3c7a0acd786501640c7543cf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ltx-2.5-distilled-transformer:22b:nvfp4",
+                    "name": "ltx-2.5-22b-distilled-transformer-nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 18721548408,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/diffusion_models/ltx-2.5-22b-distilled-transformer-nvfp4.safetensors"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5/resolve/master/diffusion_models/ltx-2.5-22b-distilled-transformer-nvfp4.safetensors",
+                            "sha256": "4b94231e734c1950f8f6826cb8bd8715d94be5b3e04f8256ee060c5bc3886c30"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Lightricks/LTX-2.5/diffusion_models/ltx-2.5-22b-distilled-transformer-nvfp4.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ltx-2.5-distilled-transformer:22b:w4a8",
+                    "name": "LTX25-distilled-DiT-comfy-w4a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 12520362840,
+                    "sources": [
+                        {
+                            "project": "huggingface:joeygambino/LTX-2.5-Quantized",
+                            "url": "https://huggingface.co/joeygambino/LTX-2.5-Quantized/resolve/00f505424717d526f7b00f51c415de789c3f661c/LTX25-distilled-DiT-comfy-w4a8.safetensors",
+                            "sha256": "7f7c0fc3f3452932c8d9dad7fe851b5361b77d4f33d2fa7f9fa2976e27ca7776"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ltx-2.5-distilled-transformer:22b:q4_0",
+                    "name": "ltx-2.5-22b-distilled-transformer-Q4_0.gguf",
+                    "format": "gguf",
+                    "spec": "q4_0",
+                    "size_bytes": 12511961824,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/LTX-2.5-GGUF",
+                            "url": "https://huggingface.co/molbal/LTX-2.5-GGUF/resolve/879172c54c1fd2181eb4acfb4fe7181981a00b5a/diffusion_models/ltx-2.5-22b-distilled-transformer-Q4_0.gguf",
+                            "sha256": "a6d8759e99a25149ee51aaf399251502589de263d2009bfc01e428c443e11600"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ltx-2.5-distilled-transformer:22b:ud-q2_k_xl",
+                    "name": "ltx-2.5-22b-distilled-UD-Q2_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q2_k_xl",
+                    "size_bytes": 9500270976,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/LTX-2.5-GGUF",
+                            "url": "https://huggingface.co/unsloth/LTX-2.5-GGUF/resolve/ac3c540c6025903784336e99b2dc179385c4c3b7/distilled/ltx-2.5-22b-distilled-UD-Q2_K_XL.gguf",
+                            "sha256": "d6fdc7e117f1a9780bdbe15c898d63c12a7d747847f54b276b69a6be5ce3c57d"
+                        },
+                        {
+                            "project": "modelscope:unsloth/LTX-2.5-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/LTX-2.5-GGUF/resolve/master/distilled/ltx-2.5-22b-distilled-UD-Q2_K_XL.gguf",
+                            "sha256": "d6fdc7e117f1a9780bdbe15c898d63c12a7d747847f54b276b69a6be5ce3c57d"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "vae:ltx-2.5-audio-vae",
+            "family": "LTX",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:ltx-2.5-audio-vae:bf16",
+                    "name": "ltx-2.5-audio-vae-bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 364866540,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/vae/ltx-2.5-audio-vae-bf16.safetensors"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5/resolve/master/vae/ltx-2.5-audio-vae-bf16.safetensors",
+                            "sha256": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Lightricks/LTX-2.5/vae/ltx-2.5-audio-vae-bf16.safetensors"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:ltx-2.5-video-vae",
+            "family": "LTX",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:ltx-2.5-video-vae:bf16",
+                    "name": "ltx-2.5-video-vae-bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1472223346,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/vae/ltx-2.5-video-vae-bf16.safetensors"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5/resolve/master/vae/ltx-2.5-video-vae-bf16.safetensors",
+                            "sha256": "847e14ca7f3355debca0cea4eaa24ac0fbcdf0061da054ac89ca638a869ddba3"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Lightricks/LTX-2.5/vae/ltx-2.5-video-vae-bf16.safetensors"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:ltx-2.5-video-vae-conv",
+            "family": "LTX",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:ltx-2.5-video-vae-conv:bf16",
+                    "name": "ltx-2.5-video-vae-conv-bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1452269922,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5/resolve/master/vae/ltx-2.5-video-vae-conv-bf16.safetensors",
+                            "sha256": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Lightricks/LTX-2.5/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:ltx-2-3-distilled-1-1-lora-dynamic-fro09-avg-rank-111:22b",
+            "family": "LTX",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:ltx-2-3-distilled-1-1-lora-dynamic-fro09-avg-rank-111:22b:bf16",
+                    "name": "ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 2741024390,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ltx-2.3",
+                            "url": "https://huggingface.co/Comfy-Org/ltx-2.3/resolve/main/split_files/loras/ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors",
+                            "sha256": "31e0c0195fb841bf31af78e8b60858f489e87ddcea4a5239abc80943da65e3ac"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ltx-2.3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ltx-2.3/resolve/master/split_files/loras/ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors",
+                            "sha256": "31e0c0195fb841bf31af78e8b60858f489e87ddcea4a5239abc80943da65e3ac"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/fa/5f/f3/fa5ff35869f394faf0e2ffaa24e99287"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "loras:ltx-2.3-ic-lora-union-control-ref0.5:22b",
+            "family": "LTX",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:ltx-2.3-ic-lora-union-control-ref0.5:22b:bf16",
+                    "name": "ltx-2.3-22b-ic-lora-union-control-ref0.5.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 654465352,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control/resolve/main/ltx-2.3-22b-ic-lora-union-control-ref0.5.safetensors",
+                            "sha256": "a1b888a87f661d27f08b394ae559e8e1050be33900bcc36a5cdf659e48f88d18"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control/resolve/master/ltx-2.3-22b-ic-lora-union-control-ref0.5.safetensors",
+                            "sha256": "a1b888a87f661d27f08b394ae559e8e1050be33900bcc36a5cdf659e48f88d18"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/00/9e/0b/009e0bdca6f3896ae8c0c1c8bf7dab20"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "loras:ltx-2.3-id-lora-talkvid-3k",
+            "family": "LTX",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:ltx-2.3-id-lora-talkvid-3k:bf16",
+                    "name": "ltx-2.3-id-lora-talkvid-3k.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1157884304,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ltx-2.3",
+                            "url": "https://huggingface.co/Comfy-Org/ltx-2.3/resolve/main/split_files/loras/ltx-2.3-id-lora-talkvid-3k.safetensors",
+                            "sha256": "e5af73441743b4852f228b03e444888dff3da80d2666033af2367ab7bda6d8b9"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ltx-2.3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ltx-2.3/resolve/master/split_files/loras/ltx-2.3-id-lora-talkvid-3k.safetensors",
+                            "sha256": "e5af73441743b4852f228b03e444888dff3da80d2666033af2367ab7bda6d8b9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/ec/bc/e0/ecbce05087c76b0170ed477ca98f1c9c"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:ltx-2.5-ic-lora-deblur-0.9:22b",
+            "family": "LTX",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:ltx-2.5-ic-lora-deblur-0.9:22b:bf16",
+                    "name": "ltx-2.5-22b-ic-lora-deblur-0.9.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 906080571,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5-22b-IC-LoRA-Deblur",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Deblur/resolve/main/ltx-2.5-22b-ic-lora-deblur-0.9.safetensors",
+                            "sha256": "62dce32f671429c0ca98fdba997cabb9925fcfe79bbf788c5aa62a3a4c4a5a93"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5-22b-IC-LoRA-Deblur",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5-22b-IC-LoRA-Deblur/resolve/master/ltx-2.5-22b-ic-lora-deblur-0.9.safetensors",
+                            "sha256": "62dce32f671429c0ca98fdba997cabb9925fcfe79bbf788c5aa62a3a4c4a5a93"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "loras:ltx-2.5-ic-lora-restore-1.0:22b",
+            "family": "LTX",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:ltx-2.5-ic-lora-restore-1.0:22b:bf16",
+                    "name": "ltx-2.5-22b-ic-lora-restore-1.0.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1711643914,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5-22b-IC-LoRA-Restore",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Restore/resolve/main/ltx-2.5-22b-ic-lora-restore-1.0.safetensors",
+                            "sha256": "357728bc704b3f56e59c5f09cf0540ef3b3fb88a93bbd0b050dbfacd5e05c8b0"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5-22b-IC-LoRA-Restore",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5-22b-IC-LoRA-Restore/resolve/master/ltx-2.5-22b-ic-lora-restore-1.0.safetensors",
+                            "sha256": "357728bc704b3f56e59c5f09cf0540ef3b3fb88a93bbd0b050dbfacd5e05c8b0"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/1b/93/e3/1b93e37c17d8dbc7aa1025bcdbddbd91"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "loras:ltx-2.3-ic-lora-in-outpainting-0.9:22b",
+            "family": "LTX",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:ltx-2.3-ic-lora-in-outpainting-0.9:22b:bf16",
+                    "name": "ltx-2.3-22b-ic-lora-in-outpainting-0.9.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1308778338,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.3-22b-IC-LoRA-In-Outpainting",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-In-Outpainting/resolve/main/ltx-2.3-22b-ic-lora-in-outpainting-0.9.safetensors",
+                            "sha256": "73dd0841c0d4f0eb26fb1f017781b841b2752021944ac5ecefe57917f6dae6b5"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.3-22b-IC-LoRA-In-Outpainting",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3-22b-IC-LoRA-In-Outpainting/resolve/master/ltx-2.3-22b-ic-lora-in-outpainting-0.9.safetensors",
+                            "sha256": "73dd0841c0d4f0eb26fb1f017781b841b2752021944ac5ecefe57917f6dae6b5"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/bd/b3/f5/bdb3f59e557b6668b5d1efc5f5e7cc96"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "loras:ltx-2.5-ic-lora-ingredients-0.9:22b",
+            "family": "LTX",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:ltx-2.5-ic-lora-ingredients-0.9:22b:bf16",
+                    "name": "ltx-2.5-22b-ic-lora-ingredients-0.9.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1308787472,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5-22b-IC-LoRA-Ingredients",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Ingredients/resolve/main/ltx-2.5-22b-ic-lora-ingredients-0.9.safetensors",
+                            "sha256": "ff873a5beada3c579a8137c7c53343916f78bcc9a529ba910143073fe8715e95"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5-22b-IC-LoRA-Ingredients",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5-22b-IC-LoRA-Ingredients/resolve/master/ltx-2.5-22b-ic-lora-ingredients-0.9.safetensors",
+                            "sha256": "ff873a5beada3c579a8137c7c53343916f78bcc9a529ba910143073fe8715e95"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/ce/4d/c2/ce4dc25502a173ea4f7ab5de1de103d5"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "loras:ltx-2.5-ic-lora-pixel-spatial-upscaler-x2-1.0:22b",
+            "family": "LTX",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:ltx-2.5-ic-lora-pixel-spatial-upscaler-x2-1.0:22b:bf16",
+                    "name": "ltx-2.5-22b-ic-lora-pixel-spatial-upscaler-x2-1.0.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 327322640,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler/resolve/main/ltx-2.5-22b-ic-lora-pixel-spatial-upscaler-x2-1.0.safetensors"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5-22b-IC-LoRA-Pixel-Spatial-Upscaler/resolve/master/ltx-2.5-22b-ic-lora-pixel-spatial-upscaler-x2-1.0.safetensors",
+                            "sha256": "984851b769ea2bcb4c9e0a239a7676239e42c6a6001ddc69943b41ff0b283c1d"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/e2/38/aa/e238aa98e24e8ef76fef626995bffac4"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "latent_upscale_models:ltx-2.5-latent-spatial-upscaler-x2-1.0",
+            "family": "LTX",
+            "directory": "latent_upscale_models",
+            "files": [
+                {
+                    "id": "latent_upscale_models:ltx-2.5-latent-spatial-upscaler-x2-1.0:bf16",
+                    "name": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 995778752,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5/resolve/master/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+                            "sha256": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Lightricks/LTX-2.5/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "latent_upscale_models:ltx-2.5-latent-temporal-upscaler-x2-1.0",
+            "family": "LTX",
+            "directory": "latent_upscale_models",
+            "files": [
+                {
+                    "id": "latent_upscale_models:ltx-2.5-latent-temporal-upscaler-x2-1.0:bf16",
+                    "name": "ltx-2.5-latent-temporal-upscaler-x2-bf16-1.0.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 261944000,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/latent_upscale_models/ltx-2.5-latent-temporal-upscaler-x2-bf16-1.0.safetensors"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5/resolve/master/latent_upscale_models/ltx-2.5-latent-temporal-upscaler-x2-bf16-1.0.safetensors",
+                            "sha256": "2bc3300f2b3c3c1834d72164fbf13a3b9fd73e5a741e8a2c3f4035f89a75c3fe"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Lightricks/LTX-2.5/latent_upscale_models/ltx-2.5-latent-temporal-upscaler-x2-bf16-1.0.safetensors"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "latent_upscale_models:ltx-2.3-spatial-upscaler-x2-1.1",
+            "family": "LTX",
+            "directory": "latent_upscale_models",
+            "files": [
+                {
+                    "id": "latent_upscale_models:ltx-2.3-spatial-upscaler-x2-1.1:bf16",
+                    "name": "ltx-2.3-spatial-upscaler-x2-1.1.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 995743560,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.3",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.3/resolve/main/ltx-2.3-spatial-upscaler-x2-1.1.safetensors",
+                            "sha256": "5f416311fa8172b65af67530758964708d29a317b830d689a51143b7f91913ed"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.3",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.3/resolve/master/ltx-2.3-spatial-upscaler-x2-1.1.safetensors",
+                            "sha256": "5f416311fa8172b65af67530758964708d29a317b830d689a51143b7f91913ed"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/lightricks/ltx-2.3/ltx-2.3-spatial-upscaler-x2-1.1.safetensors"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:ltx-2.3-dev:22b",
+            "family": "LTX",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:ltx-2.3-dev:22b:int8_convrot",
+                    "name": "ltx-2.3-22b-dev_transformer_only_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 21505993064,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/LTX2.3_comfy",
+                            "url": "https://huggingface.co/Kijai/LTX2.3_comfy/resolve/6d980fde0d330f2fed6ff8dfdfddb06d88a004e5/diffusion_models/ltx-2.3-22b-dev_transformer_only_int8_convrot.safetensors",
+                            "sha256": "6f4b86bd840cb83179e9021306a63119c3b4e664248292c4103613a2d4a4484c"
+                        },
+                        {
+                            "project": "modelscope:Kijai/LTX2.3_comfy",
+                            "url": "https://modelscope.cn/models/Kijai/LTX2.3_comfy/resolve/master/diffusion_models/ltx-2.3-22b-dev_transformer_only_int8_convrot.safetensors",
+                            "sha256": "6f4b86bd840cb83179e9021306a63119c3b4e664248292c4103613a2d4a4484c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ltx-2.3-dev:22b:q4_k_m",
+                    "name": "ltx-2.3-22b-dev-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 14326856736,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/LTX-2.3-GGUF",
+                            "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/96e8ed4925ead3db9ff4d0084f165ef6a74f28d0/ltx-2.3-22b-dev-Q4_K_M.gguf",
+                            "sha256": "e053e3d7827f3a69ecd00e55395d3a8f8616ab10d3a394e8d2b65ae204d490e0"
+                        },
+                        {
+                            "project": "modelscope:unsloth/LTX-2.3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/LTX-2.3-GGUF/resolve/master/ltx-2.3-22b-dev-Q4_K_M.gguf",
+                            "sha256": "e053e3d7827f3a69ecd00e55395d3a8f8616ab10d3a394e8d2b65ae204d490e0"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/dc/fd/10/dcfd10b82cbfdd118b840dca3fee9aa9"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ltx-2.3-dev:22b:q2_k",
+                    "name": "ltx-2.3-22b-dev-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 8275987488,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/LTX-2.3-GGUF",
+                            "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/96e8ed4925ead3db9ff4d0084f165ef6a74f28d0/ltx-2.3-22b-dev-Q2_K.gguf",
+                            "sha256": "67c2b4981eef1c29d10139327f469e746ae224c540f44391e8a787e4890caa28"
+                        },
+                        {
+                            "project": "modelscope:unsloth/LTX-2.3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/LTX-2.3-GGUF/resolve/master/ltx-2.3-22b-dev-Q2_K.gguf",
+                            "sha256": "67c2b4981eef1c29d10139327f469e746ae224c540f44391e8a787e4890caa28"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "vae:ltx-2.3-dev-audio-vae",
+            "family": "LTX",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:ltx-2.3-dev-audio-vae:bf16",
+                    "name": "ltx-2.3-22b-dev_audio_vae.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 364853140,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/LTX-2.3-GGUF",
+                            "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/96e8ed4925ead3db9ff4d0084f165ef6a74f28d0/vae/ltx-2.3-22b-dev_audio_vae.safetensors",
+                            "sha256": "d7711812d9387ce940c2cd5d65a4f5a1e57bf6087cf618d89b56dd3c722c4dea"
+                        },
+                        {
+                            "project": "modelscope:unsloth/LTX-2.3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/LTX-2.3-GGUF/resolve/master/vae/ltx-2.3-22b-dev_audio_vae.safetensors",
+                            "sha256": "d7711812d9387ce940c2cd5d65a4f5a1e57bf6087cf618d89b56dd3c722c4dea"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:ltx-2.3-dev-video-vae",
+            "family": "LTX",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:ltx-2.3-dev-video-vae:bf16",
+                    "name": "ltx-2.3-22b-dev_video_vae.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1452256522,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/LTX-2.3-GGUF",
+                            "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/96e8ed4925ead3db9ff4d0084f165ef6a74f28d0/vae/ltx-2.3-22b-dev_video_vae.safetensors",
+                            "sha256": "8732bb70cf4343541815f45c9f90f5ff0519d679bd63483afc27bf79a08d3f4e"
+                        },
+                        {
+                            "project": "modelscope:unsloth/LTX-2.3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/LTX-2.3-GGUF/resolve/master/vae/ltx-2.3-22b-dev_video_vae.safetensors",
+                            "sha256": "8732bb70cf4343541815f45c9f90f5ff0519d679bd63483afc27bf79a08d3f4e"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "text_encoders:ltx-2.3-dev-projection",
+            "family": "LTX",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:ltx-2.3-dev-projection:bf16",
+                    "name": "ltx-2.3-22b-dev_embeddings_connectors.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 2312144712,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/LTX-2.3-GGUF",
+                            "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/96e8ed4925ead3db9ff4d0084f165ef6a74f28d0/text_encoders/ltx-2.3-22b-dev_embeddings_connectors.safetensors",
+                            "sha256": "a5c5148788d8d9d5d1e650e4cbf3502a46a2f7f975ce70c59082732c8905a8ae"
+                        },
+                        {
+                            "project": "modelscope:unsloth/LTX-2.3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/LTX-2.3-GGUF/resolve/master/text_encoders/ltx-2.3-22b-dev_embeddings_connectors.safetensors",
+                            "sha256": "a5c5148788d8d9d5d1e650e4cbf3502a46a2f7f975ce70c59082732c8905a8ae"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:ltx-2.3-distilled:22b",
+            "family": "LTX",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:ltx-2.3-distilled:22b:q4_k_m",
+                    "name": "ltx-2.3-22b-distilled-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 14326856736,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/LTX-2.3-GGUF",
+                            "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/96e8ed4925ead3db9ff4d0084f165ef6a74f28d0/distilled/ltx-2.3-22b-distilled-Q4_K_M.gguf",
+                            "sha256": "4e4459bee04199bf93187ba385729f6b7d8e874d754b72d26e751fe2066f4358"
+                        },
+                        {
+                            "project": "modelscope:unsloth/LTX-2.3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/LTX-2.3-GGUF/resolve/master/distilled/ltx-2.3-22b-distilled-Q4_K_M.gguf",
+                            "sha256": "4e4459bee04199bf93187ba385729f6b7d8e874d754b72d26e751fe2066f4358"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ltx-2.3-distilled:22b:q2_k",
+                    "name": "ltx-2.3-22b-distilled-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 8275987488,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/LTX-2.3-GGUF",
+                            "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/96e8ed4925ead3db9ff4d0084f165ef6a74f28d0/distilled/ltx-2.3-22b-distilled-Q2_K.gguf",
+                            "sha256": "b6362019297d00c05060f81811abde6fe96e6e53f2b5d36803c353a31f8d4397"
+                        },
+                        {
+                            "project": "modelscope:unsloth/LTX-2.3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/LTX-2.3-GGUF/resolve/master/distilled/ltx-2.3-22b-distilled-Q2_K.gguf",
+                            "sha256": "b6362019297d00c05060f81811abde6fe96e6e53f2b5d36803c353a31f8d4397"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "22B"
+        },
+        {
+            "id": "vae:ltx-2.3-distilled-audio-vae",
+            "family": "LTX",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:ltx-2.3-distilled-audio-vae:bf16",
+                    "name": "ltx-2.3-22b-distilled_audio_vae.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 364853140,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/LTX-2.3-GGUF",
+                            "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/96e8ed4925ead3db9ff4d0084f165ef6a74f28d0/vae/ltx-2.3-22b-distilled_audio_vae.safetensors",
+                            "sha256": "3cd6a6eb8cb28f5ecc12f1f3126952b2a3d2b0b42ad3270e63cefafafe0d9b57"
+                        },
+                        {
+                            "project": "modelscope:unsloth/LTX-2.3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/LTX-2.3-GGUF/resolve/master/vae/ltx-2.3-22b-distilled_audio_vae.safetensors",
+                            "sha256": "3cd6a6eb8cb28f5ecc12f1f3126952b2a3d2b0b42ad3270e63cefafafe0d9b57"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/a1/24/69/a124699083baec0f14fbef8ef8efb6fe"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:ltx-2.3-distilled-video-vae",
+            "family": "LTX",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:ltx-2.3-distilled-video-vae:bf16",
+                    "name": "ltx-2.3-22b-distilled_video_vae.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1452256522,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/LTX-2.3-GGUF",
+                            "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/96e8ed4925ead3db9ff4d0084f165ef6a74f28d0/vae/ltx-2.3-22b-distilled_video_vae.safetensors",
+                            "sha256": "e68d6d8f8a42942ac9b862cc315beb3bc30805a8876c7ad63ba5bf7a2b8e168a"
+                        },
+                        {
+                            "project": "modelscope:unsloth/LTX-2.3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/LTX-2.3-GGUF/resolve/master/vae/ltx-2.3-22b-distilled_video_vae.safetensors",
+                            "sha256": "e68d6d8f8a42942ac9b862cc315beb3bc30805a8876c7ad63ba5bf7a2b8e168a"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/f3/d8/da/f3d8da999676074dd259a4b61fa266ce"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "text_encoders:ltx-2.3-distilled-projection",
+            "family": "LTX",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:ltx-2.3-distilled-projection:bf16",
+                    "name": "ltx-2.3-22b-distilled_embeddings_connectors.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 2312144712,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/LTX-2.3-GGUF",
+                            "url": "https://huggingface.co/unsloth/LTX-2.3-GGUF/resolve/96e8ed4925ead3db9ff4d0084f165ef6a74f28d0/text_encoders/ltx-2.3-22b-distilled_embeddings_connectors.safetensors",
+                            "sha256": "c61cbb396e2a8175d8b2da51f0fdac885a4ccd22c9f64dafa5aa2c455dc8a507"
+                        },
+                        {
+                            "project": "modelscope:unsloth/LTX-2.3-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/LTX-2.3-GGUF/resolve/master/text_encoders/ltx-2.3-22b-distilled_embeddings_connectors.safetensors",
+                            "sha256": "c61cbb396e2a8175d8b2da51f0fdac885a4ccd22c9f64dafa5aa2c455dc8a507"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

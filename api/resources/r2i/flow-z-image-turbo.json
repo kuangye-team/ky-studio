@@ -1,0 +1,185 @@
+{
+  "3": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 0,
+      "steps": 8,
+      "cfg": 1,
+      "sampler_name": "res_multistep",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "732",
+        0
+      ],
+      "positive": [
+        "27",
+        0
+      ],
+      "negative": [
+        "33",
+        0
+      ],
+      "latent_image": [
+        "13",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "3",
+        0
+      ],
+      "vae": [
+        "29",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "r2i/z-image-turbo",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  },
+  "11": {
+    "class_type": "ModelSamplingAuraFlow",
+    "inputs": {
+      "shift": 3,
+      "sampling": "flow",
+      "model": [
+        "28",
+        0
+      ]
+    }
+  },
+  "13": {
+    "class_type": "EmptySD3LatentImage",
+    "inputs": {
+      "width": [
+        "727",
+        0
+      ],
+      "height": [
+        "727",
+        1
+      ],
+      "batch_size": 1
+    }
+  },
+  "27": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Follow the outlines in the reference image to create a new screen print in indigo and warm yellow ink, with visible paper grain and simple lighting.",
+      "clip": [
+        "30",
+        0
+      ]
+    }
+  },
+  "28": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "z_image_turbo_bf16.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "29": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "ae.safetensors"
+    }
+  },
+  "30": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen_3_4b.safetensors",
+      "type": "lumina2",
+      "device": "default"
+    }
+  },
+  "33": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "27",
+        0
+      ]
+    }
+  },
+  "724": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "input.png"
+    }
+  },
+  "726": {
+    "class_type": "ImageScaleToTotalPixels",
+    "inputs": {
+      "upscale_method": "area",
+      "megapixels": 1,
+      "resolution_steps": 16,
+      "image": [
+        "724",
+        0
+      ]
+    }
+  },
+  "727": {
+    "class_type": "GetImageSize",
+    "inputs": {
+      "image": [
+        "726",
+        0
+      ]
+    }
+  },
+  "729": {
+    "class_type": "Canny",
+    "inputs": {
+      "low_threshold": 0.1,
+      "high_threshold": 0.32,
+      "image": [
+        "726",
+        0
+      ]
+    }
+  },
+  "731": {
+    "class_type": "ModelPatchLoader",
+    "inputs": {
+      "name": "Z-Image-Turbo-Fun-Controlnet-Union.safetensors"
+    }
+  },
+  "732": {
+    "class_type": "QwenImageDiffsynthControlnet",
+    "inputs": {
+      "strength": 0.65,
+      "start_percent": 0,
+      "end_percent": 1,
+      "model": [
+        "11",
+        0
+      ],
+      "model_patch": [
+        "731",
+        0
+      ],
+      "vae": [
+        "29",
+        0
+      ],
+      "image": [
+        "729",
+        0
+      ]
+    }
+  }
+}

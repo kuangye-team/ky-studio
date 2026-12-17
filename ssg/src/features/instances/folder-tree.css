@@ -1,0 +1,73 @@
+.folder-tree {
+  position: relative;
+  max-height: min(224px, 29dvh);
+  overflow: auto;
+  padding: 4px;
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  scrollbar-color: var(--line-strong) transparent;
+}
+.folder-tree button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 6px;
+  min-height: var(--folder-row-height, 32px);
+  padding: 4px 10px 4px 6px;
+  border-radius: 6px;
+  color: var(--ink);
+  font-size: 13px;
+}
+@media (pointer: coarse) {
+  .folder-tree button {
+    min-height: 44px;
+  }
+  .folder-tree .tree-disclosure {
+    width: 28px;
+  }
+}
+.folder-tree button:not([aria-selected='true']):hover {
+  background: var(--surface-hover);
+}
+.folder-tree [aria-selected='true'] {
+  color: var(--accent);
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+.folder-tree button:focus-visible {
+  outline-offset: -2px;
+}
+.tree-disclosure {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  width: 18px;
+  flex-shrink: 0;
+  color: var(--muted);
+}
+[aria-expanded='true'] > .tree-disclosure .lucide-chevron-right {
+  transform: rotate(90deg);
+}
+.tree-folder-icon {
+  color: var(--muted);
+  fill: var(--surface-hover);
+}
+.folder-tree [aria-selected='true'] .tree-folder-icon { color: var(--accent); fill: var(--accent-soft); }
+.tree-folder-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.folder-selection {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.folder-selection svg {
+  align-self: center;
+}

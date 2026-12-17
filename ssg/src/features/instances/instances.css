@@ -1,0 +1,158 @@
+.instance-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--muted);
+}
+.field-help {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.instance-detail {
+  display: grid;
+  gap: 28px;
+  min-width: 0;
+}
+.instance-detail .engine-panel {
+  max-width: none;
+  min-width: 0;
+}
+.instance-detail > [role='tabpanel'] {
+  min-width: 0;
+}
+.instance-sections {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  width: 100%;
+  align-items: stretch;
+}
+.instance-sections button {
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12px;
+  padding-inline: 2px;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 900px) {
+  .instance-sections {
+    display: flex;
+    width: fit-content;
+  }
+  .instance-sections button {
+    flex-direction: row;
+    padding-inline: 12px;
+    font-size: 13px;
+  }
+}
+.engine-summary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 18px;
+}
+.engine-summary .engine-identity {
+  min-width: 0;
+  max-width: 100%;
+}
+.engine-summary .engine-big-icon {
+  flex-shrink: 0;
+}
+.instance-heading {
+  min-width: 0;
+}
+.instance-heading-line,
+.instance-status-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.instance-heading-line {
+  flex-wrap: wrap;
+}
+.instance-heading-line h2 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.current-instance {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  color: var(--success-ink);
+  font-size: 11px;
+  font-weight: 550;
+  border-radius: 24px;
+  padding: 3px 8px;
+  background: var(--success-surface);
+}
+.instance-status-line {
+  margin-top: 3px;
+}
+.instance-refresh {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  color: var(--muted);
+}
+.instance-refresh:hover {
+  background: var(--surface);
+  color: var(--accent);
+}
+.instance-overview .instance-actions {
+  margin: 0;
+}
+.instance-overview .engine-message {
+  margin: 12px 0 0;
+  font-size: 13px;
+}
+.instance-overview .detail-grid {
+  display: grid;
+  margin-top: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  gap: 14px 20px;
+}
+@media (max-width: 480px) {
+  .instance-overview .detail-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .instance-refresh {
+    width: 32px;
+    height: 30px;
+  }
+}
+.instance-form .field {
+  margin-bottom: 16px;
+}
+.ssh-switch {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 550;
+  margin-bottom: 16px;
+}
+.ssh-switch input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--accent);
+  margin: 0;
+}
+@media (max-width: 680px) {
+  .engine-summary .engine-big-icon {
+    width: 40px;
+    height: 40px;
+  }
+  .instance-form .select-toggle {
+    gap: 5px;
+  }
+}

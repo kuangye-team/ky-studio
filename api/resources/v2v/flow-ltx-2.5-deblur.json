@@ -1,0 +1,524 @@
+{
+  "3": {
+    "inputs": {
+      "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader"
+  },
+  "4": {
+    "inputs": {
+      "clip_name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "type": "ltxv",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader"
+  },
+  "5": {
+    "inputs": {
+      "vae_name": "ltx-2.5-video-vae-bf16.safetensors"
+    },
+    "class_type": "VAELoader"
+  },
+  "6": {
+    "inputs": {
+      "vae_name": "ltx-2.5-audio-vae-bf16.safetensors"
+    },
+    "class_type": "VAELoader"
+  },
+  "7": {
+    "inputs": {
+      "text": "Reference shows a soft, out-of-focus scene. Edited shows the same shot in clear focus. DEBLUR Keep the subjects, background and framing unchanged.",
+      "clip": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "8": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "9": {
+    "inputs": {
+      "frame_rate": [
+        "14",
+        2
+      ],
+      "positive": [
+        "7",
+        0
+      ],
+      "negative": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "LTXVConditioning"
+  },
+  "10": {
+    "inputs": {
+      "lora_name": "ltx-2.5-22b-ic-lora-deblur-0.9.safetensors",
+      "strength_model": 1,
+      "model": [
+        "3",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly"
+  },
+  "11": {
+    "inputs": {
+      "iclora_model": [
+        "10",
+        0
+      ]
+    },
+    "class_type": "GetICLoRAParameters"
+  },
+  "12": {
+    "inputs": {
+      "file": "source.mp4"
+    },
+    "class_type": "LoadVideo"
+  },
+  "13": {
+    "inputs": {
+      "start_time": 0,
+      "duration": 4,
+      "strict_duration": false,
+      "video": [
+        "12",
+        0
+      ]
+    },
+    "class_type": "Video Slice"
+  },
+  "14": {
+    "inputs": {
+      "video": [
+        "13",
+        0
+      ]
+    },
+    "class_type": "GetVideoComponents"
+  },
+  "15": {
+    "class_type": "PadImageNode",
+    "inputs": {
+      "image": [
+        "14",
+        0
+      ],
+      "padding_type": "pad dimensions",
+      "padding_style": "mirror image",
+      "padding_type.top": 0,
+      "padding_type.left": 0,
+      "padding_type.right": [
+        "pad_w",
+        1
+      ],
+      "padding_type.bottom": [
+        "pad_h",
+        1
+      ]
+    }
+  },
+  "16": {
+    "inputs": {
+      "image": [
+        "14",
+        0
+      ]
+    },
+    "class_type": "GetImageSize"
+  },
+  "17": {
+    "inputs": {
+      "batch_index": -1,
+      "length": 1,
+      "image": [
+        "15",
+        0
+      ]
+    },
+    "class_type": "ImageFromBatch"
+  },
+  "18": {
+    "inputs": {
+      "amount": 7,
+      "image": [
+        "17",
+        0
+      ]
+    },
+    "class_type": "RepeatImageBatch"
+  },
+  "19": {
+    "inputs": {
+      "image1": [
+        "15",
+        0
+      ],
+      "image2": [
+        "18",
+        0
+      ]
+    },
+    "class_type": "ImageBatch"
+  },
+  "20": {
+    "inputs": {
+      "image": [
+        "guide",
+        0
+      ]
+    },
+    "class_type": "GetImageSize"
+  },
+  "21": {
+    "inputs": {
+      "width": [
+        "20",
+        0
+      ],
+      "height": [
+        "20",
+        1
+      ],
+      "length": [
+        "20",
+        2
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyLTXVLatentVideo"
+  },
+  "22": {
+    "inputs": {
+      "frame_idx": 0,
+      "strength": 1,
+      "positive": [
+        "9",
+        0
+      ],
+      "negative": [
+        "9",
+        1
+      ],
+      "vae": [
+        "5",
+        0
+      ],
+      "latent": [
+        "21",
+        0
+      ],
+      "image": [
+        "guide",
+        0
+      ],
+      "iclora_parameters": [
+        "11",
+        0
+      ]
+    },
+    "class_type": "LTXVAddGuide"
+  },
+  "23": {
+    "inputs": {
+      "expression": "a / b",
+      "values.a": [
+        "16",
+        2
+      ],
+      "values.b": [
+        "14",
+        2
+      ]
+    },
+    "class_type": "ComfyMathExpression"
+  },
+  "24": {
+    "inputs": {
+      "duration": [
+        "23",
+        0
+      ],
+      "sample_rate": 44100,
+      "channels": 2
+    },
+    "class_type": "EmptyAudio"
+  },
+  "25": {
+    "inputs": {
+      "merge_method": "add",
+      "audio1": [
+        "24",
+        0
+      ],
+      "audio2": [
+        "14",
+        1
+      ]
+    },
+    "class_type": "AudioMerge"
+  },
+  "26": {
+    "inputs": {
+      "audio": [
+        "25",
+        0
+      ],
+      "vae": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "VAEEncodeAudio"
+  },
+  "27": {
+    "inputs": {
+      "latent": [
+        "26",
+        0
+      ]
+    },
+    "class_type": "LTXVFreezeLatent"
+  },
+  "28": {
+    "inputs": {
+      "video_latent": [
+        "22",
+        2
+      ],
+      "audio_latent": [
+        "27",
+        0
+      ]
+    },
+    "class_type": "LTXVConcatAVLatent"
+  },
+  "29": {
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "10",
+        0
+      ],
+      "positive": [
+        "22",
+        0
+      ],
+      "negative": [
+        "22",
+        1
+      ]
+    },
+    "class_type": "CFGGuider"
+  },
+  "30": {
+    "inputs": {
+      "noise_seed": 42
+    },
+    "class_type": "RandomNoise"
+  },
+  "31": {
+    "inputs": {
+      "sampler_name": "euler_ancestral"
+    },
+    "class_type": "KSamplerSelect"
+  },
+  "32": {
+    "inputs": {
+      "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+    },
+    "class_type": "ManualSigmas"
+  },
+  "33": {
+    "inputs": {
+      "noise": [
+        "30",
+        0
+      ],
+      "guider": [
+        "29",
+        0
+      ],
+      "sampler": [
+        "31",
+        0
+      ],
+      "sigmas": [
+        "32",
+        0
+      ],
+      "latent_image": [
+        "28",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced"
+  },
+  "34": {
+    "inputs": {
+      "av_latent": [
+        "33",
+        1
+      ]
+    },
+    "class_type": "LTXVSeparateAVLatent"
+  },
+  "35": {
+    "inputs": {
+      "positive": [
+        "22",
+        0
+      ],
+      "negative": [
+        "22",
+        1
+      ],
+      "latent": [
+        "34",
+        0
+      ]
+    },
+    "class_type": "LTXVCropGuides"
+  },
+  "36": {
+    "inputs": {
+      "tile_size": 512,
+      "overlap": 64,
+      "temporal_size": 64,
+      "temporal_overlap": 16,
+      "samples": [
+        "35",
+        2
+      ],
+      "vae": [
+        "5",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeTiled"
+  },
+  "37": {
+    "inputs": {
+      "batch_index": 0,
+      "length": [
+        "16",
+        2
+      ],
+      "image": [
+        "36",
+        0
+      ]
+    },
+    "class_type": "ImageFromBatch"
+  },
+  "38": {
+    "inputs": {
+      "fps": [
+        "14",
+        2
+      ],
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "chroma_subsampling": "auto",
+      "codec": "none",
+      "images": [
+        "crop",
+        0
+      ],
+      "audio": [
+        "14",
+        1
+      ]
+    },
+    "class_type": "CreateVideo"
+  },
+  "39": {
+    "inputs": {
+      "filename_prefix": "v2v/ltx-2.5-deblur",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "38",
+        0
+      ]
+    },
+    "class_type": "SaveVideo"
+  },
+  "pad_w": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "(-a) % 32",
+      "values.a": [
+        "16",
+        0
+      ]
+    }
+  },
+  "pad_h": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "(-a) % 32",
+      "values.a": [
+        "16",
+        1
+      ]
+    }
+  },
+  "count": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "1 + ceil((a-1)/8)*8",
+      "values.a": [
+        "16",
+        2
+      ]
+    }
+  },
+  "guide": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "19",
+        0
+      ],
+      "batch_index": 0,
+      "length": [
+        "count",
+        1
+      ]
+    }
+  },
+  "crop": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "image": [
+        "37",
+        0
+      ],
+      "width": [
+        "16",
+        0
+      ],
+      "height": [
+        "16",
+        1
+      ],
+      "x": 0,
+      "y": 0
+    }
+  }
+}

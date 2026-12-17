@@ -1,0 +1,125 @@
+name: Publish Docker images
+
+on:
+  push:
+    branches: [main]
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docker-publish-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  IMAGE_NAME: ${{ secrets.DOCKERHUB_IMAGE || 'kyteam/ky-studio' }}
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - target: external
+            arch: amd64
+            runner: ubuntu-24.04
+          - target: external
+            arch: arm64
+            runner: ubuntu-24.04-arm
+          - target: gpu
+            arch: amd64
+            runner: ubuntu-24.04
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Make space for CUDA and PyTorch on the hosted runner
+        if: matrix.target == 'gpu' && runner.environment == 'github-hosted'
+        run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /usr/local/.ghcup
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/login-action@v4
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+      - name: Build and push by digest
+        id: build
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          target: ${{ matrix.target }}
+          platforms: linux/${{ matrix.arch }}
+          build-args: |
+            LATEST_JSON_URLS=${{ vars.LATEST_JSON_URLS }}
+            RELEASE_VERSION=${{ github.ref_type == 'tag' && github.ref_name || vars.RELEASE_VERSION || '' }}
+          labels: |
+            org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
+            org.opencontainers.image.revision=${{ github.sha }}
+          outputs: type=image,name=${{ env.IMAGE_NAME }},push-by-digest=true,name-canonical=true,push=true
+          cache-from: type=gha,scope=ky-studio-${{ matrix.target }}-${{ matrix.arch }}
+          cache-to: type=gha,scope=ky-studio-${{ matrix.target }}-${{ matrix.arch }},mode=${{ matrix.target == 'gpu' && 'min' || 'max' }}
+      - name: Save image digest
+        env:
+          DIGEST: ${{ steps.build.outputs.digest }}
+        run: |
+          [[ "$DIGEST" =~ ^sha256:[a-f0-9]{64}$ ]] || exit 1
+          mkdir -p temp/artifacts/digests
+          echo "$DIGEST" > "temp/artifacts/digests/${{ matrix.arch }}"
+      - uses: actions/upload-artifact@v6
+        with:
+          name: digest-${{ matrix.target }}-${{ matrix.arch }}
+          path: temp/artifacts/digests/
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        include:
+          - target: external
+            suffix: ''
+            architectures: '["amd64","arm64"]'
+          - target: gpu
+            suffix: '-gpu'
+            architectures: '["amd64"]'
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: digest-${{ matrix.target }}-*
+          path: temp/artifacts/digests
+          merge-multiple: true
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/login-action@v4
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+      - name: Publish and verify image tags
+        working-directory: temp/artifacts/digests
+        shell: bash
+        env:
+          SUFFIX: ${{ matrix.suffix }}
+          ARCHITECTURES: ${{ matrix.architectures }}
+        run: |
+          versions=(latest)
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            versions=("$GITHUB_REF_NAME" "${GITHUB_REF_NAME%.*}")
+          fi
+          tags=()
+          for version in "${versions[@]}"; do
+            tags+=(--tag "$IMAGE_NAME:$version$SUFFIX")
+          done
+          images=()
+          for arch in $(jq -r '.[]' <<< "$ARCHITECTURES"); do
+            digest=$(cat "$arch")
+            [[ "$digest" =~ ^sha256:[a-f0-9]{64}$ ]] || exit 1
+            images+=("$IMAGE_NAME@$digest")
+          done
+          docker buildx imagetools create "${tags[@]}" "${images[@]}"
+          for version in "${versions[@]}"; do
+            docker buildx imagetools inspect "$IMAGE_NAME:$version$SUFFIX" --raw |
+              jq -e --argjson expected "$ARCHITECTURES" '
+                [.manifests[].platform | select(.os == "linux") | .architecture] | unique == $expected'
+          done

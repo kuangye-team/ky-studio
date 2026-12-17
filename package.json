@@ -1,0 +1,42 @@
+{
+  "name": "ky-studio",
+  "version": "0.1.0",
+  "description": "Skiff is a self-hosted workspace for creating images, video and audio with ComfyUI.",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "repository": "github:kuangye-team/ky-studio",
+  "homepage": "https://github.com/kuangye-team/ky-studio#readme",
+  "bugs": "https://github.com/kuangye-team/ky-studio/issues",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "postinstall": "npm --prefix ssg ci --registry=https://registry.npmjs.org",
+    "init": "node scripts/init-env.mjs",
+    "compose": "node scripts/compose.mjs",
+    "compose:external": "node scripts/compose.mjs external",
+    "compose:gpu": "node scripts/compose.mjs gpu",
+    "dev": "node scripts/serve.mjs",
+    "dev:api": "node scripts/serve.mjs api",
+    "dev:ssg": "node scripts/serve.mjs ssg",
+    "build": "npm run build:ssg && npm run build:api",
+    "build:api": "cargo build --locked --release --manifest-path api/Cargo.toml --bin studio-server",
+    "build:ssg": "npm run init && npm --prefix ssg run build",
+    "preview": "node scripts/serve.mjs preview",
+    "preview:ssg": "npm --prefix ssg run preview",
+    "test": "npm run test:release && npm run test:ssg && npm run test:api",
+    "test:api": "cargo test --locked --manifest-path api/Cargo.toml",
+    "test:ssg": "npm --prefix ssg test",
+    "test:desktop": "node --test scripts/desktop-release.test.mjs",
+    "test:release": "node --test scripts/desktop-release.test.mjs scripts/release.test.mjs",
+    "desktop:dev": "node scripts/desktop.mjs dev",
+    "desktop:build": "node scripts/desktop.mjs build",
+    "desktop:check": "cargo check --locked --manifest-path src-tauri/Cargo.toml",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "concurrently": "10.0.7"
+  }
+}

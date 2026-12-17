@@ -1,0 +1,21 @@
+{
+  "3": {
+    "class_type": "StudioVoxTTS",
+    "inputs": {
+      "model": "VoxCPM2",
+      "text": "The first train to the mountain town is about to leave. Bring your bags and meet us on the platform.",
+      "seed": 42
+    }
+  },
+  "5": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "filename_prefix": "tts/voxcpm2",
+      "format": "flac",
+      "audio": [
+        "3",
+        0
+      ]
+    }
+  }
+}

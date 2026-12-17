@@ -1,0 +1,215 @@
+{
+    "models": [
+        {
+            "id": "text_encoders:p-image-oss-prompt-upsampler",
+            "family": "P-Image",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:p-image-oss-prompt-upsampler:bf16",
+                    "name": "p-image-oss_prompt_upsampler_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 19306305552,
+                    "sources": [
+                        {
+                            "project": "huggingface:PrunaAI/P-Image-OSS-Comfy",
+                            "url": "https://huggingface.co/PrunaAI/P-Image-OSS-Comfy/resolve/main/text_encoders/p-image-oss_prompt_upsampler_bf16.safetensors",
+                            "sha256": "122b4a8cc63ab4ef21d81e54e761dcc8613ef55b3ad7205ac3a9d47d2414c94f"
+                        },
+                        {
+                            "project": "modelscope:PrunaAI/P-H3-Image-Comfy",
+                            "url": "https://modelscope.cn/models/PrunaAI/P-H3-Image-Comfy/resolve/master/text_encoders/p-image-oss_prompt_upsampler_bf16.safetensors",
+                            "sha256": "122b4a8cc63ab4ef21d81e54e761dcc8613ef55b3ad7205ac3a9d47d2414c94f"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:p-image-oss-prompt-upsampler:int8_convrot",
+                    "name": "p-image-oss_prompt_upsampler_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 9748117724,
+                    "sources": [
+                        {
+                            "project": "huggingface:PrunaAI/P-Image-OSS-Comfy",
+                            "url": "https://huggingface.co/PrunaAI/P-Image-OSS-Comfy/resolve/main/text_encoders/p-image-oss_prompt_upsampler_int8_convrot.safetensors",
+                            "sha256": "281f9c90230cec3c2029d0761128868c21d1bc5b15fb742bde5a051119ad2f4e"
+                        },
+                        {
+                            "project": "modelscope:PrunaAI/P-H3-Image-Comfy",
+                            "url": "https://modelscope.cn/models/PrunaAI/P-H3-Image-Comfy/resolve/master/text_encoders/p-image-oss_prompt_upsampler_int8_convrot.safetensors",
+                            "sha256": "281f9c90230cec3c2029d0761128868c21d1bc5b15fb742bde5a051119ad2f4e"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:p-image-oss-prompt-upsampler:w4a8",
+                    "name": "p-image-oss_prompt_upsampler_w4a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 6724096116,
+                    "sources": [
+                        {
+                            "project": "huggingface:PrunaAI/P-Image-OSS-Comfy",
+                            "url": "https://huggingface.co/PrunaAI/P-Image-OSS-Comfy/resolve/main/text_encoders/p-image-oss_prompt_upsampler_w4a8.safetensors",
+                            "sha256": "74b206c0e3133aa0d1983fd8658c1526a53863cdcca5184538388e927f4e989b"
+                        },
+                        {
+                            "project": "modelscope:PrunaAI/P-H3-Image-Comfy",
+                            "url": "https://modelscope.cn/models/PrunaAI/P-H3-Image-Comfy/resolve/master/text_encoders/p-image-oss_prompt_upsampler_w4a8.safetensors",
+                            "sha256": "74b206c0e3133aa0d1983fd8658c1526a53863cdcca5184538388e927f4e989b"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "text_encoders:p-image-oss-text-encoder",
+            "family": "P-Image",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:p-image-oss-text-encoder:bf16",
+                    "name": "p-image-oss_text_encoder_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 9138027824,
+                    "sources": [
+                        {
+                            "project": "huggingface:PrunaAI/P-Image-OSS-Comfy",
+                            "url": "https://huggingface.co/PrunaAI/P-Image-OSS-Comfy/resolve/177745a635feb2f0adf3db3693297cb63fea3dda/text_encoders/p-image-oss_text_encoder_bf16.safetensors",
+                            "sha256": "ae0c83cb35207dcc0a81361768094a5d1e3f92d1a95b8ff75a0328dfefbbc3d8"
+                        },
+                        {
+                            "project": "modelscope:PrunaAI/P-H3-Image-Comfy",
+                            "url": "https://modelscope.cn/models/PrunaAI/P-H3-Image-Comfy/resolve/master/text_encoders/p-image-oss_text_encoder_bf16.safetensors",
+                            "sha256": "ae0c83cb35207dcc0a81361768094a5d1e3f92d1a95b8ff75a0328dfefbbc3d8"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/ae/fa/64/aefa6403da64dbf98314826a2436fd23"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:p-image-oss-text-encoder:int8_convrot",
+                    "name": "p-image-oss_text_encoder_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 5120870504,
+                    "sources": [
+                        {
+                            "project": "huggingface:PrunaAI/P-Image-OSS-Comfy",
+                            "url": "https://huggingface.co/PrunaAI/P-Image-OSS-Comfy/resolve/main/text_encoders/p-image-oss_text_encoder_int8_convrot.safetensors",
+                            "sha256": "fb42c9ff0597e61729475d0b48b69b591ffe06d0b442a79dde22b14fadbe1c0f"
+                        },
+                        {
+                            "project": "modelscope:PrunaAI/P-H3-Image-Comfy",
+                            "url": "https://modelscope.cn/models/PrunaAI/P-H3-Image-Comfy/resolve/master/text_encoders/p-image-oss_text_encoder_int8_convrot.safetensors",
+                            "sha256": "fb42c9ff0597e61729475d0b48b69b591ffe06d0b442a79dde22b14fadbe1c0f"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:p-image-oss-text-encoder:w4a8",
+                    "name": "p-image-oss_text_encoder_w4a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 3575536021,
+                    "sources": [
+                        {
+                            "project": "huggingface:PrunaAI/P-Image-OSS-Comfy",
+                            "url": "https://huggingface.co/PrunaAI/P-Image-OSS-Comfy/resolve/177745a635feb2f0adf3db3693297cb63fea3dda/text_encoders/p-image-oss_text_encoder_w4a8.safetensors",
+                            "sha256": "d4ae62d48e1de846dd55fc975623434e9326df3449601c4e15bea8b3ccd67293"
+                        },
+                        {
+                            "project": "modelscope:PrunaAI/P-H3-Image-Comfy",
+                            "url": "https://modelscope.cn/models/PrunaAI/P-H3-Image-Comfy/resolve/master/text_encoders/p-image-oss_text_encoder_w4a8.safetensors",
+                            "sha256": "d4ae62d48e1de846dd55fc975623434e9326df3449601c4e15bea8b3ccd67293"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c9/8a/e6/c98ae60367cbc42f090713896795670e"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:p-image-oss-vae",
+            "family": "P-Image",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:p-image-oss-vae:bf16",
+                    "name": "p-image-oss_vae_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 5559036680,
+                    "sources": [
+                        {
+                            "project": "huggingface:PrunaAI/P-Image-OSS-Comfy",
+                            "url": "https://huggingface.co/PrunaAI/P-Image-OSS-Comfy/resolve/177745a635feb2f0adf3db3693297cb63fea3dda/vae/p-image-oss_vae_bf16.safetensors",
+                            "sha256": "a1f2a7a98d0f2d1e761656fc5701dd43d7cf46d1bbdaa5d866a3e961e97487d7"
+                        },
+                        {
+                            "project": "modelscope:PrunaAI/P-H3-Image-Comfy",
+                            "url": "https://modelscope.cn/models/PrunaAI/P-H3-Image-Comfy/resolve/master/vae/p-image-oss_vae_bf16.safetensors",
+                            "sha256": "a1f2a7a98d0f2d1e761656fc5701dd43d7cf46d1bbdaa5d866a3e961e97487d7"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/4f/62/80/4f628073180e661a80a2828233139825"
+                        }
+                    ]
+                },
+                {
+                    "id": "vae:p-image-oss-vae:int8_convrot",
+                    "name": "p-image-oss_vae_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 3146996440,
+                    "sources": [
+                        {
+                            "project": "huggingface:PrunaAI/P-Image-OSS-Comfy",
+                            "url": "https://huggingface.co/PrunaAI/P-Image-OSS-Comfy/resolve/main/vae/p-image-oss_vae_int8_convrot.safetensors",
+                            "sha256": "583e0d43354b6b833aa9a0815a5fac831b1ef6d0c19a7eaa0616980a3dab5ffe"
+                        },
+                        {
+                            "project": "modelscope:PrunaAI/P-H3-Image-Comfy",
+                            "url": "https://modelscope.cn/models/PrunaAI/P-H3-Image-Comfy/resolve/master/vae/p-image-oss_vae_int8_convrot.safetensors",
+                            "sha256": "583e0d43354b6b833aa9a0815a5fac831b1ef6d0c19a7eaa0616980a3dab5ffe"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:p-image-oss-lora",
+            "family": "P-Image",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:p-image-oss-lora:bf16",
+                    "name": "p-image-oss_lora_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1956195360,
+                    "sources": [
+                        {
+                            "project": "huggingface:PrunaAI/P-Image-OSS-Comfy",
+                            "url": "https://huggingface.co/PrunaAI/P-Image-OSS-Comfy/resolve/main/loras/p-image-oss_lora_bf16.safetensors",
+                            "sha256": "0e9013ae2873e3415dcb7bb59a9677293bdbdb6f663e138a79bb9bdced00ea61"
+                        },
+                        {
+                            "project": "modelscope:PrunaAI/P-H3-Image-Comfy",
+                            "url": "https://modelscope.cn/models/PrunaAI/P-H3-Image-Comfy/resolve/master/loras/p-image-oss_lora_bf16.safetensors",
+                            "sha256": "0e9013ae2873e3415dcb7bb59a9677293bdbdb6f663e138a79bb9bdced00ea61"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

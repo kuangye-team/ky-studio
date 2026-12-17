@@ -1,0 +1,32 @@
+.model-upload-queue {
+  list-style: none;
+  max-height: min(155px, 20dvh);
+  overflow: auto;
+  margin: 0 0 8px;
+  padding: 0;
+}
+.model-upload-queue li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 2px;
+  font-size: 13px;
+}
+.model-upload-queue li > svg,
+.model-upload-queue small {
+  color: var(--muted);
+}
+.model-upload-queue li > span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.model-upload-queue .icon-button {
+  width: 26px;
+  height: 26px;
+}
+.model-file-picker.has-files {
+  display: flex;
+  justify-content: center;
+  padding: 8px;
+}

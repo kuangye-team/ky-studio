@@ -1,0 +1,47 @@
+[
+  {
+    "workflow": "t2v/minimax-h3-fast@bf16", "key": "seed",
+    "rule": {"type":"integer","default":-1,"min":-1,"max":9007199254740991,"step":1},
+    "valid": [-1,0,9007199254740991], "invalid": [-2,1.5,"1",9007199254740992]
+  },
+  {
+    "workflow": "t2v/wan2.2@f16", "key": "frames",
+    "rule": {"type":"integer","default":49,"min":1,"max":16384,"step":4},
+    "valid": [1,5,49,16381], "invalid": [0,4,16384,16385]
+  },
+  {
+    "workflow": "v2v/minimax-h3-extend", "key": "duration",
+    "rule": {"type":"number","default":3,"min":0.5,"max":10,"step":0.1},
+    "valid": [0.5,0.6,4.6,10], "invalid": [0.4,0.55,10.1,"4"]
+  },
+  {
+    "workflow": "tts/qwen3-tts", "key": "speaker",
+    "rule": {"type":"string","default":"Vivian","max_length":16000,"required":false,"choices":["Aiden","Dylan","Eric","Ono_Anna","Ryan","Serena","Sohee","Uncle_Fu","Vivian"]},
+    "valid": ["Aiden","Vivian"], "invalid": ["","Other",5]
+  },
+  {
+    "workflow": "vc/qwen3-tts", "key": "reference_text",
+    "rule": {"type":"string","default":"","max_length":16000,"required":false},
+    "valid": ["","Good morning."], "invalid": [5]
+  },
+  {
+    "workflow": "vc/breeze-tts-2", "key": "reference_text",
+    "rule": {"type":"string","default":"","max_length":16000,"required":true},
+    "valid": ["Good morning."], "invalid": ["","   ",5]
+  },
+  {
+    "workflow": "vd/qwen3-tts", "key": "voice_description",
+    "rule": {"type":"string","default":"","max_length":16000,"required":true},
+    "valid": ["Calm and warm."], "invalid": ["","  ",5]
+  },
+  {
+    "workflow": "t2v/minimax-h3-fast@bf16", "key": "resolution",
+    "rule": {"type":"string","default":"small","max_length":16000,"required":false,"choices":["small","large"]},
+    "valid": ["small","large"], "invalid": ["","medium",0]
+  },
+  {
+    "workflow": "t2i/qwen-image-2.1@bf16", "key": "cfg",
+    "rule": {"type":"number","default":1,"min":0,"max":100,"step":0},
+    "valid": [0,1.2345,100], "invalid": [-0.01,100.01,"1"]
+  }
+]

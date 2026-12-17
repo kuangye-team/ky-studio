@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" preserveAspectRatio="none">
+  <g fill="none" stroke="#a9ceff">
+    <ellipse transform="rotate(-20 620 462)" cx="620" cy="462" rx="874" ry="349" stroke-width="1" stroke-opacity="0.27"/>
+    <ellipse transform="rotate(-20 628 474)" cx="628" cy="474" rx="878" ry="350" stroke-width="1" stroke-opacity="0.15"/>
+    <ellipse transform="rotate(-20 611 439)" cx="611" cy="439" rx="852" ry="343" stroke-width="1" stroke-opacity="0.5"/>
+    <ellipse transform="rotate(-22 515 493)" cx="515" cy="493" rx="810" ry="338" stroke-width="1" stroke-opacity="0.25"/>
+    <ellipse transform="rotate(-20 647 489)" cx="647" cy="489" rx="891" ry="355" stroke-width="1" stroke-opacity="0.15"/>
+  </g>
+</svg>

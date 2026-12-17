@@ -1,0 +1,137 @@
+{
+  "11": {
+    "class_type": "EmptyLatentAudio",
+    "inputs": {
+      "seconds": 60,
+      "batch_size": 1
+    }
+  },
+  "29": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3.5_2b_bf16.safetensors",
+      "type": "stable_diffusion",
+      "device": "default"
+    }
+  },
+  "31": {
+    "class_type": "PrimitiveStringMultiline",
+    "inputs": {
+      "value": "Turn the user’s idea into one concise English description of an instrumental track. Describe its genre, instruments, rhythm, arrangement and mood. Preserve the user’s creative choices. Return only the description."
+    }
+  },
+  "25": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "stable_audio_3_medium.safetensors"
+    }
+  },
+  "26": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "t5gemma_b_b_ul2.safetensors",
+      "type": "stable_audio",
+      "device": "default"
+    }
+  },
+  "28": {
+    "class_type": "TextGenerateV2",
+    "inputs": {
+      "prompt": "Light acoustic guitar and soft drums for an early morning drive along the coast.",
+      "max_length": 256,
+      "sampling_mode": "on",
+      "sampling_mode.temperature": 0.7,
+      "sampling_mode.top_k": 64,
+      "sampling_mode.top_p": 0.95,
+      "sampling_mode.min_p": 0.05,
+      "sampling_mode.repetition_penalty": 1.05,
+      "sampling_mode.presence_penalty": 0,
+      "sampling_mode.seed": 42,
+      "thinking": false,
+      "use_default_template": true,
+      "mtp": "auto",
+      "clip": [
+        "29",
+        0
+      ],
+      "system_prompt": [
+        "31",
+        0
+      ]
+    }
+  },
+  "7": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "",
+      "clip": [
+        "26",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": [
+        "28",
+        0
+      ],
+      "clip": [
+        "26",
+        0
+      ]
+    }
+  },
+  "3": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 8,
+      "cfg": 1,
+      "sampler_name": "lcm",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "25",
+        0
+      ],
+      "positive": [
+        "6",
+        0
+      ],
+      "negative": [
+        "7",
+        0
+      ],
+      "latent_image": [
+        "11",
+        0
+      ]
+    }
+  },
+  "12": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "3",
+        0
+      ],
+      "vae": [
+        "25",
+        2
+      ]
+    }
+  },
+  "57": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "filename_prefix": "audio/stable-audio-3-medium",
+      "format": "flac",
+      "audio": [
+        "12",
+        0
+      ]
+    }
+  }
+}

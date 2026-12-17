@@ -1,0 +1,140 @@
+{
+  "451": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "qwen_image_2.1_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "452": {
+    "class_type": "TextEncodeQwenImage21",
+    "inputs": {
+      "prompt": "Replace the shirt in Image 1 with the light blue denim shirt from Image 2. Keep the collar, pockets, and fabric texture from Image 2 and preserve the person, pose, background, and lighting in Image 1.",
+      "negative_prompt": "",
+      "resolution": 1024,
+      "clip": [
+        "453",
+        0
+      ],
+      "images.image_1": [
+        "724",
+        0
+      ],
+      "images.image_2": [
+        "725",
+        0
+      ],
+      "images.image_3": [
+        "740",
+        0
+      ],
+      "images.image_4": [
+        "741",
+        0
+      ],
+      "vae": [
+        "454",
+        0
+      ]
+    }
+  },
+  "453": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "default"
+    }
+  },
+  "454": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    }
+  },
+  "457": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "458",
+        0
+      ],
+      "vae": [
+        "454",
+        0
+      ]
+    }
+  },
+  "458": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 25,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "480",
+        0
+      ],
+      "positive": [
+        "452",
+        0
+      ],
+      "negative": [
+        "452",
+        1
+      ],
+      "latent_image": [
+        "452",
+        2
+      ]
+    }
+  },
+  "461": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "i2i/qwen-image-2.1",
+      "images": [
+        "457",
+        0
+      ]
+    }
+  },
+  "480": {
+    "class_type": "QwenImage21Cache",
+    "inputs": {
+      "device": "auto",
+      "dtype": "default",
+      "model": [
+        "451",
+        0
+      ]
+    }
+  },
+  "724": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "portrait_model_denim.png"
+    }
+  },
+  "725": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "clothing_light_blue_denim_shirt.png"
+    }
+  },
+  "740": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "vintage_yellow_taxi.png"
+    }
+  },
+  "741": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "example.png"
+    }
+  }
+}

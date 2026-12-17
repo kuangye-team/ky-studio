@@ -1,0 +1,165 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "minimax_h3_image_pruned_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_image_vae_fp16.safetensors"
+    }
+  },
+  "5": {
+    "class_type": "MiniMaxH3ImageConditioning",
+    "inputs": {
+      "prompt": "Replace the shirt in <Picture 1> with the light blue denim shirt from <Picture 2>. Keep the collar, pockets, and fabric texture from <Picture 2> and preserve the person, pose, background, and lighting in <Picture 1>.",
+      "width": [
+        "727",
+        0
+      ],
+      "height": [
+        "727",
+        1
+      ],
+      "clip": [
+        "2",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "images.image_1": [
+        "726",
+        0
+      ],
+      "images.image_2": [
+        "725",
+        0
+      ],
+      "images.image_3": [
+        "740",
+        0
+      ],
+      "images.image_4": [
+        "741",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "5",
+        0
+      ]
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 42,
+      "steps": 6,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "5",
+        0
+      ],
+      "negative": [
+        "6",
+        0
+      ],
+      "latent_image": [
+        "5",
+        1
+      ]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "i2i/minimax-h3",
+      "images": [
+        "8",
+        0
+      ]
+    }
+  },
+  "724": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "portrait_model_denim.png"
+    }
+  },
+  "725": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "clothing_light_blue_denim_shirt.png"
+    }
+  },
+  "726": {
+    "class_type": "ImageScaleToTotalPixels",
+    "inputs": {
+      "upscale_method": "area",
+      "megapixels": 4,
+      "resolution_steps": 32,
+      "image": [
+        "724",
+        0
+      ]
+    }
+  },
+  "727": {
+    "class_type": "GetImageSize",
+    "inputs": {
+      "image": [
+        "726",
+        0
+      ]
+    }
+  },
+  "740": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "vintage_yellow_taxi.png"
+    }
+  },
+  "741": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "example.png"
+    }
+  }
+}

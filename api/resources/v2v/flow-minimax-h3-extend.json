@@ -1,0 +1,20 @@
+{
+  "original": {"class_type": "LoadVideo", "inputs": {"file": "original.mp4"}},
+  "clip": {"class_type": "StudioH3Transition", "inputs": {"video": ["original", 0], "mode": "extend", "duration": 3}},
+  "model": {"class_type": "UNETLoader", "inputs": {"unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors", "weight_dtype": "default"}},
+  "text": {"class_type": "CLIPLoader", "inputs": {"clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors", "type": "minimax", "device": "default"}},
+  "vae": {"class_type": "VAELoader", "inputs": {"vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"}},
+  "sound": {"class_type": "VAELoader", "inputs": {"vae_name": "minimax_h3_audio_vae_fp32.safetensors"}},
+  "condition": {"class_type": "MiniMaxH3ImageToVideo", "inputs": {"clip": ["text", 0], "vae": ["vae", 0], "prompt": "Continue the action.", "width": ["clip", 4], "height": ["clip", 5], "length": ["clip", 6]}},
+  "guides": {"class_type": "StudioH3Guides", "inputs": {"positive": ["condition", 0], "latent": ["condition", 1], "vae": ["vae", 0], "audio_vae": ["sound", 0], "before": ["clip", 0], "before_audio": ["clip", 1], "after": ["clip", 2], "after_audio": ["clip", 3], "resume_frame": ["clip", 7]}},
+  "noise": {"class_type": "RandomNoise", "inputs": {"noise_seed": 1}},
+  "guider": {"class_type": "BasicGuider", "inputs": {"model": ["model", 0], "conditioning": ["guides", 0]}},
+  "sampler": {"class_type": "KSamplerSelect", "inputs": {"sampler_name": "res_multistep"}},
+  "schedule": {"class_type": "BasicScheduler", "inputs": {"model": ["model", 0], "scheduler": "simple", "steps": 20, "denoise": 1}},
+  "sample": {"class_type": "SamplerCustomAdvanced", "inputs": {"noise": ["noise", 0], "guider": ["guider", 0], "sampler": ["sampler", 0], "sigmas": ["schedule", 0], "latent_image": ["condition", 1]}},
+  "decode": {"class_type": "VAEDecode", "inputs": {"samples": ["sample", 0], "vae": ["vae", 0]}},
+  "finish": {"class_type": "StudioH3Finish", "inputs": {"images": ["decode", 0], "cut": ["clip", 8], "generated_audio": ["audio", 0]}},
+  "audio": {"class_type": "VAEDecodeAudio", "inputs": {"samples": ["sample", 0], "vae": ["sound", 0]}},
+  "result": {"class_type": "CreateVideo", "inputs": {"images": ["finish", 0], "audio": ["finish", 1], "fps": 24}},
+  "save": {"class_type": "SaveVideo", "inputs": {"filename_prefix": "v2v/minimax-h3-extend", "format": "auto", "format.codec": "auto", "codec": "auto", "video": ["result", 0]}}
+}

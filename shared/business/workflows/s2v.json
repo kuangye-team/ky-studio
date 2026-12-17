@@ -1,0 +1,25 @@
+{
+  "ltx-2.3-audio": {
+    "series": "ltx-2.3",
+    "model_name": "LTX-2.3 Dev",
+    "model_parameters": "22B",
+    "operation": "speech_driven",
+    "weights": {"set": "ltx-2.3-dev", "bind": {"main": [["335", "ckpt_name"], ["317", "ckpt_name"], ["318", "ckpt_name"]]}},
+    "files": {
+      "latent_upscale_models:ltx-2.3-spatial-upscaler-x2-1.1:bf16": [["313", "model_name"]],
+      "loras:ltx-2-3-distilled-1-1-lora-dynamic-fro09-avg-rank-111:22b:bf16": [["293", "lora_name"]],
+      "text_encoders:gemma-3-it:12b:nvfp4": [["318", "text_encoder"]]
+    },
+    "inputs": [
+      {"node": "269", "kind": "image", "role": "subject_reference", "label": "Character image"},
+      {"node": "276", "kind": "audio", "role": "driving_audio", "label": "Voice track"}
+    ],
+    "prompt": [["319", "value"]],
+    "parameters": {
+      "duration": {"bind": [["331", "value"]], "min": 1, "max": 41, "step": 1},
+      "width": {"bind": [["330", "value"]], "min": 128, "max": 8192, "step": 16},
+      "height": {"bind": [["324", "value"]], "min": 128, "max": 8192, "step": 16},
+      "seed": {"bind": [["285", "noise_seed"], ["286", "noise_seed"]], "default": -1}
+    }
+  }
+}

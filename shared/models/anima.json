@@ -1,0 +1,230 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:anima-base-v1-0",
+            "family": "Anima",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:anima-base-v1-0:bf16",
+                    "name": "anima-base-v1.0.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 4182218328,
+                    "sources": [
+                        {
+                            "project": "huggingface:circlestone-labs/Anima",
+                            "url": "https://huggingface.co/circlestone-labs/Anima/resolve/main/split_files/diffusion_models/anima-base-v1.0.safetensors",
+                            "sha256": "bd43b7cffe1ed1153d9c41e7beb2f18cb1273eafbaa3af3edd6a173dc90a006e"
+                        },
+                        {
+                            "project": "modelscope:circlestone-labs/Anima",
+                            "url": "https://modelscope.cn/models/circlestone-labs/Anima/resolve/master/split_files/diffusion_models/anima-base-v1.0.safetensors",
+                            "sha256": "bd43b7cffe1ed1153d9c41e7beb2f18cb1273eafbaa3af3edd6a173dc90a006e"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/dd/d2/e2/ddd2e28cd13b6a823dcbffa749a555c6"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:anima-base-v1-0:int8_convrot",
+                    "name": "anima-base-v1.0-int8convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 2649827358,
+                    "sources": [
+                        {
+                            "project": "huggingface:Bedovyy/Anima-INT8",
+                            "url": "https://huggingface.co/Bedovyy/Anima-INT8/resolve/fb2abdd59d97b46eb4e8cab83abc009c43cc27e3/anima-base-v1.0-int8convrot.safetensors",
+                            "sha256": "1ee1da031d651cea747716afccedd45b1c51317330a3e2393da08f013174fd69"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/f5/d2/21/f5d22104ae8daa5009ad49234f4cbb2c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:anima-base-v1-0:q8_0",
+                    "name": "anima-base-v1.0-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 2239471744,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/Anima-base-v1.0-GGUF",
+                            "url": "https://huggingface.co/Abiray/Anima-base-v1.0-GGUF/resolve/main/anima-base-v1.0-Q8_0.gguf",
+                            "sha256": "462b913268313ea64924d84de0889867fcb24a129d0940e33d4648d4d6286fa9"
+                        },
+                        {
+                            "project": "modelscope:Abiray/Anima-base-v1.0-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/Anima-base-v1.0-GGUF/resolve/master/anima-base-v1.0-Q8_0.gguf",
+                            "sha256": "462b913268313ea64924d84de0889867fcb24a129d0940e33d4648d4d6286fa9"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:anima-base-v1-0:q5_k_m",
+                    "name": "anima-base-v1.0-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 1555636352,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/Anima-base-v1.0-GGUF",
+                            "url": "https://huggingface.co/Abiray/Anima-base-v1.0-GGUF/resolve/main/anima-base-v1.0-Q5_K_M.gguf",
+                            "sha256": "8d6da4d6e5771e15aa10fd79f00eccfbcb48f6f414ff40794756488dd2d60a42"
+                        },
+                        {
+                            "project": "modelscope:Abiray/Anima-base-v1.0-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/Anima-base-v1.0-GGUF/resolve/master/anima-base-v1.0-Q5_K_M.gguf",
+                            "sha256": "8d6da4d6e5771e15aa10fd79f00eccfbcb48f6f414ff40794756488dd2d60a42"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:anima-base-v1-0:q4_k_m",
+                    "name": "anima-base-v1.0-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 1384407168,
+                    "sources": [
+                        {
+                            "project": "huggingface:Abiray/Anima-base-v1.0-GGUF",
+                            "url": "https://huggingface.co/Abiray/Anima-base-v1.0-GGUF/resolve/main/anima-base-v1.0-Q4_K_M.gguf",
+                            "sha256": "bd56586c0d40bddc52395de1a2cab5dab2344d13012b0a8677fdca5905a4bcdc"
+                        },
+                        {
+                            "project": "modelscope:Abiray/Anima-base-v1.0-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/Anima-base-v1.0-GGUF/resolve/master/anima-base-v1.0-Q4_K_M.gguf",
+                            "sha256": "bd56586c0d40bddc52395de1a2cab5dab2344d13012b0a8677fdca5905a4bcdc"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:anima-preview3-base",
+            "family": "Anima",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:anima-preview3-base:bf16",
+                    "name": "anima-preview3-base.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 4182218360,
+                    "sources": [
+                        {
+                            "project": "huggingface:circlestone-labs/Anima",
+                            "url": "https://huggingface.co/circlestone-labs/Anima/resolve/main/split_files/diffusion_models/anima-preview3-base.safetensors",
+                            "sha256": "14fffe8ad5116cd73b9a4696f6a89d7e5f6efdd24b2e4785603aa891a9b2295b"
+                        },
+                        {
+                            "project": "modelscope:circlestone-labs/Anima",
+                            "url": "https://modelscope.cn/models/circlestone-labs/Anima/resolve/master/split_files/diffusion_models/anima-preview3-base.safetensors",
+                            "sha256": "14fffe8ad5116cd73b9a4696f6a89d7e5f6efdd24b2e4785603aa891a9b2295b"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/circlestone-labs/Anima/split_files/diffusion_models/anima-preview3-base.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:anima-preview3-base:scaled_fp8",
+                    "name": "anima-preview3-base-fp8.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 2546502572,
+                    "sources": [
+                        {
+                            "project": "huggingface:Bedovyy/Anima-FP8",
+                            "url": "https://huggingface.co/Bedovyy/Anima-FP8/resolve/3be89fc9843df38b70c2a6be911368536ede31d3/anima-preview3-base-fp8.safetensors",
+                            "sha256": "c615b2f908bf778794e29641c84694832ff5a79f58ff18efafe5aa3c1010240e"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:anima-preview3-base:q8_0",
+                    "name": "anima-preview3-base-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 2276712576,
+                    "sources": [
+                        {
+                            "project": "huggingface:Bedovyy/Anima-GGUF",
+                            "url": "https://huggingface.co/Bedovyy/Anima-GGUF/resolve/main/anima-preview3-base-Q8_0.gguf",
+                            "sha256": "8ceef6a28e3fcf1bce5eff1d61858b69afcb709cc90f43c4d6d20bdf470d7546"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:anima-preview3-base:q5_k_m",
+                    "name": "anima-preview3-base-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 1592877184,
+                    "sources": [
+                        {
+                            "project": "huggingface:Bedovyy/Anima-GGUF",
+                            "url": "https://huggingface.co/Bedovyy/Anima-GGUF/resolve/main/anima-preview3-base-Q5_K_M.gguf",
+                            "sha256": "c58fcc4cf84ad34dab390e869a1691985b7f323376755a0a9b5e6a2812fbddab"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:anima-preview3-base:nvfp4",
+                    "name": "anima-preview3-base-nvfp4mixed.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 2284114276,
+                    "sources": [
+                        {
+                            "project": "huggingface:Bedovyy/Anima-FP8",
+                            "url": "https://huggingface.co/Bedovyy/Anima-FP8/resolve/3be89fc9843df38b70c2a6be911368536ede31d3/anima-preview3-base-nvfp4mixed.safetensors",
+                            "sha256": "90f34fe9fb4820286328ad05962a7750c18adf5a51dbacd28faca5667ae9d340"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:anima-preview3-base:q4_k_m",
+                    "name": "anima-preview3-base-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 1421648000,
+                    "sources": [
+                        {
+                            "project": "huggingface:Bedovyy/Anima-GGUF",
+                            "url": "https://huggingface.co/Bedovyy/Anima-GGUF/resolve/main/anima-preview3-base-Q4_K_M.gguf",
+                            "sha256": "31866c1b89984cf5c001866661639212da9e0dc576eb3ee3f758984ccf2806dc"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:anima-detail-tweaker",
+            "family": "Anima",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:anima-detail-tweaker:bf16",
+                    "name": "Anima_Detail_Tweaker.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 91851392,
+                    "sources": [
+                        {
+                            "project": "huggingface:LyliaEngine/Anima_Detail_Tweaker",
+                            "url": "https://huggingface.co/LyliaEngine/Anima_Detail_Tweaker/resolve/main/Anima_Detail_Tweaker.safetensors",
+                            "sha256": "3891aadf5b06f6ec0df4c543c081183636a7ae66e1c17077fa8a2badb7265ed6"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

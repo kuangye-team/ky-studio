@@ -1,0 +1,48 @@
+{
+    "models": [
+        {
+            "id": "vae:wan2.1-vae",
+            "family": "Wan",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:wan2.1-vae:fp32",
+                    "name": "Wan2_1_VAE_fp32.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 507591244,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/WanVideo_comfy",
+                            "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/8260d429d19fd7a72304cad059160b95d843913f/Wan2_1_VAE_fp32.safetensors",
+                            "sha256": "fd1531e31cdd20af005a9fb66e69afe4ea481a6db9b07cd889ece2e1ca2e67b9"
+                        },
+                        {
+                            "project": "modelscope:Kijai/WanVideo_comfy",
+                            "url": "https://modelscope.cn/models/Kijai/WanVideo_comfy/resolve/master/Wan2_1_VAE_fp32.safetensors",
+                            "sha256": "fd1531e31cdd20af005a9fb66e69afe4ea481a6db9b07cd889ece2e1ca2e67b9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/a1/97/17/a19717d656bc7b0d7f682c2d2595b116"
+                        }
+                    ]
+                },
+                {
+                    "id": "vae:wan2.1-vae:bf16",
+                    "name": "Wan2_1_VAE_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 253806278,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/WanVideo_comfy",
+                            "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/Wan2_1_VAE_bf16.safetensors",
+                            "sha256": "e9c05f8c9fdecc68c0ed2943fc0a6002c08874886da0dbd5466b3d1c5de05aea"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+{
+    "models": [
+        {
+            "id": "checkpoints:sam3-1-multiplex",
+            "family": "SAM",
+            "directory": "checkpoints",
+            "files": [
+                {
+                    "id": "checkpoints:sam3-1-multiplex:f16",
+                    "name": "sam3.1_multiplex_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 1745546848,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/sam3.1",
+                            "url": "https://huggingface.co/Comfy-Org/sam3.1/resolve/main/checkpoints/sam3.1_multiplex_fp16.safetensors",
+                            "sha256": "9ba99c92703c2e8b4f47de2d34a539bb8e18923049e238b780d70dbe6368eb03"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/sam3.1",
+                            "url": "https://modelscope.cn/models/Comfy-Org/sam3.1/resolve/master/checkpoints/sam3.1_multiplex_fp16.safetensors",
+                            "sha256": "9ba99c92703c2e8b4f47de2d34a539bb8e18923049e238b780d70dbe6368eb03"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/91/f0/b5/91f0b5ae94a056996b0d7c3ddf035b10"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

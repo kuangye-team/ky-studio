@@ -1,0 +1,163 @@
+{
+  "qwen-image": {
+    "component_precisions": ["text_encoders", "vae"],
+    "family": "Qwen",
+    "name": "Qwen-Image-2.1",
+    "documentation": "https://docs.comfy.org/zh/tutorials/image/qwen/qwen-image-2-1"
+  },
+  "qwen3-tts": {
+    "family": "Qwen",
+    "name": "Qwen3-TTS",
+    "documentation": "https://github.com/kuangye-team/ComfyUI-Studio-Manager#speech"
+  },
+  "flux-2-klein": {
+    "component_precisions": ["text_encoders"],
+    "family": "FLUX",
+    "name": "FLUX.2 Klein",
+    "documentation": "https://docs.comfy.org/zh/tutorials/flux/flux-2-klein"
+  },
+  "flux-3-image-klein": {
+    "component_precisions": ["text_encoders"],
+    "family": "FLUX",
+    "name": "FLUX 3 Klein",
+    "documentation": "https://docs.comfy.org/zh/tutorials/flux/flux-3-klein"
+  },
+  "krea-2": {
+    "component_precisions": ["text_encoders"],
+    "family": "Krea",
+    "name": "Krea 2",
+    "documentation": "https://docs.comfy.org/zh/tutorials/image/krea/krea-2"
+  },
+  "minimax-h3-image": {
+    "component_precisions": ["text_encoders", "vae"],
+    "family": "MiniMax",
+    "name": "MiniMax H3 Image",
+    "documentation": "https://docs.comfy.org/zh/tutorials/image/minimax/minimax-h3-image"
+  },
+  "minimax-h3": {
+    "component_precisions": ["text_encoders", "vae", "model_patches"],
+    "family": "MiniMax",
+    "name": "MiniMax H3",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/minimax/minimax-h3-native"
+  },
+  "pika-h3-flex": {
+    "component_precisions": ["loras", "text_encoders", "vae"],
+    "family": "MiniMax",
+    "name": "Pika H3 Flex",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/pika/pika-h3-flex"
+  },
+  "minimax-music-3": {
+    "component_precisions": ["text_encoders", "vae"],
+    "family": "MiniMax",
+    "name": "MiniMax Music 3",
+    "documentation": "https://docs.comfy.org/zh/tutorials/audio/minimax/minimax-music-3"
+  },
+  "z-image": {
+    "component_precisions": ["text_encoders", "vae"],
+    "family": "Z-Image",
+    "name": "Z-Image",
+    "documentation": "https://docs.comfy.org/zh/tutorials/image/z-image/z-image-turbo"
+  },
+  "moss-image": {
+    "component_precisions": ["loras", "text_encoders", "vae"],
+    "family": "MOSS",
+    "name": "MOSS-Image",
+    "documentation": "https://docs.comfy.org/zh/tutorials/image/moss-image/moss-image"
+  },
+  "anima": {
+    "component_precisions": ["text_encoders", "vae"],
+    "family": "Anima",
+    "name": "Anima",
+    "documentation": "https://docs.comfy.org/zh/tutorials/image/anima/anima"
+  },
+  "p-h3-image": {
+    "component_precisions": ["loras", "text_encoders", "vae"],
+    "family": "MiniMax",
+    "name": "P-H3-Image",
+    "documentation": "https://docs.comfy.org/zh/tutorials/image/pruna/p-h3-image"
+  },
+  "wan2.2": {
+    "component_precisions": ["loras", "text_encoders", "vae"],
+    "family": "Wan",
+    "name": "Wan2.2",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/wan/wan2_2"
+  },
+  "wan2.2-animate": {
+    "component_precisions": ["checkpoints", "clip_vision", "loras", "text_encoders", "vae"],
+    "family": "Wan",
+    "name": "Wan2.2 Animate",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/wan/wan2-2-animate"
+  },
+  "wan-animate-2": {
+    "family": "Wan",
+    "name": "Wan Animate 2",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/wan/wan-animate-2"
+  },
+  "ltx-2.5": {
+    "component_precisions": ["checkpoints", "latent_upscale_models", "loras", "text_encoders", "vae"],
+    "family": "LTX",
+    "name": "LTX-2.5",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/ltx/ltx-2-5"
+  },
+  "ltx-2.3": {
+    "component_precisions": ["checkpoints", "latent_upscale_models", "loras", "text_encoders", "vae"],
+    "family": "LTX",
+    "name": "LTX-2.3",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/ltx/ltx-2-3"
+  },
+  "hunyuan-video-1.5": {
+    "component_precisions": ["clip_vision", "latent_upscale_models", "text_encoders", "vae"],
+    "family": "Hunyuan",
+    "name": "HunyuanVideo 1.5",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/hunyuan/hunyuan-video-1-5"
+  },
+  "bernini-r": {
+    "component_precisions": ["loras", "text_encoders", "vae"],
+    "family": "Wan",
+    "name": "Bernini-R",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/bytedance/bernini-r"
+  },
+  "cosmos-predict2": {
+    "family": "Cosmos",
+    "name": "Cosmos Predict2",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/cosmos/cosmos-predict2-video2world"
+  },
+  "scail-2": {
+    "family": "Wan",
+    "name": "SCAIL-2",
+    "documentation": "https://docs.comfy.org/zh/tutorials/video/zai/scail2"
+  },
+  "realesrgan-x2plus": {
+    "family": "Real-ESRGAN",
+    "name": "Real-ESRGAN x2plus",
+    "documentation": "https://github.com/xinntao/Real-ESRGAN"
+  },
+  "voxcpm2": {
+    "family": "VoxCPM",
+    "name": "VoxCPM2",
+    "documentation": "https://github.com/kuangye-team/ComfyUI-Studio-Manager#speech"
+  },
+  "breeze-tts-2": {
+    "family": "Breeze",
+    "name": "Breeze TTS 2",
+    "documentation": "https://github.com/breezeblue-ai/breeze-tts#-quick-start"
+  },
+  "yue2": {
+    "component_precisions": ["audio_encoders"],
+    "family": "YuE",
+    "name": "YuE2",
+    "documentation": "https://docs.comfy.org/zh/tutorials/audio/yue2/yue2"
+  },
+  "stable-audio-3": {
+    "component_precisions": ["text_encoders"],
+    "family": "Stable Audio",
+    "name": "Stable Audio 3",
+    "documentation": "https://docs.comfy.org/zh/tutorials/audio/stable-audio/stable-audio-3"
+  },
+  "ace-step-1.5": {
+    "component_precisions": ["text_encoders", "vae"],
+    "family": "ACE-Step",
+    "name": "ACE-Step 1.5",
+    "documentation": "https://docs.comfy.org/zh/tutorials/audio/ace-step/ace-step-v1-5"
+  }
+}

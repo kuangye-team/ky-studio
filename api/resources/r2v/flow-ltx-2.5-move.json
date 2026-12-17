@@ -1,0 +1,570 @@
+{
+  "12": {
+    "class_type": "LoadVideo",
+    "inputs": {
+      "file": "movement.mp4"
+    }
+  },
+  "start": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "character.png"
+    }
+  },
+  "3": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "type": "ltxv",
+      "device": "default"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "3",
+        0
+      ],
+      "text": "A single performer moves naturally through the scene. A steady camera keeps their entire body in view. Their appearance and clothing stay consistent. Soft footfalls and the rustle of clothing follow the movement."
+    }
+  },
+  "20": {
+    "class_type": "Video Slice",
+    "inputs": {
+      "video": [
+        "12",
+        0
+      ],
+      "start_time": 0,
+      "duration": 0,
+      "strict_duration": false
+    }
+  },
+  "21": {
+    "class_type": "GetVideoComponents",
+    "inputs": {
+      "video": [
+        "20",
+        0
+      ]
+    }
+  },
+  "13": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "21",
+        0
+      ],
+      "batch_index": 0,
+      "length": 1
+    }
+  },
+  "11": {
+    "class_type": "ImageScaleToTotalPixels",
+    "inputs": {
+      "image": [
+        "13",
+        0
+      ],
+      "upscale_method": "area",
+      "megapixels": 0.4,
+      "resolution_steps": 64
+    }
+  },
+  "14": {
+    "class_type": "GetImageSize",
+    "inputs": {
+      "image": [
+        "11",
+        0
+      ]
+    }
+  },
+  "10": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "start",
+        0
+      ],
+      "batch_index": 0,
+      "length": 1
+    }
+  },
+  "15": {
+    "class_type": "ResizeAndPadImage",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "target_width": [
+        "14",
+        0
+      ],
+      "target_height": [
+        "14",
+        1
+      ],
+      "padding_color": "black",
+      "interpolation": "lanczos"
+    }
+  },
+  "22": {
+    "class_type": "ResizeAndPadImage",
+    "inputs": {
+      "image": [
+        "21",
+        0
+      ],
+      "target_width": [
+        "14",
+        0
+      ],
+      "target_height": [
+        "14",
+        1
+      ],
+      "padding_color": "black",
+      "interpolation": "area"
+    }
+  },
+  "23": {
+    "class_type": "GetImageSize",
+    "inputs": {
+      "image": [
+        "22",
+        0
+      ]
+    }
+  },
+  "24": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "1 + 8 * max(1, ceil((a - 1) / 8))",
+      "values.a": [
+        "23",
+        2
+      ]
+    }
+  },
+  "25": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "sdpose_wholebody_fp16.safetensors"
+    }
+  },
+  "26": {
+    "class_type": "SDPoseKeypointExtractor",
+    "inputs": {
+      "image": [
+        "22",
+        0
+      ],
+      "model": [
+        "25",
+        0
+      ],
+      "vae": [
+        "25",
+        2
+      ],
+      "batch_size": 2
+    }
+  },
+  "signal": {
+    "class_type": "SDPoseDrawKeypoints",
+    "inputs": {
+      "keypoints": [
+        "26",
+        0
+      ],
+      "draw_body": true,
+      "draw_hands": true,
+      "draw_face": true,
+      "draw_feet": false,
+      "draw_head": true,
+      "stick_width": 4,
+      "face_point_size": 2,
+      "score_threshold": 0.3
+    }
+  },
+  "28": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "signal",
+        0
+      ],
+      "batch_index": -1,
+      "length": 1
+    }
+  },
+  "29": {
+    "class_type": "RepeatImageBatch",
+    "inputs": {
+      "image": [
+        "28",
+        0
+      ],
+      "amount": 8
+    }
+  },
+  "30": {
+    "class_type": "BatchImagesNode",
+    "inputs": {
+      "images.image0": [
+        "signal",
+        0
+      ],
+      "images.image1": [
+        "29",
+        0
+      ]
+    }
+  },
+  "31": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "30",
+        0
+      ],
+      "batch_index": 0,
+      "length": [
+        "24",
+        1
+      ]
+    }
+  },
+  "40": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "41": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "40",
+        0
+      ],
+      "lora_name": "ltx-2.3-22b-ic-lora-union-control-ref0.5.safetensors",
+      "strength_model": 1.0
+    }
+  },
+  "42": {
+    "class_type": "GetICLoRAParameters",
+    "inputs": {
+      "iclora_model": [
+        "41",
+        0
+      ]
+    }
+  },
+  "43": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "ltx-2.5-video-vae-bf16.safetensors"
+    }
+  },
+  "44": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "ltx-2.5-audio-vae-bf16.safetensors"
+    }
+  },
+  "45": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "46": {
+    "class_type": "LTXVConditioning",
+    "inputs": {
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "45",
+        0
+      ],
+      "frame_rate": [
+        "21",
+        2
+      ]
+    }
+  },
+  "47": {
+    "class_type": "EmptyLTXVLatentVideo",
+    "inputs": {
+      "width": [
+        "14",
+        0
+      ],
+      "height": [
+        "14",
+        1
+      ],
+      "length": [
+        "24",
+        1
+      ],
+      "batch_size": 1
+    }
+  },
+  "48": {
+    "class_type": "LTXVEmptyLatentAudio",
+    "inputs": {
+      "audio_vae": [
+        "44",
+        0
+      ],
+      "frames_number": [
+        "24",
+        1
+      ],
+      "frame_rate": [
+        "21",
+        2
+      ],
+      "batch_size": 1
+    }
+  },
+  "50": {
+    "class_type": "VAEEncode",
+    "inputs": {
+      "pixels": [
+        "15",
+        0
+      ],
+      "vae": [
+        "43",
+        0
+      ]
+    }
+  },
+  "51": {
+    "class_type": "LTXVAddLatentGuide",
+    "inputs": {
+      "positive": [
+        "46",
+        0
+      ],
+      "negative": [
+        "46",
+        1
+      ],
+      "latent": [
+        "47",
+        0
+      ],
+      "guiding_latent": [
+        "50",
+        0
+      ],
+      "vae": [
+        "43",
+        0
+      ],
+      "latent_idx": -1,
+      "strength": 1.0
+    }
+  },
+  "52": {
+    "class_type": "LTXVAddGuide",
+    "inputs": {
+      "positive": [
+        "51",
+        0
+      ],
+      "negative": [
+        "51",
+        1
+      ],
+      "latent": [
+        "51",
+        2
+      ],
+      "vae": [
+        "43",
+        0
+      ],
+      "image": [
+        "31",
+        0
+      ],
+      "frame_idx": 0,
+      "strength": 1.0,
+      "iclora_parameters": [
+        "42",
+        0
+      ]
+    }
+  },
+  "60": {
+    "class_type": "LTXVConcatAVLatent",
+    "inputs": {
+      "video_latent": [
+        "52",
+        2
+      ],
+      "audio_latent": [
+        "48",
+        0
+      ]
+    }
+  },
+  "61": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler"
+    }
+  },
+  "62": {
+    "class_type": "ManualSigmas",
+    "inputs": {
+      "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+    }
+  },
+  "63": {
+    "class_type": "SamplerCustom",
+    "inputs": {
+      "model": [
+        "41",
+        0
+      ],
+      "cfg": 1.0,
+      "positive": [
+        "52",
+        0
+      ],
+      "negative": [
+        "52",
+        1
+      ],
+      "sampler": [
+        "61",
+        0
+      ],
+      "sigmas": [
+        "62",
+        0
+      ],
+      "add_noise": true,
+      "noise_seed": 704193,
+      "latent_image": [
+        "60",
+        0
+      ]
+    }
+  },
+  "70": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "63",
+        0
+      ]
+    }
+  },
+  "71": {
+    "class_type": "LTXVCropGuides",
+    "inputs": {
+      "positive": [
+        "52",
+        0
+      ],
+      "negative": [
+        "52",
+        1
+      ],
+      "latent": [
+        "70",
+        0
+      ]
+    }
+  },
+  "72": {
+    "class_type": "VAEDecodeTiled",
+    "inputs": {
+      "samples": [
+        "71",
+        2
+      ],
+      "vae": [
+        "43",
+        0
+      ],
+      "tile_size": 512,
+      "overlap": 64,
+      "temporal_size": 64,
+      "temporal_overlap": 16
+    }
+  },
+  "73": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "72",
+        0
+      ],
+      "batch_index": 0,
+      "length": [
+        "23",
+        2
+      ]
+    }
+  },
+  "sound": {
+    "class_type": "LTXVAudioVAEDecode",
+    "inputs": {
+      "samples": [
+        "70",
+        1
+      ],
+      "audio_vae": [
+        "44",
+        0
+      ]
+    }
+  },
+  "38": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "73",
+        0
+      ],
+      "audio": [
+        "sound",
+        0
+      ],
+      "fps": [
+        "21",
+        2
+      ]
+    }
+  },
+  "76": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "38",
+        0
+      ],
+      "filename_prefix": "r2v/ltx-2.5-move",
+      "format": "mp4",
+      "format.codec": "h264"
+    }
+  }
+}

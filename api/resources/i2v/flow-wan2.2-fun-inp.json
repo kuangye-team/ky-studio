@@ -1,0 +1,233 @@
+{
+  "90": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "umt5_xxl_int8_convrot.safetensors",
+      "type": "wan",
+      "device": "default"
+    }
+  },
+  "91": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "The colored, over-exposed, static, vague details, subtitles, styles, works, paintings, images, static, overall ash, worst quality, low quality, JPEG compressed residuals, ugly, missing, extra, poorly painted fingers, poorly painted hands, poorly painted faces, deformed, deformed, deformed, deformed, deformed, deformed, deformed limbs, finger integration, static images, messy background, three legs, many backgrounders, walking backwards.",
+      "clip": [
+        "90",
+        0
+      ]
+    }
+  },
+  "92": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "wan_2.1_vae.safetensors"
+    }
+  },
+  "93": {
+    "class_type": "ModelSamplingSD3",
+    "inputs": {
+      "shift": 8.0,
+      "model": [
+        "116",
+        0
+      ]
+    }
+  },
+  "94": {
+    "class_type": "ModelSamplingSD3",
+    "inputs": {
+      "shift": 8.0,
+      "model": [
+        "117",
+        0
+      ]
+    }
+  },
+  "95": {
+    "class_type": "KSamplerAdvanced",
+    "inputs": {
+      "add_noise": "disable",
+      "noise_seed": 0,
+      "steps": 4,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "start_at_step": 2,
+      "end_at_step": 4,
+      "return_with_leftover_noise": "disable",
+      "model": [
+        "94",
+        0
+      ],
+      "positive": [
+        "111",
+        0
+      ],
+      "negative": [
+        "111",
+        1
+      ],
+      "latent_image": [
+        "96",
+        0
+      ]
+    }
+  },
+  "96": {
+    "class_type": "KSamplerAdvanced",
+    "inputs": {
+      "add_noise": "enable",
+      "noise_seed": 221824495232956,
+      "steps": 4,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "start_at_step": 0,
+      "end_at_step": 2,
+      "return_with_leftover_noise": "enable",
+      "model": [
+        "93",
+        0
+      ],
+      "positive": [
+        "111",
+        0
+      ],
+      "negative": [
+        "111",
+        1
+      ],
+      "latent_image": [
+        "111",
+        2
+      ]
+    }
+  },
+  "97": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "95",
+        0
+      ],
+      "vae": [
+        "92",
+        0
+      ]
+    }
+  },
+  "99": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "A dreamy scene where a little cat is sleeping. Zoom in, and the cat opens its eyes, looks up, and blinks. In Q-style, with ice crystals.",
+      "clip": [
+        "90",
+        0
+      ]
+    }
+  },
+  "100": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "fps": 16,
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "chroma_subsampling": "auto",
+      "codec": "none",
+      "images": [
+        "97",
+        0
+      ]
+    }
+  },
+  "101": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "wan2.2_fun_inpaint_high_noise_14B_fp8_scaled.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "102": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "wan2.2_fun_inpaint_low_noise_14B_fp8_scaled.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "110": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "video_wan2_2_14B_fun_inpaint_start_image.png"
+    }
+  },
+  "111": {
+    "class_type": "WanFunInpaintToVideo",
+    "inputs": {
+      "width": 640,
+      "height": 640,
+      "length": 81,
+      "batch_size": 1,
+      "positive": [
+        "99",
+        0
+      ],
+      "negative": [
+        "91",
+        0
+      ],
+      "vae": [
+        "92",
+        0
+      ],
+      "start_image": [
+        "110",
+        0
+      ],
+      "end_image": [
+        "112",
+        0
+      ]
+    }
+  },
+  "112": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "video_wan2_2_14B_fun_inpaint_end_image.png"
+    }
+  },
+  "116": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "lora_name": "wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+      "strength_model": 1,
+      "model": [
+        "101",
+        0
+      ]
+    }
+  },
+  "117": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "lora_name": "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+      "strength_model": 1,
+      "model": [
+        "102",
+        0
+      ]
+    }
+  },
+  "158": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "filename_prefix": "i2v/wan2.2-fun-inp",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "100",
+        0
+      ]
+    }
+  }
+}

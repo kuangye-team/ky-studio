@@ -1,0 +1,303 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:ace-step-1.5-turbo",
+            "family": "ACE-Step",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:ace-step-1.5-turbo:bf16",
+                    "name": "acestep_v1.5_turbo.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 4787825604,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ace_step_1.5_ComfyUI_files",
+                            "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/diffusion_models/acestep_v1.5_turbo.safetensors",
+                            "sha256": "3f6e0797fad420a39bd33979eb6e840e30989e34a3794e843d23b60ec6e422d7"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ace_step_1.5_ComfyUI_files",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/master/split_files/diffusion_models/acestep_v1.5_turbo.safetensors",
+                            "sha256": "3f6e0797fad420a39bd33979eb6e840e30989e34a3794e843d23b60ec6e422d7"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/53/d0/2d/53d02d82081967e1c25da068e7981b00"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ace-step-1.5-turbo:int8_convrot",
+                    "name": "acestep_v1.5_turbo_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 2395757634,
+                    "sources": [
+                        {
+                            "project": "huggingface:hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot",
+                            "url": "https://huggingface.co/hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot/resolve/3d2505946ed726d332dffa835a6130fe1f899b5c/acestep_v1.5_turbo_int8_convrot.safetensors",
+                            "sha256": "8bb1c8be2010632b5c04e72d2a091af0241affe2040bff949012baf1d46697f7"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ace-step-1.5-turbo:nvfp4",
+                    "name": "acestep_v1.5_2b_turbo_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 1660226048,
+                    "sources": [
+                        {
+                            "project": "huggingface:sjoe1244/ACE-Step-v1.5-turbo-nvfp4",
+                            "url": "https://huggingface.co/sjoe1244/ACE-Step-v1.5-turbo-nvfp4/resolve/a22593d5d36ac4fde416b94b9f044ebe6594b893/acestep_v1.5_2b_turbo_nvfp4.safetensors",
+                            "sha256": "d71cfa1271e2c0b4f187f82a3fe98be0f2964333eb99cefd38a5943bf618db98"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:ace-step-1.5-base",
+            "family": "ACE-Step",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:ace-step-1.5-base:bf16",
+                    "name": "acestep_v1.5_base.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 4787825604,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ACE-Step-1.5",
+                            "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/diffusion_models/acestep_v1.5_base.safetensors",
+                            "sha256": "4177f600501a6d4bd81cadaa0abac557ffd15c54e5c8cb52053cdb24a0844d6b"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ACE-Step-1.5",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ACE-Step-1.5/resolve/master/split_files/diffusion_models/acestep_v1.5_base.safetensors",
+                            "sha256": "4177f600501a6d4bd81cadaa0abac557ffd15c54e5c8cb52053cdb24a0844d6b"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/b2/dc/a1/b2dca1fae2fabd80fa32f84e8a361c76"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ace-step-1.5-base:int8_convrot",
+                    "name": "acestep_v1.5_base_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 2395757634,
+                    "sources": [
+                        {
+                            "project": "huggingface:hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot",
+                            "url": "https://huggingface.co/hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot/resolve/3d2505946ed726d332dffa835a6130fe1f899b5c/acestep_v1.5_base_int8_convrot.safetensors",
+                            "sha256": "d8a39dbf458e464b0fd92f869feffd597b338739ddcdc095577dfe76a505c7bd"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:ace-step-1.5-xl-turbo",
+            "family": "ACE-Step",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:ace-step-1.5-xl-turbo:bf16",
+                    "name": "acestep_v1.5_xl_turbo_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 9974719892,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ACE-Step-1.5",
+                            "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/diffusion_models/acestep_v1.5_xl_turbo_bf16.safetensors",
+                            "sha256": "86a1afb0a1f711f0e3304ff65d874df3ae6783db683dcf982513fb9b6d14ae71"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ACE-Step-1.5",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ACE-Step-1.5/resolve/master/split_files/diffusion_models/acestep_v1.5_xl_turbo_bf16.safetensors",
+                            "sha256": "86a1afb0a1f711f0e3304ff65d874df3ae6783db683dcf982513fb9b6d14ae71"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/22/53/54/2253548a8a89d6ca33ab007ca046753f"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ace-step-1.5-xl-turbo:int8_convrot",
+                    "name": "acestep_v1.5_xl_turbo_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 4989813866,
+                    "sources": [
+                        {
+                            "project": "huggingface:hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot",
+                            "url": "https://huggingface.co/hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot/resolve/3d2505946ed726d332dffa835a6130fe1f899b5c/acestep_v1.5_xl_turbo_int8_convrot.safetensors",
+                            "sha256": "b3c83d706993de2518f0797edabe00d2b60e576a0728e364cdef3e14ad39ad53"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ace-step-1.5-xl-turbo:nvfp4",
+                    "name": "acestep_v1.5_xl_turbo_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 2824256870,
+                    "sources": [
+                        {
+                            "project": "huggingface:naxneri/Ace_Step_1.5_XL_Turbo_nvfp4_Comfyui",
+                            "url": "https://huggingface.co/naxneri/Ace_Step_1.5_XL_Turbo_nvfp4_Comfyui/resolve/4fda4fb1a745780bc36563d31c5666975dccfb7d/diffusion_models/acestep_v1.5_xl_turbo_nvfp4.safetensors",
+                            "sha256": "3fdea28b247aad82b88e762ab7a7200c96c93a64403a531baab21e0403a5392d"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:ace-step-1.5-xl-base",
+            "family": "ACE-Step",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:ace-step-1.5-xl-base:bf16",
+                    "name": "acestep_v1.5_xl_base_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 9974719930,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ACE-Step-1.5",
+                            "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/diffusion_models/acestep_v1.5_xl_base_bf16.safetensors",
+                            "sha256": "56bf816fc9a69a5f45635e867b2ad742e1e648eb51fadb7d124cb8332d2e0940"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ACE-Step-1.5",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ACE-Step-1.5/resolve/master/split_files/diffusion_models/acestep_v1.5_xl_base_bf16.safetensors",
+                            "sha256": "56bf816fc9a69a5f45635e867b2ad742e1e648eb51fadb7d124cb8332d2e0940"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ace-step-1.5-xl-base:int8_convrot",
+                    "name": "acestep_v1.5_xl_base_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 4989813882,
+                    "sources": [
+                        {
+                            "project": "huggingface:hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot",
+                            "url": "https://huggingface.co/hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot/resolve/3d2505946ed726d332dffa835a6130fe1f899b5c/acestep_v1.5_xl_base_int8_convrot.safetensors",
+                            "sha256": "006a40a050998969e298278d237e387cc26e0a1d1aa0f070e32f8a8a112bce43"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ace-step-1.5-xl-base:nvfp4",
+                    "name": "acestep_v1.5_xl_base_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 2824256870,
+                    "sources": [
+                        {
+                            "project": "huggingface:naxneri/Ace_Step_1.5_XL_base_nvfp4_Comfyui",
+                            "url": "https://huggingface.co/naxneri/Ace_Step_1.5_XL_base_nvfp4_Comfyui/resolve/9d2c95cd7bad4be2cbc5f115d9827bac52e46ee5/diffusion_models/acestep_v1.5_xl_base_nvfp4.safetensors",
+                            "sha256": "2819264aab7e48fc9a604cb7644f6c353b7acead36882bef675620cb3d5772b4"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:ace-step-1.5-xl-sft",
+            "family": "ACE-Step",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:ace-step-1.5-xl-sft:bf16",
+                    "name": "acestep_v1.5_xl_sft_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 9974719930,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ACE-Step-1.5",
+                            "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/diffusion_models/acestep_v1.5_xl_sft_bf16.safetensors",
+                            "sha256": "3c05ae268353b3540fb1fd7db4fd77ffbda9802ec641b624e15648e030ecf3ce"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ACE-Step-1.5",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ACE-Step-1.5/resolve/master/split_files/diffusion_models/acestep_v1.5_xl_sft_bf16.safetensors",
+                            "sha256": "3c05ae268353b3540fb1fd7db4fd77ffbda9802ec641b624e15648e030ecf3ce"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/34/12/cc/3412ccad5b693362bf7c052ffd0d3bba"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ace-step-1.5-xl-sft:int8_convrot",
+                    "name": "acestep_v1.5_xl_sft_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 4989813882,
+                    "sources": [
+                        {
+                            "project": "huggingface:hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot",
+                            "url": "https://huggingface.co/hrktxz/ACE_Step_1.5_ComfyUI_int8_convrot/resolve/3d2505946ed726d332dffa835a6130fe1f899b5c/acestep_v1.5_xl_sft_int8_convrot.safetensors",
+                            "sha256": "29b99cfcbd1d1256167f9411421a9750dddeef80c9253718a43f4b85507737e2"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:ace-step-1.5-xl-sft:nvfp4",
+                    "name": "acestep_v1.5_xl_sft_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 3121408712,
+                    "sources": [
+                        {
+                            "project": "huggingface:sjoe1244/ACE-Step-v1.5-xl-sft-nvfp4",
+                            "url": "https://huggingface.co/sjoe1244/ACE-Step-v1.5-xl-sft-nvfp4/resolve/78c18dcee3c890d7145ec00da426ba5bea54186b/acestep_v1.5_xl_sft_nvfp4.safetensors",
+                            "sha256": "58f2e2557b5ae8aa26fab03b79454fe4d7b0a6116c2bae442e7164f9694355bd"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:ace-step-1.5-sft",
+            "family": "ACE-Step",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:ace-step-1.5-sft:bf16",
+                    "name": "model.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 4787825604,
+                    "sources": [
+                        {
+                            "project": "huggingface:ACE-Music/acestep-v15-sft",
+                            "url": "https://huggingface.co/ACE-Music/acestep-v15-sft/resolve/c410d249e71ea9385a7b586865e65b1473e1098d/model.safetensors",
+                            "sha256": "d4dd3a93870f06720027965b90771f529ab02094b3d29e2518f1d5e097e1af7e"
+                        },
+                        {
+                            "project": "modelscope:ACE-Step/acestep-v15-sft",
+                            "url": "https://modelscope.cn/models/ACE-Step/acestep-v15-sft/resolve/master/model.safetensors",
+                            "sha256": "d4dd3a93870f06720027965b90771f529ab02094b3d29e2518f1d5e097e1af7e"
+                        }
+                    ],
+                    "install_name": "acestep_v1.5_sft_bf16.safetensors"
+                }
+            ]
+        }
+    ]
+}

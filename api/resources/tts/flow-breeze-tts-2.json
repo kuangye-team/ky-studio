@@ -1,0 +1,21 @@
+{
+  "3": {
+    "class_type": "StudioBreezeTTS",
+    "inputs": {
+      "model": "Breeze-TTS-2",
+      "text": "The train is on time. (sigh) I thought we were going to miss it.",
+      "seed": 42
+    }
+  },
+  "5": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "filename_prefix": "tts/breeze-tts-2",
+      "format": "flac",
+      "audio": [
+        "3",
+        0
+      ]
+    }
+  }
+}

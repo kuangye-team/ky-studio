@@ -1,0 +1,34 @@
+{
+    "models": [
+        {
+            "id": "text_encoders:t5gemma-b-b-ul2",
+            "family": "T5Gemma",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:t5gemma-b-b-ul2:bf16",
+                    "name": "t5gemma_b_b_ul2.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1187264003,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/stable-audio-3",
+                            "url": "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/main/text_encoders/t5gemma_b_b_ul2.safetensors",
+                            "sha256": "1e1eba25be8872edb0d3c6335c6658fd6388e7b14b60da6e454e404cfcd8150e"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/stable-audio-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/stable-audio-3/resolve/master/text_encoders/t5gemma_b_b_ul2.safetensors",
+                            "sha256": "1e1eba25be8872edb0d3c6335c6658fd6388e7b14b60da6e454e404cfcd8150e"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/ac/be/c2/acbec22e77448165057b7c3d04bf263b"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

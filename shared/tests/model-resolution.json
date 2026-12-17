@@ -1,0 +1,34 @@
+{
+  "optional": [
+    { "path": "", "exists": null, "selected_recommendation": false, "status": "disabled" },
+    { "path": "style.safetensors", "exists": true, "selected_recommendation": true, "status": "available" },
+    { "path": "folder/alias.pt", "exists": false, "selected_recommendation": true, "status": "missing" },
+    { "path": "custom.pt", "exists": false, "selected_recommendation": false, "status": "skip" },
+    { "path": "custom.pt", "exists": null, "selected_recommendation": false, "status": "unknown" },
+    { "path": "style.safetensors", "exists": null, "selected_recommendation": true, "status": "unknown" }
+  ],
+  "memory": [
+    {
+      "vram_headroom_gib": 2,
+      "weight_ids": ["high", "low"],
+      "files": [
+        { "id": "high", "directory": "diffusion_models", "path": "high", "size_bytes": 8589934592 },
+        { "id": "low", "directory": "diffusion_models", "path": "low", "size_bytes": 4294967296 },
+        { "id": "encoder", "directory": "text_encoders", "path": "encoder", "size_bytes": 6442450944,
+          "companions": { "encoder": { "id": "projector", "directory": "text_encoders", "path": "vision", "companion_of": "encoder", "size_bytes": 1073741824 } } },
+        { "id": "projector", "directory": "text_encoders", "path": "vision", "companion_of": "encoder", "size_bytes": 1073741824 }
+      ],
+      "optional_models": [
+        { "id": "style", "directory": "loras", "path": "style", "size_bytes": 268435456 },
+        { "id": "duplicate", "directory": "loras", "path": "style", "size_bytes": 268435456 }
+      ],
+      "expected": { "minimum": 4.5, "conservative": 17.3 }
+    },
+    {
+      "vram_headroom_gib": 2,
+      "files": [{ "id": "encoder", "directory": "text_encoders", "path": "unknown", "size_bytes": null }],
+      "optional_models": [],
+      "expected": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "1": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": "reference.wav"
+    }
+  },
+  "3": {
+    "class_type": "StudioBreezeClone",
+    "inputs": {
+      "model": "Breeze-TTS-2",
+      "text": "I found your old camera in the attic. Do you remember taking this picture?",
+      "seed": 42,
+      "reference_audio": [
+        "1",
+        0
+      ],
+      "reference_text": "This is the first photograph I ever took.",
+      "voice_description": ""
+    }
+  },
+  "5": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "filename_prefix": "vc/breeze-tts-2",
+      "format": "flac",
+      "audio": [
+        "3",
+        0
+      ]
+    }
+  }
+}

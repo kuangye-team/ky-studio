@@ -1,0 +1,70 @@
+{
+  "1": {
+    "inputs": {
+      "file": "source.mp4"
+    },
+    "class_type": "LoadVideo"
+  },
+  "2": {
+    "inputs": {
+      "video": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "GetVideoComponents"
+  },
+  "3": {
+    "inputs": {
+      "model_name": "RealESRGAN_x2plus.pth"
+    },
+    "class_type": "UpscaleModelLoader"
+  },
+  "4": {
+    "inputs": {
+      "upscale_model": [
+        "3",
+        0
+      ],
+      "image": [
+        "2",
+        0
+      ]
+    },
+    "class_type": "ImageUpscaleWithModel"
+  },
+  "40": {
+    "inputs": {
+      "fps": [
+        "2",
+        2
+      ],
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "chroma_subsampling": "auto",
+      "codec": "none",
+      "images": [
+        "4",
+        0
+      ],
+      "audio": [
+        "2",
+        1
+      ]
+    },
+    "class_type": "CreateVideo"
+  },
+  "41": {
+    "inputs": {
+      "filename_prefix": "v2v/realesrgan-x2plus-upscale",
+      "format": "mp4",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "40",
+        0
+      ]
+    },
+    "class_type": "SaveVideo"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "qwen-image-21-pe-t2i": {
+    "kind": "prompt_enhancer",
+    "files": ["text_encoders:qwen-image-2.1-pe-t2i:9b:int8_convrot", "text_encoders:qwen-image-2.1-pe-t2i:9b:w4a8"]
+  },
+  "qwen-image-21-pe-i2i": {
+    "kind": "prompt_enhancer",
+    "files": ["text_encoders:qwen-image-2.1-pe-i2i:9b:int8_convrot", "text_encoders:qwen-image-2.1-pe-i2i:9b:w4a8"]
+  },
+  "qwen-image-2.1-style": {
+    "kind": "style_lora",
+    "files": ["loras:qwen-image-2.1-natural-exposure:bf16"]
+  },
+  "flux-2-klein-4b-style": {
+    "kind": "style_lora",
+    "files": ["loras:sun-direction-lora-flux-2-klein-v1:4b:bf16"]
+  },
+  "flux-2-klein-9b-style": {
+    "kind": "style_lora",
+    "files": ["loras:sun-direction-lora-flux-2-klein-v1:9b:bf16"]
+  },
+  "flux3-prompt-enhancer": {
+    "kind": "prompt_enhancer",
+    "files": [
+      "text_encoders:flux3-prompt-upsampler:9b:w4a8",
+      "text_encoders:flux3-prompt-upsampler:9b:int8_convrot",
+      "text_encoders:flux3-prompt-upsampler:9b:bf16"
+    ]
+  },
+  "flux-3-image-klein-5.6b-style": {
+    "kind": "style_lora",
+    "files": ["loras:flux-3-image-klein-restore:bf16"]
+  },
+  "krea-prompt-enhancer": {
+    "kind": "prompt_enhancer",
+    "files": [
+      "text_encoders:qwen3vl:4b:int8_convrot",
+      "text_encoders:qwen3vl:4b:scaled_fp8",
+      "text_encoders:qwen3vl:4b:nvfp4",
+      "text_encoders:qwen3vl:4b:w4a8",
+      "text_encoders:qwen3vl:4b:bf16"
+    ]
+  },
+  "krea-2-turbo-style": {
+    "kind": "style_lora",
+    "files": ["loras:detail-slider-krea2-loraholic:bf16"]
+  },
+  "minimax-prompt-enhancer": {
+    "kind": "prompt_enhancer",
+    "files": ["text_encoders:qwen3.5:9b:w4a8", "text_encoders:qwen3.5:9b:int8_convrot", "text_encoders:qwen3.5:9b:bf16"]
+  },
+  "minimax-h3-image-style": {
+    "kind": "style_lora",
+    "files": ["loras:seedreamstyle-h3-resume-6k:bf16"]
+  },
+  "z-image-turbo-style": {
+    "kind": "style_lora",
+    "files": ["loras:pixel-art-style-z-image-turbo:bf16"]
+  },
+  "z-image-base-style": {
+    "kind": "style_lora",
+    "files": ["loras:z-aesthetic-2.25:bf16"]
+  },
+  "moss-prompt-enhancer": {
+    "kind": "prompt_enhancer",
+    "files": ["text_encoders:qwen3.5:9b:w4a8", "text_encoders:qwen3.5:9b:int8_convrot", "text_encoders:qwen3.5:9b:bf16"]
+  },
+  "moss-image-sft-style": {
+    "kind": "style_lora",
+    "files": ["loras:moss-image-gouache-lora:bf16"]
+  },
+  "moss-image-base-style": {
+    "kind": "style_lora",
+    "files": ["loras:moss-image-impressionism-lora:bf16"]
+  },
+  "anima-base-v1-style": {
+    "kind": "style_lora",
+    "files": ["loras:anima-detail-tweaker:bf16"]
+  },
+  "anima-preview-style": {
+    "kind": "style_lora",
+    "files": ["loras:nendoroid-anima:bf16"]
+  },
+  "p-image-oss-upsampler": {
+    "kind": "prompt_enhancer",
+    "files": [
+      "text_encoders:p-image-oss-prompt-upsampler:w4a8",
+      "text_encoders:p-image-oss-prompt-upsampler:int8_convrot",
+      "text_encoders:p-image-oss-prompt-upsampler:bf16"
+    ]
+  }
+}

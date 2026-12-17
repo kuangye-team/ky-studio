@@ -1,0 +1,165 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:wan2.1-scail-2:14b",
+            "family": "Wan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:wan2.1-scail-2:14b:f16",
+                    "name": "wan2.1_14B_SCAIL_2_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 32794040328,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/SCAIL-2",
+                            "url": "https://huggingface.co/Comfy-Org/SCAIL-2/resolve/main/diffusion_models/wan2.1_14B_SCAIL_2_fp16.safetensors",
+                            "sha256": "e3f9cd52184949ee8ffdc01ba14de4c619e0ddfa09ae105cb7efce5c8dc9fe43"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/SCAIL-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/SCAIL-2/resolve/master/diffusion_models/wan2.1_14B_SCAIL_2_fp16.safetensors",
+                            "sha256": "e3f9cd52184949ee8ffdc01ba14de4c619e0ddfa09ae105cb7efce5c8dc9fe43"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/17/54/74/17547461a645e860c83384e4abc7fbc7"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.1-scail-2:14b:int8_convrot",
+                    "name": "wan2.1_14B_SCAIL_2_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 16654506256,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/SCAIL-2",
+                            "url": "https://huggingface.co/Comfy-Org/SCAIL-2/resolve/main/diffusion_models/wan2.1_14B_SCAIL_2_int8_convrot.safetensors",
+                            "sha256": "a2114c18a811243185f103765cd5004b61652141aa55a9016d3bdceebceb5ac0"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/SCAIL-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/SCAIL-2/resolve/master/diffusion_models/wan2.1_14B_SCAIL_2_int8_convrot.safetensors",
+                            "sha256": "a2114c18a811243185f103765cd5004b61652141aa55a9016d3bdceebceb5ac0"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/25/97/a3/2597a3f76477b1826487af391fca8d8e"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.1-scail-2:14b:scaled_fp8",
+                    "name": "wan2.1_14B_SCAIL_2_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 17694586857,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/SCAIL-2",
+                            "url": "https://huggingface.co/Comfy-Org/SCAIL-2/resolve/main/diffusion_models/wan2.1_14B_SCAIL_2_fp8_scaled.safetensors",
+                            "sha256": "11513b4697ecf566de0cb74660c478f301fb6699a62b10369e91a6ed0fd6b083"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/SCAIL-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/SCAIL-2/resolve/master/diffusion_models/wan2.1_14B_SCAIL_2_fp8_scaled.safetensors",
+                            "sha256": "11513b4697ecf566de0cb74660c478f301fb6699a62b10369e91a6ed0fd6b083"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/51/c4/e4/51c4e47a590229a39147783d2f494f5e"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.1-scail-2:14b:mxfp8",
+                    "name": "wan2.1_14B_SCAIL_2_mxfp8.safetensors",
+                    "format": "safetensors",
+                    "spec": "mxfp8",
+                    "size_bytes": 17150733432,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/SCAIL-2",
+                            "url": "https://huggingface.co/Comfy-Org/SCAIL-2/resolve/main/diffusion_models/wan2.1_14B_SCAIL_2_mxfp8.safetensors",
+                            "sha256": "94b69204e4d299ef71e0d3204b8f1709c7193e0a1850bf0eb6479a644413f195"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/SCAIL-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/SCAIL-2/resolve/master/diffusion_models/wan2.1_14B_SCAIL_2_mxfp8.safetensors",
+                            "sha256": "94b69204e4d299ef71e0d3204b8f1709c7193e0a1850bf0eb6479a644413f195"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c0/b1/58/c0b1583150bb3a1d7f1fb7835d3c9f8e"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "14B"
+        },
+        {
+            "id": "loras:wan2.1-scail-2-dpo",
+            "family": "Wan",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:wan2.1-scail-2-dpo:bf16",
+                    "name": "wan2.1_SCAIL_2_DPO_lora_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1226936552,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/SCAIL-2",
+                            "url": "https://huggingface.co/Comfy-Org/SCAIL-2/resolve/main/loras/wan2.1_SCAIL_2_DPO_lora_bf16.safetensors",
+                            "sha256": "b106522036f64e50f5f8ae3b808973515ff442cc2fac27b65d875eafb95b89e2"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/SCAIL-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/SCAIL-2/resolve/master/loras/wan2.1_SCAIL_2_DPO_lora_bf16.safetensors",
+                            "sha256": "b106522036f64e50f5f8ae3b808973515ff442cc2fac27b65d875eafb95b89e2"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c0/03/7d/c0037ddbaca624f035a19765516b1a71"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:wan2.1-bernini:1.3b",
+            "family": "Wan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:wan2.1-bernini:1.3b:f16",
+                    "name": "wan2.1_bernini_1.3B_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 2838276200,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Bernini-R",
+                            "url": "https://huggingface.co/Comfy-Org/Bernini-R/resolve/f7fd9812e54095d0c511d5e7429e6d8f6acc381a/diffusion_models/wan2.1_bernini_1.3B_fp16.safetensors",
+                            "sha256": "80fa7848325b948eb29c61b46af5c22a748b0b1f1d66039f6f56c5c77e9ed803"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Bernini-R",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Bernini-R/resolve/master/diffusion_models/wan2.1_bernini_1.3B_fp16.safetensors",
+                            "sha256": "80fa7848325b948eb29c61b46af5c22a748b0b1f1d66039f6f56c5c77e9ed803"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/97/5d/49/975d49fa51427697b0da6043852ecebb"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "1.3B"
+        }
+    ]
+}

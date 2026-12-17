@@ -1,0 +1,1782 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:wan2-2-bernini-r-high-noise",
+            "family": "Wan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-high-noise:f16",
+                    "name": "wan2.2_bernini_r_high_noise_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 28577761232,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Bernini-R",
+                            "url": "https://huggingface.co/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_high_noise_fp16.safetensors",
+                            "sha256": "ee77e2e80bfbaadb8ab5ceb379863eb07d7534067187eba06cc395abe18799e3"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Bernini-R",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Bernini-R/resolve/master/diffusion_models/wan2.2_bernini_r_high_noise_fp16.safetensors",
+                            "sha256": "ee77e2e80bfbaadb8ab5ceb379863eb07d7534067187eba06cc395abe18799e3"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/8f/dc/cc/8fdccca2a6076a0dbb218ee2549a3b9b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-high-noise:int8_convrot",
+                    "name": "wan2.2_bernini_r_high_noise_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 14535868680,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Bernini-R",
+                            "url": "https://huggingface.co/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_high_noise_int8_convrot.safetensors",
+                            "sha256": "9d9a84f6e70032bd8f1dab40f5b0270fefd259ac5111a52b4acb752773c119b3"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Bernini-R",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Bernini-R/resolve/master/diffusion_models/wan2.2_bernini_r_high_noise_int8_convrot.safetensors",
+                            "sha256": "9d9a84f6e70032bd8f1dab40f5b0270fefd259ac5111a52b4acb752773c119b3"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/86/03/f9/8603f94e74c50002c1339389281a1898"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-high-noise:scaled_fp8",
+                    "name": "wan2.2_bernini_r_high_noise_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 15574833216,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Bernini-R",
+                            "url": "https://huggingface.co/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_high_noise_fp8_scaled.safetensors",
+                            "sha256": "9ff3d7369da98f8eaf71045f7d0e99d5e344eea5e7dc934a930608786fe73f52"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Bernini-R",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Bernini-R/resolve/master/diffusion_models/wan2.2_bernini_r_high_noise_fp8_scaled.safetensors",
+                            "sha256": "9ff3d7369da98f8eaf71045f7d0e99d5e344eea5e7dc934a930608786fe73f52"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c7/cf/59/c7cf5961e049d290e73ba0795b1de6d4"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-high-noise:mxfp8",
+                    "name": "wan2.2_bernini_r_high_noise_mxfp8.safetensors",
+                    "format": "safetensors",
+                    "spec": "mxfp8",
+                    "size_bytes": 14966031368,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Bernini-R",
+                            "url": "https://huggingface.co/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_high_noise_mxfp8.safetensors",
+                            "sha256": "cd3b76a42a00c229aad8ae066217bd1169b1f922466a377422a349d9dfa4e938"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Bernini-R",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Bernini-R/resolve/master/diffusion_models/wan2.2_bernini_r_high_noise_mxfp8.safetensors",
+                            "sha256": "cd3b76a42a00c229aad8ae066217bd1169b1f922466a377422a349d9dfa4e938"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/87/ff/03/87ff030feabe3b92435f121a9b70604e"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-high-noise:nvfp4",
+                    "name": "wan2.2_bernini_r_high_noise_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 8378998480,
+                    "sources": [
+                        {
+                            "project": "huggingface:rzgar/Bernini-R-nvfp4",
+                            "url": "https://huggingface.co/rzgar/Bernini-R-nvfp4/resolve/ac372a94115cb661bf7c0e719cafadff9f77d992/wan2.2_bernini_r_high_noise_nvfp4.safetensors",
+                            "sha256": "3a510fcb6f300f2616ab9fb8c86dc1dc7c9e281c73ac914e8813d7fb3a3edb0e"
+                        },
+                        {
+                            "project": "modelscope:rzgar/Bernini-R-nvfp4",
+                            "url": "https://modelscope.cn/models/rzgar/Bernini-R-nvfp4/resolve/master/wan2.2_bernini_r_high_noise_nvfp4.safetensors",
+                            "sha256": "3a510fcb6f300f2616ab9fb8c86dc1dc7c9e281c73ac914e8813d7fb3a3edb0e"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-high-noise:q4_k_m",
+                    "name": "wan2.2_bernini_r_high-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 9650100736,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Bernini-R-GGUF-ComfyUI",
+                            "url": "https://huggingface.co/vantagewithai/Bernini-R-GGUF-ComfyUI/resolve/d0659e3bfd1de4ac8c7935c59c7744eb010bca3f/high/wan2.2_bernini_r_high-Q4_K_M.gguf",
+                            "sha256": "c0e6a071aa01207e7cceb27ae904f1dd9a2016304349e80fde85aa1fc53ff213"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Bernini-R-GGUF-ComfyUI",
+                            "url": "https://modelscope.cn/models/vantagewithai/Bernini-R-GGUF-ComfyUI/resolve/master/high/wan2.2_bernini_r_high-Q4_K_M.gguf",
+                            "sha256": "c0e6a071aa01207e7cceb27ae904f1dd9a2016304349e80fde85aa1fc53ff213"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-high-noise:q2_k",
+                    "name": "wan2.2_bernini_r_high-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 5299329536,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Bernini-R-GGUF-ComfyUI",
+                            "url": "https://huggingface.co/vantagewithai/Bernini-R-GGUF-ComfyUI/resolve/d0659e3bfd1de4ac8c7935c59c7744eb010bca3f/high/wan2.2_bernini_r_high-Q2_K.gguf",
+                            "sha256": "02525101d5d2bb424ab6a01d19ebb213fd9c5cd4fe6cf25df796e7b36d6c3de3"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Bernini-R-GGUF-ComfyUI",
+                            "url": "https://modelscope.cn/models/vantagewithai/Bernini-R-GGUF-ComfyUI/resolve/master/high/wan2.2_bernini_r_high-Q2_K.gguf",
+                            "sha256": "02525101d5d2bb424ab6a01d19ebb213fd9c5cd4fe6cf25df796e7b36d6c3de3"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:wan2-2-bernini-r-low-noise",
+            "family": "Wan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-low-noise:f16",
+                    "name": "wan2.2_bernini_r_low_noise_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 28577761232,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Bernini-R",
+                            "url": "https://huggingface.co/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_low_noise_fp16.safetensors",
+                            "sha256": "3c5f17f2f6024ee96942cb03351fd9d365383a83eb5974739dc5ca7f2cb0e3bb"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Bernini-R",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Bernini-R/resolve/master/diffusion_models/wan2.2_bernini_r_low_noise_fp16.safetensors",
+                            "sha256": "3c5f17f2f6024ee96942cb03351fd9d365383a83eb5974739dc5ca7f2cb0e3bb"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/fa/da/bd/fadabdd539e14db3243db0e4644932df"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-low-noise:int8_convrot",
+                    "name": "wan2.2_bernini_r_low_noise_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 14535868680,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Bernini-R",
+                            "url": "https://huggingface.co/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_low_noise_int8_convrot.safetensors",
+                            "sha256": "98fe00c6e38a745929cd7770a84ae3814c834d2ed7bef6b8a0a526c896fe8e5c"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Bernini-R",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Bernini-R/resolve/master/diffusion_models/wan2.2_bernini_r_low_noise_int8_convrot.safetensors",
+                            "sha256": "98fe00c6e38a745929cd7770a84ae3814c834d2ed7bef6b8a0a526c896fe8e5c"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/a8/35/ea/a835eac3429d87f50e2986553697b408"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-low-noise:scaled_fp8",
+                    "name": "wan2.2_bernini_r_low_noise_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 15574833216,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Bernini-R",
+                            "url": "https://huggingface.co/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_low_noise_fp8_scaled.safetensors",
+                            "sha256": "ce35c070f345c91abe43d6bf29b0eccb8687e4026fadc0e0a70a73c9afb7bbb3"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Bernini-R",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Bernini-R/resolve/master/diffusion_models/wan2.2_bernini_r_low_noise_fp8_scaled.safetensors",
+                            "sha256": "ce35c070f345c91abe43d6bf29b0eccb8687e4026fadc0e0a70a73c9afb7bbb3"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/8a/d2/24/8ad22483360f578e0501352b7a803165"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-low-noise:mxfp8",
+                    "name": "wan2.2_bernini_r_low_noise_mxfp8.safetensors",
+                    "format": "safetensors",
+                    "spec": "mxfp8",
+                    "size_bytes": 14966031368,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Bernini-R",
+                            "url": "https://huggingface.co/Comfy-Org/Bernini-R/resolve/main/diffusion_models/wan2.2_bernini_r_low_noise_mxfp8.safetensors",
+                            "sha256": "a3ad3c68bcccd68d69ab2abf59d8e9150d3ee611575c5a4a01de164e62e061b9"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Bernini-R",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Bernini-R/resolve/master/diffusion_models/wan2.2_bernini_r_low_noise_mxfp8.safetensors",
+                            "sha256": "a3ad3c68bcccd68d69ab2abf59d8e9150d3ee611575c5a4a01de164e62e061b9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/64/82/e5/6482e542d99033d02bdee84f1ea833a1"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-low-noise:nvfp4",
+                    "name": "wan2.2_bernini_r_low_noise_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 8378998480,
+                    "sources": [
+                        {
+                            "project": "huggingface:rzgar/Bernini-R-nvfp4",
+                            "url": "https://huggingface.co/rzgar/Bernini-R-nvfp4/resolve/ac372a94115cb661bf7c0e719cafadff9f77d992/wan2.2_bernini_r_low_noise_nvfp4.safetensors",
+                            "sha256": "e08737b1426887bc065ef89ec8d51a0a51173f93b3ef9a44a9b7000b6e2e3c98"
+                        },
+                        {
+                            "project": "modelscope:rzgar/Bernini-R-nvfp4",
+                            "url": "https://modelscope.cn/models/rzgar/Bernini-R-nvfp4/resolve/master/wan2.2_bernini_r_low_noise_nvfp4.safetensors",
+                            "sha256": "e08737b1426887bc065ef89ec8d51a0a51173f93b3ef9a44a9b7000b6e2e3c98"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-low-noise:q4_k_m",
+                    "name": "wan2.2_bernini_r_low-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 9650100736,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Bernini-R-GGUF-ComfyUI",
+                            "url": "https://huggingface.co/vantagewithai/Bernini-R-GGUF-ComfyUI/resolve/d0659e3bfd1de4ac8c7935c59c7744eb010bca3f/low/wan2.2_bernini_r_low-Q4_K_M.gguf",
+                            "sha256": "2c722693c579938f625c69bfd59fc2b26338d0668913866ee5d4d43bbe8dd2cd"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Bernini-R-GGUF-ComfyUI",
+                            "url": "https://modelscope.cn/models/vantagewithai/Bernini-R-GGUF-ComfyUI/resolve/master/low/wan2.2_bernini_r_low-Q4_K_M.gguf",
+                            "sha256": "2c722693c579938f625c69bfd59fc2b26338d0668913866ee5d4d43bbe8dd2cd"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-bernini-r-low-noise:q2_k",
+                    "name": "wan2.2_bernini_r_low-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 5299329536,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Bernini-R-GGUF-ComfyUI",
+                            "url": "https://huggingface.co/vantagewithai/Bernini-R-GGUF-ComfyUI/resolve/d0659e3bfd1de4ac8c7935c59c7744eb010bca3f/low/wan2.2_bernini_r_low-Q2_K.gguf",
+                            "sha256": "a906db5a205863108f45060d2e0fcdef49cf19ebe121b24618df21e4b900e141"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Bernini-R-GGUF-ComfyUI",
+                            "url": "https://modelscope.cn/models/vantagewithai/Bernini-R-GGUF-ComfyUI/resolve/master/low/wan2.2_bernini_r_low-Q2_K.gguf",
+                            "sha256": "a906db5a205863108f45060d2e0fcdef49cf19ebe121b24618df21e4b900e141"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b",
+            "family": "Wan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b:bf16",
+                    "name": "wan2.2_fun_inpaint_high_noise_14B_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 28577915912,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_fun_inpaint_high_noise_14B_bf16.safetensors",
+                            "sha256": "c5629ded970ac8070f7b0cadf4249060710e384e2a7724fe5f5d1e2714fe9c60"
+        },
+        {
+          "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+          "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_fun_inpaint_high_noise_14B_bf16.safetensors",
+          "sha256": "c5629ded970ac8070f7b0cadf4249060710e384e2a7724fe5f5d1e2714fe9c60"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b:scaled_fp8",
+                    "name": "wan2.2_fun_inpaint_high_noise_14B_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 14294743520,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_fun_inpaint_high_noise_14B_fp8_scaled.safetensors",
+                            "sha256": "6106c137d8a921bc17d579c3e9deaa4fc4fadbc77fbe733f43ff19bb33ec3995"
+        },
+        {
+          "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+          "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_fun_inpaint_high_noise_14B_fp8_scaled.safetensors",
+          "sha256": "6106c137d8a921bc17d579c3e9deaa4fc4fadbc77fbe733f43ff19bb33ec3995"
+                        },
+                        {
+                            "project": "autodl",
+          "path": "/.autodl/5a/9a/8f/5a9a8fcb2b7b2cbda9ac574040d7fdf2"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b:q8_0",
+                    "name": "Wan2.2-Fun-A14B-InP_HighNoise-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 15416449664,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q8_0.gguf",
+                            "sha256": "83a8f323170067afbe03cde982d3cfbf89aa2ab03846b96e7786294d98ed9b6a"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q8_0.gguf",
+                            "sha256": "83a8f323170067afbe03cde982d3cfbf89aa2ab03846b96e7786294d98ed9b6a"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b:q6_k",
+                    "name": "Wan2.2-Fun-A14B-InP_HighNoise-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 12013492864,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q6_K.gguf",
+                            "sha256": "07274b920e7b0610f911c45ea860572a44616552768a7518682419f2d2633e6d"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q6_K.gguf",
+                            "sha256": "07274b920e7b0610f911c45ea860572a44616552768a7518682419f2d2633e6d"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b:q5_k_m",
+                    "name": "Wan2.2-Fun-A14B-InP_HighNoise-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 10801896064,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q5_K_M.gguf",
+                            "sha256": "04417746fab36d72fe7fe025b11aca8404c9c52bc045181be58147d60f5cb8ab"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q5_K_M.gguf",
+                            "sha256": "04417746fab36d72fe7fe025b11aca8404c9c52bc045181be58147d60f5cb8ab"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b:q4_k_m",
+                    "name": "Wan2.2-Fun-A14B-InP_HighNoise-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 9661569664,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q4_K_M.gguf",
+                            "sha256": "a7f1a6a377d37d9453efcae7de03f720067bf3e25f52081818d0526cd60d9d46"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q4_K_M.gguf",
+                            "sha256": "a7f1a6a377d37d9453efcae7de03f720067bf3e25f52081818d0526cd60d9d46"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b:q4_k_s",
+                    "name": "Wan2.2-Fun-A14B-InP_HighNoise-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 8757992064,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q4_K_S.gguf",
+                            "sha256": "6e0703a4ef02cba81677ac7d6cde1d229ddd77b32f338714d30640e6f102c429"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q4_K_S.gguf",
+                            "sha256": "6e0703a4ef02cba81677ac7d6cde1d229ddd77b32f338714d30640e6f102c429"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b:q3_k_m",
+                    "name": "Wan2.2-Fun-A14B-InP_HighNoise-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 7185947264,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q3_K_M.gguf",
+                            "sha256": "348e499a7b189543850e6ba0fa8c346b0ebf268acd2bc207ad0b370ec608bc89"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q3_K_M.gguf",
+                            "sha256": "348e499a7b189543850e6ba0fa8c346b0ebf268acd2bc207ad0b370ec608bc89"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b:q3_k_s",
+                    "name": "Wan2.2-Fun-A14B-InP_HighNoise-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 6524852864,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q3_K_S.gguf",
+                            "sha256": "96b2a936a5d2abd5ca894b0f82e3300133762359e9cd43c64cadd9e8e5157f17"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q3_K_S.gguf",
+                            "sha256": "96b2a936a5d2abd5ca894b0f82e3300133762359e9cd43c64cadd9e8e5157f17"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-high-noise:14b:q2_k",
+                    "name": "Wan2.2-Fun-A14B-InP_HighNoise-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 5310798464,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q2_K.gguf",
+                            "sha256": "828b1e659f3e46beb4388984e58d824f0a7aaca1f71b995c5cc1ded409d4a6f5"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/HighNoise/Wan2.2-Fun-A14B-InP_HighNoise-Q2_K.gguf",
+                            "sha256": "828b1e659f3e46beb4388984e58d824f0a7aaca1f71b995c5cc1ded409d4a6f5"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "14B"
+        },
+        {
+            "id": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b",
+            "family": "Wan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b:bf16",
+                    "name": "wan2.2_fun_inpaint_low_noise_14B_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 28577915912,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_fun_inpaint_low_noise_14B_bf16.safetensors",
+                            "sha256": "67408d1a1a577b4d0257b57c31093fdc4b3ebcdef27fbfd354cfc7dbcec3b1a7"
+        },
+        {
+          "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+          "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_fun_inpaint_low_noise_14B_bf16.safetensors",
+          "sha256": "67408d1a1a577b4d0257b57c31093fdc4b3ebcdef27fbfd354cfc7dbcec3b1a7"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b:scaled_fp8",
+                    "name": "wan2.2_fun_inpaint_low_noise_14B_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 14294743520,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_fun_inpaint_low_noise_14B_fp8_scaled.safetensors",
+                            "sha256": "a3981f3e0f79c59fb3cffe1240ee34656bbc57e599101fac2b7140461037ab9c"
+        },
+        {
+          "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+          "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_fun_inpaint_low_noise_14B_fp8_scaled.safetensors",
+          "sha256": "a3981f3e0f79c59fb3cffe1240ee34656bbc57e599101fac2b7140461037ab9c"
+                        },
+                        {
+                            "project": "autodl",
+          "path": "/.autodl/7a/90/75/7a907572e92dd7c51f743093f13f4ff6"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b:q8_0",
+                    "name": "Wan2.2-Fun-A14B-InP_LowNoise-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 15416449664,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q8_0.gguf",
+                            "sha256": "64cd19132b76acfa6e5afcd4a0dceb9c43e9f33a2757a7791030090788b3e077"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q8_0.gguf",
+                            "sha256": "64cd19132b76acfa6e5afcd4a0dceb9c43e9f33a2757a7791030090788b3e077"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b:q6_k",
+                    "name": "Wan2.2-Fun-A14B-InP_LowNoise-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 12013492864,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q6_K.gguf",
+                            "sha256": "28b1e179f5237549c5eab03ab0e460879298e76480570c0ce40a5e92a8209468"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q6_K.gguf",
+                            "sha256": "28b1e179f5237549c5eab03ab0e460879298e76480570c0ce40a5e92a8209468"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b:q5_k_m",
+                    "name": "Wan2.2-Fun-A14B-InP_LowNoise-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 10801896064,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q5_K_M.gguf",
+                            "sha256": "3e2cfdc87fc170a87fb43be0b7554b4e644225bdd84a2a37d93ecd6fa39f6885"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q5_K_M.gguf",
+                            "sha256": "3e2cfdc87fc170a87fb43be0b7554b4e644225bdd84a2a37d93ecd6fa39f6885"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b:q4_k_m",
+                    "name": "Wan2.2-Fun-A14B-InP_LowNoise-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 9661569664,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q4_K_M.gguf",
+                            "sha256": "5354d1e4655647064ac86c6fcdecd032254c2c59a87ccda63ce1cf20834aebd1"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q4_K_M.gguf",
+                            "sha256": "5354d1e4655647064ac86c6fcdecd032254c2c59a87ccda63ce1cf20834aebd1"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b:q4_k_s",
+                    "name": "Wan2.2-Fun-A14B-InP_LowNoise-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 8757992064,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q4_K_S.gguf",
+                            "sha256": "181f6a8684d763403a5cdb04a7704ae6b6b94e2db92d201d46cb7d2da0da9dca"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q4_K_S.gguf",
+                            "sha256": "181f6a8684d763403a5cdb04a7704ae6b6b94e2db92d201d46cb7d2da0da9dca"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b:q3_k_m",
+                    "name": "Wan2.2-Fun-A14B-InP_LowNoise-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 7185947264,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q3_K_M.gguf",
+                            "sha256": "f310d4a872b4a503e858cbd97268947d0d4ab63597305a5e2357e95175737c11"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q3_K_M.gguf",
+                            "sha256": "f310d4a872b4a503e858cbd97268947d0d4ab63597305a5e2357e95175737c11"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b:q3_k_s",
+                    "name": "Wan2.2-Fun-A14B-InP_LowNoise-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 6524852864,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q3_K_S.gguf",
+                            "sha256": "dbac606a191ef4841883aa0ea01860fbd28d2ea44f6ceed394f4cdeccf2de8ec"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q3_K_S.gguf",
+                            "sha256": "dbac606a191ef4841883aa0ea01860fbd28d2ea44f6ceed394f4cdeccf2de8ec"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2-2-fun-inpaint-low-noise:14b:q2_k",
+                    "name": "Wan2.2-Fun-A14B-InP_LowNoise-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 5310798464,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/6a24c79dc08b02363a67239c7091fffb365efd0d/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q2_K.gguf",
+                            "sha256": "7c1aa823290dbd6378fe7dfc5a94bf37838b899021ecaabe8eb1e2501086f236"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Fun-A14B-InP-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Fun-A14B-InP-GGUF/resolve/master/LowNoise/Wan2.2-Fun-A14B-InP_LowNoise-Q2_K.gguf",
+                            "sha256": "7c1aa823290dbd6378fe7dfc5a94bf37838b899021ecaabe8eb1e2501086f236"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "14B"
+        },
+        {
+            "id": "diffusion_models:wan2.2-animate:14b",
+            "family": "Wan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:bf16",
+                    "name": "wan2.2_animate_14B_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 34549787368,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_animate_14B_bf16.safetensors",
+                            "sha256": "7d37cb0120488dec2a061135aa3018426925318a60838c3de935c829abc88667"
+        },
+        {
+          "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+          "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_animate_14B_bf16.safetensors",
+          "sha256": "7d37cb0120488dec2a061135aa3018426925318a60838c3de935c829abc88667"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:int8_convrot",
+                    "name": "wan2.2_animate_14B_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 18413068672,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_animate_14B_int8_convrot.safetensors",
+                            "sha256": "419aa0b3d9079a8a39126f2894c3cb2427c288189d2dc8342c61cf0663731cb3"
+        },
+        {
+          "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+          "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_animate_14B_int8_convrot.safetensors",
+          "sha256": "419aa0b3d9079a8a39126f2894c3cb2427c288189d2dc8342c61cf0663731cb3"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/ff/04/1a/ff041a5996ef710393358b1e271d62cf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:fp8_e4m3fn",
+                    "name": "Wan2_2-Animate-14B_fp8_e4m3fn_scaled_KJ.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8_e4m3fn",
+                    "size_bytes": 18401760586,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/WanVideo_comfy_fp8_scaled",
+                            "url": "https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/resolve/main/Wan22Animate/Wan2_2-Animate-14B_fp8_e4m3fn_scaled_KJ.safetensors",
+                            "sha256": "684340f24338950ab6fa3951abe552f692769ca30c24f752597f708376f3cf92"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/61/a7/c4/61a7c46c35bf287220ea47df0125c8a3"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:q8_0",
+                    "name": "Wan2.2-Animate-14B-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 18719217472,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/33c51bb84d4e70ffc0d088aeb6068d40d9446fa3/Wan2.2-Animate-14B-Q8_0.gguf",
+                            "sha256": "ea0562fa0483e230a0e474bf9d13910418228ef1adb57ec39574b8cc56fcb638"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/master/Wan2.2-Animate-14B-Q8_0.gguf",
+                            "sha256": "ea0562fa0483e230a0e474bf9d13910418228ef1adb57ec39574b8cc56fcb638"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:q6_k",
+                    "name": "Wan2.2-Animate-14B-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 14605195072,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/33c51bb84d4e70ffc0d088aeb6068d40d9446fa3/Wan2.2-Animate-14B-Q6_K.gguf",
+                            "sha256": "52e46da7bc38aea20f51cdc16841a0a9a0390ac610231cb535200c9e2c2ae162"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/master/Wan2.2-Animate-14B-Q6_K.gguf",
+                            "sha256": "52e46da7bc38aea20f51cdc16841a0a9a0390ac610231cb535200c9e2c2ae162"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:q5_k_m",
+                    "name": "Wan2.2-Animate-14B-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 13003659072,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/33c51bb84d4e70ffc0d088aeb6068d40d9446fa3/Wan2.2-Animate-14B-Q5_K_M.gguf",
+                            "sha256": "20222c1f77b16e6ecdd47aab94de1f500aa26067fe360150b625e5b60062a07e"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/master/Wan2.2-Animate-14B-Q5_K_M.gguf",
+                            "sha256": "20222c1f77b16e6ecdd47aab94de1f500aa26067fe360150b625e5b60062a07e"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:nvfp4",
+                    "name": "wan2.2_animate_14b_fp16_learned_nvfp4mixed.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 11337192176,
+                    "sources": [
+                        {
+                            "project": "huggingface:hugguser231/wan2.2_animate_14b_fp16_learned_nvfp4mixed",
+                            "url": "https://huggingface.co/hugguser231/wan2.2_animate_14b_fp16_learned_nvfp4mixed/resolve/c885603240bdd72a7bfae1cdbf32e5902eb2f7f2/wan2.2_animate_14b_fp16_learned_nvfp4mixed.safetensors",
+                            "sha256": "116b4690eb9d9714a5c708dd2ed4929a5b1ed23a8fb71158220303ab063dd90b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:q4_k_m",
+                    "name": "Wan2.2-Animate-14B-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 11496331072,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/33c51bb84d4e70ffc0d088aeb6068d40d9446fa3/Wan2.2-Animate-14B-Q4_K_M.gguf",
+                            "sha256": "43d720f243c3cdf5346ca05b525ec662f89bc5ebeb8e998dc347b840406cdfa6"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/master/Wan2.2-Animate-14B-Q4_K_M.gguf",
+                            "sha256": "43d720f243c3cdf5346ca05b525ec662f89bc5ebeb8e998dc347b840406cdfa6"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:q4_k_s",
+                    "name": "Wan2.2-Animate-14B-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 10592753472,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/33c51bb84d4e70ffc0d088aeb6068d40d9446fa3/Wan2.2-Animate-14B-Q4_K_S.gguf",
+                            "sha256": "b931a55ef1068d1e714370031e29f8768e87a19eac4cc1728d3d3255216ac5c6"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/master/Wan2.2-Animate-14B-Q4_K_S.gguf",
+                            "sha256": "b931a55ef1068d1e714370031e29f8768e87a19eac4cc1728d3d3255216ac5c6"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/47/eb/50/47eb5029a7f2ae0c961767e311ac85aa"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:q3_k_m",
+                    "name": "Wan2.2-Animate-14B-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 8630769472,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/33c51bb84d4e70ffc0d088aeb6068d40d9446fa3/Wan2.2-Animate-14B-Q3_K_M.gguf",
+                            "sha256": "62cd6067c96599ade5bdde54a49a5ef1a7fd4de449eaae56ff4fd61ccbb16678"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/master/Wan2.2-Animate-14B-Q3_K_M.gguf",
+                            "sha256": "62cd6067c96599ade5bdde54a49a5ef1a7fd4de449eaae56ff4fd61ccbb16678"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:q3_k_s",
+                    "name": "Wan2.2-Animate-14B-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 7969675072,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/33c51bb84d4e70ffc0d088aeb6068d40d9446fa3/Wan2.2-Animate-14B-Q3_K_S.gguf",
+                            "sha256": "34ac135fce253551ebd0f464449af3de43fb981c70d27371a32a59a753647709"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/master/Wan2.2-Animate-14B-Q3_K_S.gguf",
+                            "sha256": "34ac135fce253551ebd0f464449af3de43fb981c70d27371a32a59a753647709"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-animate:14b:q2_k",
+                    "name": "Wan2.2-Animate-14B-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 6457431872,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/33c51bb84d4e70ffc0d088aeb6068d40d9446fa3/Wan2.2-Animate-14B-Q2_K.gguf",
+                            "sha256": "26679a25c6076b3cbcf696db8f6e28aff9eb6c13a4bff17f21cb7c52e257f1ba"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-Animate-14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-Animate-14B-GGUF/resolve/master/Wan2.2-Animate-14B-Q2_K.gguf",
+                            "sha256": "26679a25c6076b3cbcf696db8f6e28aff9eb6c13a4bff17f21cb7c52e257f1ba"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "14B"
+        },
+        {
+            "id": "diffusion_models:wan2.2-i2v-high-noise:14b",
+            "family": "Wan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:f16",
+                    "name": "wan2.2_i2v_high_noise_14B_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 28577914792,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp16.safetensors",
+                            "sha256": "c21c21efa368d529a982a7d89dd11d86608b5937cae9a125d0ffe5491918a100"
+        },
+        {
+          "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+          "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp16.safetensors",
+          "sha256": "c21c21efa368d529a982a7d89dd11d86608b5937cae9a125d0ffe5491918a100"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c6/61/cf/c661cf983fa76eeebc9c284e4373ba90"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:int8_convrot",
+                    "name": "wan2.2_i2v_high_noise_14B_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 14536737888,
+                    "sources": [
+                        {
+                            "project": "huggingface:Winnougan/Wan2.2-INT8-Convrot",
+                            "url": "https://huggingface.co/Winnougan/Wan2.2-INT8-Convrot/resolve/eb9b397a8df4462bea32903f84264ef26696a454/wan2.2_i2v_high_noise_14B_int8_convrot.safetensors",
+                            "sha256": "a8e4d385b882b50ba79315245f16a8c014a03341fa2aea3493a467deeb440caf"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/13/16/bb/1316bb2ae6eb75c744f65c145710425a"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:scaled_fp8",
+                    "name": "wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 14294742832,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+                            "sha256": "6122e79d55e0f235698d11d657f3b196c5273c830da00b2b013c5a048d5e6a42"
+        },
+        {
+          "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+          "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+          "sha256": "6122e79d55e0f235698d11d657f3b196c5273c830da00b2b013c5a048d5e6a42"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/74/31/56/7431563c3fc041ce8454636812903df5"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:q8_0",
+                    "name": "Wan2.2-I2V-A14B-HighNoise-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 15406608896,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q8_0.gguf",
+                            "sha256": "619a66032c28e1b27882dfccc0bf93e51edb1491e8d4e4c6f291726abe4de8aa"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q8_0.gguf",
+                            "sha256": "619a66032c28e1b27882dfccc0bf93e51edb1491e8d4e4c6f291726abe4de8aa"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:q6_k",
+                    "name": "Wan2.2-I2V-A14B-HighNoise-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 12003652096,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q6_K.gguf",
+                            "sha256": "33ab8d99b5be745d2c939055f541d09108befe3467802fdbbf22ba8e4e62383c"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q6_K.gguf",
+                            "sha256": "33ab8d99b5be745d2c939055f541d09108befe3467802fdbbf22ba8e4e62383c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:q5_k_m",
+                    "name": "Wan2.2-I2V-A14B-HighNoise-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 10792055296,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q5_K_M.gguf",
+                            "sha256": "163e9e5ae7ff83a4598d55242c767384be8909749dc07240d388a24838e8bac6"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q5_K_M.gguf",
+                            "sha256": "163e9e5ae7ff83a4598d55242c767384be8909749dc07240d388a24838e8bac6"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:nvfp4",
+                    "name": "wan2.2_i2v_a14b_high_noise_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 8855900360,
+                    "sources": [
+                        {
+                            "project": "huggingface:rockerBOO/wan2.2-I2V-A14B-nvfp4",
+                            "url": "https://huggingface.co/rockerBOO/wan2.2-I2V-A14B-nvfp4/resolve/9d420e156a30a57ee30b41ba73db5bf50878924d/wan2.2_i2v_a14b_high_noise_nvfp4.safetensors",
+                            "sha256": "4cac5a432bd0a6123b229761d7cc82efc40e5b2878e723976f631f0a1c3bf98b"
+                        },
+                        {
+                            "project": "modelscope:rockerBOO/wan2.2-I2V-A14B-nvfp4",
+                            "url": "https://modelscope.cn/models/rockerBOO/wan2.2-I2V-A14B-nvfp4/resolve/master/wan2.2_i2v_a14b_high_noise_nvfp4.safetensors",
+                            "sha256": "4cac5a432bd0a6123b229761d7cc82efc40e5b2878e723976f631f0a1c3bf98b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:q4_k_m",
+                    "name": "Wan2.2-I2V-A14B-HighNoise-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 9651728896,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q4_K_M.gguf",
+                            "sha256": "836250abfaa3411694e2c9cf3a0cc18265329d5156d81aa116d5366b0f8f02e7"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q4_K_M.gguf",
+                            "sha256": "836250abfaa3411694e2c9cf3a0cc18265329d5156d81aa116d5366b0f8f02e7"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:q4_k_s",
+                    "name": "Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 8748151296,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf",
+                            "sha256": "8fc5f726ccf1214e43c6a599bdef1e63daf7fab06e71fb74081416c4b9ce200b"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf",
+                            "sha256": "8fc5f726ccf1214e43c6a599bdef1e63daf7fab06e71fb74081416c4b9ce200b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:q3_k_m",
+                    "name": "Wan2.2-I2V-A14B-HighNoise-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 7176106496,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q3_K_M.gguf",
+                            "sha256": "ac3a72d74330e030fe2ded047b0ef9afc21dd90afc4f300c7aa79e1b0f9dd940"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q3_K_M.gguf",
+                            "sha256": "ac3a72d74330e030fe2ded047b0ef9afc21dd90afc4f300c7aa79e1b0f9dd940"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:q3_k_s",
+                    "name": "Wan2.2-I2V-A14B-HighNoise-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 6515012096,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q3_K_S.gguf",
+                            "sha256": "2708962c357537c9f517fa49edd8397f3024057b059c3e8df827c774271e1161"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q3_K_S.gguf",
+                            "sha256": "2708962c357537c9f517fa49edd8397f3024057b059c3e8df827c774271e1161"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-high-noise:14b:q2_k",
+                    "name": "Wan2.2-I2V-A14B-HighNoise-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 5300957696,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q2_K.gguf",
+                            "sha256": "8426c0c02a2878f4f20c28a620a1516787045a7a56301f5b6a1d91198c15a8c1"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q2_K.gguf",
+                            "sha256": "8426c0c02a2878f4f20c28a620a1516787045a7a56301f5b6a1d91198c15a8c1"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "14B"
+        },
+        {
+            "id": "diffusion_models:wan2.2-i2v-low-noise:14b",
+            "family": "Wan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:f16",
+                    "name": "wan2.2_i2v_low_noise_14B_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 28577914792,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp16.safetensors",
+                            "sha256": "edb89340c8a6fbf1a70e76a839ae01eaf7d289f05ea1ebd6b1a3fc6f533826e9"
+        },
+        {
+          "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+          "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp16.safetensors",
+          "sha256": "edb89340c8a6fbf1a70e76a839ae01eaf7d289f05ea1ebd6b1a3fc6f533826e9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/d8/05/71/d80571471effa2a91fa137b433f524ec"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:int8_convrot",
+                    "name": "wan2.2_i2v_low_noise_14B_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 14536737888,
+                    "sources": [
+                        {
+                            "project": "huggingface:Winnougan/Wan2.2-INT8-Convrot",
+                            "url": "https://huggingface.co/Winnougan/Wan2.2-INT8-Convrot/resolve/eb9b397a8df4462bea32903f84264ef26696a454/wan2.2_i2v_low_noise_14B_int8_convrot.safetensors",
+                            "sha256": "5ff0d5cba86ebef79b4d82544779c89a15a9b04492a2e8dad7563d7ca8506492"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/1d/2b/29/1d2b296fd237b0fbae480c8779e2053d"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:scaled_fp8",
+                    "name": "wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 14294742832,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+                            "sha256": "5471a457b6ac404202a5fbe6c11595a3d5641fc766b00f38763f72303fffc21e"
+        },
+        {
+          "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+          "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+          "sha256": "5471a457b6ac404202a5fbe6c11595a3d5641fc766b00f38763f72303fffc21e"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c6/01/de/c601deb4b0141ea5f21275e541191f52"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:q8_0",
+                    "name": "Wan2.2-I2V-A14B-LowNoise-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 15406608896,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q8_0.gguf",
+                            "sha256": "029c7adc74de4f7804905c5e4fb9335d0862cd2fc37191df526aeac13b64425e"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q8_0.gguf",
+                            "sha256": "029c7adc74de4f7804905c5e4fb9335d0862cd2fc37191df526aeac13b64425e"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:q6_k",
+                    "name": "Wan2.2-I2V-A14B-LowNoise-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 12003652096,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q6_K.gguf",
+                            "sha256": "962d9c937a6e882562cd234ba87c5cfc19d6e99efbf0fc31b4dd9e43eb493ae6"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q6_K.gguf",
+                            "sha256": "962d9c937a6e882562cd234ba87c5cfc19d6e99efbf0fc31b4dd9e43eb493ae6"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:q5_k_m",
+                    "name": "Wan2.2-I2V-A14B-LowNoise-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 10792055296,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q5_K_M.gguf",
+                            "sha256": "c5affcba15576959fa6d63c18261275b6407c3edd5ad3d8ab1c420e96f9d05d0"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q5_K_M.gguf",
+                            "sha256": "c5affcba15576959fa6d63c18261275b6407c3edd5ad3d8ab1c420e96f9d05d0"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:nvfp4",
+                    "name": "wan2.2_i2v_a14b_low_noise_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 8855900360,
+                    "sources": [
+                        {
+                            "project": "huggingface:rockerBOO/wan2.2-I2V-A14B-nvfp4",
+                            "url": "https://huggingface.co/rockerBOO/wan2.2-I2V-A14B-nvfp4/resolve/9d420e156a30a57ee30b41ba73db5bf50878924d/wan2.2_i2v_a14b_low_noise_nvfp4.safetensors",
+                            "sha256": "98e237544dfd5a5f9d5e14eafabbe7f3bc7f4f05996070de92fbea2da546b133"
+                        },
+                        {
+                            "project": "modelscope:rockerBOO/wan2.2-I2V-A14B-nvfp4",
+                            "url": "https://modelscope.cn/models/rockerBOO/wan2.2-I2V-A14B-nvfp4/resolve/master/wan2.2_i2v_a14b_low_noise_nvfp4.safetensors",
+                            "sha256": "98e237544dfd5a5f9d5e14eafabbe7f3bc7f4f05996070de92fbea2da546b133"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:q4_k_m",
+                    "name": "Wan2.2-I2V-A14B-LowNoise-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 9651728896,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q4_K_M.gguf",
+                            "sha256": "e2f98d834af009d035c6b0918268f2eba0aa8a63025ce942277e2384d40b0866"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q4_K_M.gguf",
+                            "sha256": "e2f98d834af009d035c6b0918268f2eba0aa8a63025ce942277e2384d40b0866"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:q4_k_s",
+                    "name": "Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 8748151296,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf",
+                            "sha256": "54e2313ef7fbb169e72ab1d7cecdc90a04db01097c86f9f39097b8caacea50fb"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf",
+                            "sha256": "54e2313ef7fbb169e72ab1d7cecdc90a04db01097c86f9f39097b8caacea50fb"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:q3_k_m",
+                    "name": "Wan2.2-I2V-A14B-LowNoise-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 7176106496,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q3_K_M.gguf",
+                            "sha256": "4472e4e30a9729da0e0de36c708c45344a70799d431b17371b0c513d20a1351b"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q3_K_M.gguf",
+                            "sha256": "4472e4e30a9729da0e0de36c708c45344a70799d431b17371b0c513d20a1351b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:q3_k_s",
+                    "name": "Wan2.2-I2V-A14B-LowNoise-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 6515012096,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q3_K_S.gguf",
+                            "sha256": "3352289be6021c783df4716686fb3bb8ec09bf8e1230350145294c78d1ce55b0"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q3_K_S.gguf",
+                            "sha256": "3352289be6021c783df4716686fb3bb8ec09bf8e1230350145294c78d1ce55b0"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-i2v-low-noise:14b:q2_k",
+                    "name": "Wan2.2-I2V-A14B-LowNoise-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 5300957696,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q2_K.gguf",
+                            "sha256": "384b33bfebf1e3277abc2373b9d55d9672e49f3cfa92887161a6c72dd479ec5d"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-I2V-A14B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/master/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q2_K.gguf",
+                            "sha256": "384b33bfebf1e3277abc2373b9d55d9672e49f3cfa92887161a6c72dd479ec5d"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "14B"
+        },
+        {
+            "id": "diffusion_models:wan2.2-ti2v:5b",
+            "family": "Wan",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:f16",
+                    "name": "wan2.2_ti2v_5B_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 9999658848,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+                            "sha256": "456f901338bd9eadbded3828b819109a9b68e8a525ca5cf8d0049a69fcfeca1e"
+        },
+        {
+          "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+          "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+          "sha256": "456f901338bd9eadbded3828b819109a9b68e8a525ca5cf8d0049a69fcfeca1e"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/f5/82/6a/f5826a96d5da6563aa181f354a984108"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:int8_convrot",
+                    "name": "wan2.2_ti2v_5B_int8_convrot-bf16 rotations.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 5097500860,
+                    "sources": [
+                        {
+                            "project": "huggingface:isfs/wan2.2_ti2v_5B_int8_convrot-fies",
+                            "url": "https://huggingface.co/isfs/wan2.2_ti2v_5B_int8_convrot-fies/resolve/222f1e909a92541fe7a6edb43f2db6cac5bf3317/wan2.2_ti2v_5B_int8_convrot-bf16%20rotations.safetensors",
+                            "sha256": "42eea554566b4729c8f2f410dfa7d8460979697592f1a507b7d94bca9d598c57"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:fp8_e4m3fn",
+                    "name": "Wan2_2-TI2V-5B_fp8_e4m3fn_scaled_KJ.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8_e4m3fn",
+                    "size_bytes": 5277255650,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/WanVideo_comfy_fp8_scaled",
+                            "url": "https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/resolve/main/TI2V/Wan2_2-TI2V-5B_fp8_e4m3fn_scaled_KJ.safetensors",
+                            "sha256": "9234c0a5feb778f0a8bbe892c9a49aa1fb1e11ca3c77efda192c2f1134e56eea"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/6d/2d/ec/6d2dec3b4163987569016ab60c10d53d"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:q8_0",
+                    "name": "Wan2.2-TI2V-5B-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 5400179040,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/main/Wan2.2-TI2V-5B-Q8_0.gguf",
+                            "sha256": "57bece983817ab2f957546683bb670f13be7d99022d45674840cd999a050ea8f"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/master/Wan2.2-TI2V-5B-Q8_0.gguf",
+                            "sha256": "57bece983817ab2f957546683bb670f13be7d99022d45674840cd999a050ea8f"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:q6_k",
+                    "name": "Wan2.2-TI2V-5B-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 4211683680,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/Wan2.2-TI2V-5B-Q6_K.gguf",
+                            "sha256": "355f6bee35c4c6cbd0f275112619fe8ac6f7b9b067b885723667b3bde29497c3"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/master/Wan2.2-TI2V-5B-Q6_K.gguf",
+                            "sha256": "355f6bee35c4c6cbd0f275112619fe8ac6f7b9b067b885723667b3bde29497c3"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:q5_k_m",
+                    "name": "Wan2.2-TI2V-5B-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 3810603360,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/main/Wan2.2-TI2V-5B-Q5_K_M.gguf",
+                            "sha256": "4424633a876511b9be58a41119f7c9d762ea92b3cb74649cdb43cac850e42dba"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/master/Wan2.2-TI2V-5B-Q5_K_M.gguf",
+                            "sha256": "4424633a876511b9be58a41119f7c9d762ea92b3cb74649cdb43cac850e42dba"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:nvfp4",
+                    "name": "wan2.2-ti2v-5b-nvfp4mixed.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 6240321896,
+                    "sources": [
+                        {
+                            "project": "huggingface:jorismak/wan2.2-ti2v-5b-nvfp4mixed",
+                            "url": "https://huggingface.co/jorismak/wan2.2-ti2v-5b-nvfp4mixed/resolve/2150169bc3d493ec8da501ea647fa8f3ef352db8/wan2.2-ti2v-5b-nvfp4mixed.safetensors",
+                            "sha256": "0db95eecd5fa9c7f608d7aa20acf078908a0cd0c51fb3e62c84e04441bba07bc"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:q4_k_m",
+                    "name": "Wan2.2-TI2V-5B-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 3433116000,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/main/Wan2.2-TI2V-5B-Q4_K_M.gguf",
+                            "sha256": "95b19697b7f98e65b0a543640e9ca7b4dfec32e2a6e3731e8e10708be52655e2"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/master/Wan2.2-TI2V-5B-Q4_K_M.gguf",
+                            "sha256": "95b19697b7f98e65b0a543640e9ca7b4dfec32e2a6e3731e8e10708be52655e2"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:q4_k_s",
+                    "name": "Wan2.2-TI2V-5B-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 3116380512,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/Wan2.2-TI2V-5B-Q4_K_S.gguf",
+                            "sha256": "ab4195ecd022e57455672771d8ec14c2589efc9ddd6b96c3578fbb326797bdbb"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/master/Wan2.2-TI2V-5B-Q4_K_S.gguf",
+                            "sha256": "ab4195ecd022e57455672771d8ec14c2589efc9ddd6b96c3578fbb326797bdbb"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:q3_k_m",
+                    "name": "Wan2.2-TI2V-5B-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 2547790176,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/Wan2.2-TI2V-5B-Q3_K_M.gguf",
+                            "sha256": "93cab80a36db70e9f2152915870d6cb9bdc7fdbf61811153222b5251b92839e6"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/master/Wan2.2-TI2V-5B-Q3_K_M.gguf",
+                            "sha256": "93cab80a36db70e9f2152915870d6cb9bdc7fdbf61811153222b5251b92839e6"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:q3_k_s",
+                    "name": "Wan2.2-TI2V-5B-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 2294755680,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/Wan2.2-TI2V-5B-Q3_K_S.gguf",
+                            "sha256": "2cc11c77652b47de2c5e47a3631fa09963404772879fdc006903abf6b2460e21"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/master/Wan2.2-TI2V-5B-Q3_K_S.gguf",
+                            "sha256": "2cc11c77652b47de2c5e47a3631fa09963404772879fdc006903abf6b2460e21"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:wan2.2-ti2v:5b:q2_k",
+                    "name": "Wan2.2-TI2V-5B-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 1853862240,
+                    "sources": [
+                        {
+                            "project": "huggingface:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/57437632ddd08bdcbd1508c866aa22e126ed51d2/Wan2.2-TI2V-5B-Q2_K.gguf",
+                            "sha256": "bebb995b18adf2357366e2a62ecc8a020f759418c0d62987df88bb58aed135e2"
+                        },
+                        {
+                            "project": "modelscope:QuantStack/Wan2.2-TI2V-5B-GGUF",
+                            "url": "https://modelscope.cn/models/QuantStack/Wan2.2-TI2V-5B-GGUF/resolve/master/Wan2.2-TI2V-5B-Q2_K.gguf",
+                            "sha256": "bebb995b18adf2357366e2a62ecc8a020f759418c0d62987df88bb58aed135e2"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "5B"
+        },
+        {
+            "id": "vae:wan2-2-vae",
+            "family": "Wan",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:wan2-2-vae:bf16",
+                    "name": "Wan2_2_VAE_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1409401152,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/WanVideo_comfy",
+                            "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/8260d429d19fd7a72304cad059160b95d843913f/Wan2_2_VAE_bf16.safetensors",
+                            "sha256": "0e913a2ca571c75fcb63385a8edadcca73454af5842596cb1ad11e4142590996"
+                        },
+                        {
+                            "project": "modelscope:Kijai/WanVideo_comfy",
+                            "url": "https://modelscope.cn/models/Kijai/WanVideo_comfy/resolve/master/Wan2_2_VAE_bf16.safetensors",
+                            "sha256": "0e913a2ca571c75fcb63385a8edadcca73454af5842596cb1ad11e4142590996"
+                        }
+                    ]
+                },
+                {
+                    "id": "vae:wan2-2-vae:f16",
+                    "name": "wan2.2_vae.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 1409400960,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan2.2_vae.safetensors",
+                            "sha256": "53b5f2941a82a2494fd4315151050f9022eefcea4bcc51e0e15b99079f92947f"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/vae/wan2.2_vae.safetensors",
+                            "sha256": "53b5f2941a82a2494fd4315151050f9022eefcea4bcc51e0e15b99079f92947f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/75/88/af/7588af672f36ce3afc964eeda46cc005"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:wan2-2-i2v-lightx2v-4steps-lora-v1-high-noise",
+            "family": "Wan",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:wan2-2-i2v-lightx2v-4steps-lora-v1-high-noise:bf16",
+                    "name": "wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1226977424,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+                            "sha256": "d176c808d6fc461999b68e321efcb7501b20b8c3797523ed0df14f7d1deff11e"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+                            "sha256": "d176c808d6fc461999b68e321efcb7501b20b8c3797523ed0df14f7d1deff11e"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/57/34/03/573403d087d7d7642f550b41941154ab"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:wan2-2-i2v-lightx2v-4steps-lora-v1-low-noise",
+            "family": "Wan",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:wan2-2-i2v-lightx2v-4steps-lora-v1-low-noise:bf16",
+                    "name": "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1226977424,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+                            "sha256": "024f21de095bc8fad9809ded3e9e49a2e170dcf27075da8145ba7d60d8aab7f9"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/master/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+                            "sha256": "024f21de095bc8fad9809ded3e9e49a2e170dcf27075da8145ba7d60d8aab7f9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/71/59/57/715957aa4b5c7c1eea45cd5ed2063c9d"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

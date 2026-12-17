@@ -1,0 +1,143 @@
+{
+  "3": {
+    "inputs": {
+      "unet_name": "wan2.2_ti2v_5B_fp16.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader"
+  },
+  "4": {
+    "inputs": {
+      "clip_name": "umt5_xxl_int8_convrot.safetensors",
+      "type": "wan",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader"
+  },
+  "5": {
+    "inputs": {
+      "vae_name": "Wan2_2_VAE_bf16.safetensors"
+    },
+    "class_type": "VAELoader"
+  },
+  "6": {
+    "inputs": {
+      "text": "The camera moves slowly forward. A breeze stirs nearby leaves against a steady background in soft natural light.",
+      "clip": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "7": {
+    "inputs": {
+      "text": "flicker, jump cuts, broken motion, distorted subject, text, watermark",
+      "clip": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "8": {
+    "inputs": {
+      "image": "start.png"
+    },
+    "class_type": "LoadImage"
+  },
+  "9": {
+    "inputs": {
+      "width": 832,
+      "height": 480,
+      "length": 49,
+      "batch_size": 1,
+      "vae": [
+        "5",
+        0
+      ],
+      "start_image": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "Wan22ImageToVideoLatent"
+  },
+  "10": {
+    "inputs": {
+      "shift": 8,
+      "model": [
+        "3",
+        0
+      ]
+    },
+    "class_type": "ModelSamplingSD3"
+  },
+  "11": {
+    "inputs": {
+      "seed": 42,
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "10",
+        0
+      ],
+      "positive": [
+        "6",
+        0
+      ],
+      "negative": [
+        "7",
+        0
+      ],
+      "latent_image": [
+        "9",
+        0
+      ]
+    },
+    "class_type": "KSampler"
+  },
+  "12": {
+    "inputs": {
+      "samples": [
+        "11",
+        0
+      ],
+      "vae": [
+        "5",
+        0
+      ]
+    },
+    "class_type": "VAEDecode"
+  },
+  "13": {
+    "inputs": {
+      "fps": 24,
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "chroma_subsampling": "auto",
+      "codec": "none",
+      "images": [
+        "12",
+        0
+      ]
+    },
+    "class_type": "CreateVideo"
+  },
+  "14": {
+    "inputs": {
+      "filename_prefix": "i2v/wan2.2",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "13",
+        0
+      ]
+    },
+    "class_type": "SaveVideo"
+  }
+}

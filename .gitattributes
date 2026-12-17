@@ -1,0 +1,6 @@
+# Keep Unix launchers portable even when checked out on Windows.
+deploy/release/*.sh text eol=lf
+deploy/release/*.bat text eol=crlf
+deploy/release/.env.example text eol=lf
+
+scripts/*.sh text eol=lf

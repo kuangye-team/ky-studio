@@ -1,0 +1,22 @@
+{
+  "3": {
+    "class_type": "StudioBreezeDesign",
+    "inputs": {
+      "model": "Breeze-TTS-2",
+      "text": "Good evening. Tonight we are listening to the sound of waves under the pier.",
+      "seed": 42,
+      "voice_description": "A radio host with a low, warm voice, speaking slowly and gently."
+    }
+  },
+  "5": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "filename_prefix": "vd/breeze-tts-2",
+      "format": "flac",
+      "audio": [
+        "3",
+        0
+      ]
+    }
+  }
+}

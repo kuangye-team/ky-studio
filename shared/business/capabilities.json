@@ -1,0 +1,175 @@
+[
+  {
+    "id": "t2i",
+    "default_workflows": {"text_to_image": "flux-2-klein-4b"},
+    "kind": "image",
+    "capability": "image.generate",
+    "title": "Text to Image",
+    "description": "Turn an idea into an image",
+    "hint": "Describe the image you want to see",
+    "placeholder": "For example, a seaside town with sunlit pink rooftops in a soft hand-drawn style…",
+    "operations": {
+      "text_to_image": "Generate from text"
+    }
+  },
+  {
+    "id": "r2i",
+    "default_workflows": {"reference_image": "flux-2-klein-4b"},
+    "kind": "image",
+    "capability": "image.generate",
+    "title": "Image from References",
+    "description": "Create a new image using a reference for the subject, style, or composition",
+    "hint": "Describe how the references should appear in your image",
+    "placeholder": "What should carry over from the references? Describe the subject, mood, and any changes you want…",
+    "operations": {
+      "reference_image": "Generate from reference images"
+    }
+  },
+  {
+    "id": "i2i",
+    "default_workflows": {"edit_image": "moss-image-sft"},
+    "kind": "image",
+    "capability": "image.edit",
+    "title": "Image Editing",
+    "description": "Make changes to an existing image",
+    "hint": "Describe what you want to change",
+    "placeholder": "For example, keep the subject and composition and replace the background with a beach at sunset…",
+    "operations": {
+      "edit_image": "Edit the original image"
+    }
+  },
+  {
+    "id": "t2v",
+    "default_workflows": {"text_to_video": "wan2.2"},
+    "kind": "video",
+    "capability": "video.generate",
+    "title": "Text to Video",
+    "description": "Turn a description into a moving scene",
+    "hint": "Describe the shot you want to create",
+    "placeholder": "For example, the camera glides through a small town at dawn as a shopkeeper pushes open a wooden door…",
+    "operations": {
+      "text_to_video": "Generate from text"
+    }
+  },
+  {
+    "id": "i2v",
+    "default_workflows": {"first_frame": "wan2.2", "first_last_frame": "wan2.2-first-last"},
+    "kind": "video",
+    "capability": "video.generate",
+    "title": "Image to Video",
+    "description": "Animate an image with an optional ending frame",
+    "hint": "Describe how the scene should move",
+    "placeholder": "For example, the camera pulls back from a flower bed as someone in the background waves…",
+    "operations": {
+      "first_frame": "Start from one image",
+      "last_frame": "End on one image",
+      "first_last_frame": "Set the first and last frames",
+      "storyboard": "Arrange storyboard shots",
+      "keyframes": "Multiple keyframes"
+    }
+  },
+  {
+    "id": "r2v",
+    "default_workflows": {"motion_transfer": "wan2.2-animate-move"},
+    "include_workflows": {"s2v": ["ltx-2.3-audio"]},
+    "kind": "video",
+    "capability": "video.generate",
+    "title": "Video from References",
+    "description": "Create a new shot from reference media",
+    "hint": "Describe the shot you want to create with these references",
+    "placeholder": "For example, have the people in <Picture 1> and <Picture 2> walk down the street in <Picture 3>, using <Audio 1> as the voice reference.",
+    "operations": {
+      "reference_media": "Use reference media",
+      "motion_transfer": "Use a motion reference",
+      "voice_reference": "Reference a person and voice",
+      "speech_driven": "Speak to a recording"
+    }
+  },
+  {
+    "id": "s2v",
+    "kind": "video",
+    "capability": "video.generate",
+    "title": "Audio-Driven Video",
+    "description": "Make the person in an image speak to a recording",
+    "hint": "Describe the person’s expression and movement",
+    "placeholder": "For example, the person looks at the camera and smiles while greeting the viewer in sync with the recording…",
+    "operations": {
+      "speech_driven": "Speak to a recording"
+    }
+  },
+  {
+    "id": "v2v",
+    "kind": "video",
+    "capability": "video.edit",
+    "title": "Video Editing",
+    "description": "Make changes to an existing video",
+    "hint": "Describe the changes you want",
+    "placeholder": "For example, keep the person’s actions and turn the sunny street into a rainy night scene…",
+    "operations": {
+      "edit_video": "General edit",
+      "replace_subject": "Replace subject",
+      "change_outfit": "Change outfit",
+      "erase": "Remove objects",
+      "extend_video": "Continue a video",
+      "restore": "Restore video",
+      "upscale": "Video Upscaling"
+    }
+  },
+  {
+    "id": "tts",
+    "default_workflows": {"text_to_speech": "qwen3-tts"},
+    "kind": "audio",
+    "capability": "audio.generate",
+    "title": "Sound Generation",
+    "description": "Read text aloud or create sound effects",
+    "hint": "Enter the text to read aloud",
+    "operation_hints": {
+      "text_to_audio": "Describe the sound you want to hear"
+    },
+    "placeholder": "For example, the rain has stopped. Let’s take a walk along the river.",
+    "operations": {
+      "text_to_speech": "Read text aloud",
+      "text_to_audio": "Create sound effects"
+    }
+  },
+  {
+    "id": "vc",
+    "default_workflows": {"voice_clone": "qwen3-tts"},
+    "kind": "audio",
+    "capability": "audio.clone",
+    "title": "Voice Cloning",
+    "description": "Read new text in the voice from a reference recording",
+    "hint": "Enter the new text to read in the reference voice",
+    "placeholder": "For example, welcome back. I have a new story for you today.",
+    "operations": {
+      "voice_clone": "Speak in a reference voice"
+    }
+  },
+  {
+    "id": "vd",
+    "default_workflows": {"voice_design": "qwen3-tts"},
+    "kind": "audio",
+    "capability": "audio.design",
+    "title": "Voice Design",
+    "description": "Describe the voice and delivery you want to hear",
+    "hint": "Enter the text to read in the new voice",
+    "placeholder": "For example, it’s late at night and a light is still on at the mountain radio station.",
+    "operations": {
+      "voice_design": "Design a voice"
+    }
+  },
+  {
+    "id": "t2m",
+    "default_workflows": {"text_to_music": "ace-step-1.5"},
+    "kind": "audio",
+    "capability": "audio.generate",
+    "title": "Music Generation",
+    "description": "Turn a style and lyrics into music",
+    "hint": "Describe the music you want to hear",
+    "placeholder": "For example, upbeat folk with an acoustic guitar intro, then drums and a female vocal in the chorus.",
+    "operations": {
+      "text_to_music": "Generate music",
+      "music_cover": "Cover a reference song"
+    }
+  }
+]

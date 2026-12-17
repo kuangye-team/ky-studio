@@ -1,0 +1,531 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:flux-2-klein:4b",
+            "family": "FLUX",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:bf16",
+                    "name": "flux-2-klein-4b.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 7751105712,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Flux-2-Klein-4B",
+                            "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/main/split_files/diffusion_models/flux-2-klein-4b.safetensors",
+                            "sha256": "ec3d4e733a771f61c052fb4856c48b336c55eaf2c65487c2a1faeb9bbda7a343"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Flux-2-Klein-4B",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Flux-2-Klein-4B/resolve/master/split_files/diffusion_models/flux-2-klein-4b.safetensors",
+                            "sha256": "ec3d4e733a771f61c052fb4856c48b336c55eaf2c65487c2a1faeb9bbda7a343"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/1c/95/3e/1c953eff9f35aa64a14caad2fbe7c25f"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:int8_convrot",
+                    "name": "flux-2-klein-4b-int8-convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 4074445184,
+                    "sources": [
+                        {
+                            "project": "huggingface:wraps/FLUX.2-klein-4B-INT8-ConvRot-ComfyUI",
+                            "url": "https://huggingface.co/wraps/FLUX.2-klein-4B-INT8-ConvRot-ComfyUI/resolve/main/flux-2-klein-4b-int8-convrot.safetensors",
+                            "sha256": "ac629fa69e0700ae689bce6b694ac0fc90ba5c24de15bd6c47195ad0c16fe90e"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:fp8",
+                    "name": "flux-2-klein-4b-fp8.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8",
+                    "size_bytes": 4070624520,
+                    "sources": [
+                        {
+                            "project": "huggingface:black-forest-labs/FLUX.2-klein-4b-fp8",
+                            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8/resolve/main/flux-2-klein-4b-fp8.safetensors",
+                            "sha256": "97ed34fe0567e436200f2faee3939b88f2b5d99f8af2a4dc16532c4245c0ccb6"
+                        },
+                        {
+                            "project": "modelscope:black-forest-labs/FLUX.2-klein-4b-fp8",
+                            "url": "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4b-fp8/resolve/master/flux-2-klein-4b-fp8.safetensors",
+                            "sha256": "97ed34fe0567e436200f2faee3939b88f2b5d99f8af2a4dc16532c4245c0ccb6"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/02/9e/ae/029eaec98dd216afc4c4e679e60ec1bb"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:q8_0",
+                    "name": "flux-2-klein-4b-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 4300644928,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q8_0.gguf",
+                            "sha256": "24a812e8f9b640e21c784164ea48571d8017ca22873696f4badeeabb006d509c"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-4B-GGUF/resolve/master/flux-2-klein-4b-Q8_0.gguf",
+                            "sha256": "24a812e8f9b640e21c784164ea48571d8017ca22873696f4badeeabb006d509c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:q6_k",
+                    "name": "flux-2-klein-4b-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 3409125952,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/a09d5bb51ac4000ccd9643d10e9db3ed14200508/flux-2-klein-4b-Q6_K.gguf",
+                            "sha256": "ef08c2867754b9c628d4440871739895a7dc7d57a66d4ed5b708246aca657c7f"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-4B-GGUF/resolve/master/flux-2-klein-4b-Q6_K.gguf",
+                            "sha256": "ef08c2867754b9c628d4440871739895a7dc7d57a66d4ed5b708246aca657c7f"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:q5_k_m",
+                    "name": "flux-2-klein-4b-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 3073368640,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q5_K_M.gguf",
+                            "sha256": "58c01c75fee2272eadb127f53e26dd05a5a8e7f812e37c36fa44603301f91e54"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-4B-GGUF/resolve/master/flux-2-klein-4b-Q5_K_M.gguf",
+                            "sha256": "58c01c75fee2272eadb127f53e26dd05a5a8e7f812e37c36fa44603301f91e54"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:nvfp4",
+                    "name": "flux-2-klein-4b-nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 2460413488,
+                    "sources": [
+                        {
+                            "project": "huggingface:black-forest-labs/FLUX.2-klein-4b-nvfp4",
+                            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-nvfp4/resolve/main/flux-2-klein-4b-nvfp4.safetensors",
+                            "sha256": "d8c5007b6a3bbbdfd38538bbcef5101a55dfde81894f58d2e3c8701cdef3542b"
+                        },
+                        {
+                            "project": "modelscope:black-forest-labs/FLUX.2-klein-4b-nvfp4",
+                            "url": "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-4b-nvfp4/resolve/master/flux-2-klein-4b-nvfp4.safetensors",
+                            "sha256": "d8c5007b6a3bbbdfd38538bbcef5101a55dfde81894f58d2e3c8701cdef3542b"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/8a/f2/61/8af26116728d51c02fa12032f1cbc80b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:q4_k_m",
+                    "name": "flux-2-klein-4b-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 2604311104,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q4_K_M.gguf",
+                            "sha256": "0b25d143c8469b342bc5af3bce92b783bf6b0636d285f7b2f75e38af63af9a15"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-4B-GGUF/resolve/master/flux-2-klein-4b-Q4_K_M.gguf",
+                            "sha256": "0b25d143c8469b342bc5af3bce92b783bf6b0636d285f7b2f75e38af63af9a15"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:q4_k_s",
+                    "name": "flux-2-klein-4b-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 2583077440,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/a09d5bb51ac4000ccd9643d10e9db3ed14200508/flux-2-klein-4b-Q4_K_S.gguf",
+                            "sha256": "bce1a0e68882b290a7b50d962936b7aff38fe3f61e598f0dca6ba36a90f3d578"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-4B-GGUF/resolve/master/flux-2-klein-4b-Q4_K_S.gguf",
+                            "sha256": "bce1a0e68882b290a7b50d962936b7aff38fe3f61e598f0dca6ba36a90f3d578"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:q3_k_m",
+                    "name": "flux-2-klein-4b-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 2124489280,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/a09d5bb51ac4000ccd9643d10e9db3ed14200508/flux-2-klein-4b-Q3_K_M.gguf",
+                            "sha256": "0f27104f7b5842b7bfd5909645c60208cbb6b8d43f5d65f58b085f45ed18c9e1"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-4B-GGUF/resolve/master/flux-2-klein-4b-Q3_K_M.gguf",
+                            "sha256": "0f27104f7b5842b7bfd5909645c60208cbb6b8d43f5d65f58b085f45ed18c9e1"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:q3_k_s",
+                    "name": "flux-2-klein-4b-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 2101412416,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/a09d5bb51ac4000ccd9643d10e9db3ed14200508/flux-2-klein-4b-Q3_K_S.gguf",
+                            "sha256": "6d724aeb8da9094c50153e1db2702036eddc5ae6e5cec610b37534676deaa385"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-4B-GGUF/resolve/master/flux-2-klein-4b-Q3_K_S.gguf",
+                            "sha256": "6d724aeb8da9094c50153e1db2702036eddc5ae6e5cec610b37534676deaa385"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:4b:q2_k",
+                    "name": "flux-2-klein-4b-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 1827807808,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/a09d5bb51ac4000ccd9643d10e9db3ed14200508/flux-2-klein-4b-Q2_K.gguf",
+                            "sha256": "681423838cec5788fb2d6227a2d79a254f72cebba75806811fb408181970eaef"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-4B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-4B-GGUF/resolve/master/flux-2-klein-4b-Q2_K.gguf",
+                            "sha256": "681423838cec5788fb2d6227a2d79a254f72cebba75806811fb408181970eaef"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "4B"
+        },
+        {
+            "id": "diffusion_models:flux-2-klein:9b",
+            "family": "FLUX",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:bf16",
+                    "name": "flux-2-klein-9b.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 18157185168,
+                    "sources": [
+                        {
+                            "project": "huggingface:black-forest-labs/FLUX.2-klein-9B",
+                            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9B/resolve/main/flux-2-klein-9b.safetensors"
+                        },
+                        {
+                            "project": "modelscope:black-forest-labs/FLUX.2-klein-9B",
+                            "url": "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-9B/resolve/master/flux-2-klein-9b.safetensors",
+                            "sha256": "0975d6b77b5f510b99547d6724a208e36527df654e8f6134f59ece3f9f30da58"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/d0/f9/d2/d0f9d27d44b0c02cc40305d33659b707"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:int8_convrot",
+                    "name": "flux-2-klein-9b-int8-convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 9433065664,
+                    "sources": [
+                        {
+                            "project": "huggingface:Winnougan/Klein9b-Distilled-Base-INT8-Convrot",
+                            "url": "https://huggingface.co/Winnougan/Klein9b-Distilled-Base-INT8-Convrot/resolve/main/flux-2-klein-9b-int8-convrot.safetensors",
+                            "sha256": "8daaac4f1e869cea35a051fcc619c515b7ba003d319667c1db6ae798fa1e6db2"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/b4/b9/bd/b4b9bd4d6c020aed2c8feeded1bf6d8d"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:fp8",
+                    "name": "flux-2-klein-9b-fp8.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8",
+                    "size_bytes": 9433061528,
+                    "sources": [
+                        {
+                            "project": "huggingface:black-forest-labs/FLUX.2-klein-9b-fp8",
+                            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-fp8/resolve/main/flux-2-klein-9b-fp8.safetensors"
+                        },
+                        {
+                            "project": "modelscope:black-forest-labs/FLUX.2-klein-9b-fp8",
+                            "url": "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-9b-fp8/resolve/master/flux-2-klein-9b-fp8.safetensors",
+                            "sha256": "865ba09f5b4c3cbd3468a4bd3acb9fcb2f8740c54317482f0bcd4ed1d3655cee"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/7c/5f/15/7c5f15e30b24f3f24ac97adda21c1e8c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:q8_0",
+                    "name": "flux-2-klein-9b-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 10245691680,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-9B-GGUF/resolve/main/flux-2-klein-9b-Q8_0.gguf",
+                            "sha256": "68957129335ce59ddadcb771f9c375f0ceb587b9c03a104e427fe303d3aab4c6"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-9B-GGUF/resolve/master/flux-2-klein-9b-Q8_0.gguf",
+                            "sha256": "68957129335ce59ddadcb771f9c375f0ceb587b9c03a104e427fe303d3aab4c6"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:q6_k",
+                    "name": "flux-2-klein-9b-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 7865162016,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-9B-GGUF/resolve/6db9b2d0479c98795589c94c9beef5cc818c6966/flux-2-klein-9b-Q6_K.gguf",
+                            "sha256": "6405d601eb37c4625d023ea11bdc93fba06842a1e78f66119e7b5983a0eb9545"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-9B-GGUF/resolve/master/flux-2-klein-9b-Q6_K.gguf",
+                            "sha256": "6405d601eb37c4625d023ea11bdc93fba06842a1e78f66119e7b5983a0eb9545"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:q5_k_m",
+                    "name": "flux-2-klein-9b-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 7018436896,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-9B-GGUF/resolve/main/flux-2-klein-9b-Q5_K_M.gguf",
+                            "sha256": "fb3a36c87637b75ff3ef5dd00ca68d0f7c3c52b3a70a6b29fff50a8dee7fefed"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-9B-GGUF/resolve/master/flux-2-klein-9b-Q5_K_M.gguf",
+                            "sha256": "fb3a36c87637b75ff3ef5dd00ca68d0f7c3c52b3a70a6b29fff50a8dee7fefed"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:nvfp4",
+                    "name": "flux-2-klein-9b-nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 5760960048,
+                    "sources": [
+                        {
+                            "project": "huggingface:black-forest-labs/FLUX.2-klein-9b-nvfp4",
+                            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-nvfp4/resolve/main/flux-2-klein-9b-nvfp4.safetensors"
+                        },
+                        {
+                            "project": "modelscope:black-forest-labs/FLUX.2-klein-9b-nvfp4",
+                            "url": "https://modelscope.cn/models/black-forest-labs/FLUX.2-klein-9b-nvfp4/resolve/master/flux-2-klein-9b-nvfp4.safetensors",
+                            "sha256": "5c72214496dd278f721a112e1bd1585fffed487bc0831c894bcbf30d12e9ee48"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/f6/48/0b/f6480b7c68d6af6cefcfd1490d2619b7"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:q4_k_m",
+                    "name": "flux-2-klein-9b-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 5673900320,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-9B-GGUF/resolve/main/flux-2-klein-9b-Q4_K_M.gguf",
+                            "sha256": "23cadc53168a1b9c607a79d2b8cf942deeb0b48dcdb6024bf757360c7a746c19"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-9B-GGUF/resolve/master/flux-2-klein-9b-Q4_K_M.gguf",
+                            "sha256": "23cadc53168a1b9c607a79d2b8cf942deeb0b48dcdb6024bf757360c7a746c19"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:q4_k_s",
+                    "name": "flux-2-klein-9b-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 5833283872,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-9B-GGUF/resolve/6db9b2d0479c98795589c94c9beef5cc818c6966/flux-2-klein-9b-Q4_K_S.gguf",
+                            "sha256": "8faf39b910c9406f95b575061f79d88dd735aeffd24eb91ccda63d4bf9654d95"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-9B-GGUF/resolve/master/flux-2-klein-9b-Q4_K_S.gguf",
+                            "sha256": "8faf39b910c9406f95b575061f79d88dd735aeffd24eb91ccda63d4bf9654d95"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:q4_cr",
+                    "name": "Flux2.Klein_9B_Q4_CR.gguf",
+                    "format": "gguf",
+                    "spec": "q4_cr",
+                    "size_bytes": 4543711616,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/FLUX.2-klein-9B-Q4_CR-GGUF",
+                            "url": "https://huggingface.co/molbal/FLUX.2-klein-9B-Q4_CR-GGUF/resolve/fdc9fa57f1e0ba2a6a00c1dbb4c3fd7f5330a736/Flux2.Klein_9B_Q4_CR.gguf",
+                            "sha256": "cdd3c2e45641b773eb9417233dc42a662254599caca5346855cad1a00db7d52e"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:q3_k_m",
+                    "name": "flux-2-klein-9b-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 4769503520,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-9B-GGUF/resolve/6db9b2d0479c98795589c94c9beef5cc818c6966/flux-2-klein-9b-Q3_K_M.gguf",
+                            "sha256": "26d7d982f88aaed665252c5ac6c8c06e0b6b68c66eab077ceb593b8575c86901"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-9B-GGUF/resolve/master/flux-2-klein-9b-Q3_K_M.gguf",
+                            "sha256": "26d7d982f88aaed665252c5ac6c8c06e0b6b68c66eab077ceb593b8575c86901"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:q3_k_s",
+                    "name": "flux-2-klein-9b-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 4687845664,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-9B-GGUF/resolve/6db9b2d0479c98795589c94c9beef5cc818c6966/flux-2-klein-9b-Q3_K_S.gguf",
+                            "sha256": "befae3ca9bb93018f148de206f9759601144f60f3e98d3ad04f3dc7aa1895f29"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-9B-GGUF/resolve/master/flux-2-klein-9b-Q3_K_S.gguf",
+                            "sha256": "befae3ca9bb93018f148de206f9759601144f60f3e98d3ad04f3dc7aa1895f29"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:flux-2-klein:9b:q2_k",
+                    "name": "flux-2-klein-9b-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 3403602208,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://huggingface.co/unsloth/FLUX.2-klein-9B-GGUF/resolve/6db9b2d0479c98795589c94c9beef5cc818c6966/flux-2-klein-9b-Q2_K.gguf",
+                            "sha256": "1f0efdbac12ecb5f8d8651a10cf36932af36bcd4c809d7f93de011a1e013ab8d"
+                        },
+                        {
+                            "project": "modelscope:unsloth/FLUX.2-klein-9B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/FLUX.2-klein-9B-GGUF/resolve/master/flux-2-klein-9b-Q2_K.gguf",
+                            "sha256": "1f0efdbac12ecb5f8d8651a10cf36932af36bcd4c809d7f93de011a1e013ab8d"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "9B"
+        },
+        {
+            "id": "loras:flux-3-image-klein-restore",
+            "family": "FLUX",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:flux-3-image-klein-restore:bf16",
+                    "name": "flux-3-image-klein-restore.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 160697064,
+                    "sources": [
+                        {
+                            "project": "huggingface:ausboss/FLUX-3-Image-Klein-Restore-LoRA",
+                            "url": "https://huggingface.co/ausboss/FLUX-3-Image-Klein-Restore-LoRA/resolve/main/flux-3-image-klein-restore.safetensors",
+                            "sha256": "7b758f5c1d494da7675dbebd8309f36c3dcaf4aa67a3349f667403c7a681187e"
+                        },
+                        {
+                            "project": "modelscope:ausboss/FLUX-3-Image-Klein-Restore-LoRA",
+                            "url": "https://modelscope.cn/models/ausboss/FLUX-3-Image-Klein-Restore-LoRA/resolve/master/flux-3-image-klein-restore.safetensors",
+                            "sha256": "7b758f5c1d494da7675dbebd8309f36c3dcaf4aa67a3349f667403c7a681187e"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

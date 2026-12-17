@@ -1,0 +1,204 @@
+[data-theme="space"] {
+  --canvas: #070f1f;
+  --panel: #0f1c32;
+  --nav-base: #0a1529;
+  --surface: #172c49;
+  --surface-hover: #233653;
+  --ink: #f2f6ff;
+  --muted: #b1c0d8;
+  --line: #263a58;
+  --line-strong: #425f83;
+  --accent: #bcd6fc;
+  --accent-hover: #dceaff;
+  --on-accent: #0c1c34;
+  --accent-soft: #1b3355;
+  --primary-fill: linear-gradient(110deg, #d7ecff, #9ac6ff);
+  --spot: #b4d3ff;
+  --theme-preview: var(--art-space-preview, none);
+}
+
+:root[data-theme="space"] {
+  --font-display: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --radius-control: 7px;
+  --stars: var(--art-space-stars, none);
+  --orbit: var(--art-space-orbit, none);
+  --planet: var(--art-space-planet, none);
+  --astronaut: var(--art-space-astronaut, none);
+  --stripes: linear-gradient(to right, #c4e1ff 43%, transparent 43% 54%, #a2cdff 54% 78%, transparent 78% 88%, #80b7f9 88%);
+
+  .new-creation, .quick-search, .account-submit, .account-input input { border-radius: var(--radius-control); }
+  .new-creation { box-shadow: 0 1px 12px #5baff21a; }
+  .skiff-seal { display: none; }
+  .skiff-brand b { font-family: var(--font-display); font-weight: 600; }
+  .sidebar-body::after { background: var(--orbit) center 40% / cover no-repeat; }
+  .about-art::before { background: var(--planet) center / 90% auto no-repeat, var(--stars) center / cover; }
+
+  /* Fade the horizon and the star field independently behind the workspace. */
+  .content-inner:has(> .dashboard) {
+    position: relative;
+    isolation: isolate;
+    padding-top: 26px;
+  }
+  .content-inner:has(> .dashboard)::before,
+  .content-inner:has(> .dashboard)::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 auto;
+    height: clamp(330px, 32vw, 480px);
+    pointer-events: none;
+  }
+  .content-inner:has(> .dashboard)::before {
+    background:
+      radial-gradient(ellipse 85% 68% at 79% 99%, var(--canvas) 62%, #0e2347 87%, #2757a1 98%,
+        #aecff8 99%, #cedeff 99.4%, #78b7ff 100%, #2f6ecd 100.6%, #183768 104%, #0a1933 119%, transparent 140%),
+      radial-gradient(ellipse at 50% -17%, #11274a, transparent 70%);
+    mask-image: linear-gradient(black 43%, transparent);
+  }
+  .content-inner:has(> .dashboard)::after {
+    background: var(--stars) 38% top / 590px auto, var(--orbit) 43% top / 120% 100% no-repeat;
+    opacity: .63;
+    mask-image: linear-gradient(black 18%, transparent 59%);
+  }
+
+  .dashboard-heading h1 { font-weight: 650; letter-spacing: .015em; }
+  .dashboard-date { letter-spacing: .04em; color: #bfd3f1; }
+  .dashboard-filters {
+    gap: 2px;
+    padding: 3px;
+    margin: 22px 0 18px;
+    border-radius: 9px;
+    border: 1px solid #324664;
+    background: #0e1c32ed;
+  }
+  .dashboard-filters button { border-radius: 6px; }
+  .dashboard-filters button[aria-pressed="true"] { font-weight: 600; }
+  .dashboard-section {
+    border-color: #304665;
+    box-shadow: 0 8px 28px #02071933;
+    border-radius: var(--radius-panel);
+  }
+  .dashboard-section[data-kind="image"] h2 {
+    --art: var(--planet);
+    --placement: right 1.6cqi top 43% / var(--art-width, 61%) auto;
+    --field: 10% 17%;
+    --arcs: 53% 41%;
+    --glow: #2c538c;
+  }
+  .dashboard-section[data-kind="video"] h2 {
+    --art: var(--art-space-ship, none);
+    --placement: right 4cqi top 47% / var(--art-width, 59%) auto;
+    --field: 78% 70%;
+    --arcs: 26% 14%;
+    --glow: #315a92;
+  }
+  .dashboard-section[data-kind="audio"] h2 {
+    --art: var(--astronaut);
+    --placement: right 2cqi top 3.5cqi / 52% auto;
+    --field: 10% 88%;
+    --arcs: 96% 24%;
+    --glow: #385584;
+  }
+  .dashboard-section h2 {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: .55em;
+    min-height: clamp(130px, 40cqi, 192px);
+    padding: 16px 6.5% 6.5%;
+    font-size: clamp(21px, 6.6cqi, 27px);
+    letter-spacing: .015em;
+    font-weight: 600;
+    text-shadow: 0 1px 7px #020e22;
+    background:
+      var(--art) var(--placement) no-repeat,
+      var(--stars) var(--field) / 136% auto,
+      var(--orbit) var(--arcs) / 170% 201%,
+      radial-gradient(ellipse 90% 132% at 79% 95%, var(--glow), transparent 70%),
+      linear-gradient(130deg, #152d4e, #091a35 72%);
+    border-color: #334d70;
+  }
+  .dashboard-section h2:lang(en) {
+    --art-width: 55%;
+    font-size: clamp(15px, 5.5cqi, 24px);
+    padding-right: 6.5%;
+  }
+  .dashboard-section h2::before {
+    background: var(--art-space-grid, none) center / 36px 36px;
+    mask-image: linear-gradient(90deg, #0008, transparent 55%);
+    opacity: .85;
+  }
+  .dashboard-section h2:lang(zh)::after, .account-kicker::before {
+    content: '';
+    width: 26px;
+    height: 3px;
+    background: var(--stripes);
+    transform: skew(-24deg);
+  }
+  .tool-symbol { border: 1px solid #2c4568; border-radius: 9px; color: #b0d3ff; background: #172c4b; }
+  .tool-link { min-height: 80px; }
+  .tool-open { color: #819bbc; }
+
+  @container (width < 300px) {
+    .dashboard-section[data-kind] h2 { --art-width: 53%; }
+  }
+  @container dashboard (width >= 540px) {
+    .dashboard-heading h1 { font-size: clamp(29px, 3.25cqi, 39px); }
+    .dashboard-filters { width: fit-content; }
+    .dashboard-filters button { padding-inline: 18px; }
+    .dashboard-section h2 { min-height: clamp(140px, 48cqi, 208px); }
+    .tool-link { min-height: 94px; }
+    .tool-list { min-height: clamp(388px, 28vw, 450px); }
+  }
+
+  /* Single categories and the first tablet card have a full-height illustration. */
+  @container (width >= 538px) {
+    .dashboard-section[data-kind] h2 {
+      --placement: center 42% / min(90%, 480px) auto;
+      padding: 26px;
+      font-size: 26px;
+    }
+    .dashboard-section[data-kind="audio"] h2 { --placement: center 25% / auto 66%; }
+    .dashboard-section h2:lang(en) { padding-right: 26px; }
+  }
+  @media (min-width: 1000px) {
+    .content-inner:has(> .dashboard) { padding-top: clamp(44px, 4vw, 65px); }
+    .dashboard { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+    .dashboard-heading { flex-direction: column-reverse; align-items: flex-start; gap: 12px; }
+    .dashboard-date { font-size: var(--text-body); }
+    .dashboard-filters { grid-area: 1 / 2; margin: 0; align-self: end; }
+    .environment-notice, .dashboard-groups { grid-column: 1 / -1; }
+    .dashboard-groups { margin-top: clamp(32px, 3vw, 50px); }
+  }
+}
+
+:root[data-theme="space"] .account-screen {
+  .account-content h1 { font-family: var(--font-display); font-weight: 650; letter-spacing: -.025em; }
+  .account-kicker { color: var(--accent); }
+  .account-frame { padding-top: 18px; }
+  .account-frame::after {
+    flex-basis: min(72vw, 360px);
+    background:
+      var(--astronaut) 86% 46% / min(42%, 215px) auto no-repeat,
+      var(--planet) 10% 34% / 44% auto no-repeat,
+      var(--stars) center / 560px auto,
+      var(--orbit) 60% 30% / 122% 85% no-repeat,
+      radial-gradient(ellipse 119% 54% at 39% 126%, #0a1527 65%, #194379 94%, #9cc3ff 99%, white 100%,
+        #78b9fc 100.5%, #376abe 102%, #19376b 106%, #0e284d 127%, transparent 176%);
+    mask-image: linear-gradient(transparent, black 14%);
+  }
+  @media (min-width: 800px) and (orientation: landscape), (min-width: 1200px) {
+    .account-frame { padding-top: 0; }
+    .account-frame::after {
+      width: 100%;
+      background:
+        var(--astronaut) 91% 54% / min(32vw, 46vh) auto no-repeat,
+        var(--planet) 55% 26% / min(24vw, 41vh) auto no-repeat,
+        var(--stars) center / 650px auto,
+        var(--orbit) right 48% / 76% auto no-repeat,
+        radial-gradient(ellipse 91% 49% at 100% 116%, #060c18 48%, #0a1b35 87%, #185298 97%,
+          #a3d7ff 99.6%, white 100%, #619fee 100.5%, #234d96 102%, #132e5b 111%, transparent 147%),
+        radial-gradient(ellipse at 80% 32%, #112e5b, #0a1c3a 38%, transparent 73%);
+      mask-image: linear-gradient(90deg, transparent 33%, black 46%);
+    }
+  }
+}

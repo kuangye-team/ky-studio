@@ -1,0 +1,13 @@
+{
+  "mentionPattern": "<(Image|Picture|Video|Audio|图片|图|视频|音频)([ \\t]*)([0-9]+)>|(图片|图|视频|音频|\\bImage|\\bPicture|\\bVideo|\\bAudio)([ \\t]*)([0-9]+)(?![0-9]|[ \\t]*(?:秒|分钟|分(?![\\u3400-\\u9fff])|小时|帧|倍|毫秒|比[ \\t]*[0-9]|[:：][ \\t]*[0-9]|[kp](?![a-z])|fps|seconds?\\b|minutes?\\b|hours?\\b|ms\\b|s\\b|frames?\\b))",
+  "labels": {
+    "image": "image",
+    "picture": "image",
+    "video": "video",
+    "audio": "audio",
+    "图片": "image",
+    "图": "image",
+    "视频": "video",
+    "音频": "audio"
+  }
+}

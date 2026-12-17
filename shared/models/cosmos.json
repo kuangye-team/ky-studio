@@ -1,0 +1,31 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:cosmos-predict2-video2world-480p-16fps:2b",
+            "family": "Cosmos",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:cosmos-predict2-video2world-480p-16fps:2b:bf16",
+                    "name": "cosmos_predict2_2B_video2world_480p_16fps.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 3912910597,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Cosmos_Predict2_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Cosmos_Predict2_repackaged/resolve/main/cosmos_predict2_2B_video2world_480p_16fps.safetensors",
+                            "sha256": "e300fc436e77a9786c9ccc638adc4ce80ac1570c2224630511285a7fe1c1d7a5"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Cosmos_Predict2_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Cosmos_Predict2_repackaged/resolve/master/cosmos_predict2_2B_video2world_480p_16fps.safetensors",
+                            "sha256": "e300fc436e77a9786c9ccc638adc4ce80ac1570c2224630511285a7fe1c1d7a5"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "2B"
+        }
+    ]
+}

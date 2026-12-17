@@ -1,0 +1,84 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:fasth3-omniref-8step-pruned",
+            "family": "MiniMax",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:fasth3-omniref-8step-pruned:bf16",
+                    "name": "fasth3_omniref_8step_pruned_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 44240780704,
+                    "sources": [
+                        {
+                            "project": "huggingface:FastVideo/FastH3-OmniRef-Comfy",
+                            "url": "https://huggingface.co/FastVideo/FastH3-OmniRef-Comfy/resolve/main/diffusion_models/fasth3_omniref_8step_pruned_bf16.safetensors",
+                            "sha256": "c0fac98c0317eb85215bd186b250be9b113675baab1323add40f26262f552ed9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/5c/33/3b/5c333b095e2c613ffd6cfc1eda62a1b0"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:fasth3-omniref-8step-pruned:int8_convrot",
+                    "name": "fasth3_omniref_8step_pruned_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 22213723064,
+                    "sources": [
+                        {
+                            "project": "huggingface:FastVideo/FastH3-OmniRef-Comfy",
+                            "url": "https://huggingface.co/FastVideo/FastH3-OmniRef-Comfy/resolve/main/diffusion_models/fasth3_omniref_8step_pruned_int8_convrot.safetensors",
+                            "sha256": "851b2dc9670ed864b7f1e951ac9da047d83b1c04ded9bfcc1a9e5bba0ee33f80"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c8/b8/0d/c8b80daf8fd983b1e86105b922b59df4"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:fasth3-omniref-8step-pruned:nvfp4",
+                    "name": "fasth3_omniref_qad_nvfp4_comfy.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 13773998700,
+                    "sources": [
+                        {
+                            "project": "huggingface:FastVideo/FastH3-Omni-NVFP4-QAD-Comfy",
+                            "url": "https://huggingface.co/FastVideo/FastH3-Omni-NVFP4-QAD-Comfy/resolve/36dbf15cd11113471114b1040c4f38646c031549/fasth3_omniref_qad_nvfp4_comfy.safetensors",
+                            "sha256": "bf25ee58df65b4dfee349d612f7ac62a2fea0dddd1e68eb37e75c8ce8b166f5a"
+                        },
+                        {
+                            "project": "modelscope:FastVideo/FastH3-Omni-NVFP4-QAD-Comfy",
+                            "url": "https://modelscope.cn/models/FastVideo/FastH3-Omni-NVFP4-QAD-Comfy/resolve/master/fasth3_omniref_qad_nvfp4_comfy.safetensors",
+                            "sha256": "bf25ee58df65b4dfee349d612f7ac62a2fea0dddd1e68eb37e75c8ce8b166f5a"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/85/b3/21/85b32162925b711c58a8731b9b055cac"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:fasth3-omniref-8step-pruned:w4a8",
+                    "name": "fasth3_omniref_8step_pruned_w4a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 16555980952,
+                    "sources": [
+                        {
+                            "project": "huggingface:berryber09/FastH3-OmniRef-8step-pruned-w4a8",
+                            "url": "https://huggingface.co/berryber09/FastH3-OmniRef-8step-pruned-w4a8/resolve/df13087f8b1a3e5e65829548159bba4e12ac8db0/fasth3_omniref_8step_pruned_w4a8.safetensors",
+                            "sha256": "76753f3265c52d5675efc1306278f950cdd3ed2f03b841e6c4de0b221cde6553"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,146 @@
+{
+    "models": [
+        {
+            "id": "text_encoders:qwen3-vl-4b-vision-projector",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen3-vl-4b-vision-projector:bf16",
+                    "name": "mmproj-BF16.gguf",
+                    "format": "gguf",
+                    "spec": "bf16",
+                    "size_bytes": 839326368,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/00c00da0690c4b14b5539b02c4ea5d7c9102b35e/mmproj-BF16.gguf",
+                            "sha256": "364ef9a7502b7e9a834b9c013b953670f6ba2550b4a26fc043c317fa484eb53e"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-4B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-4B-Instruct-GGUF/resolve/master/mmproj-BF16.gguf",
+                            "sha256": "364ef9a7502b7e9a834b9c013b953670f6ba2550b4a26fc043c317fa484eb53e"
+                        }
+                    ],
+                    "install_name": "mmproj-Qwen3-VL-4B-Instruct-BF16.gguf"
+                }
+            ]
+        },
+        {
+            "id": "text_encoders:qwen3-vl-8b-vision-projector",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen3-vl-8b-vision-projector:bf16",
+                    "name": "mmproj-BF16.gguf",
+                    "format": "gguf",
+                    "spec": "bf16",
+                    "size_bytes": 1162569280,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/b93a7ee713758252c555be4210c00540df954dc2/mmproj-BF16.gguf",
+                            "sha256": "6516bb64bae1503a0fcd7ec9fa39655f8c481580be0a0a066397941d9761c9f4"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-VL-8B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-VL-8B-Instruct-GGUF/resolve/master/mmproj-BF16.gguf",
+                            "sha256": "6516bb64bae1503a0fcd7ec9fa39655f8c481580be0a0a066397941d9761c9f4"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "text_encoders:qwen3.5-9b-vision-projector",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen3.5-9b-vision-projector:bf16",
+                    "name": "mmproj-BF16.gguf",
+                    "format": "gguf",
+                    "spec": "bf16",
+                    "size_bytes": 921705024,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3.5-9B-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/mmproj-BF16.gguf",
+                            "sha256": "853698ce7aa6c7ba732478bad280240969ddf7b0fcbf93900046f63903a83383"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3.5-9B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3.5-9B-GGUF/resolve/master/mmproj-BF16.gguf",
+                            "sha256": "853698ce7aa6c7ba732478bad280240969ddf7b0fcbf93900046f63903a83383"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/unsloth/Qwen3.5-9B-GGUF/mmproj-BF16.gguf"
+                        }
+                    ],
+                    "install_name": "mmproj-Qwen3.5-9B-BF16.gguf"
+                }
+            ]
+        },
+        {
+            "id": "text_encoders:qwen2.5-vl-7b-vision-projector",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen2.5-vl-7b-vision-projector:bf16",
+                    "name": "mmproj-BF16.gguf",
+                    "format": "gguf",
+                    "spec": "bf16",
+                    "size_bytes": 1354163040,
+"sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen2.5-VL-7B-Instruct-GGUF/resolve/68bb8bc4b7df5289c143aaec0ab477a7d4051aab/mmproj-BF16.gguf",
+                            "sha256": "f0edf43c09b69d6e5dd24262f33b356a1e9dd978e7c3299b3e69141fcbb87553"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen2.5-VL-7B-Instruct-GGUF/resolve/master/mmproj-BF16.gguf",
+                            "sha256": "f0edf43c09b69d6e5dd24262f33b356a1e9dd978e7c3299b3e69141fcbb87553"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/41/16/fd/4116fde520e6d0c881abc2d9b0c2dc8d"
+                        }
+                    ],
+                    "install_name": "mmproj-Qwen2.5-VL-7B-Instruct-BF16.gguf"
+                }
+            ]
+        },
+        {
+            "id": "text_encoders:qwen3.5-2b-vision-projector",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen3.5-2b-vision-projector:bf16",
+                    "name": "mmproj-BF16.gguf",
+                    "format": "gguf",
+                    "spec": "bf16",
+                    "size_bytes": 671372992,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3.5-2B-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/mmproj-BF16.gguf",
+                            "sha256": "f17196c0d8fc756bc65be60075bd4a359917eee8a438505639511727c585d3c2"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3.5-2B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3.5-2B-GGUF/resolve/master/mmproj-BF16.gguf",
+                            "sha256": "f17196c0d8fc756bc65be60075bd4a359917eee8a438505639511727c585d3c2"
+                        }
+                    ],
+                    "install_name": "mmproj-Qwen3.5-2B-BF16.gguf"
+                }
+            ]
+        }
+    ]
+}

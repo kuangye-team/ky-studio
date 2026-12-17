@@ -1,0 +1,35 @@
+{
+  "qwen3-tts": {
+    "series": "qwen3-tts",
+    "model_name": "Qwen3-TTS VoiceDesign",
+    "operation": "voice_design",
+    "engine_model": {"set": "qwen3-tts-voicedesign", "bind": ["3", "model"]},
+    "prompt": [["3", "text"]],
+    "parameters": {
+      "seed": {"bind": [["3", "seed"]], "min": -1, "max": 4294967295, "step": 1, "default": -1},
+      "voice_description": {"bind": [["3", "voice_description"]], "default": "", "required": true}
+    },
+    "min_prompt_length": 10
+  },
+  "voxcpm2": {
+    "series": "voxcpm2",
+    "operation": "voice_design",
+    "engine_model": {"set": "voxcpm-model", "bind": ["3", "model"]},
+    "prompt": [["3", "text"]],
+    "parameters": {
+      "seed": {"bind": [["3", "seed"]], "min": -1, "max": 4294967295, "step": 1, "default": -1},
+      "voice_description": {"bind": [["3", "voice_description"]], "default": "", "required": true}
+    }
+  },
+  "breeze-tts-2": {
+    "series": "breeze-tts-2",
+    "operation": "voice_design",
+    "engine_model": {"set": "breeze-tts-2", "bind": ["3", "model"]},
+    "prompt": [["3", "text"]],
+    "parameters": {
+      "seed": {"bind": [["3", "seed"]], "min": -1, "max": 4294967295, "step": 1, "default": -1},
+      "voice_description": {"bind": [["3", "voice_description"]], "default": "", "required": true}
+    },
+    "hint": "Describe the voice in the same language as the dialogue, either English or Chinese."
+  }
+}

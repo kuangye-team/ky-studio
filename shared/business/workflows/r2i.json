@@ -1,0 +1,212 @@
+{
+  "qwen-image-2.1": {
+    "series": "qwen-image",
+    "model_parameters": "7B",
+    "operation": "reference_image",
+    "weights": {"set": "qwen-image-2.1", "bind": {"main": [["451", "unet_name"]]}},
+    "files": {
+      "text_encoders:qwen3vl:8b:int8_convrot": [["453", "clip_name"]],
+      "vae:qwen-image-2.1:bf16": [["454", "vae_name"]]
+    },
+    "addons": [{"id": "qwen-image-2.1-style"}, {"id": "qwen-image-21-pe-i2i"}],
+    "inputs": [
+      {"node": "724", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "725", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "740", "kind": "image", "role": "reference_image", "label": "Reference image"}
+    ],
+    "prompt": [["452", "prompt"]],
+    "parameters": {
+      "negative_prompt": {"bind": [["452", "negative_prompt"]]},
+      "seed": {"bind": [["458", "seed"]], "default": -1},
+      "steps": {"bind": [["458", "steps"]]},
+      "cfg": {"bind": [["458", "cfg"]]}
+    },
+    "min_inputs": 1
+  },
+  "flux-2-klein-4b": {
+    "series": "flux-2-klein",
+    "model_parameters": "4B",
+    "operation": "reference_image",
+    "weights": {"set": "flux-2-klein-4b", "bind": {"main": [["101", "unet_name"]]}},
+    "files": {"vae:flux2-vae:bf16": [["20", "vae_name"]], "text_encoders:qwen3:4b:bf16": [["102", "clip_name"]]},
+    "addons": [{"id": "flux-2-klein-4b-style"}],
+    "inputs": [
+      {"node": "724", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "725", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "740", "kind": "image", "role": "reference_image", "label": "Reference image"}
+    ],
+    "prompt": [["1", "value"]],
+    "parameters": {
+      "seed": {"bind": [["3", "value"]], "default": -1},
+      "cfg": {"bind": [["107", "cfg"]]},
+      "steps": {"bind": [["109", "steps"]]}
+    },
+    "min_inputs": 1
+  },
+  "flux-2-klein-9b": {
+    "series": "flux-2-klein",
+    "model_parameters": "9B",
+    "operation": "reference_image",
+    "weights": {"set": "flux-2-klein-9b", "bind": {"main": [["201", "unet_name"]]}},
+    "files": {"vae:flux2-vae:bf16": [["20", "vae_name"]], "text_encoders:qwen3:8b:int8_convrot": [["202", "clip_name"]]},
+    "addons": [{"id": "flux-2-klein-9b-style"}],
+    "inputs": [
+      {"node": "724", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "725", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "740", "kind": "image", "role": "reference_image", "label": "Reference image"}
+    ],
+    "prompt": [["1", "value"]],
+    "parameters": {
+      "seed": {"bind": [["3", "value"]], "default": -1},
+      "cfg": {"bind": [["207", "cfg"]]},
+      "steps": {"bind": [["209", "steps"]]}
+    },
+    "min_inputs": 1
+  },
+  "flux-3-image-klein-5.6b": {
+    "series": "flux-3-image-klein",
+    "model_parameters": "5.6B",
+    "operation": "reference_image",
+    "weights": {"set": "flux-3-image-klein-5.6b", "bind": {"main": [["301", "unet_name"]]}},
+    "files": {"vae:flux2-vae:bf16": [["20", "vae_name"]], "text_encoders:qwen3vl:4b:int8_convrot": [["302", "clip_name"]]},
+    "addons": [{"id": "flux-3-image-klein-5.6b-style"}, {"id": "flux3-prompt-enhancer"}],
+    "inputs": [
+      {"node": "724", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "725", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "740", "kind": "image", "role": "reference_image", "label": "Reference image"}
+    ],
+    "prompt": [["1", "value"]],
+    "parameters": {
+      "seed": {"bind": [["3", "value"]], "default": -1},
+      "steps": {"bind": [["307", "steps"]]},
+      "cfg": {"bind": [["307", "cfg"]]}
+    },
+    "min_inputs": 1
+  },
+  "krea-2-turbo": {
+    "series": "krea-2",
+    "model_name": "Krea 2 Turbo",
+    "model_parameters": "12B",
+    "operation": "reference_image",
+    "weights": {"set": "krea-2-turbo", "bind": {"main": [["451", "unet_name"]]}},
+    "files": {
+      "text_encoders:qwen3vl:4b:int8_convrot": [["453", "clip_name"]],
+      "vae:qwen-image:bf16": [["454", "vae_name"]],
+      "loras:krea-2-style-reference:bf16": [["731", "lora_name"]]
+    },
+    "addons": [{"id": "krea-2-turbo-style"}, {"id": "krea-prompt-enhancer"}],
+    "inputs": [
+      {"node": "724", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "725", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "740", "kind": "image", "role": "reference_image", "label": "Reference image"}
+    ],
+    "prompt": [["452", "prompt"]],
+    "parameters": {
+      "seed": {"bind": [["458", "seed"]], "default": -1},
+      "steps": {"bind": [["458", "steps"]]},
+      "cfg": {"bind": [["458", "cfg"]]}
+    },
+    "min_inputs": 1
+  },
+  "minimax-h3-image": {
+    "series": "minimax-h3-image",
+    "model_parameters": "20B",
+    "operation": "reference_image",
+    "weights": {"set": "minimax-h3-image", "bind": {"main": [["1", "unet_name"]]}},
+    "files": {
+      "text_encoders:qwen3vl-minimax-h3:32b:int8_convrot": [["2", "clip_name"]],
+      "vae:minimax-h3-image:f16": [["3", "vae_name"]]
+    },
+    "addons": [{"id": "minimax-h3-image-style"}, {"id": "minimax-prompt-enhancer"}],
+    "inputs": [
+      {"node": "724", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "725", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "740", "kind": "image", "role": "reference_image", "label": "Reference image"}
+    ],
+    "prompt": [["5", "prompt"]],
+    "parameters": {
+      "seed": {"bind": [["7", "seed"]], "default": -1},
+      "steps": {"bind": [["7", "steps"]]},
+      "cfg": {"bind": [["7", "cfg"]]}
+    },
+    "min_inputs": 1,
+    "preferred_projects": ["huggingface:Comfy-Org/MiniMax-H3-Image", "modelscope:Comfy-Org/MiniMax-H3-Image"]
+  },
+  "z-image-turbo": {
+    "series": "z-image",
+    "model_name": "Z-Image Turbo",
+    "model_parameters": "6B",
+    "operation": "reference_image",
+    "weights": {"set": "z-image-turbo", "bind": {"main": [["28", "unet_name"]]}},
+    "files": {
+      "vae:z-image-turbo:fp32": [["29", "vae_name"]],
+      "text_encoders:qwen3:4b:bf16": [["30", "clip_name"]],
+      "model_patches:z-image-turbo-fun-controlnet-union:bf16": [["731", "name"]]
+    },
+    "addons": [{"id": "z-image-turbo-style"}],
+    "inputs": [{"node": "724", "kind": "image", "role": "reference_image", "label": "Reference image"}],
+    "prompt": [["27", "text"]],
+    "parameters": {
+      "seed": {"bind": [["3", "seed"]], "default": -1},
+      "steps": {"bind": [["3", "steps"]]},
+      "cfg": {"bind": [["3", "cfg"]]}
+    }
+  },
+  "moss-image-sft": {
+    "series": "moss-image",
+    "model_name": "MOSS-Image SFT",
+    "model_parameters": "5B",
+    "operation": "reference_image",
+    "weights": {"set": "moss-image-sft", "bind": {"main": [["1", "unet_name"]]}},
+    "files": {
+      "geometry_estimation:moge-3-vitg:f16": [["73", "model_name"]],
+      "loras:moss-image-color-depth-control:bf16": [["49", "lora_name"]],
+      "text_encoders:qwen3.5:9b:int8_convrot": [["3", "clip_name"]],
+      "vae:flux2-vae-small:fp32": [["4", "vae_name"]]
+    },
+    "addons": [{"id": "moss-image-sft-style"}],
+    "inputs": [{"node": "55", "kind": "image", "role": "reference_image", "label": "Reference image"}],
+    "prompt": [["10", "value"]],
+    "parameters": {
+      "negative_prompt": {"bind": [["6", "text"]]},
+      "steps": {"bind": [["22", "steps"]]},
+      "seed": {"bind": [["12", "value"]], "default": -1},
+      "cfg": {"bind": [["20", "cfg"]]}
+    }
+  },
+  "p-h3-image": {
+    "series": "p-h3-image",
+    "model_parameters": "20B",
+    "operation": "reference_image",
+    "weights": {"set": "minimax-h3-fl2va", "parameter_sets": {"33B": "minimax-h3-fl2va-33b"}, "bind": {"main": [["1", "unet_name"]]}},
+    "files": {
+      "text_encoders:p-image-oss-text-encoder:int8_convrot": [["2", "clip_name"]],
+      "vae:p-image-oss-vae:int8_convrot": [["3", "vae_name"]],
+      "loras:p-image-oss-lora:bf16": [["19", "lora_name"]]
+    },
+    "addons": [{"id": "p-image-oss-upsampler", "bind": [["4", "clip_name"]]}],
+    "inputs": [
+      {"node": "40", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "41", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "42", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "43", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "44", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "45", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "46", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "47", "kind": "image", "role": "reference_image", "label": "Reference image"},
+      {"node": "48", "kind": "image", "role": "reference_image", "label": "Reference image"}
+    ],
+    "prompt": [["24", "value"]],
+    "parameters": {"seed": {"bind": [["12", "noise_seed"]], "default": -1}},
+    "min_inputs": 1,
+    "resolution_presets": [
+      {"name": "1:1", "width": 2912, "height": 2912},
+      {"name": "4:3", "width": 3360, "height": 2496},
+      {"name": "3:2", "width": 3552, "height": 2368},
+      {"name": "16:9", "width": 3872, "height": 2176},
+      {"name": "3:4", "width": 2496, "height": 3360},
+      {"name": "2:3", "width": 2368, "height": 3552},
+      {"name": "9:16", "width": 2176, "height": 3872}
+    ]
+  }
+}

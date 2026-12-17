@@ -1,0 +1,37 @@
+{
+  "file_aliases": {
+    "vae:p-image-oss-vae:bf16": ["p-h3-image_vae_bf16.safetensors"],
+    "text_encoders:p-image-oss-text-encoder:w4a8": ["p-h3-image_text_encoder_w4a8.safetensors"],
+    "text_encoders:p-image-oss-text-encoder:bf16": ["p-h3-image_text_encoder_bf16.safetensors"],
+    "text_encoders:qwen3-vl-8b-vision-projector:bf16": ["mmproj-Qwen3-VL-8B-Instruct-BF16.gguf"],
+    "diffusion_models:flux-3-image-klein:int8_convrot": ["flux3_image_klein_sd_int8_convrot.safetensors"],
+    "diffusion_models:flux-3-image-klein:bf16": ["flux3_image_klein_sd_bf16.safetensors"],
+    "text_encoders:p-image-oss-text-encoder:int8_convrot": ["p-h3-image_text_encoder_int8_convrot.safetensors"],
+    "text_encoders:p-image-oss-prompt-upsampler:w4a8": ["p-h3-image_prompt_upsampler_w4a8.safetensors"],
+    "vae:p-image-oss-vae:int8_convrot": ["p-h3-image_vae_int8_convrot.safetensors"],
+    "loras:p-image-oss-lora:bf16": ["p-h3-image_lora_bf16.safetensors"],
+    "text_encoders:p-image-oss-prompt-upsampler:int8_convrot": ["p-h3-image_prompt_upsampler_int8_convrot.safetensors"],
+    "text_encoders:p-image-oss-prompt-upsampler:bf16": ["p-h3-image_prompt_upsampler_bf16.safetensors"]
+  },
+  "scenes": [
+    {
+      "id": "standard",
+      "label": "Standard instance",
+      "providers": ["huggingface", "modelscope"]
+    },
+    {
+      "id": "autodl-container",
+      "label": "AutoDL container",
+      "providers": ["autodl", "huggingface", "modelscope"]
+    },
+    {
+      "id": "autodl-app",
+      "label": "AutoDL app",
+      "file_paths": {
+        "diffusion_models:flux-3-image-klein:int8_convrot": "flux3_image_klein_sd_int8_convrot.safetensors",
+        "diffusion_models:flux-3-image-klein:bf16": "flux3_image_klein_sd_bf16.safetensors"
+      },
+      "providers": ["autodl", "huggingface", "modelscope"]
+    }
+  ]
+}

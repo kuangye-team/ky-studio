@@ -1,0 +1,270 @@
+{
+  "3": {
+    "inputs": {
+      "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader"
+  },
+  "4": {
+    "inputs": {
+      "clip_name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "type": "ltxv",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader"
+  },
+  "5": {
+    "inputs": {
+      "vae_name": "ltx-2.5-video-vae-bf16.safetensors"
+    },
+    "class_type": "VAELoader"
+  },
+  "6": {
+    "inputs": {
+      "vae_name": "ltx-2.5-audio-vae-bf16.safetensors"
+    },
+    "class_type": "VAELoader"
+  },
+  "7": {
+    "inputs": {
+      "text": "In the early morning alley, a baker slowly pushed the door open, and the heat rose from the fresh-out bread. The camera slowly pulls back from the bell on the door and shows the path of the stone. It hears the sound of the bell, the sound of the footsteps and the sound of the bird in the distance.",
+      "clip": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "8": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "9": {
+    "inputs": {
+      "frame_rate": [
+        "11",
+        0
+      ],
+      "positive": [
+        "7",
+        0
+      ],
+      "negative": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "LTXVConditioning"
+  },
+  "10": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "1 + floor(a*b/8)*8",
+      "values.a": [
+        "11",
+        0
+      ],
+      "values.b": [
+        "seconds",
+        0
+      ]
+    }
+  },
+  "11": {
+    "inputs": {
+      "value": 24
+    },
+    "class_type": "PrimitiveFloat"
+  },
+  "12": {
+    "inputs": {
+      "width": 960,
+      "height": 544,
+      "length": [
+        "10",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyLTXVLatentVideo"
+  },
+  "13": {
+    "inputs": {
+      "frames_number": [
+        "10",
+        1
+      ],
+      "frame_rate": [
+        "11",
+        0
+      ],
+      "batch_size": 1,
+      "audio_vae": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "LTXVEmptyLatentAudio"
+  },
+  "14": {
+    "inputs": {
+      "video_latent": [
+        "12",
+        0
+      ],
+      "audio_latent": [
+        "13",
+        0
+      ]
+    },
+    "class_type": "LTXVConcatAVLatent"
+  },
+  "15": {
+    "inputs": {
+      "video_cfg": 1,
+      "audio_cfg": 1,
+      "model": [
+        "3",
+        0
+      ],
+      "positive": [
+        "9",
+        0
+      ],
+      "negative": [
+        "9",
+        1
+      ]
+    },
+    "class_type": "LTXVDualCFGGuider"
+  },
+  "16": {
+    "inputs": {
+      "noise_seed": 42
+    },
+    "class_type": "RandomNoise"
+  },
+  "17": {
+    "inputs": {
+      "sampler_name": "euler_ancestral"
+    },
+    "class_type": "KSamplerSelect"
+  },
+  "18": {
+    "inputs": {
+      "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+    },
+    "class_type": "ManualSigmas"
+  },
+  "19": {
+    "inputs": {
+      "noise": [
+        "16",
+        0
+      ],
+      "guider": [
+        "15",
+        0
+      ],
+      "sampler": [
+        "17",
+        0
+      ],
+      "sigmas": [
+        "18",
+        0
+      ],
+      "latent_image": [
+        "14",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced"
+  },
+  "20": {
+    "inputs": {
+      "av_latent": [
+        "19",
+        1
+      ]
+    },
+    "class_type": "LTXVSeparateAVLatent"
+  },
+  "21": {
+    "inputs": {
+      "tile_size": 512,
+      "overlap": 64,
+      "temporal_size": 64,
+      "temporal_overlap": 16,
+      "samples": [
+        "20",
+        0
+      ],
+      "vae": [
+        "5",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeTiled"
+  },
+  "22": {
+    "inputs": {
+      "samples": [
+        "20",
+        1
+      ],
+      "audio_vae": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "LTXVAudioVAEDecode"
+  },
+  "23": {
+    "inputs": {
+      "fps": [
+        "11",
+        0
+      ],
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "chroma_subsampling": "auto",
+      "codec": "none",
+      "images": [
+        "21",
+        0
+      ],
+      "audio": [
+        "22",
+        0
+      ]
+    },
+    "class_type": "CreateVideo"
+  },
+  "24": {
+    "inputs": {
+      "filename_prefix": "t2v/ltx-2.5",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "23",
+        0
+      ]
+    },
+    "class_type": "SaveVideo"
+  },
+  "seconds": {
+    "class_type": "PrimitiveFloat",
+    "inputs": {
+      "value": 4
+    }
+  }
+}

@@ -1,0 +1,389 @@
+{
+    "models": [
+        {
+            "id": "TTS:qwen3-tts-12hz-base:1.7b",
+            "family": "Qwen",
+            "directory": "TTS",
+            "parameter": "1.7B",
+            "packages": [
+                {
+                    "install_path": "qwen3_tts/Qwen3-TTS-12Hz-1.7B-Base",
+                    "weight_bytes": 4539706836,
+                    "required_files": [
+                        [
+                            "config.json"
+                        ],
+                        [
+                            "generation_config.json"
+                        ],
+                        [
+                            "merges.txt"
+                        ],
+                        [
+                            "model.safetensors"
+                        ],
+                        [
+                            "preprocessor_config.json"
+                        ],
+                        [
+                            "tokenizer_config.json"
+                        ],
+                        [
+                            "vocab.json"
+                        ],
+                        [
+                            "speech_tokenizer/config.json"
+                        ],
+                        [
+                            "speech_tokenizer/configuration.json"
+                        ],
+                        [
+                            "speech_tokenizer/model.safetensors"
+                        ],
+                        [
+                            "speech_tokenizer/preprocessor_config.json"
+                        ]
+                    ],
+                    "archives": [
+                        {
+                            "id": "TTS:qwen3-tts-12hz-base:1.7b:archive:runningfrog-zip",
+                            "name": "Qwen3-TTS-12Hz-1.7B-base.zip",
+                            "format": "zip",
+                            "size_bytes": 3661324369,
+                            "sources": [
+                                {
+                                    "project": "modelscope:runningfrog/qwen3-TTS",
+                                    "url": "https://modelscope.cn/models/runningfrog/qwen3-TTS/resolve/master/Qwen3-TTS-12Hz-1.7B-base.zip",
+                                    "sha256": "533ca01d0753f10ed0999869bb1267ba621457cf075507cc6783a904252e7122"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "TTS:qwen3-tts-12hz-base:0.6b",
+            "family": "Qwen",
+            "directory": "TTS",
+            "parameter": "0.6B",
+            "packages": [
+                {
+                    "install_path": "qwen3_tts/Qwen3-TTS-12Hz-0.6B-Base",
+                    "weight_bytes": 2511637364,
+                    "required_files": [
+                        [
+                            "config.json"
+                        ],
+                        [
+                            "generation_config.json"
+                        ],
+                        [
+                            "merges.txt"
+                        ],
+                        [
+                            "model.safetensors"
+                        ],
+                        [
+                            "preprocessor_config.json"
+                        ],
+                        [
+                            "tokenizer_config.json"
+                        ],
+                        [
+                            "vocab.json"
+                        ],
+                        [
+                            "speech_tokenizer/config.json"
+                        ],
+                        [
+                            "speech_tokenizer/configuration.json"
+                        ],
+                        [
+                            "speech_tokenizer/model.safetensors"
+                        ],
+                        [
+                            "speech_tokenizer/preprocessor_config.json"
+                        ]
+                    ],
+                    "bundles": [
+                        {
+                            "id": "TTS:qwen3-tts-12hz-base:0.6b:bundle:huggingface",
+                            "name": "Qwen3-TTS-12Hz-0.6B-Base",
+                            "format": "files",
+                            "size_bytes": 2516104532,
+                            "sources": [
+                                {
+                                    "project": "huggingface:Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+                                    "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/tree/5d83992436eae1d760afd27aff78a71d676296fc",
+                                    "files": {
+                                        "config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/config.json",
+                                        "generation_config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/generation_config.json",
+                                        "merges.txt": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/merges.txt",
+                                        "model.safetensors": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/model.safetensors",
+                                        "preprocessor_config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/preprocessor_config.json",
+                                        "tokenizer_config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/tokenizer_config.json",
+                                        "vocab.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/vocab.json",
+                                        "speech_tokenizer/config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/speech_tokenizer/config.json",
+                                        "speech_tokenizer/configuration.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/speech_tokenizer/configuration.json",
+                                        "speech_tokenizer/model.safetensors": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/speech_tokenizer/model.safetensors",
+                                        "speech_tokenizer/preprocessor_config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/speech_tokenizer/preprocessor_config.json",
+                                        "README.md": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base/resolve/5d83992436eae1d760afd27aff78a71d676296fc/README.md"
+                                    },
+                                    "hashes": {
+                                        "config.json": "2e714c787c8edb98b05432685cddb634add2de4d4e645f653d68251ef72ba011",
+                                        "generation_config.json": "f1b90b4513f3b34c62851049e2492d7b4c5940daf1276f89c82b8ef04127f3aa",
+                                        "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+                                        "model.safetensors": "180b3b10eb1c9f1b4db7806d5475bae3071c0243c299d49926bab1da3b6946f6",
+                                        "preprocessor_config.json": "efdde1022ea9d76928bf7a9cd53139138f5ba2e466e837f08f6105ab1af1c119",
+                                        "tokenizer_config.json": "dc3c31c3bdaedd5016382bb3cbe07323026775ad51f5a4fb564505992ae4a670",
+                                        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+                                        "speech_tokenizer/config.json": "ee65bb901c876664ab8707c487157aa1a6ee57c65969b28fb5ec9dc211e68167",
+                                        "speech_tokenizer/configuration.json": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd",
+                                        "speech_tokenizer/model.safetensors": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+                                        "speech_tokenizer/preprocessor_config.json": "fcb3805e597e786d4067706e602f6688524640f8d3396790e2e09b5942fcbdfb",
+                                        "README.md": "181187b6057906bd960bc7f938d0b7a16652509776a0d52c4885b4ae5ccda0ea"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "TTS:qwen3-tts-12hz-customvoice:1.7b",
+            "family": "Qwen",
+            "directory": "TTS",
+            "parameter": "1.7B",
+            "packages": [
+                {
+                    "install_path": "qwen3_tts/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+                    "weight_bytes": 4515695644,
+                    "required_files": [
+                        [
+                            "config.json"
+                        ],
+                        [
+                            "generation_config.json"
+                        ],
+                        [
+                            "merges.txt"
+                        ],
+                        [
+                            "model.safetensors"
+                        ],
+                        [
+                            "preprocessor_config.json"
+                        ],
+                        [
+                            "tokenizer_config.json"
+                        ],
+                        [
+                            "vocab.json"
+                        ],
+                        [
+                            "speech_tokenizer/config.json"
+                        ],
+                        [
+                            "speech_tokenizer/configuration.json"
+                        ],
+                        [
+                            "speech_tokenizer/model.safetensors"
+                        ],
+                        [
+                            "speech_tokenizer/preprocessor_config.json"
+                        ]
+                    ],
+                    "archives": [
+                        {
+                            "id": "TTS:qwen3-tts-12hz-customvoice:1.7b:archive:runningfrog-zip",
+                            "name": "Qwen3-TTS-12Hz-1.7B-CustomVoice.zip",
+                            "format": "zip",
+                            "size_bytes": 3641687309,
+                            "sources": [
+                                {
+                                    "project": "modelscope:runningfrog/qwen3-TTS",
+                                    "url": "https://modelscope.cn/models/runningfrog/qwen3-TTS/resolve/master/Qwen3-TTS-12Hz-1.7B-CustomVoice.zip",
+                                    "sha256": "f5254edded8b76078e62dbc25ce0cf849ae202dcc0093722a0b93572695437a5"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "TTS:qwen3-tts-12hz-customvoice:0.6b",
+            "family": "Qwen",
+            "directory": "TTS",
+            "parameter": "0.6B",
+            "packages": [
+                {
+                    "install_path": "qwen3_tts/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+                    "weight_bytes": 2493919668,
+                    "required_files": [
+                        [
+                            "config.json"
+                        ],
+                        [
+                            "generation_config.json"
+                        ],
+                        [
+                            "merges.txt"
+                        ],
+                        [
+                            "model.safetensors"
+                        ],
+                        [
+                            "preprocessor_config.json"
+                        ],
+                        [
+                            "tokenizer_config.json"
+                        ],
+                        [
+                            "vocab.json"
+                        ],
+                        [
+                            "speech_tokenizer/config.json"
+                        ],
+                        [
+                            "speech_tokenizer/configuration.json"
+                        ],
+                        [
+                            "speech_tokenizer/model.safetensors"
+                        ],
+                        [
+                            "speech_tokenizer/preprocessor_config.json"
+                        ]
+                    ],
+                    "bundles": [
+                        {
+                            "id": "TTS:qwen3-tts-12hz-customvoice:0.6b:bundle:huggingface",
+                            "name": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+                            "format": "files",
+                            "size_bytes": 2498386873,
+                            "sources": [
+                                {
+                                    "project": "huggingface:Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+                                    "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/tree/85e237c12c027371202489a0ec509ded67b5e4b5",
+                                    "files": {
+                                        "config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/config.json",
+                                        "generation_config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/generation_config.json",
+                                        "merges.txt": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/merges.txt",
+                                        "model.safetensors": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/model.safetensors",
+                                        "preprocessor_config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/preprocessor_config.json",
+                                        "tokenizer_config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/tokenizer_config.json",
+                                        "vocab.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/vocab.json",
+                                        "speech_tokenizer/config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/config.json",
+                                        "speech_tokenizer/configuration.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/configuration.json",
+                                        "speech_tokenizer/model.safetensors": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/model.safetensors",
+                                        "speech_tokenizer/preprocessor_config.json": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/preprocessor_config.json",
+                                        "README.md": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/README.md"
+                                    },
+                                    "hashes": {
+                                        "config.json": "81aca2b6fac304944d8acf345272d8a9a727d5fc2e2e66b222ab4729340c7455",
+                                        "generation_config.json": "f1b90b4513f3b34c62851049e2492d7b4c5940daf1276f89c82b8ef04127f3aa",
+                                        "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+                                        "model.safetensors": "bc3c7e785eb961179c25450d1acff03f839e0002f2f3a5aeb67b5735c0fa2adb",
+                                        "preprocessor_config.json": "efdde1022ea9d76928bf7a9cd53139138f5ba2e466e837f08f6105ab1af1c119",
+                                        "tokenizer_config.json": "dc3c31c3bdaedd5016382bb3cbe07323026775ad51f5a4fb564505992ae4a670",
+                                        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+                                        "speech_tokenizer/config.json": "ee65bb901c876664ab8707c487157aa1a6ee57c65969b28fb5ec9dc211e68167",
+                                        "speech_tokenizer/configuration.json": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd",
+                                        "speech_tokenizer/model.safetensors": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+                                        "speech_tokenizer/preprocessor_config.json": "fcb3805e597e786d4067706e602f6688524640f8d3396790e2e09b5942fcbdfb",
+                                        "README.md": "1e3adeecc7a72d6756fdb77c2847f8e994195e105b51206a7a5c049b0dfa48a8"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "TTS:qwen3-tts-12hz-voicedesign:1.7b",
+            "family": "Qwen",
+            "directory": "TTS",
+            "parameter": "1.7B",
+            "packages": [
+                {
+                    "install_path": "qwen3_tts/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+                    "weight_bytes": 4515695644,
+                    "required_files": [
+                        [
+                            "config.json"
+                        ],
+                        [
+                            "generation_config.json"
+                        ],
+                        [
+                            "merges.txt"
+                        ],
+                        [
+                            "model.safetensors"
+                        ],
+                        [
+                            "preprocessor_config.json"
+                        ],
+                        [
+                            "tokenizer_config.json"
+                        ],
+                        [
+                            "vocab.json"
+                        ],
+                        [
+                            "speech_tokenizer/config.json"
+                        ],
+                        [
+                            "speech_tokenizer/configuration.json"
+                        ],
+                        [
+                            "speech_tokenizer/model.safetensors"
+                        ],
+                        [
+                            "speech_tokenizer/preprocessor_config.json"
+                        ]
+                    ],
+                    "archives": [
+                        {
+                            "id": "TTS:qwen3-tts-12hz-voicedesign:1.7b:archive:runningfrog-zip",
+                            "name": "Qwen3-TTS-12Hz-1.7B-VoiceDesign.zip",
+                            "format": "zip",
+                            "size_bytes": 3641618143,
+                            "sources": [
+                                {
+                                    "project": "modelscope:runningfrog/qwen3-TTS",
+                                    "url": "https://modelscope.cn/models/runningfrog/qwen3-TTS/resolve/master/Qwen3-TTS-12Hz-1.7B-VoiceDesign.zip",
+                                    "sha256": "39abe2e9bfd93a8bc4cd8d9d456e230e2e620252e40ba028b84384d45ac238ff"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "text_encoders:qwen3vl-minimax-h3-vision-projector",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen3vl-minimax-h3-vision-projector:bf16",
+                    "name": "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-mmproj-BF16.gguf",
+                    "format": "gguf",
+                    "spec": "bf16",
+                    "size_bytes": 1200334496,
+                    "sources": [
+                        {
+                            "project": "huggingface:nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF",
+                            "url": "https://huggingface.co/nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF/resolve/e3f56c201c0fba57c2f6b635479ba749ae92c7b1/Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-mmproj-BF16.gguf",
+                            "sha256": "f42400deb87085f1e76159a92aedd276050c665c72423597413d341c36c18c71"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

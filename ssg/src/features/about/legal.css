@@ -1,0 +1,72 @@
+.legal-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  overflow-wrap: anywhere;
+}
+.legal-content p {
+  color: var(--muted);
+  font-size: var(--text-body);
+  line-height: 1.75;
+}
+.legal-content small {
+  color: var(--muted);
+  font-size: var(--text-xs);
+}
+.legal-content section h3 { margin: 0 0 5px; font-size: var(--text-body); }
+.legal-content.privacy-notice h3 { color: var(--ink); }
+.notice-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--muted);
+  padding: 0 12px;
+}
+.notice-search input[type=search] {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--ink);
+  font-size: 16px;
+  box-shadow: none;
+}
+.notice-search:focus-within { box-shadow: var(--focus-ring); }
+.legal-content .notice-list h3 { color: var(--muted); font-size: var(--text-sm); }
+.notice-list details { border-bottom: 1px solid var(--line); }
+.notice-list summary {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 0;
+  min-height: 48px;
+  font-size: var(--text-sm);
+  list-style: none;
+  cursor: pointer;
+}
+.notice-list summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.notice-list summary::-webkit-details-marker { display: none; }
+.notice-list summary > small { max-width: 100px; text-align: right; }
+.notice-list details[open] summary svg { transform: rotate(180deg); }
+.notice-list a { min-height: 44px; width: fit-content; }
+.notice-list pre {
+  font: var(--text-xs)/1.6 ui-monospace, monospace;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  background: var(--surface);
+  padding: 14px;
+  border-radius: var(--radius-control);
+  margin: 0 0 12px;
+  user-select: text;
+}
+@media (min-width: 640px) {
+  .notice-list pre { white-space: pre-wrap; }
+}
+@media (pointer: fine) {
+  .notice-search input[type=search] { font-size: var(--text-body); }
+  .notice-list summary:hover { color: var(--accent); }
+}

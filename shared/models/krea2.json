@@ -1,0 +1,392 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:krea-2-turbo",
+            "family": "Krea",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:krea-2-turbo:bf16",
+                    "name": "krea2_turbo_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 26283332608,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Krea-2",
+                            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_bf16.safetensors",
+                            "sha256": "78bbf8f4165eda19cea3cb06c78089221932a39e2eed8af9da741f942c47ffb3"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Krea-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Krea-2/resolve/master/diffusion_models/krea2_turbo_bf16.safetensors",
+                            "sha256": "78bbf8f4165eda19cea3cb06c78089221932a39e2eed8af9da741f942c47ffb3"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/krea/Krea-2-Turbo/turbo.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:int8_convrot",
+                    "name": "krea2_turbo_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 13492686496,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Krea-2",
+                            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_int8_convrot.safetensors",
+                            "sha256": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Krea-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Krea-2/resolve/master/diffusion_models/krea2_turbo_int8_convrot.safetensors",
+                            "sha256": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/d8/1a/6f/d81a6f83e8acf36fe43fc7cd361a8ff2"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:scaled_fp8",
+                    "name": "krea2_turbo_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 13141730784,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Krea-2",
+                            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_fp8_scaled.safetensors",
+                            "sha256": "eb4dd8c612cfd10f64f25b057e6e6bbcb5737c94a7372177e456dbf7579502f1"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Krea-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Krea-2/resolve/master/diffusion_models/krea2_turbo_fp8_scaled.safetensors",
+                            "sha256": "eb4dd8c612cfd10f64f25b057e6e6bbcb5737c94a7372177e456dbf7579502f1"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/47/a6/9f/47a69f6811d616db8410c9b12d8d8e7d"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:fp8",
+                    "name": "krea2_turbo_fp8.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8",
+                    "size_bytes": 12900096996,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Krea-2",
+                            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_fp8.safetensors",
+                            "sha256": "2d3523507c59df965e5d4ec9a1b9b4591297a50c058915c36fb29d124d30f64e"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Krea-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Krea-2/resolve/master/diffusion_models/krea2_turbo_fp8.safetensors",
+                            "sha256": "2d3523507c59df965e5d4ec9a1b9b4591297a50c058915c36fb29d124d30f64e"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/10/ff/b6/10ffb6ca7a2d5e4cae16e3bc2c7afc0c"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q8_0",
+                    "name": "krea2_turbo-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 13705958688,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://huggingface.co/vantagewithai/Krea-2-Turbo-GGUF/resolve/main/krea2_turbo-Q8_0.gguf",
+                            "sha256": "1fa2da08a7a708827c2100d0af41c8371d79efd9f7c5490c23ebc65408536490"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/vantagewithai/Krea-2-Turbo-GGUF/resolve/master/krea2_turbo-Q8_0.gguf",
+                            "sha256": "1fa2da08a7a708827c2100d0af41c8371d79efd9f7c5490c23ebc65408536490"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q8_cr",
+                    "name": "krea2_turbo_bf16-Q8_CR.gguf",
+                    "format": "gguf",
+                    "spec": "q8_cr",
+                    "size_bytes": 13789777760,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/krea2-gguf",
+                            "url": "https://huggingface.co/molbal/krea2-gguf/resolve/6eaa93726f42426793653d322189e5d6df400c2e/krea2_turbo_bf16-Q8_CR.gguf",
+                            "sha256": "504839a5cd1624bf25d183abe9ed32b0ccb93db0b8ab0d2bf32d0406abcb9520"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q6_k",
+                    "name": "krea2_turbo-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 10583638304,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://huggingface.co/vantagewithai/Krea-2-Turbo-GGUF/resolve/390847e2835c16bdf82303731e3d35b874760d89/krea2_turbo-Q6_K.gguf",
+                            "sha256": "1320bd2c0e493cf2e68e1f9e145632752b862ad342b737cfc2e438bfe78860f5"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/vantagewithai/Krea-2-Turbo-GGUF/resolve/master/krea2_turbo-Q6_K.gguf",
+                            "sha256": "1320bd2c0e493cf2e68e1f9e145632752b862ad342b737cfc2e438bfe78860f5"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q5_k_m",
+                    "name": "krea2_turbo-Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 8871195936,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://huggingface.co/vantagewithai/Krea-2-Turbo-GGUF/resolve/main/krea2_turbo-Q5_K_M.gguf",
+                            "sha256": "dcba1696a78ca453cc389118cb3db3f9ba25a027ada118511efe409fcf7061dd"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/vantagewithai/Krea-2-Turbo-GGUF/resolve/master/krea2_turbo-Q5_K_M.gguf",
+                            "sha256": "dcba1696a78ca453cc389118cb3db3f9ba25a027ada118511efe409fcf7061dd"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q5_1",
+                    "name": "krea2_turbo_bf16-Q5_1.gguf",
+                    "format": "gguf",
+                    "spec": "q5_1",
+                    "size_bytes": 10657633312,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/krea2-gguf",
+                            "url": "https://huggingface.co/molbal/krea2-gguf/resolve/6eaa93726f42426793653d322189e5d6df400c2e/krea2_turbo_bf16-Q5_1.gguf",
+                            "sha256": "0c661cc043392f7c302c1cd41af768b8c22627a44d022ed5da42b9f36a874002"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q5_0",
+                    "name": "krea2_turbo_bf16-Q5_0.gguf",
+                    "format": "gguf",
+                    "spec": "q5_0",
+                    "size_bytes": 9876427808,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/krea2-gguf",
+                            "url": "https://huggingface.co/molbal/krea2-gguf/resolve/6eaa93726f42426793653d322189e5d6df400c2e/krea2_turbo_bf16-Q5_0.gguf",
+                            "sha256": "a9bb359de12d2443b0d24cdac18c2fc904f3d5bbd4241d0986bd3094668d3594"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:nvfp4",
+                    "name": "krea2_turbo_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 7673668448,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Krea-2",
+                            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_nvfp4.safetensors",
+                            "sha256": "61527003b2d537055494d01bc8efe51d6e86e64192ba23e3721a5647231fe394"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Krea-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Krea-2/resolve/master/diffusion_models/krea2_turbo_nvfp4.safetensors",
+                            "sha256": "61527003b2d537055494d01bc8efe51d6e86e64192ba23e3721a5647231fe394"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/61/61/57/616157202f7d506ebdafc0029b8269c3"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q4_k_m",
+                    "name": "krea2_turbo-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 7486289184,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://huggingface.co/vantagewithai/Krea-2-Turbo-GGUF/resolve/main/krea2_turbo-Q4_K_M.gguf",
+                            "sha256": "bc12f539de7a7a6ddf9bac17ec6e5bfecd42c3517190f491131d8464a1034b40"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/vantagewithai/Krea-2-Turbo-GGUF/resolve/master/krea2_turbo-Q4_K_M.gguf",
+                            "sha256": "bc12f539de7a7a6ddf9bac17ec6e5bfecd42c3517190f491131d8464a1034b40"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q4_k_s",
+                    "name": "krea2_turbo-Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 7486289184,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://huggingface.co/vantagewithai/Krea-2-Turbo-GGUF/resolve/390847e2835c16bdf82303731e3d35b874760d89/krea2_turbo-Q4_K_S.gguf",
+                            "sha256": "313e322b6fadb44f331b2d0667b4f8f5b1a84e6d153779bdee179accf49d3315"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/vantagewithai/Krea-2-Turbo-GGUF/resolve/master/krea2_turbo-Q4_K_S.gguf",
+                            "sha256": "313e322b6fadb44f331b2d0667b4f8f5b1a84e6d153779bdee179accf49d3315"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q4_cr",
+                    "name": "krea2_turbo-Q4_CR.gguf",
+                    "format": "gguf",
+                    "spec": "q4_cr",
+                    "size_bytes": 7536436992,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/krea2-gguf",
+                            "url": "https://huggingface.co/molbal/krea2-gguf/resolve/6eaa93726f42426793653d322189e5d6df400c2e/krea2_turbo-Q4_CR.gguf",
+                            "sha256": "01af600648ecf36ac5cf286e8c0ad6691c171dad603712790d8dcb0f6c6d3b82"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q4_1",
+                    "name": "krea2_turbo_bf16-Q4_1.gguf",
+                    "format": "gguf",
+                    "spec": "q4_1",
+                    "size_bytes": 9095222304,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/krea2-gguf",
+                            "url": "https://huggingface.co/molbal/krea2-gguf/resolve/6eaa93726f42426793653d322189e5d6df400c2e/krea2_turbo_bf16-Q4_1.gguf",
+                            "sha256": "b4932f7adab5d704e8fad1bcdded776d07b61ebc652f9aa16b3c9f49fd5d2f67"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q4_0",
+                    "name": "krea2_turbo_bf16-Q4_0.gguf",
+                    "format": "gguf",
+                    "spec": "q4_0",
+                    "size_bytes": 8314016800,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/krea2-gguf",
+                            "url": "https://huggingface.co/molbal/krea2-gguf/resolve/6eaa93726f42426793653d322189e5d6df400c2e/krea2_turbo_bf16-Q4_0.gguf",
+                            "sha256": "3d28960e1f3385b27a224c6968a0acc02b07194758247e576ee0c5caaab4f1cf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q3_k_m",
+                    "name": "krea2_turbo-Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 6014825760,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://huggingface.co/vantagewithai/Krea-2-Turbo-GGUF/resolve/390847e2835c16bdf82303731e3d35b874760d89/krea2_turbo-Q3_K_M.gguf",
+                            "sha256": "616a766140c504f29294b6d4bad351524489fe301839d877ff3efad3ff1d40c1"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/vantagewithai/Krea-2-Turbo-GGUF/resolve/master/krea2_turbo-Q3_K_M.gguf",
+                            "sha256": "616a766140c504f29294b6d4bad351524489fe301839d877ff3efad3ff1d40c1"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q3_k_s",
+                    "name": "krea2_turbo-Q3_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_s",
+                    "size_bytes": 6014825760,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://huggingface.co/vantagewithai/Krea-2-Turbo-GGUF/resolve/390847e2835c16bdf82303731e3d35b874760d89/krea2_turbo-Q3_K_S.gguf",
+                            "sha256": "673a362d89245f84f19dfd7d85b90f8556d844a559ef8e5fa9cbc853486ba9b7"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/vantagewithai/Krea-2-Turbo-GGUF/resolve/master/krea2_turbo-Q3_K_S.gguf",
+                            "sha256": "673a362d89245f84f19dfd7d85b90f8556d844a559ef8e5fa9cbc853486ba9b7"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:krea-2-turbo:q2_k",
+                    "name": "krea2_turbo-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 4889589024,
+                    "sources": [
+                        {
+                            "project": "huggingface:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://huggingface.co/vantagewithai/Krea-2-Turbo-GGUF/resolve/390847e2835c16bdf82303731e3d35b874760d89/krea2_turbo-Q2_K.gguf",
+                            "sha256": "d36df517b8ab5bc6b34089cb52ff2b494a644562a53c1d0c5a4ce6b066740fc1"
+                        },
+                        {
+                            "project": "modelscope:vantagewithai/Krea-2-Turbo-GGUF",
+                            "url": "https://modelscope.cn/models/vantagewithai/Krea-2-Turbo-GGUF/resolve/master/krea2_turbo-Q2_K.gguf",
+                            "sha256": "d36df517b8ab5bc6b34089cb52ff2b494a644562a53c1d0c5a4ce6b066740fc1"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:krea-2-style-reference",
+            "family": "Krea",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:krea-2-style-reference:bf16",
+                    "name": "krea2_style_reference.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 457111760,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Krea-2",
+                            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/loras/krea2_style_reference.safetensors",
+                            "sha256": "f50df5a9e62e4be8aa926a63dd5bb1a64770c4004f763c1208007ae13daa82b8"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Krea-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Krea-2/resolve/master/loras/krea2_style_reference.safetensors",
+                            "sha256": "f50df5a9e62e4be8aa926a63dd5bb1a64770c4004f763c1208007ae13daa82b8"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/13/62/0f/13620f1f6168828e2f933634293b488c"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

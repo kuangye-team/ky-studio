@@ -1,0 +1,34 @@
+{
+    "models": [
+        {
+            "id": "text_encoders:byt5-small-glyphxl",
+            "family": "ByT5",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:byt5-small-glyphxl:f16",
+                    "name": "byt5_small_glyphxl_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 438643184,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/text_encoders/byt5_small_glyphxl_fp16.safetensors",
+                            "sha256": "516910bb4c9b225370290e40585d1b0e6c8cd3583690f7eec2f7fb593990fb48"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/master/split_files/text_encoders/byt5_small_glyphxl_fp16.safetensors",
+                            "sha256": "516910bb4c9b225370290e40585d1b0e6c8cd3583690f7eec2f7fb593990fb48"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/9c/4f/e1/9c4fe18e60ec03c91de625a0e56d338d"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

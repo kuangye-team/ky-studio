@@ -1,0 +1,22 @@
+{
+  "3": {
+    "class_type": "StudioQwenDesign",
+    "inputs": {
+      "model": "qwen3_tts/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+      "text": "It’s late and a light is still on at the mountain radio station. If you’re awake too, stay and listen to the rain with me.",
+      "seed": 42,
+      "voice_description": "A middle-aged female voice with a slightly lower pitch and a relaxed pace."
+    }
+  },
+  "5": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "filename_prefix": "vd/qwen3-tts",
+      "format": "flac",
+      "audio": [
+        "3",
+        0
+      ]
+    }
+  }
+}

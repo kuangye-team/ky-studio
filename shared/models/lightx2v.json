@@ -1,0 +1,61 @@
+{
+    "models": [
+        {
+            "id": "loras:lightx2v-i2v-480p-cfg-step-distill-rank64:14b",
+            "family": "Wan",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:lightx2v-i2v-480p-cfg-step-distill-rank64:14b:bf16",
+                    "name": "lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 738005744,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan-Animate-2",
+                            "url": "https://huggingface.co/Comfy-Org/Wan-Animate-2/resolve/main/loras/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors",
+                            "sha256": "85c4a61c30e0497aa44b91d93a893b624708461a56fe5485183b28fa07e2dfb3"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Wan-Animate-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Wan-Animate-2/resolve/master/loras/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors",
+                            "sha256": "85c4a61c30e0497aa44b91d93a893b624708461a56fe5485183b28fa07e2dfb3"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/60/2e/cd/602ecd3bc14c434782b120969a16b0a0"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "14B"
+        },
+        {
+            "id": "loras:lightx2v-t2v-cfg-step-distill-v2-lora-rank64:14b",
+            "family": "Wan",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:lightx2v-t2v-cfg-step-distill-v2-lora-rank64:14b:bf16",
+                    "name": "lightx2v_T2V_14B_cfg_step_distill_v2_lora_rank64_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 630697104,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kijai/WanVideo_comfy",
+                            "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/Lightx2v/lightx2v_T2V_14B_cfg_step_distill_v2_lora_rank64_bf16.safetensors",
+                            "sha256": "f87165fefb1b7b453e665e46cb6cefe544cffc13b01d245eb1d5b351f5ecf548"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/b8/9c/8f/b89c8f23cbd548e8d9d7ef1416b87cc5"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "14B"
+        }
+    ]
+}

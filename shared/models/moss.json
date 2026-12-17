@@ -1,0 +1,435 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:moss-image-base",
+            "family": "MOSS",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:moss-image-base:bf16",
+                    "name": "moss_image_base_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 10164655808,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MOSS-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_base_bf16.safetensors",
+                            "sha256": "cacd158728a1fb9e57c408a922b54752ec71fceb566b3821269927964e62b41f"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MOSS-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MOSS-Image/resolve/master/diffusion_models/moss_image_base_bf16.safetensors",
+                            "sha256": "cacd158728a1fb9e57c408a922b54752ec71fceb566b3821269927964e62b41f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/19/47/63/194763b7af2b03891b8cb33daed3c104"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-base:int8_convrot",
+                    "name": "moss_image_base_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 5413698958,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MOSS-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_base_int8_convrot.safetensors",
+                            "sha256": "f601c1e1161915fb3fea003da0c1782e374dd960fbb3978bc0e4e3fa1f2d8e6f"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MOSS-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MOSS-Image/resolve/master/diffusion_models/moss_image_base_int8_convrot.safetensors",
+                            "sha256": "f601c1e1161915fb3fea003da0c1782e374dd960fbb3978bc0e4e3fa1f2d8e6f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/47/44/ea/4744eaf1e11ad6b09220721ebde2e4d6"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-base:q8_0",
+                    "name": "MOSS-Image-Base-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 5482213536,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/MOSS-Image-Base-GGUF",
+                            "url": "https://huggingface.co/unsloth/MOSS-Image-Base-GGUF/resolve/main/MOSS-Image-Base-Q8_0.gguf",
+                            "sha256": "2f6dd1eb13a78f9156a7d343a1be1e3c86bf35b90215f1f15101565740e0e94b"
+                        },
+                        {
+                            "project": "modelscope:unsloth/MOSS-Image-Base-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/MOSS-Image-Base-GGUF/resolve/master/MOSS-Image-Base-Q8_0.gguf",
+                            "sha256": "2f6dd1eb13a78f9156a7d343a1be1e3c86bf35b90215f1f15101565740e0e94b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-base:w4a8",
+                    "name": "MOSS-Image-Base-W4A8-ConvRot.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 3332898556,
+                    "sources": [
+                        {
+                            "project": "huggingface:realrebelai/MOSS-Image_GGUFs",
+                            "url": "https://huggingface.co/realrebelai/MOSS-Image_GGUFs/resolve/4f21f583c9213eb2230a09e9b33bfa86605aecf2/MOSS-Image-Base-W4A8-ConvRot.safetensors",
+                            "sha256": "c5fa3ee2625a2d42a0b4d5a846baaff231c597701eff897014a5d7d942925f7a"
+                        },
+                        {
+                            "project": "modelscope:realrebelai/MOSS-Image_GGUFs",
+                            "url": "https://modelscope.cn/models/realrebelai/MOSS-Image_GGUFs/resolve/master/MOSS-Image-Base-W4A8-ConvRot.safetensors",
+                            "sha256": "c5fa3ee2625a2d42a0b4d5a846baaff231c597701eff897014a5d7d942925f7a"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-base:q4_k_m",
+                    "name": "MOSS-Image-Base-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 3199422624,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/MOSS-Image-Base-GGUF",
+                            "url": "https://huggingface.co/unsloth/MOSS-Image-Base-GGUF/resolve/main/MOSS-Image-Base-Q4_K_M.gguf",
+                            "sha256": "2c6b2741bc31d766c125369fabd2d5dbcc29ebf41e12e4af5adadb053a994572"
+                        },
+                        {
+                            "project": "modelscope:unsloth/MOSS-Image-Base-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/MOSS-Image-Base-GGUF/resolve/master/MOSS-Image-Base-Q4_K_M.gguf",
+                            "sha256": "2c6b2741bc31d766c125369fabd2d5dbcc29ebf41e12e4af5adadb053a994572"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-base:q2_k",
+                    "name": "MOSS-Image-Base-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 2252894528,
+                    "sources": [
+                        {
+                            "project": "huggingface:realrebelai/MOSS-Image_GGUFs",
+                            "url": "https://huggingface.co/realrebelai/MOSS-Image_GGUFs/resolve/4f21f583c9213eb2230a09e9b33bfa86605aecf2/MOSS-Image-Base-Q2_K.gguf",
+                            "sha256": "da89ec4ccbb97ba058e6e036851c7b24bbb81135ae7d6853453b0c641b57e76e"
+                        },
+                        {
+                            "project": "modelscope:realrebelai/MOSS-Image_GGUFs",
+                            "url": "https://modelscope.cn/models/realrebelai/MOSS-Image_GGUFs/resolve/master/MOSS-Image-Base-Q2_K.gguf",
+                            "sha256": "da89ec4ccbb97ba058e6e036851c7b24bbb81135ae7d6853453b0c641b57e76e"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "diffusion_models:moss-image-sft",
+            "family": "MOSS",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:moss-image-sft:bf16",
+                    "name": "moss_image_sft_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 10164655808,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MOSS-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_sft_bf16.safetensors",
+                            "sha256": "f96738d8116d78b7316b57c663d8c98591ddafab7488f48e3099b7655e34ab6f"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MOSS-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MOSS-Image/resolve/master/diffusion_models/moss_image_sft_bf16.safetensors",
+                            "sha256": "f96738d8116d78b7316b57c663d8c98591ddafab7488f48e3099b7655e34ab6f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/a9/d8/26/a9d826fc180eabdf9ac9005b8a095efc"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-sft:int8_convrot",
+                    "name": "moss_image_sft_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 5413698958,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MOSS-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_sft_int8_convrot.safetensors",
+                            "sha256": "b4d1475bc7eeffd7b809e82ea13a1fba1fb85c4e18365af3813722faa5c0fe4f"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MOSS-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MOSS-Image/resolve/master/diffusion_models/moss_image_sft_int8_convrot.safetensors",
+                            "sha256": "b4d1475bc7eeffd7b809e82ea13a1fba1fb85c4e18365af3813722faa5c0fe4f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/3c/ee/52/3cee520515a4fe7a393cc3a99c6a3337"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-sft:q8_0",
+                    "name": "MOSS-Image-SFT-Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 5482213536,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/MOSS-Image-SFT-GGUF",
+                            "url": "https://huggingface.co/unsloth/MOSS-Image-SFT-GGUF/resolve/main/MOSS-Image-SFT-Q8_0.gguf",
+                            "sha256": "f18beeb8c6101a3edaff379acce2bdf9fcc1272dfb4c40530c9070f7a0650458"
+                        },
+                        {
+                            "project": "modelscope:unsloth/MOSS-Image-SFT-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/MOSS-Image-SFT-GGUF/resolve/master/MOSS-Image-SFT-Q8_0.gguf",
+                            "sha256": "f18beeb8c6101a3edaff379acce2bdf9fcc1272dfb4c40530c9070f7a0650458"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-sft:q8_cr",
+                    "name": "moss_image_sft_Q8_CR.gguf",
+                    "format": "gguf",
+                    "spec": "q8_cr",
+                    "size_bytes": 5414445088,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/MOSS-Image-GGUF",
+                            "url": "https://huggingface.co/molbal/MOSS-Image-GGUF/resolve/c8583522d832c36eb9ba43ec38780005eaa17331/moss_image_sft_Q8_CR.gguf",
+                            "sha256": "a730664ea68ee12f8c5b30e9a633dc71229adc499934728db940d7103dbf9028"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-sft:q6_k",
+                    "name": "moss_image_sft-Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 4554414976,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/MOSS-Image-GGUF",
+                            "url": "https://huggingface.co/molbal/MOSS-Image-GGUF/resolve/c8583522d832c36eb9ba43ec38780005eaa17331/moss_image_sft-Q6_K.gguf",
+                            "sha256": "ab64ae8775870e16ec3ad18434e8bf6738ae36f679e1f1c08558d693efe5d7a3"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-sft:nvfp4",
+                    "name": "moss_image_sft_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 4486106614,
+                    "sources": [
+                        {
+                            "project": "huggingface:BennyDaBall/MOSS-Image-SFT-NVFP4",
+                            "url": "https://huggingface.co/BennyDaBall/MOSS-Image-SFT-NVFP4/resolve/41c2643f0c6e61fcd054cfb2f299008d517a5ecb/moss_image_sft_nvfp4.safetensors",
+                            "sha256": "568bf59a7fcc14c4eb516be9c23aebdf0b4f104f73f4772674a4deb215688d70"
+                        },
+                        {
+                            "project": "modelscope:hf/BennyDaBall-MOSS-Image-SFT-NVFP4",
+                            "url": "https://modelscope.cn/models/hf/BennyDaBall-MOSS-Image-SFT-NVFP4/resolve/master/moss_image_sft_nvfp4.safetensors",
+                            "sha256": "568bf59a7fcc14c4eb516be9c23aebdf0b4f104f73f4772674a4deb215688d70"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-sft:w4a8",
+                    "name": "MOSS-Image-SFT-W4A8-ConvRot.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 3332898556,
+                    "sources": [
+                        {
+                            "project": "huggingface:realrebelai/MOSS-Image_GGUFs",
+                            "url": "https://huggingface.co/realrebelai/MOSS-Image_GGUFs/resolve/4f21f583c9213eb2230a09e9b33bfa86605aecf2/MOSS-Image-SFT-W4A8-ConvRot.safetensors",
+                            "sha256": "77b964829d302f97d093029f79336e61100a051d9176781d7f422d8480b7980f"
+                        },
+                        {
+                            "project": "modelscope:realrebelai/MOSS-Image_GGUFs",
+                            "url": "https://modelscope.cn/models/realrebelai/MOSS-Image_GGUFs/resolve/master/MOSS-Image-SFT-W4A8-ConvRot.safetensors",
+                            "sha256": "77b964829d302f97d093029f79336e61100a051d9176781d7f422d8480b7980f"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-sft:q4_k_m",
+                    "name": "MOSS-Image-SFT-Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 3199422624,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/MOSS-Image-SFT-GGUF",
+                            "url": "https://huggingface.co/unsloth/MOSS-Image-SFT-GGUF/resolve/main/MOSS-Image-SFT-Q4_K_M.gguf",
+                            "sha256": "8ea25e701e8fd1bcede9117288f4d63702b7f8433d200d50cd6b327e4ee2b7b9"
+                        },
+                        {
+                            "project": "modelscope:unsloth/MOSS-Image-SFT-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/MOSS-Image-SFT-GGUF/resolve/master/MOSS-Image-SFT-Q4_K_M.gguf",
+                            "sha256": "8ea25e701e8fd1bcede9117288f4d63702b7f8433d200d50cd6b327e4ee2b7b9"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-sft:q4_cr_l",
+                    "name": "moss_image_sft-Q4_CR_L.gguf",
+                    "format": "gguf",
+                    "spec": "q4_cr_l",
+                    "size_bytes": 3827366752,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/MOSS-Image-GGUF",
+                            "url": "https://huggingface.co/molbal/MOSS-Image-GGUF/resolve/c8583522d832c36eb9ba43ec38780005eaa17331/moss_image_sft-Q4_CR_L.gguf",
+                            "sha256": "70d264aece9e596c8ebdd47090815f740ad80c063737b7f21877723dd9d444e3"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-sft:q4_0",
+                    "name": "moss_image_sft-Q4_0.gguf",
+                    "format": "gguf",
+                    "spec": "q4_0",
+                    "size_bytes": 3328170880,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/MOSS-Image-GGUF",
+                            "url": "https://huggingface.co/molbal/MOSS-Image-GGUF/resolve/c8583522d832c36eb9ba43ec38780005eaa17331/moss_image_sft-Q4_0.gguf",
+                            "sha256": "f66ee01bf676a5ab31f35361e0b6d9d355445b9f8be2e2974278dbb3dc54b4bf"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:moss-image-sft:q2_k",
+                    "name": "MOSS-Image-SFT-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 2252894528,
+                    "sources": [
+                        {
+                            "project": "huggingface:realrebelai/MOSS-Image_GGUFs",
+                            "url": "https://huggingface.co/realrebelai/MOSS-Image_GGUFs/resolve/4f21f583c9213eb2230a09e9b33bfa86605aecf2/MOSS-Image-SFT-Q2_K.gguf",
+                            "sha256": "8628c57f7f7887b15e09695b6cfba6277c8c17248eaa8f6103a40f76086e9b8c"
+                        },
+                        {
+                            "project": "modelscope:realrebelai/MOSS-Image_GGUFs",
+                            "url": "https://modelscope.cn/models/realrebelai/MOSS-Image_GGUFs/resolve/master/MOSS-Image-SFT-Q2_K.gguf",
+                            "sha256": "8628c57f7f7887b15e09695b6cfba6277c8c17248eaa8f6103a40f76086e9b8c"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:moss-image-color-depth-control",
+            "family": "MOSS",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:moss-image-color-depth-control:bf16",
+                    "name": "moss_image_color_depth_control.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 313063368,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MOSS-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/loras/moss_image_color_depth_control.safetensors",
+                            "sha256": "e5c0c3efd05e4269207a39de6005798f14c90c6687c89c54eaffe4b76c43a763"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MOSS-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MOSS-Image/resolve/master/loras/moss_image_color_depth_control.safetensors",
+                            "sha256": "e5c0c3efd05e4269207a39de6005798f14c90c6687c89c54eaffe4b76c43a763"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/fe/65/64/fe656424f8add4a3d81f080756f0b41f"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:moss-image-edit-lora-rank-64",
+            "family": "MOSS",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:moss-image-edit-lora-rank-64:bf16",
+                    "name": "moss_image_edit_lora_rank_64_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 297382216,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MOSS-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/loras/moss_image_edit_lora_rank_64_bf16.safetensors",
+                            "sha256": "17a48b8c605dcffdedb92a2b887d18cf316505be90802717669fb6556098dcdf"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MOSS-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MOSS-Image/resolve/master/loras/moss_image_edit_lora_rank_64_bf16.safetensors",
+                            "sha256": "17a48b8c605dcffdedb92a2b887d18cf316505be90802717669fb6556098dcdf"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:moss-image-gouache-lora",
+            "family": "MOSS",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:moss-image-gouache-lora:bf16",
+                    "name": "MOSS-Image-Gouache-LoRA-ComfyUI.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 74379584,
+                    "sources": [
+                        {
+                            "project": "huggingface:axiomofmind/Moss-image-gouache-lora",
+                            "url": "https://huggingface.co/axiomofmind/Moss-image-gouache-lora/resolve/main/MOSS-Image-Gouache-LoRA-ComfyUI.safetensors",
+                            "sha256": "136736fd02a932068982a2211f3010ca579d0186a784b37af592020eb947cedf"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:moss-image-impressionism-lora",
+            "family": "MOSS",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:moss-image-impressionism-lora:bf16",
+                    "name": "moss-image-impressionism-lora.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 74470552,
+                    "sources": [
+                        {
+                            "project": "huggingface:Kandoo/MOSS-Image-Impressionism-LoRA",
+                            "url": "https://huggingface.co/Kandoo/MOSS-Image-Impressionism-LoRA/resolve/main/moss-image-impressionism-lora.safetensors",
+                            "sha256": "c8cff3df16db40b1f17daa195c2d18256085d728394533c0a6c958d43b08ea17"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

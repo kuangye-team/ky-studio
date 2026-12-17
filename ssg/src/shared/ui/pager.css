@@ -1,0 +1,19 @@
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+.pager .icon-button {
+  width: 40px;
+  height: 40px;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+.pager .icon-button:enabled:hover { background: var(--surface); }
+.pager-total { margin-inline-end: auto; }

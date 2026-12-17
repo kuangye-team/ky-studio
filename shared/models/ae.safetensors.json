@@ -1,0 +1,53 @@
+{
+    "models": [
+        {
+            "id": "vae:z-image-turbo",
+            "family": "Z-Image",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:z-image-turbo:fp32",
+                    "name": "ae.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 335304388,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Z-Image-Turbo",
+                            "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/main/split_files/vae/ae.safetensors",
+                            "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/z_image_turbo",
+                            "url": "https://modelscope.cn/models/Comfy-Org/z_image_turbo/resolve/master/split_files/vae/ae.safetensors",
+                            "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/5c/8c/20/5c8c2087d13d0951b36be6dfbd3cd157"
+                        }
+                    ]
+                },
+                {
+                    "id": "vae:z-image-turbo:bf16",
+                    "name": "ae_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 167666902,
+                    "sources": [
+                        {
+                            "project": "huggingface:tsqn/Z-Image-Turbo_fp32-fp16-bf16_comfyui",
+                            "url": "https://huggingface.co/tsqn/Z-Image-Turbo_fp32-fp16-bf16_comfyui/resolve/6d363d6be84bc1c09da8d8392cd2df1d79da8fad/vae/ae_bf16.safetensors",
+                            "sha256": "f5b59a26851551b67ae1fe58d32e76486e1e812def4696a4bea97f16604d40a3"
+                        },
+                        {
+                            "project": "modelscope:Tongyi-MAI/Z-Image-Turbo",
+                            "url": "https://modelscope.cn/models/Tongyi-MAI/Z-Image-Turbo/resolve/master/vae/diffusion_pytorch_model.safetensors",
+                            "sha256": "f5b59a26851551b67ae1fe58d32e76486e1e812def4696a4bea97f16604d40a3"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,529 @@
+{
+  "3": {
+    "inputs": {
+      "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader"
+  },
+  "4": {
+    "inputs": {
+      "clip_name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "type": "ltxv",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader"
+  },
+  "5": {
+    "inputs": {
+      "vae_name": "ltx-2.5-video-vae-bf16.safetensors"
+    },
+    "class_type": "VAELoader"
+  },
+  "6": {
+    "inputs": {
+      "vae_name": "ltx-2.5-audio-vae-bf16.safetensors"
+    },
+    "class_type": "VAELoader"
+  },
+  "7": {
+    "inputs": {
+      "text": "Follow the keyframes in order with natural movement and continuous sound.",
+      "clip": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "8": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "4",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "9": {
+    "inputs": {
+      "frame_rate": [
+        "11",
+        0
+      ],
+      "positive": [
+        "7",
+        0
+      ],
+      "negative": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "LTXVConditioning"
+  },
+  "10": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "1 + floor(a*b/8)*8",
+      "values.a": [
+        "11",
+        0
+      ],
+      "values.b": [
+        "seconds",
+        0
+      ]
+    }
+  },
+  "11": {
+    "inputs": {
+      "value": 24
+    },
+    "class_type": "PrimitiveFloat"
+  },
+  "12": {
+    "inputs": {
+      "width": 960,
+      "height": 544,
+      "length": [
+        "10",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyLTXVLatentVideo"
+  },
+  "13": {
+    "inputs": {
+      "frames_number": [
+        "10",
+        1
+      ],
+      "frame_rate": [
+        "11",
+        0
+      ],
+      "batch_size": 1,
+      "audio_vae": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "LTXVEmptyLatentAudio"
+  },
+  "14": {
+    "inputs": {
+      "image": "robot_hand_back.png"
+    },
+    "class_type": "LoadImage"
+  },
+  "15": {
+    "inputs": {
+      "img_compression": 18,
+      "image": [
+        "14",
+        0
+      ]
+    },
+    "class_type": "LTXVPreprocess"
+  },
+  "16": {
+    "inputs": {
+      "frame_idx": 0,
+      "strength": 0.7,
+      "positive": [
+        "9",
+        0
+      ],
+      "negative": [
+        "9",
+        1
+      ],
+      "vae": [
+        "5",
+        0
+      ],
+      "latent": [
+        "12",
+        0
+      ],
+      "image": [
+        "15",
+        0
+      ]
+    },
+    "class_type": "LTXVAddGuide"
+  },
+  "17": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "keyframe-2.png"
+    }
+  },
+  "18": {
+    "class_type": "LTXVPreprocess",
+    "inputs": {
+      "img_compression": 18,
+      "image": [
+        "17",
+        0
+      ]
+    }
+  },
+  "19": {
+    "class_type": "LTXVAddGuide",
+    "inputs": {
+      "frame_idx": [
+        "frame_2",
+        1
+      ],
+      "strength": 0.7,
+      "positive": [
+        "16",
+        0
+      ],
+      "negative": [
+        "16",
+        1
+      ],
+      "vae": [
+        "5",
+        0
+      ],
+      "latent": [
+        "16",
+        2
+      ],
+      "image": [
+        "18",
+        0
+      ]
+    }
+  },
+  "20": {
+    "inputs": {
+      "video_latent": [
+        "guide_4",
+        2
+      ],
+      "audio_latent": [
+        "13",
+        0
+      ]
+    },
+    "class_type": "LTXVConcatAVLatent"
+  },
+  "21": {
+    "inputs": {
+      "video_cfg": 1,
+      "audio_cfg": 1,
+      "model": [
+        "3",
+        0
+      ],
+      "positive": [
+        "guide_4",
+        0
+      ],
+      "negative": [
+        "guide_4",
+        1
+      ]
+    },
+    "class_type": "LTXVDualCFGGuider"
+  },
+  "22": {
+    "inputs": {
+      "noise_seed": 42
+    },
+    "class_type": "RandomNoise"
+  },
+  "23": {
+    "inputs": {
+      "eta": 0,
+      "s_noise": 1
+    },
+    "class_type": "SamplerEulerAncestral"
+  },
+  "24": {
+    "inputs": {
+      "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+    },
+    "class_type": "ManualSigmas"
+  },
+  "25": {
+    "inputs": {
+      "noise": [
+        "22",
+        0
+      ],
+      "guider": [
+        "21",
+        0
+      ],
+      "sampler": [
+        "23",
+        0
+      ],
+      "sigmas": [
+        "24",
+        0
+      ],
+      "latent_image": [
+        "20",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced"
+  },
+  "26": {
+    "inputs": {
+      "av_latent": [
+        "25",
+        1
+      ]
+    },
+    "class_type": "LTXVSeparateAVLatent"
+  },
+  "27": {
+    "inputs": {
+      "positive": [
+        "guide_4",
+        0
+      ],
+      "negative": [
+        "guide_4",
+        1
+      ],
+      "latent": [
+        "26",
+        0
+      ]
+    },
+    "class_type": "LTXVCropGuides"
+  },
+  "28": {
+    "inputs": {
+      "tile_size": 512,
+      "overlap": 64,
+      "temporal_size": 64,
+      "temporal_overlap": 16,
+      "samples": [
+        "27",
+        2
+      ],
+      "vae": [
+        "5",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeTiled"
+  },
+  "29": {
+    "inputs": {
+      "samples": [
+        "26",
+        1
+      ],
+      "audio_vae": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "LTXVAudioVAEDecode"
+  },
+  "30": {
+    "inputs": {
+      "fps": [
+        "11",
+        0
+      ],
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "chroma_subsampling": "auto",
+      "codec": "none",
+      "images": [
+        "28",
+        0
+      ],
+      "audio": [
+        "29",
+        0
+      ]
+    },
+    "class_type": "CreateVideo"
+  },
+  "31": {
+    "inputs": {
+      "filename_prefix": "i2v/ltx-2.5-keyframes",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "30",
+        0
+      ]
+    },
+    "class_type": "SaveVideo"
+  },
+  "seconds": {
+    "class_type": "PrimitiveFloat",
+    "inputs": {
+      "value": 4
+    }
+  },
+  "time_2": {
+    "class_type": "PrimitiveFloat",
+    "inputs": {
+      "value": 1
+    }
+  },
+  "frame_2": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "round(a*b)",
+      "values.a": [
+        "time_2",
+        0
+      ],
+      "values.b": [
+        "11",
+        0
+      ]
+    }
+  },
+  "image_3": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "keyframe-3.png"
+    }
+  },
+  "prepare_3": {
+    "class_type": "LTXVPreprocess",
+    "inputs": {
+      "img_compression": 18,
+      "image": [
+        "image_3",
+        0
+      ]
+    }
+  },
+  "time_3": {
+    "class_type": "PrimitiveFloat",
+    "inputs": {
+      "value": 2
+    }
+  },
+  "frame_3": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "round(a*b)",
+      "values.a": [
+        "time_3",
+        0
+      ],
+      "values.b": [
+        "11",
+        0
+      ]
+    }
+  },
+  "guide_3": {
+    "class_type": "LTXVAddGuide",
+    "inputs": {
+      "frame_idx": [
+        "frame_3",
+        1
+      ],
+      "strength": 0.7,
+      "positive": [
+        "19",
+        0
+      ],
+      "negative": [
+        "19",
+        1
+      ],
+      "vae": [
+        "5",
+        0
+      ],
+      "latent": [
+        "19",
+        2
+      ],
+      "image": [
+        "prepare_3",
+        0
+      ]
+    }
+  },
+  "image_4": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "keyframe-4.png"
+    }
+  },
+  "prepare_4": {
+    "class_type": "LTXVPreprocess",
+    "inputs": {
+      "img_compression": 18,
+      "image": [
+        "image_4",
+        0
+      ]
+    }
+  },
+  "time_4": {
+    "class_type": "PrimitiveFloat",
+    "inputs": {
+      "value": 3
+    }
+  },
+  "frame_4": {
+    "class_type": "ComfyMathExpression",
+    "inputs": {
+      "expression": "round(a*b)",
+      "values.a": [
+        "time_4",
+        0
+      ],
+      "values.b": [
+        "11",
+        0
+      ]
+    }
+  },
+  "guide_4": {
+    "class_type": "LTXVAddGuide",
+    "inputs": {
+      "frame_idx": [
+        "frame_4",
+        1
+      ],
+      "strength": 0.7,
+      "positive": [
+        "guide_3",
+        0
+      ],
+      "negative": [
+        "guide_3",
+        1
+      ],
+      "vae": [
+        "5",
+        0
+      ],
+      "latent": [
+        "guide_3",
+        2
+      ],
+      "image": [
+        "prepare_4",
+        0
+      ]
+    }
+  }
+}

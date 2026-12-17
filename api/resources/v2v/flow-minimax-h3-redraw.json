@@ -1,0 +1,17 @@
+{
+  "original": {"class_type": "LoadVideo", "inputs": {"file": "original.mp4"}},
+  "clip": {"class_type": "StudioH3Clip", "inputs": {"video": ["original", 0], "duration": 5}},
+  "model": {"class_type": "UNETLoader", "inputs": {"unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors", "weight_dtype": "default"}},
+  "text": {"class_type": "CLIPLoader", "inputs": {"clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors", "type": "minimax", "device": "default"}},
+  "vae": {"class_type": "VAELoader", "inputs": {"vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"}},
+  "condition": {"class_type": "MiniMaxH3ReferenceToVideo", "inputs": {"clip": ["text", 0], "vae": ["vae", 0], "prompt": "Edit the clip.", "width": ["clip", 2], "height": ["clip", 3], "length": ["clip", 4], "ref_image_size": "match", "ref_videos.ref_video_0": ["clip", 0]}},
+  "noise": {"class_type": "RandomNoise", "inputs": {"noise_seed": 1}},
+  "guider": {"class_type": "BasicGuider", "inputs": {"model": ["model", 0], "conditioning": ["condition", 0]}},
+  "sampler": {"class_type": "KSamplerSelect", "inputs": {"sampler_name": "res_multistep"}},
+  "schedule": {"class_type": "BasicScheduler", "inputs": {"model": ["model", 0], "scheduler": "simple", "steps": 20, "denoise": 1}},
+  "sample": {"class_type": "SamplerCustomAdvanced", "inputs": {"noise": ["noise", 0], "guider": ["guider", 0], "sampler": ["sampler", 0], "sigmas": ["schedule", 0], "latent_image": ["condition", 1]}},
+  "decode": {"class_type": "VAEDecode", "inputs": {"samples": ["sample", 0], "vae": ["vae", 0]}},
+  "finish": {"class_type": "StudioH3Finish", "inputs": {"images": ["decode", 0], "cut": ["clip", 5]}},
+  "result": {"class_type": "CreateVideo", "inputs": {"images": ["finish", 0], "audio": ["finish", 1], "fps": 24}},
+  "save": {"class_type": "SaveVideo", "inputs": {"filename_prefix": "v2v/minimax-h3-redraw", "format": "auto", "format.codec": "auto", "codec": "auto", "video": ["result", 0]}}
+}

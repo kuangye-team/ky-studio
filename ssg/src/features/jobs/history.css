@@ -1,0 +1,17 @@
+.job-list { container-type: inline-size; }
+
+@container (max-width: 30rem) {
+  .job-list .job-row {
+    display: grid;
+    grid-template-columns: 45px minmax(0, 1fr) auto;
+    gap: 3px 9px;
+  }
+  .job-list .job-thumb { grid-row: 1 / 3; }
+  .job-list .job-main { display: contents; }
+  .job-list .job-main strong { margin: 0; }
+  .job-list .job-main > small { grid-column: 2; }
+  .job-list .job-main .job-times { grid-column: 2 / -1; }
+  .job-list .job-times span { white-space: normal; }
+  .job-list .status { grid-area: 1 / 3 / 3; }
+  .job-list .job-row > svg { display: none; }
+}

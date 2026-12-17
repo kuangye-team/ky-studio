@@ -1,0 +1,62 @@
+{
+    "models": [
+        {
+            "id": "loras:sun-direction-lora-flux-2-klein-v1:4b",
+            "family": "FLUX",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:sun-direction-lora-flux-2-klein-v1:4b:bf16",
+                    "name": "Sun_direction_LoRA_Flux_2_Klein_4b_v1.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 184832752,
+                    "sources": [
+                        {
+                            "project": "huggingface:eric-venti-seeds/Sun-Direction-Lora-Flux2Klein4B",
+                            "url": "https://huggingface.co/eric-venti-seeds/Sun-Direction-Lora-Flux2Klein4B/resolve/main/Sun_direction_LoRA_Flux_2_Klein_4b_v1.safetensors",
+                            "sha256": "cdd7fd915201919350555c9672c7612a32998e71ba5e8510ab8e7e2d729bf552"
+                        },
+                        {
+                            "project": "modelscope:hf/eric-venti-seeds-Sun-Direction-Lora-Flux2Klein4B",
+                            "url": "https://modelscope.cn/models/hf/eric-venti-seeds-Sun-Direction-Lora-Flux2Klein4B/resolve/master/Sun_direction_LoRA_Flux_2_Klein_4b_v1.safetensors",
+                            "sha256": "cdd7fd915201919350555c9672c7612a32998e71ba5e8510ab8e7e2d729bf552"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "4B"
+        },
+        {
+            "id": "loras:sun-direction-lora-flux-2-klein-v1:9b",
+            "family": "FLUX",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:sun-direction-lora-flux-2-klein-v1:9b:bf16",
+                    "name": "Sun_direction_LoRA_Flux_2_Klein_9b_v1.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 331379712,
+                    "sources": [
+                        {
+                            "project": "huggingface:eric-venti-seeds/Sun-Direction-Lora-Flux2Klein9B",
+                            "url": "https://huggingface.co/eric-venti-seeds/Sun-Direction-Lora-Flux2Klein9B/resolve/main/Sun_direction_LoRA_Flux_2_Klein_9b_v1.safetensors",
+                            "sha256": "e2c027cf06066fa3e1799de14a063e1f20e2bdf438c73f5c46a509ce95f9e5e9"
+                        },
+                        {
+                            "project": "modelscope:hf/eric-venti-seeds-Sun-Direction-Lora-Flux2Klein9B",
+                            "url": "https://modelscope.cn/models/hf/eric-venti-seeds-Sun-Direction-Lora-Flux2Klein9B/resolve/master/Sun_direction_LoRA_Flux_2_Klein_9b_v1.safetensors",
+                            "sha256": "e2c027cf06066fa3e1799de14a063e1f20e2bdf438c73f5c46a509ce95f9e5e9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/44/7a/41/447a4180d040b80c65e4f5ef9427b42a"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "9B"
+        }
+    ]
+}

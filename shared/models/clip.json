@@ -1,0 +1,53 @@
+{
+    "models": [
+        {
+            "id": "clip_vision:clip-vision-h",
+            "family": "CLIP",
+            "directory": "clip_vision",
+            "files": [
+                {
+                    "id": "clip_vision:clip-vision-h:f16",
+                    "name": "clip_vision_h.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 1264219396,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/clip_vision/clip_vision_h.safetensors",
+                            "sha256": "64a7ef761bfccbadbaa3da77366aac4185a6c58fa5de5f589b42a65bcc21f161"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/master/split_files/clip_vision/clip_vision_h.safetensors",
+                            "sha256": "64a7ef761bfccbadbaa3da77366aac4185a6c58fa5de5f589b42a65bcc21f161"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/96/43/19/964319b47fb4966f8276a2d6fadad334"
+                        }
+                    ]
+                },
+                {
+                    "id": "clip_vision:clip-vision-h:fp8_e4m3fn",
+                    "name": "clip_vision_h_fp8_e4m3fn.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8_e4m3fn",
+                    "size_bytes": 632142537,
+                    "sources": [
+                        {
+                            "project": "huggingface:yeqiu168182/clip_vision_h_fp8_e4m3fn",
+                            "url": "https://huggingface.co/yeqiu168182/clip_vision_h_fp8_e4m3fn/resolve/32f1cb64719857d3ed91e925f6e7293fb37fb7a5/clip_vision_h_fp8_e4m3fn.safetensors",
+                            "sha256": "644857118a5e8f5f8bb13e56c860eca7bdc1a32dd12ffdc97ed9cd9460254945"
+                        },
+                        {
+                            "project": "modelscope:calcuis/wan-gguf",
+                            "url": "https://modelscope.cn/models/calcuis/wan-gguf/resolve/master/clip_vision_h_fp8_e4m3fn.safetensors",
+                            "sha256": "644857118a5e8f5f8bb13e56c860eca7bdc1a32dd12ffdc97ed9cd9460254945"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

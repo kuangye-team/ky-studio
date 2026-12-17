@@ -1,0 +1,78 @@
+{
+    "models": [
+        {
+            "id": "vae:ace-step-1.5",
+            "family": "ACE-Step",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:ace-step-1.5:bf16",
+                    "name": "ace_1.5_vae.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 337431732,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ace_step_1.5_ComfyUI_files",
+                            "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/vae/ace_1.5_vae.safetensors",
+                            "sha256": "6de92e3a862acd287e08b024ac90f0783a8635451b728721a33ff03565bcb2bb"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ace_step_1.5_ComfyUI_files",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/master/split_files/vae/ace_1.5_vae.safetensors",
+                            "sha256": "6de92e3a862acd287e08b024ac90f0783a8635451b728721a33ff03565bcb2bb"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/9f/ff/36/9fff3629e9e2aee29470b86f2a78e78d"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "checkpoints:ace-step-1.5-turbo-aio",
+            "family": "ACE-Step",
+            "directory": "checkpoints",
+            "files": [
+                {
+                    "id": "checkpoints:ace-step-1.5-turbo-aio:bf16",
+                    "name": "ace_step_1.5_turbo_aio.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 10025478736,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ace_step_1.5_ComfyUI_files",
+                            "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/checkpoints/ace_step_1.5_turbo_aio.safetensors",
+                            "sha256": "67b0f43aa5c51c840bd0228e6a935d8ff416ec87e5df2fc0637da17a561252bc"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ace_step_1.5_ComfyUI_files",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/master/checkpoints/ace_step_1.5_turbo_aio.safetensors",
+                            "sha256": "67b0f43aa5c51c840bd0228e6a935d8ff416ec87e5df2fc0637da17a561252bc"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/b0/de/5e/b0de5ee7c1837ed36c302e2924dff11f"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkpoints:ace-step-1.5-turbo-aio:fp8_e4m3fn",
+                    "name": "ace_step_1.5_turbo_aio_fp8.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8_e4m3fn",
+                    "size_bytes": 5792757916,
+                    "sources": [
+                        {
+                            "project": "huggingface:rolex0775/ace_step_1.5_turbo_aio_fp8",
+                            "url": "https://huggingface.co/rolex0775/ace_step_1.5_turbo_aio_fp8/resolve/6ec95dcb5942a9b1957bd13bf1be071094761517/ace_step_1.5_turbo_aio_fp8.safetensors",
+                            "sha256": "2d1ed14df7bcb347d126468e99739e0ba1f705062ff92d8327f8e10a0f7b8c1b"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

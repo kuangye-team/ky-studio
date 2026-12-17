@@ -1,0 +1,84 @@
+{
+    "models": [
+        {
+            "id": "text_encoders:gemma4-with-proj-ltx-2-5:12b",
+            "family": "Gemma",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:gemma4-with-proj-ltx-2-5:12b:bf16",
+                    "name": "gemma4-12b-with-proj-ltx-2.5-bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 26263858182,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/text_encoders/gemma4-12b-with-proj-ltx-2.5-bf16.safetensors"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5/resolve/master/text_encoders/gemma4-12b-with-proj-ltx-2.5-bf16.safetensors",
+                            "sha256": "ef7243612fdae7a75cb4d5cee9433e81380675fb6c213bd98ae74a9cd16561d1"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Lightricks/LTX-2.5/text_encoders/gemma4-12b-with-proj-ltx-2.5-bf16.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:gemma4-with-proj-ltx-2-5:12b:int8_convrot",
+                    "name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 15372969374,
+                    "sources": [
+                        {
+                            "project": "huggingface:Lightricks/LTX-2.5",
+                            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+                        },
+                        {
+                            "project": "modelscope:Lightricks/LTX-2.5",
+                            "url": "https://modelscope.cn/models/Lightricks/LTX-2.5/resolve/master/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+                            "sha256": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Lightricks/LTX-2.5/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:gemma4-with-proj-ltx-2-5:12b:nvfp4",
+                    "name": "gemma4-12b-with-proj-ltx-2.5-nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 10595300646,
+                    "sources": [
+                        {
+                            "project": "huggingface:Deadshot699/ltx-2.5-gemma4-12b-comfy-nvfp4",
+                            "url": "https://huggingface.co/Deadshot699/ltx-2.5-gemma4-12b-comfy-nvfp4/resolve/ce5ba740cdde9dd3f7c631fd0b0edcf035fb3920/text_encoders/gemma4-12b-with-proj-ltx-2.5-nvfp4.safetensors",
+                            "sha256": "17328e50aeeaeb9f7278709211e8c17ec2a848b3ff6ae6f9d6caf8da17a238e4"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:gemma4-with-proj-ltx-2-5:12b:w4a8",
+                    "name": "gemma4-12b-ltx25-comfy-w4a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 10604342914,
+                    "sources": [
+                        {
+                            "project": "huggingface:joeygambino/LTX-2.5-Quantized",
+                            "url": "https://huggingface.co/joeygambino/LTX-2.5-Quantized/resolve/00f505424717d526f7b00f51c415de789c3f661c/gemma4-12b-ltx25-comfy-w4a8.safetensors",
+                            "sha256": "bdd2d205d795b9692d2beea357dd28f3c530cccadcdf88ce64f5d978e3573a68"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "12B"
+        }
+    ]
+}

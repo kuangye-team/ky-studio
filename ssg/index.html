@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" class="skiff-ui" data-theme="ink">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#fbf8f1" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <title>Skiff · AI Workspace</title>
+    <script>
+      // Match the loading screen to the saved theme before the app bundle loads.
+      try {
+        const saved = JSON.parse(localStorage.getItem('studio-theme'))
+        const backgrounds = { ink: '#fbf8f1', hill: '#f6f5e9', harbor: '#0b1929', space: '#070f1f' }
+        if (typeof saved === 'string' && Object.hasOwn(backgrounds, saved)) {
+          document.documentElement.dataset.theme = saved
+          document.documentElement.style.setProperty('--loading-background', backgrounds[saved])
+          document.querySelector('meta[name="theme-color"]').content = backgrounds[saved]
+        }
+      } catch {}
+    </script>
+    <style>
+      /* Keep one indicator through script loading, session lookup and workspace startup. */
+      :where([data-theme="space"], [data-theme="harbor"]) { color-scheme: dark; }
+      :where([data-theme="space"]) { --accent: #bcd6fc; }
+      :where([data-theme="ink"]) { --accent: #252421; }
+      #page-loading {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        display: grid;
+        place-items: center;
+        color: var(--accent, light-dark(#2b694f, #ffda8b));
+        background: var(--canvas, var(--loading-background, #fbf8f1));
+      }
+      #page-loading svg { stroke-width: 1.75; }
+      #root:not(:empty) + #page-loading {
+        visibility: hidden;
+        pointer-events: none;
+        opacity: 0;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        #page-loading { transition: opacity 150ms; }
+        .loading-arc {
+          transform-origin: center;
+          animation: loading-turn 1s linear infinite;
+        }
+        #root:not(:empty) + #page-loading { transition: opacity 200ms, visibility 200ms; }
+        #root:not(:empty) + #page-loading .loading-arc { animation-play-state: paused; }
+        @keyframes loading-turn { to { transform: rotate(360deg); } }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="page-loading" role="status" aria-label="Opening the workspace…">
+      <svg aria-hidden="true" width="52" height="52" viewBox="0 0 52 52" fill="none">
+        <circle cx="26" cy="26" r="24" stroke="currentColor" opacity=".12" />
+        <circle class="loading-arc" cx="26" cy="26" r="24" stroke="currentColor" stroke-linecap="round" stroke-dasharray="44 108" />
+        <image href="/logo.png" x="10" y="10" width="32" height="32" />
+      </svg>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "version": "9.0.2",
+  "builds": {
+    "win32-x64": {
+      "ffmpeg": {
+        "size": 39620338,
+        "sha256": "9a037451895b21fbfe839d7c95ec2cb314d57ad2a682126b160f1feb1cbf432f",
+        "binary_sha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec"
+      },
+      "ffprobe": {
+        "size": 39510576,
+        "sha256": "7934af08d4f063a11c53fa09242c66b84437afd9dbd79b75546428a2173ca21d",
+        "binary_sha256": "f0d36ecbbdd3bcfac3efa078c96c7271c2e68b3810595552ac3b7f17e9a65c52"
+      }
+    },
+    "darwin-arm64": {
+      "ffmpeg": {
+        "size": 29695981,
+        "sha256": "bb460a859c4c32ab202a16eb6eaafcb2cbb85bc1c6d77150b4bd1edfdd6b5619",
+        "binary_sha256": "2e11c6f90993cdb79fff84d3f90044d28316b310e75b3e030cfc9a54f2c9d384"
+      },
+      "ffprobe": {
+        "size": 29615656,
+        "sha256": "6afb693336d068f26ec8d19f5a4423fefd806971c46558ac04aed2cd90cf1c8e",
+        "binary_sha256": "2738aa46a7f9acbc8ab09a6715554c90f7de603171ac403726765685df6a0059"
+      }
+    },
+    "darwin-x64": {
+      "ffmpeg": {
+        "size": 34431728,
+        "sha256": "5a725a07553bed84e9bdc96ccefd2874499f78d243a7e722cf3278ac36cd6448",
+        "binary_sha256": "b25689cf2211c0582d317e849912769a1f1c93904fe102c485b5364a425633d1"
+      },
+      "ffprobe": {
+        "size": 34330850,
+        "sha256": "d8b524bd80e0fadf258873df5b91ae2f258112eb8d214066f41a66364f90afd0",
+        "binary_sha256": "b5df9964b0c2048318fafedcd4e3bbafbc561033cee77de8da1840685d8a9d0d"
+      }
+    },
+    "linux-x64": {
+      "ffmpeg": {
+        "size": 69695275,
+        "sha256": "4095aed36bc90d2017afc671f61379b6c9f7a2c8013e05f89c4426ecf6eac5b9",
+        "binary_sha256": "384742b75419584d065bbf372613f9f7e8ccf22525b421c16a2ee679a78ee748"
+      },
+      "ffprobe": {
+        "size": 69570597,
+        "sha256": "5bdd57928707724c8049e6d82769a772486e8ff0880937423ae6561958fd382d",
+        "binary_sha256": "ae9051af68f52e7ad5706b442577689c74c02da618ca1590caf1ac7199f2931c"
+      }
+    },
+    "linux-arm64": {
+      "ffmpeg": {
+        "size": 63915143,
+        "sha256": "26b35420c686f7ee5fd020ee0fa4e784dcfce168d03b072bccb534c8ae60f021",
+        "binary_sha256": "091fe4df4902fedd20f4d5accab14d02947a531d14d789cc7e8f18b0a808e6d1"
+      },
+      "ffprobe": {
+        "size": 63802374,
+        "sha256": "f0c0a2855e40f72d7f595ad980cd1ea309bf5d75cda6f05bf80798b82e4cdd2e",
+        "binary_sha256": "8e967d51f1e9e7d1c84423417e68625d267128c5014e0c20ae470f53506631ef"
+      }
+    }
+  }
+}

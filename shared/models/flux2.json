@@ -1,0 +1,78 @@
+{
+    "models": [
+        {
+            "id": "vae:flux2-vae",
+            "family": "FLUX",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:flux2-vae:bf16",
+                    "name": "flux2-vae.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 336211292,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Flux-2-Klein-4B",
+                            "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/main/split_files/vae/flux2-vae.safetensors",
+                            "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Flux-2-Klein-4B",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Flux-2-Klein-4B/resolve/master/split_files/vae/flux2-vae.safetensors",
+                            "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/black-forest-labs/FLUX.2-dev/ae.safetensors"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:flux2-vae-small",
+            "family": "FLUX",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:flux2-vae-small:fp32",
+                    "name": "flux2-vae_small.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 249521340,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/MOSS-Image",
+                            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/vae/flux2-vae_small.safetensors",
+                            "sha256": "d8d52ba036475f5fb07c8b435e176d3d97ebfa82f0d1a1c317f9cc1e25bd013b"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/MOSS-Image",
+                            "url": "https://modelscope.cn/models/Comfy-Org/MOSS-Image/resolve/master/vae/flux2-vae_small.safetensors",
+                            "sha256": "d8d52ba036475f5fb07c8b435e176d3d97ebfa82f0d1a1c317f9cc1e25bd013b"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/66/80/82/6680825f9ff15d88c92417e6a6d95d82"
+                        }
+                    ]
+                },
+                {
+                    "id": "vae:flux2-vae-small:bf16",
+                    "name": "moss_image_vae_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 124774710,
+                    "sources": [
+                        {
+                            "project": "huggingface:nif0/MOSS-Image-SFT-ComfyUI",
+                            "url": "https://huggingface.co/nif0/MOSS-Image-SFT-ComfyUI/resolve/61af6917a6c23f513b0cb8167db6ca5b652263ca/vae/moss_image_vae_bf16.safetensors",
+                            "sha256": "81a27c7135775f149648fa35a58eec6d78a3e6a9bb9273885b51895cbc212d5d"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

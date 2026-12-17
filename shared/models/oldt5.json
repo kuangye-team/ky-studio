@@ -1,0 +1,30 @@
+{
+    "models": [
+        {
+            "id": "text_encoders:oldt5-xxl-scaled",
+            "family": "T5",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:oldt5-xxl-scaled:fp8_e4m3fn",
+                    "name": "oldt5_xxl_fp8_e4m3fn_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8_e4m3fn",
+                    "size_bytes": 4897785136,
+                    "sources": [
+                        {
+                            "project": "huggingface:comfyanonymous/cosmos_1.0_text_encoder_and_VAE_ComfyUI",
+                            "url": "https://huggingface.co/comfyanonymous/cosmos_1.0_text_encoder_and_VAE_ComfyUI/resolve/main/text_encoders/oldt5_xxl_fp8_e4m3fn_scaled.safetensors",
+                            "sha256": "1d0dd711ec9866173d4b39e86db3f45e1614a4e3f84919556f854f773352ea81"
+                        },
+                        {
+                            "project": "modelscope:comfyanonymous/cosmos_1.0_text_encoder_and_VAE_ComfyUI",
+                            "url": "https://modelscope.cn/models/comfyanonymous/cosmos_1.0_text_encoder_and_VAE_ComfyUI/resolve/master/text_encoders/oldt5_xxl_fp8_e4m3fn_scaled.safetensors",
+                            "sha256": "1d0dd711ec9866173d4b39e86db3f45e1614a4e3f84919556f854f773352ea81"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

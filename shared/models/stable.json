@@ -1,0 +1,214 @@
+{
+    "models": [
+        {
+            "id": "checkpoints:stable-audio-3-medium",
+            "family": "Stable Audio",
+            "directory": "checkpoints",
+            "files": [
+                {
+                    "id": "checkpoints:stable-audio-3-medium:fp32",
+                    "name": "stable_audio_3_medium.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 9222116660,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/stable-audio-3",
+                            "url": "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/main/checkpoints/stable_audio_3_medium.safetensors",
+                            "sha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/stable-audio-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/stable-audio-3/resolve/master/checkpoints/stable_audio_3_medium.safetensors",
+                            "sha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c6/f0/ed/c6f0ed356b05870466cdd0954562ef04"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkpoints:stable-audio-3-medium:bf16",
+                    "name": "model.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 4611125874,
+                    "sources": [
+                        {
+                            "project": "huggingface:AEmotionStudio/stable-audio-3-mirrors",
+                            "url": "https://huggingface.co/AEmotionStudio/stable-audio-3-mirrors/resolve/ddd53569a026343393a788229726fd3bc38879ec/medium/model.safetensors",
+                            "sha256": "5729a547a4aea4a3226ead2124bb458792f16f78c0a85e527b484bbca9b8fd60"
+                        }
+                    ],
+                    "install_name": "stable_audio_3_medium_bf16.safetensors"
+                }
+            ]
+        },
+        {
+            "id": "checkpoints:stable-audio-3-medium-base",
+            "family": "Stable Audio",
+            "directory": "checkpoints",
+            "files": [
+                {
+                    "id": "checkpoints:stable-audio-3-medium-base:fp32",
+                    "name": "stable_audio_3_medium_base.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 9222116660,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/stable-audio-3",
+                            "url": "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/main/checkpoints/stable_audio_3_medium_base.safetensors",
+                            "sha256": "c443fcc4d491475064cd0ff3eb92459b1e5f5060e86d96d016f048e528e24195"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/stable-audio-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/stable-audio-3/resolve/master/checkpoints/stable_audio_3_medium_base.safetensors",
+                            "sha256": "c443fcc4d491475064cd0ff3eb92459b1e5f5060e86d96d016f048e528e24195"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/d3/9c/11/d39c11a656b185debf7e658f4b9d39e0"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkpoints:stable-audio-3-medium-base:bf16",
+                    "name": "model.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 4611125874,
+                    "sources": [
+                        {
+                            "project": "huggingface:AEmotionStudio/stable-audio-3-mirrors",
+                            "url": "https://huggingface.co/AEmotionStudio/stable-audio-3-mirrors/resolve/ddd53569a026343393a788229726fd3bc38879ec/medium-base/model.safetensors",
+                            "sha256": "b13c34435344e0d8720c7bbeb41e068fcaa048e0bbd8e894761db0960b4ecfe0"
+                        }
+                    ],
+                    "install_name": "stable_audio_3_medium_base_bf16.safetensors"
+                }
+            ]
+        },
+        {
+            "id": "checkpoints:stable-audio-3-small-music",
+            "family": "Stable Audio",
+            "directory": "checkpoints",
+            "files": [
+                {
+                    "id": "checkpoints:stable-audio-3-small-music:fp32",
+                    "name": "stable_audio_3_small_music.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 2270384940,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/stable-audio-3",
+                            "url": "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/main/checkpoints/stable_audio_3_small_music.safetensors",
+                            "sha256": "da85866b11b01d0694d990785f6abbd79c8064df1b0e6f8aea52935e0ef84b64"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/stable-audio-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/stable-audio-3/resolve/master/checkpoints/stable_audio_3_small_music.safetensors",
+                            "sha256": "da85866b11b01d0694d990785f6abbd79c8064df1b0e6f8aea52935e0ef84b64"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/0b/08/87/0b088742635c2f93a155f1e6a5f71f1b"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkpoints:stable-audio-3-small-music:bf16",
+                    "name": "model.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1135237458,
+                    "sources": [
+                        {
+                            "project": "huggingface:AEmotionStudio/stable-audio-3-mirrors",
+                            "url": "https://huggingface.co/AEmotionStudio/stable-audio-3-mirrors/resolve/ddd53569a026343393a788229726fd3bc38879ec/small-music/model.safetensors",
+                            "sha256": "4ae8d0b4f6e73d12af8b076c94227553c02dab31c28c9114e5c766d2579c6dd6"
+                        }
+                    ],
+                    "install_name": "stable_audio_3_small_music_bf16.safetensors"
+                }
+            ]
+        },
+        {
+            "id": "checkpoints:stable-audio-3-small-sfx",
+            "family": "Stable Audio",
+            "directory": "checkpoints",
+            "files": [
+                {
+                    "id": "checkpoints:stable-audio-3-small-sfx:fp32",
+                    "name": "stable_audio_3_small_sfx.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 2270384940,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/stable-audio-3",
+                            "url": "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/main/checkpoints/stable_audio_3_small_sfx.safetensors",
+                            "sha256": "ed9cf1b6172f1a8c2921a9560c21109ff3239524563ced9dce6dcdef41e2f515"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/stable-audio-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/stable-audio-3/resolve/master/checkpoints/stable_audio_3_small_sfx.safetensors",
+                            "sha256": "ed9cf1b6172f1a8c2921a9560c21109ff3239524563ced9dce6dcdef41e2f515"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/9f/c2/15/9fc2155c75c416bb9cc9d1e76a6b0f1e"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "checkpoints:stable-audio-3-small-music-base",
+            "family": "Stable Audio",
+            "directory": "checkpoints",
+            "files": [
+                {
+                    "id": "checkpoints:stable-audio-3-small-music-base:fp32",
+                    "name": "stable_audio_3_small_music_base.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp32",
+                    "size_bytes": 2270384940,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/stable-audio-3",
+                            "url": "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/75aad8836271cb5a5123fb58304fae5d3bb4b0f9/checkpoints/stable_audio_3_small_music_base.safetensors",
+                            "sha256": "79691fac2a08a99a229b98963f8377ddc78c16f5c63f7e3a022375c311093ab4"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/stable-audio-3",
+                            "url": "https://modelscope.cn/models/Comfy-Org/stable-audio-3/resolve/master/checkpoints/stable_audio_3_small_music_base.safetensors",
+                            "sha256": "79691fac2a08a99a229b98963f8377ddc78c16f5c63f7e3a022375c311093ab4"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/42/e7/42/42e74296a83f4a329d863050fb1d1bf2"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkpoints:stable-audio-3-small-music-base:bf16",
+                    "name": "model.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1135237458,
+                    "sources": [
+                        {
+                            "project": "huggingface:AEmotionStudio/stable-audio-3-mirrors",
+                            "url": "https://huggingface.co/AEmotionStudio/stable-audio-3-mirrors/resolve/ddd53569a026343393a788229726fd3bc38879ec/small-music-base/model.safetensors",
+                            "sha256": "fda849eef7defad4a6242cd9296fcc28c068bfbbd417c40d767dc25fa12013bc"
+                        }
+                    ],
+                    "install_name": "stable_audio_3_small_music_base_bf16.safetensors"
+                }
+            ]
+        }
+    ]
+}

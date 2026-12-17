@@ -1,0 +1,915 @@
+{
+    "models": [
+        {
+            "id": "diffusion_models:qwen-image-2.1:7b",
+            "family": "Qwen",
+            "directory": "diffusion_models",
+            "files": [
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:bf16",
+                    "name": "qwen_image_2.1_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 14230280616,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_bf16.safetensors",
+                            "sha256": "89f4158d066cc33906a199fca85634f766892dd78f49b6698dabf187ac86c4bc"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Qwen-Image-2.1/resolve/master/diffusion_models/qwen_image_2.1_bf16.safetensors",
+                            "sha256": "89f4158d066cc33906a199fca85634f766892dd78f49b6698dabf187ac86c4bc"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/25/bd/b2/25bdb21b951a9cc4e78aefe96916c6f3"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:int8_convrot",
+                    "name": "qwen_image_2.1_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 7256783064,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensors",
+                            "sha256": "cb74113cb03faecd79611b01fd7fd642f0aa60d6f0b95086abee214d75eaa57d"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Qwen-Image-2.1/resolve/master/diffusion_models/qwen_image_2.1_int8_convrot.safetensors",
+                            "sha256": "cb74113cb03faecd79611b01fd7fd642f0aa60d6f0b95086abee214d75eaa57d"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/7c/40/26/7c4026516e59abf14c6d2eea96f5b64d"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:q8_0",
+                    "name": "qwen_image_2.1_Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 7591579808,
+                    "sources": [
+                        {
+                            "project": "huggingface:chfm/Qwen-Image-2.1-GGUF",
+                            "url": "https://huggingface.co/chfm/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1_Q8_0.gguf",
+                            "sha256": "cf1962b6c3ffd1d77ab8407f226f72073a333fc82ffe90e2337ad61a4053d47d"
+                        },
+                        {
+                            "project": "modelscope:Abiray/Qwen-Image-2.1-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/Qwen-Image-2.1-GGUF/resolve/master/qwen_image_2.1_Q8_0.gguf",
+                            "sha256": "cf1962b6c3ffd1d77ab8407f226f72073a333fc82ffe90e2337ad61a4053d47d"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:q8_cr",
+                    "name": "qwen_image_2.1_Q8_CR.gguf",
+                    "format": "gguf",
+                    "spec": "q8_cr",
+                    "size_bytes": 7256792832,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/Qwen-Image-2.1-GGUF",
+                            "url": "https://huggingface.co/molbal/Qwen-Image-2.1-GGUF/resolve/bef378063f33fbc0d7db0a5f64f1e026a156a46c/qwen_image_2.1_Q8_CR.gguf",
+                            "sha256": "df5c7d91624f57333f672d11e0cb953c715d8ca0b879ec80e9f414349f917198"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:ud-q6_k_xl",
+                    "name": "qwen-image-2.1-Q6_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q6_k_xl",
+                    "size_bytes": 6718506720,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen-Image-2.1-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen-Image-2.1-GGUF/resolve/2c31ccd392b367a6637841a143813320a02dff55/qwen-image-2.1-Q6_K_XL.gguf",
+                            "sha256": "9410ad28f20018e7f2f300a06eed7e48db144286d02f0a6d4208d4dbd266691b"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen-Image-2.1-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen-Image-2.1-GGUF/resolve/master/qwen-image-2.1-Q6_K_XL.gguf",
+                            "sha256": "9410ad28f20018e7f2f300a06eed7e48db144286d02f0a6d4208d4dbd266691b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:q6_k",
+                    "name": "qwen_image_2.1_Q6_K.gguf",
+                    "format": "gguf",
+                    "spec": "q6_k",
+                    "size_bytes": 5876578464,
+                    "sources": [
+                        {
+                            "project": "huggingface:chfm/Qwen-Image-2.1-GGUF",
+                            "url": "https://huggingface.co/chfm/Qwen-Image-2.1-GGUF/resolve/fc008ac98b20f38b7cd338b2506aab2fdc03dfd1/qwen_image_2.1_Q6_K.gguf",
+                            "sha256": "9da289c709c32834c4aca2028a08f37fc866a5f9f11af8accdd93c0a806bbbad"
+                        },
+                        {
+                            "project": "modelscope:Abiray/Qwen-Image-2.1-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/Qwen-Image-2.1-GGUF/resolve/master/qwen_image_2.1_Q6_K.gguf",
+                            "sha256": "9da289c709c32834c4aca2028a08f37fc866a5f9f11af8accdd93c0a806bbbad"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:q5_k_m",
+                    "name": "qwen_image_2.1_Q5_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q5_k_m",
+                    "size_bytes": 5007397024,
+                    "sources": [
+                        {
+                            "project": "huggingface:chfm/Qwen-Image-2.1-GGUF",
+                            "url": "https://huggingface.co/chfm/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1_Q5_K_M.gguf",
+                            "sha256": "97bc32c2c3d94b0dd88c8ccf41d7ac75897726424960b8236624f860cef5ad3b"
+                        },
+                        {
+                            "project": "modelscope:Abiray/Qwen-Image-2.1-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/Qwen-Image-2.1-GGUF/resolve/master/qwen_image_2.1_Q5_K_M.gguf",
+                            "sha256": "97bc32c2c3d94b0dd88c8ccf41d7ac75897726424960b8236624f860cef5ad3b"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:nvfp4",
+                    "name": "qwen_image_2.1_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 4197574664,
+                    "sources": [
+                        {
+                            "project": "huggingface:BennyDaBall/Qwen-Image-2.1-NVFP4",
+                            "url": "https://huggingface.co/BennyDaBall/Qwen-Image-2.1-NVFP4/resolve/main/diffusion_models/qwen_image_2.1_nvfp4.safetensors",
+                            "sha256": "4fdbaec94c19f7b8888f1e1ddbae05354c014492f9b2547b1cd8dca0ce923526"
+                        },
+                        {
+                            "project": "modelscope:hf/BennyDaBall-Qwen-Image-2.1-NVFP4",
+                            "url": "https://modelscope.cn/models/hf/BennyDaBall-Qwen-Image-2.1-NVFP4/resolve/master/diffusion_models/qwen_image_2.1_nvfp4.safetensors",
+                            "sha256": "4fdbaec94c19f7b8888f1e1ddbae05354c014492f9b2547b1cd8dca0ce923526"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:q4_k_m",
+                    "name": "qwen_image_2.1_Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 4189343904,
+                    "sources": [
+                        {
+                            "project": "huggingface:chfm/Qwen-Image-2.1-GGUF",
+                            "url": "https://huggingface.co/chfm/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1_Q4_K_M.gguf",
+                            "sha256": "dc956c958fbfa1d5c64ec316d7e865283d17d97a9eb332a4a74a4d63afaae9a5"
+                        },
+                        {
+                            "project": "modelscope:Abiray/Qwen-Image-2.1-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/Qwen-Image-2.1-GGUF/resolve/master/qwen_image_2.1_Q4_K_M.gguf",
+                            "sha256": "dc956c958fbfa1d5c64ec316d7e865283d17d97a9eb332a4a74a4d63afaae9a5"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:q4_k_s",
+                    "name": "qwen_image_2.1_Q4_K_S.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_s",
+                    "size_bytes": 4059320480,
+                    "sources": [
+                        {
+                            "project": "huggingface:chfm/Qwen-Image-2.1-GGUF",
+                            "url": "https://huggingface.co/chfm/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1_Q4_K_S.gguf",
+                            "sha256": "1bad013d871510956edc472045d24a8a2b6beef038ba93ea04abf1f4c25efda3"
+                        },
+                        {
+                            "project": "modelscope:Abiray/Qwen-Image-2.1-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/Qwen-Image-2.1-GGUF/resolve/master/qwen_image_2.1_Q4_K_S.gguf",
+                            "sha256": "1bad013d871510956edc472045d24a8a2b6beef038ba93ea04abf1f4c25efda3"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:q4_0",
+                    "name": "qwen_image_2.1_Q4_0.gguf",
+                    "format": "gguf",
+                    "spec": "q4_0",
+                    "size_bytes": 4197519520,
+                    "sources": [
+                        {
+                            "project": "huggingface:molbal/Qwen-Image-2.1-GGUF",
+                            "url": "https://huggingface.co/molbal/Qwen-Image-2.1-GGUF/resolve/bef378063f33fbc0d7db0a5f64f1e026a156a46c/qwen_image_2.1_Q4_0.gguf",
+                            "sha256": "469c4da5c9e08b4420ad308d85b4290980d7c63c8ee69d04effbc50e7246931f"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:ud-q3_k_xl",
+                    "name": "qwen-image-2.1-Q3_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q3_k_xl",
+                    "size_bytes": 3612493536,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen-Image-2.1-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen-Image-2.1-GGUF/resolve/2c31ccd392b367a6637841a143813320a02dff55/qwen-image-2.1-Q3_K_XL.gguf",
+                            "sha256": "ef42f3a1b0ccf30be0a068341d383beeea86173e6aa1aa1a33749b337e55e0a9"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen-Image-2.1-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen-Image-2.1-GGUF/resolve/master/qwen-image-2.1-Q3_K_XL.gguf",
+                            "sha256": "ef42f3a1b0ccf30be0a068341d383beeea86173e6aa1aa1a33749b337e55e0a9"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:q3_k_m",
+                    "name": "qwen_image_2.1_Q3_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q3_k_m",
+                    "size_bytes": 3185944736,
+                    "sources": [
+                        {
+                            "project": "huggingface:chfm/Qwen-Image-2.1-GGUF",
+                            "url": "https://huggingface.co/chfm/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1_Q3_K_M.gguf",
+                            "sha256": "dc34f493dd56fdd665922163c94d51fbe28d2a1f61a941060e167b3a58b00167"
+                        },
+                        {
+                            "project": "modelscope:Abiray/Qwen-Image-2.1-GGUF",
+                            "url": "https://modelscope.cn/models/Abiray/Qwen-Image-2.1-GGUF/resolve/master/qwen_image_2.1_Q3_K_M.gguf",
+                            "sha256": "dc34f493dd56fdd665922163c94d51fbe28d2a1f61a941060e167b3a58b00167"
+                        }
+                    ]
+                },
+                {
+                    "id": "diffusion_models:qwen-image-2.1:7b:q2_k",
+                    "name": "qwen_image_2.1-Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 2561716256,
+                    "sources": [
+                        {
+                            "project": "huggingface:leejet/Qwen-Image-2.1-GGUF",
+                            "url": "https://huggingface.co/leejet/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1-Q2_K.gguf",
+                            "sha256": "5f79e41d3424abb230ee1486e1f4adab1b07c8c0fd10601fc402fe9890443fe6"
+                        },
+                        {
+                            "project": "modelscope:leejet/Qwen-Image-2.1-GGUF",
+                            "url": "https://modelscope.cn/models/leejet/Qwen-Image-2.1-GGUF/resolve/master/qwen_image_2.1-Q2_K.gguf",
+                            "sha256": "5f79e41d3424abb230ee1486e1f4adab1b07c8c0fd10601fc402fe9890443fe6"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "7B"
+        },
+        {
+            "id": "text_encoders:qwen-ace-step-1.5:0.6b",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen-ace-step-1.5:0.6b:bf16",
+                    "name": "qwen_0.6b_ace15.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1191588248,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ace_step_1.5_ComfyUI_files",
+                            "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/text_encoders/qwen_0.6b_ace15.safetensors",
+                            "sha256": "fd4590c82153b8ddb67e15a2e7aaa8afa8b83a858c8a9b82a4831063156aa7a7"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ace_step_1.5_ComfyUI_files",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/master/split_files/text_encoders/qwen_0.6b_ace15.safetensors",
+                            "sha256": "fd4590c82153b8ddb67e15a2e7aaa8afa8b83a858c8a9b82a4831063156aa7a7"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/ca/31/61/ca3161b6e6284c1fd1aa74faa2ce7440"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "0.6B"
+        },
+        {
+            "id": "text_encoders:qwen-ace-step-1.5:1.7b",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen-ace-step-1.5:1.7b:bf16",
+                    "name": "qwen_1.7b_ace15.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 3708523360,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ace_step_1.5_ComfyUI_files",
+                            "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/text_encoders/qwen_1.7b_ace15.safetensors",
+                            "sha256": "ed63e9247d1f55f3ace04fa11e95b085fc82d459c82c5626f0b2e37b91ebd710"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ace_step_1.5_ComfyUI_files",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/master/split_files/text_encoders/qwen_1.7b_ace15.safetensors",
+                            "sha256": "ed63e9247d1f55f3ace04fa11e95b085fc82d459c82c5626f0b2e37b91ebd710"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/3f/35/e2/3f35e271aba7e6a07006d3867f70a472"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "1.7B"
+        },
+        {
+            "id": "text_encoders:qwen2.5-vl:7b",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen2.5-vl:7b:bf16",
+                    "name": "qwen_2.5_vl_7b.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 16584415576,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Hunyuan-Video-1.5",
+                            "url": "https://huggingface.co/Comfy-Org/Hunyuan-Video-1.5/resolve/1405a2b738c29b890cf6d03fc038d8d3e92eeed7/split_files/text_encoders/qwen_2.5_vl_7b.safetensors",
+                            "sha256": "cfafd739459bc86257397259f612a9aee88e5b98e85b5c0d0d1717e898b3463a"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Hunyuan-Video-1.5",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Hunyuan-Video-1.5/resolve/master/split_files/text_encoders/qwen_2.5_vl_7b.safetensors",
+                            "sha256": "cfafd739459bc86257397259f612a9aee88e5b98e85b5c0d0d1717e898b3463a"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/48/70/14/487014bf61ac02540bdc8451f9542fbf"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen2.5-vl:7b:int8_convrot",
+                    "name": "qwen_2.5_vl_7b_instruct_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 9682035200,
+                    "sources": [
+                        {
+                            "project": "huggingface:ansteinhuynh/Qwen2.5-VL-7B-Instruct-int8-convrot-comfyui",
+                            "url": "https://huggingface.co/ansteinhuynh/Qwen2.5-VL-7B-Instruct-int8-convrot-comfyui/resolve/02013251990c2029f6519b701b4a7042eaf75cea/qwen_2.5_vl_7b_instruct_int8_convrot.safetensors",
+                            "sha256": "869f7c67fa074142c2e674c62b7ac4564af82877bc0a791b815f446baa86b35c"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen2.5-vl:7b:scaled_fp8",
+                    "name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+                    "format": "safetensors",
+                    "spec": "scaled_fp8",
+                    "size_bytes": 9384670680,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+                            "sha256": "cb5636d852a0ea6a9075ab1bef496c0db7aef13c02350571e388aea959c5c0b4"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/HunyuanVideo_1.5_repackaged",
+                            "url": "https://modelscope.cn/models/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/master/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+                            "sha256": "cb5636d852a0ea6a9075ab1bef496c0db7aef13c02350571e388aea959c5c0b4"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/b8/98/22/b89822a44279e6d83c06a5061d7b1ca6"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen2.5-vl:7b:nvfp4",
+                    "name": "qwen_2.5_vl_7b_nvfp4.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 6235405538,
+                    "sources": [
+                        {
+                            "project": "huggingface:zefie/HunyuanVideo-1.5-NVFP4",
+                            "url": "https://huggingface.co/zefie/HunyuanVideo-1.5-NVFP4/resolve/4859aeb890023fd0d6814ba385b7dfb22a709627/text_encoders/qwen_2.5_vl_7b_nvfp4.safetensors",
+                            "sha256": "5c602e21ad07535c1674fea96d0359c1dc7017e6c9562c3938a7c6f28a7bed3d"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen2.5-vl:7b:w4a8",
+                    "name": "qwen_2.5_vl_7b_w4a8.safetensors",
+                    "format": "safetensors",
+                    "spec": "w4a8",
+                    "size_bytes": 7209978440,
+                    "sources": [
+                        {
+                            "project": "huggingface:rekuen/Qwen2.5-VL-7B-Instruct-W4A8-ConvRot",
+                            "url": "https://huggingface.co/rekuen/Qwen2.5-VL-7B-Instruct-W4A8-ConvRot/resolve/173b6ef7feb95350571263dd73a9a5abb73761d5/qwen_2.5_vl_7b_w4a8.safetensors",
+                            "sha256": "7586aa048cc7b6156bf329af1013dea076a4e2b57243c0ce69c5a677eca0a99a"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen2.5-vl:7b:ud-q4_k_xl",
+                    "name": "Qwen2.5-VL-7B-Instruct-UD-Q4_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q4_k_xl",
+                    "size_bytes": 4785159040,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen2.5-VL-7B-Instruct-GGUF/resolve/68bb8bc4b7df5289c143aaec0ab477a7d4051aab/Qwen2.5-VL-7B-Instruct-UD-Q4_K_XL.gguf",
+                            "sha256": "8edd10e3ae170ab8b8d114e70763ff63a220f16deec9a56acf9330034efc0bb5"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen2.5-VL-7B-Instruct-GGUF/resolve/master/Qwen2.5-VL-7B-Instruct-UD-Q4_K_XL.gguf",
+                            "sha256": "8edd10e3ae170ab8b8d114e70763ff63a220f16deec9a56acf9330034efc0bb5"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen2.5-vl:7b:ud-q2_k_xl",
+                    "name": "Qwen2.5-VL-7B-Instruct-UD-Q2_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q2_k_xl",
+                    "size_bytes": 3242949504,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen2.5-VL-7B-Instruct-GGUF/resolve/68bb8bc4b7df5289c143aaec0ab477a7d4051aab/Qwen2.5-VL-7B-Instruct-UD-Q2_K_XL.gguf",
+                            "sha256": "a9261cfff26ceb195bdc6c513eafe689e9bfd6445b398be752b3fa582187dc15"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen2.5-VL-7B-Instruct-GGUF/resolve/master/Qwen2.5-VL-7B-Instruct-UD-Q2_K_XL.gguf",
+                            "sha256": "a9261cfff26ceb195bdc6c513eafe689e9bfd6445b398be752b3fa582187dc15"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "7B"
+        },
+        {
+            "id": "text_encoders:qwen3:0.6b",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen3:0.6b:bf16",
+                    "name": "qwen_3_06b_base.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 1192135096,
+                    "sources": [
+                        {
+                            "project": "huggingface:circlestone-labs/Anima",
+                            "url": "https://huggingface.co/circlestone-labs/Anima/resolve/main/split_files/text_encoders/qwen_3_06b_base.safetensors",
+                            "sha256": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba"
+                        },
+                        {
+                            "project": "modelscope:circlestone-labs/Anima",
+                            "url": "https://modelscope.cn/models/circlestone-labs/Anima/resolve/master/split_files/text_encoders/qwen_3_06b_base.safetensors",
+                            "sha256": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/circlestone-labs/Anima/split_files/text_encoders/qwen_3_06b_base.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:0.6b:q8_0",
+                    "name": "Qwen3-0.6B-Base.Q8_0.gguf",
+                    "format": "gguf",
+                    "spec": "q8_0",
+                    "size_bytes": 639447232,
+                    "sources": [
+                        {
+                            "project": "huggingface:mradermacher/Qwen3-0.6B-Base-GGUF",
+                            "url": "https://huggingface.co/mradermacher/Qwen3-0.6B-Base-GGUF/resolve/b8b11a6dbbb14c739e25018f3f77abac860c28f4/Qwen3-0.6B-Base.Q8_0.gguf",
+                            "sha256": "4b088f1793f6cba9f0c2f77ab835ef6734f205c2159168698c6e1a51b7df168a"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:0.6b:q4_k_m",
+                    "name": "Qwen3-0.6B-Base.Q4_K_M.gguf",
+                    "format": "gguf",
+                    "spec": "q4_k_m",
+                    "size_bytes": 396704960,
+                    "sources": [
+                        {
+                            "project": "huggingface:mradermacher/Qwen3-0.6B-Base-GGUF",
+                            "url": "https://huggingface.co/mradermacher/Qwen3-0.6B-Base-GGUF/resolve/b8b11a6dbbb14c739e25018f3f77abac860c28f4/Qwen3-0.6B-Base.Q4_K_M.gguf",
+                            "sha256": "1c728e4fe4abb28cde33b59cd66396e62b2ef755f53db44cdb54e9655b863782"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:0.6b:q2_k",
+                    "name": "Qwen3-0.6B-Base.Q2_K.gguf",
+                    "format": "gguf",
+                    "spec": "q2_k",
+                    "size_bytes": 296238272,
+                    "sources": [
+                        {
+                            "project": "huggingface:mradermacher/Qwen3-0.6B-Base-GGUF",
+                            "url": "https://huggingface.co/mradermacher/Qwen3-0.6B-Base-GGUF/resolve/b8b11a6dbbb14c739e25018f3f77abac860c28f4/Qwen3-0.6B-Base.Q2_K.gguf",
+                            "sha256": "629447b2284e62ed8704e71d8b69e8b853726f391ed5b4831c91fe4ceb890eb0"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "0.6B"
+        },
+        {
+            "id": "text_encoders:qwen3:4b",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen3:4b:bf16",
+                    "name": "qwen_3_4b.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 8044982048,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Flux-2-Klein-4B",
+                            "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/main/split_files/text_encoders/qwen_3_4b.safetensors",
+                            "sha256": "6c671498573ac2f7a5501502ccce8d2b08ea6ca2f661c458e708f36b36edfc5a"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Flux-2-Klein-4B",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Flux-2-Klein-4B/resolve/master/split_files/text_encoders/qwen_3_4b.safetensors",
+                            "sha256": "6c671498573ac2f7a5501502ccce8d2b08ea6ca2f661c458e708f36b36edfc5a"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/Comfy-Org/z_image/split_files/text_encoders/qwen_3_4b.safetensors"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:4b:int8_convrot",
+                    "name": "qwen_3_4b_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 4416163656,
+                    "sources": [
+                        {
+                            "project": "huggingface:supermind/int8_convrot_models",
+                            "url": "https://huggingface.co/supermind/int8_convrot_models/resolve/eb6682675836a42aa91fd4effcd77d68fe60ff42/text_encoders/qwen_3_4b_int8_convrot.safetensors",
+                            "sha256": "60bd28906e4e239421e91249df297e748d003316a2cb000a702dffd884251c56"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c2/c2/d9/c2c2d95a51f5b81946b1d3742560f109"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:4b:nvfp4",
+                    "name": "qwen_3_4b_fp4_flux2.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 3848213998,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Flux-2-Klein-4B",
+                            "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/text_encoders/qwen_3_4b_fp4_flux2.safetensors",
+                            "sha256": "3eab03a77adb0ee5304a4e677d5c10ac22f9049c1d7c894adca4f8bb39206ca8"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Flux-2-Klein-4B",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Flux-2-Klein-4B/resolve/master/split_files/text_encoders/qwen_3_4b_fp4_flux2.safetensors",
+                            "sha256": "3eab03a77adb0ee5304a4e677d5c10ac22f9049c1d7c894adca4f8bb39206ca8"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/cc/bb/67/ccbb67a61c4e7c8b087a85a58378ea6c"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:4b:ud-q4_k_xl",
+                    "name": "Qwen3-4B-UD-Q4_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q4_k_xl",
+                    "size_bytes": 2546341152,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-4B-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-4B-GGUF/resolve/22c9fc8a8c7700b76a1789366280a6a5a1ad1120/Qwen3-4B-UD-Q4_K_XL.gguf",
+                            "sha256": "f6e3fb6c2cdc869d16e66c719e94f2c02095d195967230e759a2d77fe814c71f"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-4B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-4B-GGUF/resolve/master/Qwen3-4B-UD-Q4_K_XL.gguf",
+                            "sha256": "f6e3fb6c2cdc869d16e66c719e94f2c02095d195967230e759a2d77fe814c71f"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:4b:ud-q2_k_xl",
+                    "name": "Qwen3-4B-UD-Q2_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q2_k_xl",
+                    "size_bytes": 1695724832,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-4B-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-4B-GGUF/resolve/22c9fc8a8c7700b76a1789366280a6a5a1ad1120/Qwen3-4B-UD-Q2_K_XL.gguf",
+                            "sha256": "a09c9695db755e5f3896b20323f16eb79554be6ad4637ef9787245bc212b53d7"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-4B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-4B-GGUF/resolve/master/Qwen3-4B-UD-Q2_K_XL.gguf",
+                            "sha256": "a09c9695db755e5f3896b20323f16eb79554be6ad4637ef9787245bc212b53d7"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "4B"
+        },
+        {
+            "id": "text_encoders:qwen3:8b",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen3:8b:bf16",
+                    "name": "qwen_3_8b.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 16381517176,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Flux-2-Klein-9B",
+                            "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-9B/resolve/1138ce884c8e977cdacacbe779784fec4426bb3f/split_files/text_encoders/qwen_3_8b.safetensors",
+                            "sha256": "f0ff9239d56269ca1d05e5f86da6a79fac111af464955681f11c7ab0ec5ef6c1"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Flux-2-Klein-9B",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Flux-2-Klein-9B/resolve/master/split_files/text_encoders/qwen_3_8b.safetensors",
+                            "sha256": "f0ff9239d56269ca1d05e5f86da6a79fac111af464955681f11c7ab0ec5ef6c1"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:8b:int8_convrot",
+                    "name": "qwen_3_8b_int8_convrot.safetensors",
+                    "format": "safetensors",
+                    "spec": "int8_convrot",
+                    "size_bytes": 9441426872,
+                    "sources": [
+                        {
+                            "project": "huggingface:supermind/int8_convrot_models",
+                            "url": "https://huggingface.co/supermind/int8_convrot_models/resolve/eb6682675836a42aa91fd4effcd77d68fe60ff42/text_encoders/qwen_3_8b_int8_convrot.safetensors",
+                            "sha256": "d7c84f7e1b456f889f4cab9e11867b6697954d0d26ae550df04f89962a06b4cc"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:8b:fp8",
+                    "name": "qwen_3_8b_fp8mixed.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8",
+                    "size_bytes": 8664848742,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/flux2-klein-9B",
+                            "url": "https://huggingface.co/Comfy-Org/flux2-klein-9B/resolve/main/split_files/text_encoders/qwen_3_8b_fp8mixed.safetensors",
+                            "sha256": "abad16806e0cbabc54e0325d6565847443fe396d5f0be38bb3cd3fe75a1201d6"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/flux2-klein-9B",
+                            "url": "https://modelscope.cn/models/Comfy-Org/flux2-klein-9B/resolve/master/split_files/text_encoders/qwen_3_8b_fp8mixed.safetensors",
+                            "sha256": "abad16806e0cbabc54e0325d6565847443fe396d5f0be38bb3cd3fe75a1201d6"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/12/b4/15/12b4156a3b0db375b222cb8c291e2b34"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:8b:nvfp4",
+                    "name": "qwen_3_8b_fp4mixed.safetensors",
+                    "format": "safetensors",
+                    "spec": "nvfp4",
+                    "size_bytes": 6802593327,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Flux-2-Klein-9B",
+                            "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-9B/resolve/1138ce884c8e977cdacacbe779784fec4426bb3f/split_files/text_encoders/qwen_3_8b_fp4mixed.safetensors",
+                            "sha256": "bbf16f981d98e16d080c566134814c4e9f6aadd0d0e1383c60bc44ba939d760d"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Flux-2-Klein-9B",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Flux-2-Klein-9B/resolve/master/split_files/text_encoders/qwen_3_8b_fp4mixed.safetensors",
+                            "sha256": "bbf16f981d98e16d080c566134814c4e9f6aadd0d0e1383c60bc44ba939d760d"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/41/a1/b7/41a1b75cd1fbc05178ae1baa8feb59b0"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:8b:ud-q4_k_xl",
+                    "name": "Qwen3-8B-UD-Q4_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q4_k_xl",
+                    "size_bytes": 5135722304,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-8B-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-8B-GGUF/resolve/a6adef130ffb23ddaf1a62fec9dced968c9bc482/Qwen3-8B-UD-Q4_K_XL.gguf",
+                            "sha256": "34a514d08f7449cb4a694a707aaa2eedccb7bb68290121bf5e5a569b2abe71c3"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-8B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-8B-GGUF/resolve/master/Qwen3-8B-UD-Q4_K_XL.gguf",
+                            "sha256": "34a514d08f7449cb4a694a707aaa2eedccb7bb68290121bf5e5a569b2abe71c3"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen3:8b:ud-q2_k_xl",
+                    "name": "Qwen3-8B-UD-Q2_K_XL.gguf",
+                    "format": "gguf",
+                    "spec": "ud-q2_k_xl",
+                    "size_bytes": 3501975360,
+                    "sources": [
+                        {
+                            "project": "huggingface:unsloth/Qwen3-8B-GGUF",
+                            "url": "https://huggingface.co/unsloth/Qwen3-8B-GGUF/resolve/a6adef130ffb23ddaf1a62fec9dced968c9bc482/Qwen3-8B-UD-Q2_K_XL.gguf",
+                            "sha256": "e1b3da4b0b69ece74bc46cbcc4e43177b16366508864230f49b226b800168b0c"
+                        },
+                        {
+                            "project": "modelscope:unsloth/Qwen3-8B-GGUF",
+                            "url": "https://modelscope.cn/models/unsloth/Qwen3-8B-GGUF/resolve/master/Qwen3-8B-UD-Q2_K_XL.gguf",
+                            "sha256": "e1b3da4b0b69ece74bc46cbcc4e43177b16366508864230f49b226b800168b0c"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "8B"
+        },
+        {
+            "id": "vae:qwen-image",
+            "family": "Qwen",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:qwen-image:bf16",
+                    "name": "qwen_image_vae.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 253806246,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Krea-2",
+                            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors",
+                            "sha256": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Krea-2",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Krea-2/resolve/master/vae/qwen_image_vae.safetensors",
+                            "sha256": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/circlestone-labs/Anima/split_files/vae/qwen_image_vae.safetensors"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vae:qwen-image-2.1",
+            "family": "Qwen",
+            "directory": "vae",
+            "files": [
+                {
+                    "id": "vae:qwen-image-2.1:bf16",
+                    "name": "qwen_image_2.1_vae_bf16.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 675509688,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors",
+                            "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/Qwen-Image-2.1",
+                            "url": "https://modelscope.cn/models/Comfy-Org/Qwen-Image-2.1/resolve/master/vae/qwen_image_2.1_vae_bf16.safetensors",
+                            "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/e9/91/c8/e991c8302f76ed7491244e0a5f0b64db"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "loras:qwen-image-2.1-natural-exposure",
+            "family": "Qwen",
+            "directory": "loras",
+            "files": [
+                {
+                    "id": "loras:qwen-image-2.1-natural-exposure:bf16",
+                    "name": "Qwen-Image-2.1-Natural-Exposure-LoRA-4000.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 83943952,
+                    "sources": [
+                        {
+                            "project": "huggingface:prithivMLmods/Qwen-Image-2.1-Natural-Exposure-LoRA",
+                            "url": "https://huggingface.co/prithivMLmods/Qwen-Image-2.1-Natural-Exposure-LoRA/resolve/main/Qwen-Image-2.1-Natural-Exposure-LoRA-4000.safetensors",
+                            "sha256": "a8edea397ce55ae6e1a442f3ba963eb78beeb515d4fe7d217d496542317292b1"
+                        },
+                        {
+                            "project": "modelscope:prithivMLmods/Qwen-Image-2.1-Natural-Exposure-LoRA",
+                            "url": "https://modelscope.cn/models/prithivMLmods/Qwen-Image-2.1-Natural-Exposure-LoRA/resolve/master/Qwen-Image-2.1-Natural-Exposure-LoRA-4000.safetensors",
+                            "sha256": "a8edea397ce55ae6e1a442f3ba963eb78beeb515d4fe7d217d496542317292b1"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/6d/80/9f/6d809fef44e5983adfbdeab3871df5ec"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "text_encoders:qwen-ace-step-1.5:4b",
+            "family": "Qwen",
+            "directory": "text_encoders",
+            "files": [
+                {
+                    "id": "text_encoders:qwen-ace-step-1.5:4b:bf16",
+                    "name": "qwen_4b_ace15.safetensors",
+                    "format": "safetensors",
+                    "spec": "bf16",
+                    "size_bytes": 8379154232,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/ACE-Step-1.5",
+                            "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/text_encoders/qwen_4b_ace15.safetensors",
+                            "sha256": "ffe5ffb855086c2ab55e467e9859fb01894781020a0376484dd19de166b79873"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/ACE-Step-1.5",
+                            "url": "https://modelscope.cn/models/Comfy-Org/ACE-Step-1.5/resolve/master/split_files/text_encoders/qwen_4b_ace15.safetensors",
+                            "sha256": "ffe5ffb855086c2ab55e467e9859fb01894781020a0376484dd19de166b79873"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/c3/ba/0e/c3ba0e56d77836fccc838449d2075c8a"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_encoders:qwen-ace-step-1.5:4b:fp8_e4m3fn",
+                    "name": "qwen_4b_ace15_fp8.safetensors",
+                    "format": "safetensors",
+                    "spec": "fp8_e4m3fn",
+                    "size_bytes": 4189601160,
+                    "sources": [
+                        {
+                            "project": "huggingface:kakkkarotto/qwen_4b_ace15_fp8",
+                            "url": "https://huggingface.co/kakkkarotto/qwen_4b_ace15_fp8/resolve/ee66d6aa70f8a2c4492a98d7932d50db05368aca/qwen_4b_ace15_fp8.safetensors",
+                            "sha256": "56af6eeb972cd61bcad7f6145fe9a5bccb5d9c4252c7804f1e63a18ad7ed4142"
+                        }
+                    ]
+                }
+            ],
+            "parameter": "4B"
+        }
+    ]
+}

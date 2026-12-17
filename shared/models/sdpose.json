@@ -1,0 +1,34 @@
+{
+    "models": [
+        {
+            "id": "checkpoints:sdpose-wholebody",
+            "family": "SDPose",
+            "directory": "checkpoints",
+            "files": [
+                {
+                    "id": "checkpoints:sdpose-wholebody:f16",
+                    "name": "sdpose_wholebody_fp16.safetensors",
+                    "format": "safetensors",
+                    "spec": "f16",
+                    "size_bytes": 1916645792,
+                    "sources": [
+                        {
+                            "project": "huggingface:Comfy-Org/SDPose",
+                            "url": "https://huggingface.co/Comfy-Org/SDPose/resolve/main/checkpoints/sdpose_wholebody_fp16.safetensors",
+                            "sha256": "63d01f9a7494560693b24767f4469d59c9d3266b31ff0a253e74d1e611442721"
+                        },
+                        {
+                            "project": "modelscope:Comfy-Org/SDPose",
+                            "url": "https://modelscope.cn/models/Comfy-Org/SDPose/resolve/master/checkpoints/sdpose_wholebody_fp16.safetensors",
+                            "sha256": "63d01f9a7494560693b24767f4469d59c9d3266b31ff0a253e74d1e611442721"
+                        },
+                        {
+                            "project": "autodl",
+                            "path": "/.autodl/d0/fc/5b/d0fc5bcbd3f7b27eafe36e32bbc037a3"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
