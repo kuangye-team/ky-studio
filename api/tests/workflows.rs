@@ -709,7 +709,7 @@ fn minimax_h3_reference_workflows_bind_mixed_media_and_complete_prompt_tags() {
         let graph = build_prompt(
             c,
             t,
-            "Pose <image1> and <image2> in <image3>, following <video1>.\nUse <audio1> only.",
+            "Pose @image1 and @image2 in @image3, following @video1.\nUse @audio1 only.",
             &names,
             &json!({}),
             &paths,
@@ -750,7 +750,7 @@ fn gguf_image_conditioning_keeps_style_and_series_specific_reference_labels() {
         let graph = build_prompt(
             c,
             t,
-            "Edit <image1>",
+            "Edit @image1",
             &["source.png".into()],
             &json!({}),
             &paths,
@@ -1482,7 +1482,7 @@ fn ltx_reference_images_and_video_guides_keep_their_roles() {
     let sheet = "r2v/ltx-2.5-ingredients";
     let images: Vec<_> = (1..=5).map(|n| format!("input{n}.png")).collect();
     for count in 1..=4 {
-        let graph = build(sheet, &images[..count], "Image 1 walks.").unwrap();
+        let graph = build(sheet, &images[..count], "@image1 walks.").unwrap();
         assert!(check_prompt(&graph, &catalog.signatures, &catalog.model_inputs).is_empty());
         let prompt = graph["7"]["inputs"]["text"].as_str().unwrap();
         assert!(prompt.starts_with("Reference sheet: "));
@@ -1499,7 +1499,7 @@ fn ltx_reference_images_and_video_guides_keep_their_roles() {
         }
     }
     assert!(build(sheet, &images, "Five panels").is_err());
-    assert!(build(sheet, &images[..2], "Image 3 walks.").is_err());
+    assert!(build(sheet, &images[..2], "@image3 walks.").is_err());
     let graph = build(
         "r2v/ltx-2.5-move",
         &["source.mp4".into(), "subject.png".into()],
@@ -1589,7 +1589,7 @@ fn ltx_timed_keyframes_and_edits_bind_active_branches() {
                 let graph = build(
                     &id,
                     &clip,
-                    "Remove the cone in <Video 1>. Gray paving stones.",
+                    "Remove the cone in @video1. Gray paving stones.",
                     json!({}),
                 )
                 .unwrap();
@@ -1884,7 +1884,7 @@ fn video_controls_examples_and_edit_limits_reach_active_nodes() {
             assert!(
                 w["resolution_presets"]
                     .as_array()
-                    .is_some_and(|p| p.len() >= 8),
+                    .is_some_and(|p| p.len() >= 14),
                 "{}",
                 w["id"]
             );
@@ -1918,12 +1918,22 @@ fn video_controls_examples_and_edit_limits_reach_active_nodes() {
         }),
     )
     .unwrap();
+    for ratio in ["3:4 (Portrait Standard)", "3:2 (Photo)", "2:3 (Portrait Photo)"] {
+        let graph = build(
+            "t2v/pika-h3-flex",
+            &[],
+            "A crane flies.",
+            json!({"resolution":"large","aspect_ratio":ratio}),
+        )
+        .unwrap();
+        assert_eq!(graph["115"]["inputs"]["aspect_ratio"], ratio);
+    }
     assert_eq!(g["115"]["inputs"]["megapixels"], 0.4);
     assert_eq!(g["115"]["inputs"]["multiple"], 32);
     let g = build(
         "r2v/minimax-h3-move",
         &["a.mp4", "b.png"],
-        "Match <video1>",
+        "Match @video1",
         json!({
             "resolution":"large","aspect_ratio":"1:1"
         }),
@@ -1934,7 +1944,7 @@ fn video_controls_examples_and_edit_limits_reach_active_nodes() {
     let g = build(
         "r2v/minimax-h3",
         &["a.wav", "b.mp4", "c.png"],
-        "Match <audio1>, <VIDEO1> and <Picture1>",
+        "Match @audio1, @video1 and @image1",
         json!({}),
     )
     .unwrap();
@@ -1947,7 +1957,7 @@ fn video_controls_examples_and_edit_limits_reach_active_nodes() {
     let g = build(
         "i2v/minimax-h3-last",
         &["end.png"],
-        "Land on <picture1>",
+        "Land on @image1",
         json!({"resolution":"small","aspect_ratio":"9:16"}),
     )
     .unwrap();
@@ -1964,7 +1974,7 @@ fn video_controls_examples_and_edit_limits_reach_active_nodes() {
     let g = build(
         "r2v/ltx-2.5-ingredients",
         &["a.png", "b.png"],
-        "Use <Picture1> and <picture2>",
+        "Use @image1 and @image2",
         json!({"width":512,"height":768,"frames":145}),
     )
     .unwrap();
@@ -1982,8 +1992,8 @@ fn video_controls_examples_and_edit_limits_reach_active_nodes() {
     let g = build(
         "v2v/bernini-r-outfit",
         pair,
-        "Use <picture1> in <video1>",
-        json!({"negative_prompt":"Alter <Video1>"}),
+        "Use @image1 in @video1",
+        json!({"negative_prompt":"Alter @video1"}),
     )
     .unwrap();
     assert!(
@@ -2007,7 +2017,7 @@ fn video_controls_examples_and_edit_limits_reach_active_nodes() {
             id,
             clip,
             "Edit",
-            json!({"edit_size":"custom","edit_width":640,"edit_height":360}),
+            json!({"edit_size":"custom","edit_width":3840,"edit_height":2160}),
         )
         .unwrap();
         let size = if id.contains("minimax") {
@@ -2017,20 +2027,29 @@ fn video_controls_examples_and_edit_limits_reach_active_nodes() {
         } else {
             "edit_output"
         };
-        assert_eq!(g[size]["inputs"]["width"], 640);
-        assert_eq!(g[size]["inputs"]["height"], 360);
-        for width in [0, 641, 1500] {
+        assert_eq!(g[size]["inputs"]["width"], 3840);
+        assert_eq!(g[size]["inputs"]["height"], 2160);
+        for width in [0, 641, 16386] {
             assert!(
                 build(
                     id,
                     clip,
                     "Edit",
-                    json!({"edit_size":"custom","edit_width":width,"edit_height":360})
+                    json!({"edit_size":"custom","edit_width":width,"edit_height":2160})
                 )
                 .is_err()
             );
         }
     }
+    let g = build(
+        "v2v/minimax-h3-fast-edit",
+        clip,
+        "Edit @video1",
+        json!({"edit_size":"custom","edit_width":1920,"edit_height":1080}),
+    )
+    .unwrap();
+    assert_eq!(g["clip"]["inputs"]["width"], 1920);
+    assert_eq!(g["clip"]["inputs"]["height"], 1080);
     let g = build("v2v/minimax-h3-outfit", clip, "Red jacket", json!({})).unwrap();
     assert!(g.get("outfit").is_none());
     assert!(
@@ -2041,17 +2060,17 @@ fn video_controls_examples_and_edit_limits_reach_active_nodes() {
     );
     assert_eq!(g["result"]["inputs"]["fps"], json!(["finish", 2]));
     assert_eq!(g["clip"]["inputs"]["duration"], 14);
-    assert!(build("v2v/minimax-h3-outfit", clip, "Use <Picture1>", json!({})).is_err());
+    assert!(build("v2v/minimax-h3-outfit", clip, "Use @image1", json!({})).is_err());
     let g = build(
         "v2v/minimax-h3-erase",
         clip,
         "Remove the cone. Paving stones",
-        json!({"edit_size":"maximum"}),
+        json!({"edit_size":"original"}),
     )
     .unwrap();
-    assert_eq!(g["clip"]["inputs"]["edit_size"], "maximum");
+    assert_eq!(g["clip"]["inputs"]["edit_size"], "original");
     assert_eq!(g["person"]["inputs"]["text"], "cone");
-    assert!(build("v2v/minimax-h3-erase", clip, "Remove <Video 1>", json!({})).is_err());
+    assert!(build("v2v/minimax-h3-erase", clip, "Remove @video1", json!({})).is_err());
     assert!(
         g["condition"]["inputs"]["prompt"]
             .as_str()
@@ -2115,12 +2134,12 @@ fn video_controls_examples_and_edit_limits_reach_active_nodes() {
         g["11"]["inputs"]["width"].as_i64().unwrap()
             < g["11"]["inputs"]["height"].as_i64().unwrap()
     );
-    let g = build("r2v/wan2.2-animate-move", pair, "Match <video1>", json!({})).unwrap();
+    let g = build("r2v/wan2.2-animate-move", pair, "Match @video1", json!({})).unwrap();
     assert_eq!(g["3"]["inputs"]["length"], 81);
     let g = build(
         "r2v/ltx-2.3-audio",
         &["a.png", "b.wav"],
-        "Match <audio1>",
+        "Match @audio1",
         json!({"duration":2}),
     )
     .unwrap();
@@ -2131,7 +2150,7 @@ fn video_controls_examples_and_edit_limits_reach_active_nodes() {
     let g = build(
         "r2v/pika-h3-flex-move",
         pair,
-        "Match <video1> with <picture1>",
+        "Match @video1 with @image1",
         json!({}),
     )
     .unwrap();

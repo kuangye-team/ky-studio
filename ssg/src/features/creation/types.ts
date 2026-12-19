@@ -43,7 +43,7 @@ export interface Workflow {
   output_fps?: number
   repair_type?: string
   multishot?: boolean
-  edit_video?: { side: number; short_side?: number; seconds: number; frames?: number }
+  edit_video?: { seconds: number; frames?: number }
   base_workflow_id?: string
   graph_id?: string
   preferred_for_bit?: number

@@ -48,59 +48,7 @@
   }
 }
 
-[data-theme="harbor"] {
-  --canvas: #0b1929;
-  --panel: #13273a;
-  --nav-base: #102234;
-  --surface: #1d374d;
-  --surface-hover: #1b374c;
-  --ink: #fff3d9;
-  --muted: #b2c3d0;
-  --line: #2c4357;
-  --line-strong: #446078;
-  --accent: #ffda8b;
-  --accent-hover: #ffe5aa;
-  --accent-soft: #3c3b35;
-  --on-accent: #202f39;
-  --spot: #ffda8b;
-  --primary-fill: linear-gradient(120deg, #ffe5a3, #ffca72);
-  --shadow-panel: 0 10px 25px #020d1b25;
-
-  --landscape: var(--art-harbor-land, none);
-  --theme-preview: var(--art-harbor-preview, none);
-  --cover: var(--art-harbor-cover, none);
-  --companion: var(--art-harbor-buddy, none);
-  --ornament: var(--art-harbor-mark, none);
-  --ornament-size: .89em;
-  --sky: #0f2036;
-  --horizon: 42%;
-  --heading: #fff2c9;
-  --date: #e1e8ed;
-  --tab-background: #142a42ef;
-
-  .dashboard-section[data-kind="image"] {
-    --art: var(--art-harbor-image, none);
-    --tone: #83d9cb;
-    --tint: #1b4149;
-    --wash: #14404a;
-  }
-  .dashboard-section[data-kind="video"] {
-    --art: var(--art-harbor-video, none);
-    --tone: #ffcc80;
-    --tint: #433b32;
-    --wash: #264161;
-  }
-  .dashboard-section[data-kind="audio"] {
-    --art: var(--art-harbor-audio, none);
-    --tone: #b6caff;
-    --tint: #2b3855;
-    --wash: #383862;
-  }
-
-  .account-avatar { background: var(--accent); color: var(--on-accent); }
-}
-
-:root:is([data-theme="hill"], [data-theme="harbor"]) {
+:root[data-theme="hill"] {
   --font-display: 'Skiff Title', 'Songti SC', 'STSong', Georgia, serif;
   --radius-control: 12px;
 
@@ -125,7 +73,7 @@
   .dashboard-heading h1::after, .account-content h1::after {
     content: '';
     flex: none;
-    width: var(--ornament-size, 1.1em);
+    width: 1.1em;
     aspect-ratio: 1;
     background: var(--ornament) center / contain no-repeat;
     transform: translateY(-.08em) rotate(7deg);
@@ -244,7 +192,7 @@
 }
 
 /* The taller cover keeps the main subjects clear of the account form. */
-:root:is([data-theme="hill"], [data-theme="harbor"]) .account-screen {
+:root[data-theme="hill"] .account-screen {
   --page: color-mix(in srgb, var(--panel) 40%, var(--nav-base));
   --veil: color-mix(in srgb, var(--nav-base) 95%, transparent);
   --cover-height: clamp(180px, 46dvh, min(106vw, 480px));

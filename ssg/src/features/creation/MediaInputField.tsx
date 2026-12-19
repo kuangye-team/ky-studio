@@ -11,7 +11,7 @@ type Props = {
   ids: string[]
   limit: number
   kind?: Kind
-  firstNumber?: number
+  tags?: string[]
   roleSlot?: boolean
   optional?: boolean
   assets: Asset[]
@@ -24,12 +24,11 @@ type Props = {
 }
 
 export default function MediaInputField({
-  label, ids, limit, kind = 'image', firstNumber, roleSlot, optional, assets, excludeIds, busy, uploading, onAdd, onRemove, onUpload,
+  label, ids, limit, kind = 'image', tags, roleSlot, optional, assets, excludeIds, busy, uploading, onAdd, onRemove, onUpload,
 }: Props) {
   const { t } = useTranslation()
   const Icon = kind === 'video' ? Film : kind === 'audio' ? Music2 : ImagePlus
   const labelId = useId()
-  const tag = firstNumber && `<${{ image: 'Picture', video: 'Video', audio: 'Audio' }[kind]} ${firstNumber}>`
   const input = useRef<HTMLInputElement>(null)
   const [picker, setPicker] = useState(false)
   const selected = roleSlot ? assets.find((asset) => asset.id === ids[0]) : undefined
@@ -37,7 +36,7 @@ export default function MediaInputField({
     <section className={roleSlot ? 'field role-input' : 'field'} aria-labelledby={labelId}>
       <div className="field-line">
         <span className="field-label" id={labelId}>{label}</span>
-        <small>{optional && t('Optional') + ' · '}{roleSlot ? tag || t(kinds[kind]) : t('Selected {{count}} / {{limit}}', { count: ids.length, limit })}</small>
+        <small>{optional && t('Optional') + ' · '}{roleSlot ? tags?.[0] || t(kinds[kind]) : t('Selected {{count}} / {{limit}}', { count: ids.length, limit })}</small>
       </div>
       {!!ids.length && (
         <div className="input-grid">
@@ -46,7 +45,7 @@ export default function MediaInputField({
             return (
               <div className="input-thumb" key={id} title={asset?.name}>
                 {asset && <SelectedAssetPreview asset={asset} />}
-                <small>{roleSlot ? label : firstNumber === undefined ? asset?.name : `<Picture ${firstNumber + index}>`}</small>
+                <small>{roleSlot ? label : tags?.[index] ?? asset?.name}</small>
                 <button
                   type="button"
                   className="remove-input"

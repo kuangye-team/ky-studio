@@ -13,7 +13,7 @@ import {
 } from 'lucide-react'
 import { api, message, post } from '../../../shared/api/client'
 import type { Environment, Instance, InstanceConfig, JumpHost, Scene } from '../types'
-import { remoteSceneLabel } from '../scenes'
+import { sceneLabel } from '../scenes'
 import { defaultServiceURL, pip } from '../config'
 import { DialogAction, Modal, Select } from '../../../shared/ui'
 import { EnvironmentFields, FolderField } from './EnvironmentFields'
@@ -178,13 +178,13 @@ export default function InstanceEditor({
             setLookup('manual')
           }
         }
-        const label = result.scene && remoteSceneLabel(result.scene)
+        const label = result.scene && sceneLabel(result.scene)
         setTested(
           result.online
             ? label
               ? t('Connected to {{type}}', { type: t(label) })
               : t('Connected to ComfyUI.')
-            : t('Signed in. Start ComfyUI on this server to connect.'),
+            : t('Signed in to the server, but could not reach ComfyUI. Check the service address and whether ComfyUI is running.'),
         )
         if (test || !result.directory) return
       }

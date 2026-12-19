@@ -148,7 +148,7 @@ pub(crate) fn parameters(t: &Template, params: &Value) -> Result<Value> {
         t.schema[key].validate(key, value)?;
     }
     if w["edit_video"].is_object() && values["edit_size"] == "custom" {
-        super::video::check_size(w, &values, None)?;
+        super::video::check_size(&values, None)?;
     }
     Ok(values)
 }

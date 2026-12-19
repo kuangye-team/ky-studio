@@ -1,34 +1,16 @@
 import { localizeMessage, useTranslation } from '../../shared/i18n'
-import { Check, ChevronRight, Copy, Download, Trash2, X } from 'lucide-react'
+import { Check, ChevronRight, Copy, Trash2, X } from 'lucide-react'
 import { Fragment, useState } from 'react'
 import { useDeleteAsset } from './queries'
 import { message } from '../../shared/api/client'
 import { DialogAction } from '../../shared/ui'
 import { formatDate, formatSize } from '../../shared/utils/format'
 import type { Asset } from './types'
+import { assetActions } from './assetActions'
 import type { Draft } from '../creation/useCreation'
 import { AssetPreviewDialog } from './AssetPreview'
+import { AssetDownload } from './AssetDownload'
 import { LicenseNotice } from '../licenses/LicenseNotice'
-
-const assetActions = {
-  document: [],
-  image: [
-    { label: 'Edit original image', mode: 'i2i', operation: 'edit_image', role: 'source_image' },
-    { label: 'Generate image from this reference', mode: 'r2i', operation: 'reference_image', role: 'reference_image' },
-    { label: 'Use as video first frame', mode: 'i2v', operation: 'first_frame', role: 'first_frame' },
-    { label: 'Create video from this reference', mode: 'r2v', operation: 'reference_media', role: 'reference_image' },
-  ],
-  video: [
-    { label: 'Edit original video', mode: 'v2v', operation: 'edit_video', role: 'source_video' },
-    { label: 'Create video from motion reference', mode: 'r2v', operation: 'motion_transfer', role: 'motion_reference' },
-    { label: 'Video Upscaling', mode: 'v2v', operation: 'upscale', role: 'source_video' },
-  ],
-  audio: [
-    { label: 'Read with this audio', mode: 'vc', operation: 'voice_clone', role: 'reference_audio' },
-    { label: 'Cover with this music', mode: 't2m', operation: 'music_cover', role: 'reference_audio' },
-    { label: 'Create video with this voice tone', mode: 'r2v', operation: 'voice_reference', role: 'voice_reference' },
-  ],
-} as const
 
 export function AssetModal({
   asset,
@@ -100,9 +82,7 @@ export function AssetModal({
           {confirm && <p className="asset-delete-note" role="status">{t('After deletion, the media file will be removed from the workspace.')}</p>}
           {confirm ? <DialogAction icon={X} className="text-button" onClick={() => { setConfirm(false); setError('') }} disabled={busy}>
             {t('Cancel')}
-          </DialogAction> : <a className="text-button" download={asset.name} href={asset.url}>
-            <Download size={16} />{t('Download')}
-          </a>}
+          </DialogAction> : <AssetDownload asset={asset} />}
           <DialogAction icon={Trash2} className="text-button asset-delete" onClick={remove} busy={busy}>
             {confirm ? t('Confirm media deletion') : t('Delete')}
           </DialogAction>

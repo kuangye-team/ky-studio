@@ -1,17 +1,16 @@
 import { accepts } from './parameterSchema'
-import type { Asset } from '../assets/types'
 import type { JobPayload } from '../jobs/types'
 import type { Workflow } from './types'
 import type { Translate } from '../../shared/i18n'
-import { referencePromptError } from './video/references'
+import { missingMention, type References } from './references/mentions'
 import type { ShotDraft } from './video/shotPrompt'
-import { editDimensions, validEditSize } from './video/scenes'
+import { validEditSize } from './video/scenes'
 import { audioParameterLabel, isAudioSetting } from './audio/parameters'
 
 export const promptLimit = 16000
 
 interface Context {
-  media: Asset[]
+  references: References
   referenceIssue?: string
   shots?: ShotDraft
   videoSource?: { width: number; height: number; seconds: number }
@@ -20,17 +19,16 @@ interface Context {
 
 export function validateCreation(
   workflow: Workflow, request: JobPayload, context: Context, t: Translate, format: Translate,
-): { message: string; group?: 'output' | 'advanced' } | undefined {
+): { message: string; group?: 'output' | 'advanced'; mention?: string } | undefined {
   const { inputs, prompt, params: values } = request
-  const { media, referenceIssue, shots, videoSource } = context
+  const { references, referenceIssue, shots, videoSource } = context
   const image = workflow.kind === 'image'
   const audio = workflow.kind === 'audio'
   const freeReferences = workflow.mode === 'r2v'
   if (workflow.edit_video && values.edit_size === 'custom') {
     const size = { width: Number(values.edit_width), height: Number(values.edit_height) }
-    if (!videoSource || !validEditSize(videoSource,
-      editDimensions(videoSource.width, videoSource.height, workflow.edit_video, { edit_size: 'maximum' }), size)) {
-      return { message: 'Keep the original video proportions and stay within the size limit.', group: 'output' }
+    if (!videoSource || !validEditSize(videoSource, size)) {
+      return { message: 'Keep the original video proportions.', group: 'output' }
     }
   }
   if (workflow.parameters.includes('target') && !String(values.target).trim()) {
@@ -53,9 +51,13 @@ export function validateCreation(
     return { message: 'Add the original image to edit first.' }
   }
   if (!audio) {
-    const issue = referenceIssue || referencePromptError(prompt, media, t, !freeReferences)
-      || referencePromptError(String(values.negative_prompt ?? ''), media, t, !freeReferences)
-    if (issue) return { message: issue }
+    if (referenceIssue) return { message: referenceIssue }
+    const positive = missingMention(prompt, references)
+    const mention = positive || missingMention(String(values.negative_prompt ?? ''), references)
+    if (mention) return {
+      message: t('Add the file for {{label}} or change the reference.', { label: mention }),
+      mention, group: positive ? undefined : 'advanced',
+    }
   }
   if (!image && !freeReferences) {
     const required = workflow.input_slots.slice(0, Math.max(workflow.min_inputs, inputs.length))

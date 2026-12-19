@@ -36,7 +36,7 @@
   --theme-preview: var(--art-ink-preview, none);
 }
 
-[data-theme="space"], [data-theme="harbor"] {
+[data-theme="space"] {
   color-scheme: dark;
   --shadow-control: 0 1px 2px rgb(0 0 0 / 18%);
   --shadow-panel: 0 2px 8px rgb(0 0 0 / 10%);
@@ -54,7 +54,13 @@
   line-height: 1;
   white-space: nowrap;
 }
-.skiff-brand > img { width: 1.36em; height: 1.36em; flex: none; }
+.skiff-brand > svg {
+  width: 1.36em;
+  height: 1.36em;
+  flex: none;
+  color: var(--accent);
+  fill: var(--on-accent);
+}
 .skiff-brand b { font-family: var(--font-display); font-weight: 900; letter-spacing: .04em; }
 .skiff-brand:lang(en) b, .skiff-brand b span { font: 400 .85em/1 Georgia, serif; letter-spacing: -.035em; }
 .skiff-brand:lang(en) b { font-size: 1.1em; }
@@ -99,7 +105,7 @@
   inset: calc(100% + 8px) 0 auto auto;
   min-width: 0;
   width: min(274px, 100vw - 52px);
-  max-height: min(310px, 100dvh - 88px);
+  max-height: calc(100dvh - 88px);
   padding: 6px;
   border-radius: 16px;
 }
@@ -127,7 +133,7 @@
 
 .theme-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(150px, 46%), 1fr));
   gap: clamp(8px, 2.5vw, 14px);
 }
 .theme-card {

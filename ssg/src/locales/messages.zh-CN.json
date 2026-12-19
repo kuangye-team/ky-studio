@@ -335,7 +335,7 @@
   "The original file is outside the configured model locations.": "原文件不在已添加的模型位置中。",
   "The output file exceeds the size limit.": "作品文件超过大小限制。",
   "The plugin directory has been occupied, and please check the same file in the instance.": "插件目录已被占用，请在实例中检查同名文件。",
-  "The plugin files are ready. Start or restart ComfyUI, then check again.": "插件文件已就绪，请启动或重启 ComfyUI 后再次检测。",
+  "The plugin is enabled. Start or restart ComfyUI to load it.": "插件已启用，启动或重启 ComfyUI 后生效。",
   "The plugin folder for instance is not available. Check the installation directory.": "实例的插件文件夹无法使用，请检查安装目录。",
   "The plugin is enabled. Restart the instance from the workspace.": "已启用，请使用工作台重启实例。",
   "The plugin is installed and can be enabled for instances started by the workspace.": "插件已安装，可为工作台启动的实例启用。",

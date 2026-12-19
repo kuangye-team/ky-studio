@@ -32,7 +32,7 @@ pub(in crate::workflows) fn removal(prompt: &str) -> Result<(String, String)> {
             .collect()
     });
     let r = &*RULES;
-    let clean = r["mention"].replace_all(prompt, "");
+    let clean = crate::workflows::binding::without_video_mentions(prompt)?;
     let mut clauses = r["split"]
         .split(&clean)
         .map(str::trim)
@@ -109,7 +109,51 @@ pub fn prompt(w: &Value, text: String, v: &Value) -> String {
     } else {
         "[Shot 1] "
     };
+    // Carry an explicit closing sound direction into H3's separate audio field.
+    let no_dialogue = object(&LANGUAGE["noDialogue"])
+        .values()
+        .filter_map(Value::as_str)
+        .any(|cue| !cue.is_empty() && text.trim_end().ends_with(cue));
+    let soundscape = if no_dialogue {
+        "Only the specified scene sounds. No dialogue, spoken lines or narration."
+    } else {
+        "Match the scene and action described above."
+    };
     format!(
-        "{alignment}integrated_multimodal_description: {shot}{text}\noverall_soundscape: Match the scene and action described above.\nnon_diegetic_music: Only as requested in the shot."
+        "{alignment}integrated_multimodal_description: {shot}{text}\noverall_soundscape: {soundscape}\nnon_diegetic_music: Only as requested in the shot."
     )
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    #[test]
+    fn h3_soundscape_respects_explicit_no_dialogue_in_both_languages() {
+        let mut workflow = json!({"series_id": "minimax-h3", "operation": "text_to_video"});
+        let params = json!({"duration": 5});
+        for lang in ["en", "zh-CN"] {
+            let cue = LANGUAGE["noDialogue"][lang].as_str().unwrap();
+            let text = format!("Quiet surf. {cue}");
+            let result = prompt(&workflow, text.clone(), &params);
+            assert!(result.contains(&text));
+            assert!(
+                result.contains("overall_soundscape: Only the specified scene sounds. No dialogue")
+            );
+        }
+        let dialogue = "She says “Good morning.”";
+        let result = prompt(&workflow, dialogue.into(), &params);
+        assert!(result.contains("overall_soundscape: Match the scene and action described above."));
+        assert!(!result.contains("No dialogue"));
+        workflow["operation"] = "first_frame".into();
+        let framed = prompt(
+            &workflow,
+            LANGUAGE["noDialogue"]["en"].as_str().unwrap().into(),
+            &params,
+        );
+        assert!(framed.starts_with("Start [Shot 1]"));
+        assert!(framed.contains("overall_soundscape: Only the specified scene sounds."));
+        assert_eq!(prompt(&workflow, framed.clone(), &params), framed);
+    }
 }

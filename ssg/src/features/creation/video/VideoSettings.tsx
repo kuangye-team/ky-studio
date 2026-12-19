@@ -66,36 +66,35 @@ function EditSize({ workflow, values, update, source }: Props & { source?: Retur
   const { t } = useTranslation()
   const limits = workflow.edit_video!
   const [draft, setDraft] = useState<{ axis: 'width' | 'height'; text: string }>()
-  const size = source && editDimensions(source.width, source.height, limits, values)
-  const max = source && editDimensions(source.width, source.height, limits, { edit_size: 'maximum' })
-  const invalid = source && size && max && !validEditSize(source, max, size)
-  const sizes = [{ id: 'original', name: t('Keep original video size') }, { id: 'maximum', name: t('Scale to maximum') }]
+  const size = source && editDimensions(source, values)
+  const invalid = source && size && !validEditSize(source, size)
+  const sizes = [{ id: 'original', name: t('Keep original video size') }]
   if (source) sizes.push({ id: 'custom', name: t('Custom size') })
   return <div className="edit-size">
-    <ModelChoices label={t('Video size')} value={String(values.edit_size)} options={sizes}
+    {source && <ModelChoices label={t('Video size')} value={String(values.edit_size)} options={sizes}
       choose={id => {
         setDraft(undefined)
         update({ edit_size: id, edit_width: id === 'custom' ? size!.width : 0, edit_height: id === 'custom' ? size!.height : 0 })
-      }} />
-    {source && size && max && <>
+      }} />}
+    {source && size && <>
       <div className="video-dimensions">
         {(['width', 'height'] as const).map(axis => <label key={axis}>
           <span>{axis === 'width' ? t('Width') : t('Height')}</span>
-          <input type="number" min={2} max={max[axis]} step={2} required inputMode="numeric"
+          <input {...inputProps(workflow.parameter_schema[`edit_${axis}`])} min={2} inputMode="numeric"
             value={draft?.axis === axis ? draft.text : size[axis]}
             onChange={event => {
               const { value, valueAsNumber } = event.currentTarget
               setDraft({ axis, text: value })
-              if (Number.isFinite(valueAsNumber)) update({ edit_size: 'custom', ...linkedSize(source, max, axis, valueAsNumber) })
+              if (Number.isFinite(valueAsNumber)) update({ edit_size: 'custom', ...linkedSize(source, axis, valueAsNumber) })
             }}
             onBlur={() => setDraft(undefined)} />
         </label>)}
         <Link2 size={16} aria-label={t('Aspect ratio locked')} />
       </div>
-      <small className="field-help" aria-live="polite">{t('Original {{w}} × {{h}} · Maximum {{x}} × {{y}} px. Proportions stay locked.',
-        { w: source.width, h: source.height, x: max.width, y: max.height })}</small>
-      {(invalid || (draft && Number(draft.text) > max[draft.axis])) &&
-        <small className="inline-message" role="alert">{t('Keep the original video proportions and stay within the size limit.')}</small>}
+      <small className="field-help" aria-live="polite">{t('Original video {{w}} × {{h}} px. Adjust either dimension to keep the same proportions.',
+        { w: source.width, h: source.height })}</small>
+      {invalid &&
+        <small className="inline-message" role="alert">{t('Keep the original video proportions.')}</small>}
     </>}
     <small className="field-help">
       {!source && t('Add a video to set its width and height.') + ' '}

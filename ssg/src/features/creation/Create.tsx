@@ -35,11 +35,10 @@ import type { JobSummary } from '../jobs/types'
 import { readPreference, usePreference, usePreferenceKey, writePreference } from '../../shared/preferences'
 import { useWorkflowDetail } from './queries'
 import { toolCategory } from './modes'
-import { useCreation, type CreationProps } from './useCreation'
+import { useCreation, type CreationProps, type Draft } from './useCreation'
 import { promptLimit } from './validation'
 import { isAudioField, isAudioSetting } from './audio/parameters'
-import { EditSize, GenerationSize, imageExample, useEditPreview } from './image/ImageSettings'
-import { videoExample } from './video/scenes'
+import { EditSize, GenerationSize, useEditPreview } from './image/ImageSettings'
 import ClipTiming from './video/ClipTiming'
 import VideoSettings, { videoPreview } from './video/VideoSettings'
 import ResultPanel, { type ResultTab } from './ResultPanel'
@@ -62,6 +61,7 @@ const compactLayout = window.matchMedia('(max-width: 960px)')
 type Group = 'model' | 'output' | 'advanced' | 'files'
 
 type Props = CreationProps & {
+  create: (draft: Draft) => void
   engine: Engine | null
   openJob: (job: JobSummary) => void
   openJobs: () => void
@@ -85,8 +85,8 @@ export default function Create(props: Props) {
   const [groups, setGroups] = usePreference(usePreferenceKey('create', mode, 'groups'), { model: true, output: true, advanced: defaultExpanded, files: defaultExpanded })
   const {
     assets, detail, loadingSelection, info, selection, chooseModel, files, params, values, setParams, videoSource, videoSize,
-    freePrompt, setPrompt, prompt, promptLabel, useShots, shotDraft, changeShots, originalUrl, mediaKinds, inputs, referenceIssue,
-    media, mediaSlots, maxReferences, editSlot, setOriginal, addReference, removeReference, changeMaterials,
+    freePrompt, setPrompt, prompt, promptLabel, ideas, useShots, shotDraft, changeShots, originalUrl, mediaKinds, inputs, referenceIssue,
+    media, references: promptReferences, mediaSlots, maxReferences, editSlot, setOriginal, addReference, removeReference, changeMaterials,
     formKey, requestBody, validate,
   } = useCreation(props, groups.files)
   const { options, workflow, referenceKinds, modelWorkflows, activeMethod } = selection
@@ -220,6 +220,10 @@ export default function Create(props: Props) {
     const issue = validate()
     if (issue) {
       if (issue.group) revealGroup(issue.group)
+      if (issue.mention) requestAnimationFrame(() => {
+        const scope = issue.group ? fields.current?.querySelector('[data-settings-group="advanced"]') : fields.current
+        scope?.querySelector<HTMLElement>(`[data-mention="${issue.mention}"]`)?.focus()
+      })
       setValidation({ message: issue.message, ok: false })
       return
     }
@@ -298,40 +302,32 @@ export default function Create(props: Props) {
   let promptHelp = workflow?.hint && t(workflow.hint)
   if (image && max > 0) {
     promptHelp = editingImage
-      ? t('Use <Picture 1> for the original and <Picture 2> for the first reference.')
-      : t('Refer to your images in order, starting with <Picture 1>.')
+      ? t('Use @image1 for the original and @image2 for the first reference.')
+      : t('Refer to your images in order, starting with @image1.')
     if (imageScene === 'composition') promptHelp = t('The photo guides the layout and depth. Describe the new scene.')
   }
   let placeholder = t(workflow?.placeholder ?? info.placeholder)
   if (freeReferences && workflow) {
-    promptHelp = t('Describe characters, scenes, actions, or sounds using media file numbers.')
-    if (workflow.input_slots.every(slot => slot.kind === 'image')) {
-      if (workflow.hint) promptHelp = t(workflow.hint)
-      placeholder = t('For instance, have the characters in <Picture 1> and <Picture 2> meet at the street corner in <Picture 3>.')
-    }
+    promptHelp = t('Type @ to choose a file. Tap a reference to preview it.')
+    if (workflow.hint && workflow.input_slots.every(slot => slot.kind === 'image')) promptHelp = t(workflow.hint)
     if (workflow.operation === 'speech_driven') {
       promptHelp = t('Describe the sound or dialogue. Mention the voice to use the recording as a voice sample.')
       placeholder = t('Describe the person’s expression and movement')
     }
     if (workflow.operation === 'voice_reference') {
-      promptHelp = t('<Audio 1> provides the voice. Write new dialogue for the character in the description.')
-      placeholder = t('For instance, have the character in <Picture 1> look at the camera and say \'Welcome back\' using <Audio 1>\'s voice.')
+      promptHelp = t('@audio1 provides the voice. Write new dialogue for the character in the description.')
     }
     if (workflow.operation === 'motion_transfer') {
-      promptHelp = t('<Video 1> provides the action; <Picture 1> provides the character appearance.') + (workflow.hint ? ' ' + t(workflow.hint) : '')
-      placeholder = t('For instance, have the character in <Picture 1> dance on the beach following the motion in <Video 1>.')
+      promptHelp = t('Use a clip with small movements for @video1 and a similar starting pose in @image1.') + (workflow.hint ? ' ' + t(workflow.hint) : '')
     }
     if (workflow.operation === 'reference_media' && mediaKinds.includes('audio')) {
-      promptHelp = t('Refer to the sound as <Audio 1> in your description.')
+      promptHelp = t('Refer to the sound as @audio1 in your description.')
     }
     if (workflow.operation === 'reference_media' && workflow.hint && mediaKinds.includes('video')) {
       promptHelp += ' ' + t(workflow.hint)
     }
   }
-  if (workflow?.operation === 'storyboard') placeholder = t('For instance, start with a distant street view, gradually zoom in on the character, and cut to a close-up.')
-  function parametersForExample() {
-    if (workflow?.parameters.includes('target')) updateParam('target', 'jacket')
-  }
+  if (workflow?.operation === 'first_last_frame') placeholder = t('Choose two similar poses and describe one small change between them…')
   const library = { notify, maxLength: promptLimit }
   const promptField = workflow && (workflow.prompt_required !== false || workflow.optional_prompt) && (audio ? (
     <div className="field">
@@ -349,12 +345,12 @@ export default function Create(props: Props) {
   ) : <Suspense fallback={<p className="field-help">{t('Opening the editor...')}</p>}>
     <PromptEditor
       library={library}
+      references={promptReferences}
+      canMention={max > 0}
       label={workflow.optional_prompt ? t('Original scene (optional)') : t(promptLabel)}
       placeholder={placeholder}
       help={promptHelp}
-      example={image ? t(imageExample(workflow.series_id, imageScene, inputs.length)) :
-        videoExample(workflow, mediaKinds, t)}
-      onExample={parametersForExample}
+      ideas={ideas}
       value={prompt}
       onChange={setPrompt}
       disabled={!!busy}
@@ -372,7 +368,7 @@ export default function Create(props: Props) {
     editingImage && (editPreview ? `${editPreview.width} × ${editPreview.height}` :
       values.edit_size === 'maximum' ? t('Scale to maximum') : t('Keep original size')),
     workflow?.edit_video && (videoSize ? `${videoSize.width} × ${videoSize.height}` :
-      values.edit_size === 'maximum' ? t('Scale to maximum') : t('Keep original video size')),
+      t('Keep original video size')),
     values.aspect_ratio === 'source' ? t('Follow media') : ratios.find(r => values.aspect_ratio
       ? (r.value ?? r.name) === values.aspect_ratio
       : sizeAvailable && width === r.width && height === r.height)?.name,
@@ -390,7 +386,7 @@ export default function Create(props: Props) {
     return (
       <MediaInputField
         key={slot.role} label={t(slot.label)} kind={slot.kind} roleSlot limit={1}
-        firstNumber={info.kind === 'video' && promptField ? mediaSlots.slice(0, index + 1).filter(s => s.kind === slot.kind).length : undefined}
+        tags={info.kind === 'video' && promptField ? [promptReferences.items[index].label] : undefined}
         optional={index >= workflow!.min_inputs}
         ids={assetId ? [assetId] : []}
         assets={assets}
@@ -418,6 +414,8 @@ export default function Create(props: Props) {
         <Suspense key={workflow.id + key} fallback={<p className="field-help">{t('Opening the editor...')}</p>}>
           <PromptEditor
             library={library}
+            references={promptReferences}
+            canMention={max > 0}
             label={labels[key]}
             placeholder={t('For instance, blurry backgrounds, extra text...')}
             value={String(value)}
@@ -532,8 +530,8 @@ export default function Create(props: Props) {
                 />}
               </SettingsGroup>}
               {!image && !activeMethod && <OperationSelector workflows={options} selected={workflow} choose={chooseModel} />}
-              {freeReferences && workflow && instance && <>
-                <ReferenceMaterials ids={materialIds} assets={assets} onChange={changeMaterials}
+              {freeReferences && workflow && <>
+                <ReferenceMaterials ids={materialIds} references={promptReferences} onChange={changeMaterials}
                   allowedKinds={referenceKinds}
                   description={referenceKinds.length > workflow.input_slots.length && workflow.series_id === 'ltx-2.5'
                     ? t('Add up to four pictures, or pair one picture with a video to follow its movements.')
@@ -570,7 +568,7 @@ export default function Create(props: Props) {
               </label>}
               {max > 0 && editingImage && (
                 <MediaInputField
-                  label={t('Original image')} ids={original ? [original] : []} limit={1} firstNumber={1}
+                  label={t('Original image')} ids={original ? [original] : []} limit={1} tags={[promptReferences.items[0].label]}
                   assets={assets} excludeIds={usedImages} busy={!!busy} uploading={busy === 'original'}
                   onAdd={setOriginal} onRemove={() => setOriginal(undefined)}
                   onUpload={(files) => void addFiles(files, 'original')}
@@ -579,7 +577,7 @@ export default function Create(props: Props) {
               {maxReferences > 0 && (
                 <MediaInputField
                   label={t(imageScene === 'sketch' ? 'Sketch' : imageScene === 'style' ? 'Style reference' : 'Reference image')}
-                  optional={editingImage} ids={references} limit={maxReferences} firstNumber={editingImage ? 2 : 1}
+                  optional={editingImage} ids={references} limit={maxReferences} tags={promptReferences.items.slice(editingImage ? 1 : 0).map(item => item.label)}
                   assets={assets} excludeIds={usedImages} busy={!!busy} uploading={busy === 'references'}
                   onAdd={addReference} onRemove={removeReference}
                   onUpload={(files) => void addFiles(files, 'references')}
@@ -589,7 +587,7 @@ export default function Create(props: Props) {
                 options={[{ id: 'free', name: t('Free description') }, { id: 'shots', name: t('Multiple shots') }]}
                 choose={id => changeShots({ ...shotDraft, enabled: id === 'shots',
                   shots: shotDraft.shots.length ? shotDraft.shots : [newShot(freePrompt), newShot()] })} />}
-              {useShots ? <ShotEditor draft={shotDraft} change={changeShots} /> : promptField}
+              {useShots ? <ShotEditor ideas={ideas} draft={shotDraft} change={changeShots} references={max ? promptReferences : undefined} library={library} disabled={!!busy} /> : promptField}
               {audio && workflow && <AudioContent workflow={workflow} values={values} update={updateParam} />}
               <div className="settings-groups">
                 {workflow && hasOutputSettings && <SettingsGroup title={audio ? t('Sound settings') : image ? t('Image settings') : t('Video settings')}
@@ -665,7 +663,7 @@ export default function Create(props: Props) {
             </div>
           </footer>
         </section>
-        <ResultPanel panelRef={resultPanel} kind={info.kind} params={!previewJob && (editPreview || videoSize) ? { ...previewParams, ...editPreview, ...videoSize } : previewParams} presets={previewWorkflow?.resolution_presets}
+        <ResultPanel create={props.create} panelRef={resultPanel} kind={info.kind} params={!previewJob && (editPreview || videoSize) ? { ...previewParams, ...editPreview, ...videoSize } : previewParams} presets={previewWorkflow?.resolution_presets}
           mode={mode} previewJob={previewJob} submitting={busy === 'submit'}
           requestBody={requestBody}
           tab={resultTab} setTab={setResultTab} openJob={openJob} openJobs={openJobs} />

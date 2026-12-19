@@ -69,5 +69,5 @@ test('repair and ambiguous reference inputs follow the description without anoth
   assert.equal(automaticRecipe(move,[general,move],[...pair,'audio'],'Follow the steps'),general)
   assert.equal(automaticRecipe(move,[{...general,input_slots:[{kind:'image'}]},move],pair,''),move)
   assert.equal(automaticRecipe(sample,[sample,speech],['audio','image'],'in sync'),speech)
-  assert.equal(automaticRecipe(speech,[sample,speech],['audio','image'],'in the voice of <Audio 1>'),sample)
+  assert.equal(automaticRecipe(speech,[sample,speech],['audio','image'],'in the voice of @audio1'),sample)
 })

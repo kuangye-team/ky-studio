@@ -295,6 +295,10 @@ def run_pip(python, source, command, *args, cwd=None):
     # stdout still streams download progress to the workspace.
     if result.stderr:
         sys.stderr.write(result.stderr)
+        if result.returncode and result.stderr.rstrip().endswith(": No module named pip"):
+            raise ValueError(
+                "This environment cannot install packages. Check the ComfyUI installation folder and environment."
+            )
     return result
 
 
@@ -368,6 +372,18 @@ def source_indexes(config, source, channel=""):
         return fastest_first(indexes, config["sample"].format(channel=channel))
     ordered = sorted(sources, key=lambda s: s["id"] != source)
     return [s["url"] + suffix for s in ordered]
+
+
+def reusable_torch(python, supported):
+    version = package_version(python, "torch") or ""
+    release = re.fullmatch(r"(\d+\.\d+)\.\d+(?:\+[a-zA-Z0-9._-]+)?", version)
+    if not release or release[1] not in supported:
+        return None
+    # ComfyUI can install missing companion packages without replacing PyTorch.
+    result = subprocess.run(
+        [python, "-I", "-c", "import torch"], check=False, capture_output=True
+    )
+    return version if result.returncode == 0 else None
 
 
 def install_torch(python, settings):
@@ -559,7 +575,7 @@ def install_studio_dependencies(python, folder, indexes):
         ) from error
 
 
-def install_plugin(target, python, settings, plugin, *, backup_dir=None):
+def install_plugin(target, python, settings, plugin, *, previous=None):
     name = plugin["name"]
     indexes = settings["indexes"]
     required = ["__init__.py", *plugin.get("required_files", [])]
@@ -573,10 +589,10 @@ def install_plugin(target, python, settings, plugin, *, backup_dir=None):
             install_studio_dependencies(python, folder, indexes)
 
         # Only swap the old folder out after download and dependency installation.
-        if backup_dir is not None:
-            backup = backup_plugin(target, backup_dir)
+        if previous is not None:
+            backup = backup_plugin(previous, target.parent.parent / ".studio-plugin-backups")
 
-    if backup_dir is None and os.path.lexists(target):
+    if target != previous and os.path.lexists(target):
         raise ValueError(
             "The plugin directory has been occupied, and please check the same file in the instance."
         )
@@ -589,8 +605,8 @@ def install_plugin(target, python, settings, plugin, *, backup_dir=None):
             prepare,
         )
     except Exception:
-        if backup and backup.exists() and not os.path.lexists(target):
-            backup.rename(target)
+        if backup and backup.exists() and not os.path.lexists(previous):
+            backup.rename(previous)
             backup.parent.rmdir()
         raise
 
@@ -705,9 +721,18 @@ def manage_plugin(request):
     if action in ("install", "enable"):
         if key in packages or any(not inactive for _, inactive in entries):
             return "pending"
-        if action == "install" and entries:
-            return "disabled"
-    if plugin.get("package") and action in ("install", "reinstall"):
+        if entries:
+            if os.path.lexists(target):
+                raise ValueError(
+                    "The plugin directory has been occupied, and please check the same file in the instance."
+                )
+            entries[0][0].rename(target)
+            return "pending"
+        if action == "enable":
+            raise ValueError("Please install this plugin first.")
+    elif action != "reinstall":
+        raise ValueError("Could not find this plugin action.")
+    if plugin.get("package"):
         indexes = package_indexes(settings)
         install_package(
             root, sys.executable, indexes, plugin, reinstall=key in packages
@@ -715,27 +740,16 @@ def manage_plugin(request):
         if entries:
             backup_plugin(entries[0][0], nodes.parent / ".studio-plugin-backups")
         return "pending"
+    # Publish directly to the active node folder. Keep an active checkout's
+    # custom name, but never publish a replacement into a disabled location.
+    previous = None
     if action == "reinstall":
-        target, inactive = entries[0]
-        backup_dir = nodes.parent / ".studio-plugin-backups"
-    elif action in ("install", "enable"):
-        if os.path.lexists(target):
-            raise ValueError(
-                "The plugin directory has been occupied, and please check the same file in the instance."
-            )
-        if action == "enable":
-            if not entries:
-                raise ValueError("Please install this plugin first.")
-            entries[0][0].rename(target)
-            return "pending"
-        target = nodes / ".disabled" / plugin["name"]
-        inactive = True
-        backup_dir = None
-    else:
-        raise ValueError("Could not find this plugin action.")
+        previous, inactive = entries[0]
+        if not inactive:
+            target = previous
     settings["indexes"] = package_indexes(settings)
-    install_plugin(target, sys.executable, settings, plugin, backup_dir=backup_dir)
-    return "disabled" if inactive else "pending"
+    install_plugin(target, sys.executable, settings, plugin, previous=previous)
+    return "pending"
 
 
 def plugin_command(request):
@@ -855,15 +869,14 @@ def run(request):
         if help_text and b"raw" in help_text:
             os.environ["PIP_PROGRESS_BAR"] = "raw"
         step("torch")
-        if subprocess.run(
-            [python, "-I", "-c", "import torch, torchvision, torchaudio"],
-            check=False,
-            capture_output=True,
-        ).returncode:
+        version = reusable_torch(python, settings["torch"]["supported"])
+        if not version:
             install_torch(python, settings)
         step("packages")
         settings["indexes"] = package_indexes(settings)
-        install_pip(python, settings["indexes"], "-r", root / "requirements.txt")
+        # Keep the exact build, including its local label, during dependency resolution.
+        pins = [f"torch=={version}"] if version else []
+        install_pip(python, settings["indexes"], "-r", root / "requirements.txt", *pins)
         step("plugins")
         install_plugins(root, python, settings)
         if settings["pip_sample"]:

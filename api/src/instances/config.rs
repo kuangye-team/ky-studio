@@ -35,6 +35,8 @@ pub(super) struct Plugin {
     #[serde(skip_serializing_if = "Option::is_none")]
     pub registry_id: Option<String>,
     #[serde(skip_serializing)]
+    pub registry_version: Option<String>,
+    #[serde(skip_serializing)]
     pub probe_node: Option<String>,
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     archive_urls: Vec<String>,
@@ -68,6 +70,7 @@ fn ordered_sources<'a>(sources: &'a [Source], id: &str) -> Vec<&'a Source> {
 
 #[derive(Deserialize, Serialize)]
 pub(super) struct Torch {
+    supported: Vec<String>,
     packages: Vec<String>,
     cuda_version: String,
     sample: String,
@@ -174,7 +177,9 @@ mod tests {
             serde_json::from_str(include_str!("../../../shared/comfy.json")).unwrap();
         let mut plugins = config["plugins"].clone();
         for plugin in plugins.as_array_mut().unwrap() {
-            plugin.as_object_mut().unwrap().remove("probe_node");
+            let plugin = plugin.as_object_mut().unwrap();
+            plugin.remove("probe_node");
+            plugin.remove("registry_version");
         }
         assert_eq!(serde_json::to_value(&COMFY.plugins).unwrap(), plugins);
     }

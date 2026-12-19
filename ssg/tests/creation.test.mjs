@@ -112,13 +112,15 @@ test('manual precision changes keep compatible settings and quality changes map 
     { duration: 6.5, aspect_ratio: 'wide', resolution: 'small' })
 })
 
-test('a custom video size survives only when it fits the new editing model', () => {
+test('a custom video size survives model changes when proportions match', () => {
   const values = { edit_size: 'custom', edit_width: 960, edit_height: 540 }
-  const model = workflow(values, { mode: 'v2v', edit_video: { side: 1280 } })
+  const model = workflow(values, { mode: 'v2v', edit_video: { seconds: 14 } })
   const source = { width: 1920, height: 1080 }
   assert.deepEqual(inheritParameters(model, model, values, values, source), values)
-  const limited = { ...model, edit_video: { side: 832, short_side: 480 } }
-  assert.deepEqual(inheritParameters(model, limited, values, values, source), { edit_size: 'maximum' })
+  const next = { ...model, edit_video: { seconds: 5 } }
+  assert.deepEqual(inheritParameters(model, next, values, values, source), values)
+  const portrait = { width: 1080, height: 1920 }
+  assert.equal(inheritParameters(model, next, values, values, portrait).edit_size, 'original')
 })
 
 test('reference images use the selected model’s default scene when switching models or reopening a draft', () => {
@@ -241,7 +243,7 @@ test('video edits bind only the declared slots in order and still require a prom
   const { inputs } = bindInputs(edit, media, [], format, 'en')
   assert.deepEqual(inputs.map(i => i.asset_id), ['v', 'i'])
   const request = jobPayload(edit, ' ', inputs, {})
-  assert.match(validateCreation(edit, request, { media: [] }, format, format).message, /prompt/)
+  assert.match(validateCreation(edit, request, { references: { items: [] } }, format, format).message, /prompt/)
 })
 
 test('sound generation filters speech and effects models and restores the selected operation', () => {
@@ -288,19 +290,19 @@ test('validation catches missing positions and unknown references in both prompt
   const model = workflow({ negative_prompt: '' }, { min_inputs: 1, input_slots: [
     { role: 'first', label: 'First frame' }, { role: 'last', label: 'Last frame' },
   ] })
-  const context = { media: [{ kind: 'image' }] }
+  const context = { references: { items: [{ label: '@image1', asset: { kind: 'image' } }] } }
   const check = (role, prompt, negative) => validateCreation(model,
     jobPayload(model, prompt, [{ role, asset_id: 'a' }], { negative_prompt: negative }), context, format, format)
   assert.match(check('last', 'A tree', '').message, /First frame/)
-  assert.match(check('first', '<Picture 2>', '').message, /Picture 2/)
-  assert.match(check('first', '<Picture 1>', '<Picture 3>').message, /Picture 3/)
-  assert.equal(check('first', '<Picture 1>', ''), undefined)
+  assert.match(check('first', '@image2', '').message, /@image2/)
+  assert.match(check('first', '@image1', '@image3').message, /@image3/)
+  assert.equal(check('first', '@image1', ''), undefined)
 })
 
 test('editing checks the selected frame against both the source and requested duration', () => {
   const model = workflow({ duration: 3, frame_time: 1 }, { mode: 'v2v', edit_video: { seconds: 10 } })
   const check = (frame_time, seconds) => validateCreation(model,
-    jobPayload(model, 'Edit', [], { duration: 3, frame_time }), { media: [], videoSource: { seconds } }, format, format)
+    jobPayload(model, 'Edit', [], { duration: 3, frame_time }), { references: { items: [] }, videoSource: { seconds } }, format, format)
   assert.match(check(2, 2).message, /Choose a frame/)
   assert.match(check(3, 4).message, /Choose a frame/)
   assert.equal(check(1.5, 2), undefined)
@@ -320,7 +322,7 @@ test('schema rules agree across restoration, form controls and submission', () =
       const values = { [key]: value }
       assert.equal(accepts(rule, value), allowed)
       assert.deepEqual(settingsFor(model, [], { workflowId: model.id, values }), allowed ? values : {})
-      const issue = validateCreation(model, jobPayload(model, 'Test', [], values), { media: [] }, format, format)
+      const issue = validateCreation(model, jobPayload(model, 'Test', [], values), { references: { items: [] } }, format, format)
       assert.equal(!issue, allowed, key + '=' + value)
     }
   }
@@ -348,9 +350,9 @@ test('Qwen3-TTS CustomVoice switches sizes without sending unsupported instructi
   const request = jobPayload(small, 'Hello.', [], activeValues(small, draft))
   assert.deepEqual(request.params, { speaker: 'Ryan' })
   assert.deepEqual(fileOverrides(small, { [voice.id]: '0.6b' }), { [voice.id]: '0.6b' })
-  assert.equal(validateCreation(small, request, { media: [] }, format, format), undefined)
+  assert.equal(validateCreation(small, request, { references: { items: [] } }, format, format), undefined)
   request.params.speaker = 'Unavailable'
-  assert.equal(validateCreation(small, request, { media: [] }, format, format).group, 'output')
+  assert.equal(validateCreation(small, request, { references: { items: [] } }, format, format).group, 'output')
 
   const full = selectVoiceVersion(template)
   assert.equal(full.model_parameters, '1.7B')

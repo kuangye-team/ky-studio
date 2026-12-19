@@ -222,16 +222,20 @@ impl Engine {
             )
         } else if managed {
             ("starting", "The engine is starting.")
-        } else if self.profile.ssh.is_some() && self.transport.bridge.lock().await.is_none() {
+        } else if self.profile.ssh.is_some() {
             (
                 "error",
-                "SSH connection failed. Check the address, username, and sign-in settings.",
+                if self.transport.bridge.lock().await.is_none() {
+                    "SSH connection failed. Check the address, username, and sign-in settings."
+                } else {
+                    "Signed in to the server, but could not reach ComfyUI. Check the service address and whether ComfyUI is running."
+                },
             )
         } else if let Some(reason) = last_error.as_deref() {
             ("error", reason)
         } else {
             (
-                "stopped",
+                if local { "stopped" } else { "error" },
                 if installed {
                     "Start the engine to begin creating."
                 } else {

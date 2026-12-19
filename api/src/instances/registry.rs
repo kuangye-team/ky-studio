@@ -163,18 +163,17 @@ pub(super) async fn store(
             ));
         }
     }
-    let detected = if p.kind == "remote" {
+    let detected = {
         let e = discovery::preview(&s, p.clone(), edit.as_deref()).await?;
         let info = e.studio_info().await;
-        if p.directory.is_empty()
+        if p.kind == "remote"
+            && p.directory.is_empty()
             && let Some(stats) = e.stats().await
             && let Some(directory) = discovery::directory(&e, &info, &stats).await
         {
             p.directory = directory;
         }
         engine::Engine::scene(&s, &info)
-    } else {
-        None
     };
     let id = edit.clone().unwrap_or_else(crate::data::id);
     let live = s.instances.get(&id);
@@ -212,7 +211,7 @@ pub(super) async fn store(
         let old = row(&tx, Some(&id))?;
         let ssh_same = serde_json::to_value(&p.ssh)? == serde_json::to_value(&old.profile.ssh)?;
         let same_target = ssh_same && p.url == old.profile.url && p.kind == old.profile.kind;
-        if same_target && p.kind == "remote" {
+        if same_target {
             p.scene = old.profile.scene;
         }
         let same =

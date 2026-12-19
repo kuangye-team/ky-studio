@@ -1,0 +1,14 @@
+{
+  "video": {
+    "en": "Use only the composition of @video1. Keep the camera still.",
+    "zh-CN": "只参考 @video1 的构图，镜头保持平稳。"
+  },
+  "ambience": {
+    "en": "Use only the ambience from @audio1.",
+    "zh-CN": "只取 @audio1 中的环境声。"
+  },
+  "audio": {
+    "en": "Use @audio1 as the backing track.",
+    "zh-CN": "用 @audio1 作配乐。"
+  }
+}

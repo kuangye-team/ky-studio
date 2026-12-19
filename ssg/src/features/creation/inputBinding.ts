@@ -1,7 +1,8 @@
-import type { Asset } from '../assets/types'
+import type { Asset, Kind } from '../assets/types'
 import type { AssetInput } from '../jobs/types'
 import type { InputSlot, Mode, Workflow } from './types'
 import type { Translate } from '../../shared/i18n'
+import { kindForRole } from './references/mentions'
 import { bindReferences } from './video/references'
 
 export type MediaSelection = {
@@ -9,6 +10,7 @@ export type MediaSelection = {
   references: string[]
   slotIds: Record<string, string | undefined>
   materialIds: string[]
+  materialKinds: Record<string, Kind>
 }
 
 export function initialMedia(mode: Mode, inputs: AssetInput[] = [], materialIds?: string[]): MediaSelection {
@@ -16,6 +18,7 @@ export function initialMedia(mode: Mode, inputs: AssetInput[] = [], materialIds?
     original: mode === 'i2i' ? inputs.find(i => i.role === 'source_image')?.asset_id : undefined,
     references: inputs.filter(i => i.role === 'reference_image').map(i => i.asset_id),
     slotIds: Object.fromEntries(inputs.map(i => [i.role, i.asset_id])),
+    materialKinds: Object.fromEntries(inputs.map(input => [input.asset_id, kindForRole(input.role)])),
     materialIds: mode === 'r2v' ? materialIds ?? inputs.map(i => i.asset_id) : [],
   }
 }

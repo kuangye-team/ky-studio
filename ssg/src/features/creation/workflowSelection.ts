@@ -3,8 +3,26 @@ import type { Asset } from '../assets/types'
 import type { Mode, Workflow, WorkflowMenu, WorkflowOption } from './types'
 import { automaticRecipe, methodWorkflows, modelOptions } from './modelSelection'
 import type { Settings } from './parameterPolicy'
+import type { Draft } from './useCreation'
 
-type ModelPreference = { workflow_id?: string; operation?: string; params?: Workflow['defaults'] }
+type ModelPreference = Pick<Draft, 'workflow_id' | 'operation' | 'params' | 'inputs'>
+type MethodDrafts = Record<string, Pick<Draft, 'prompt' | 'workflow_id' | 'params'>>
+
+// Opening a result can change the edit method without going through the method picker.
+export function initialPrompts(draft: Draft | undefined, saved: ModelPreference, prompt: string, methods: MethodDrafts): {
+  prompt: string
+  methods: MethodDrafts
+} {
+  if (draft?.inputs?.length && draft.prompt === undefined && !draft.workflow_id) {
+    const image = draft.mode === 'i2i'
+    const from = image ? String(saved.params?.image_scene ?? 'edit') : saved.operation
+    const to = image ? 'edit' : draft.operation
+    if ((image || draft.mode === 'v2v') && from && to && from !== to) {
+      return { prompt: methods[to]?.prompt ?? '', methods: { ...methods, [from]: { prompt } } }
+    }
+  }
+  return { prompt: draft?.prompt ?? prompt, methods }
+}
 
 // Keep the full template and draft intact when a voice package hides a control.
 export function selectVoiceVersion(workflow: Workflow, version?: string): Workflow {
@@ -21,14 +39,21 @@ export function selectVoiceVersion(workflow: Workflow, version?: string): Workfl
   }
 }
 
-export function initialSelection(draft: ModelPreference | undefined, remembered: ModelPreference) {
+export function initialSelection(draft: ModelPreference | undefined, remembered: ModelPreference): {
+  selected?: string
+  settings: Settings
+  initialRole?: string
+} {
   const useRemembered = !draft?.operation || draft.operation === remembered.operation
   const selected = draft?.workflow_id ?? (useRemembered ? remembered.workflow_id : undefined)
   const settings: Settings = {
     workflowId: selected,
     values: draft?.params ?? (selected === remembered.workflow_id ? remembered.params : undefined) ?? {},
   }
-  return { selected, settings }
+  // A carried file may need a different slot than the last model for this same operation.
+  const initialRole = !draft?.workflow_id ? draft?.inputs?.[0]?.role : undefined
+  if (initialRole === 'source_image') settings.values = { ...settings.values, image_scene: 'edit' }
+  return { selected, settings, initialRole }
 }
 
 type SelectionContext = {
@@ -36,6 +61,7 @@ type SelectionContext = {
   selected?: string
   settings?: Settings
   intent?: string
+  initialRole?: string
   materials: Asset[]
   prompt: string
 }
@@ -54,8 +80,10 @@ export function selectWorkflow(workflows: WorkflowOption[], context: SelectionCo
   const { mode, selected, intent, materials, prompt } = context
   const operations = creationOperations[mode]
   const options = workflows.filter(w => w.mode === mode && (!operations || operations.includes(w.operation)))
-  const picked = options.find(w => w.id === selected)
-    ?? (intent ? defaultWorkflow(options, intent) : undefined)
+  const matches = mode === 'v2v' && context.initialRole
+    ? options.filter(w => w.input_slots.some(slot => slot.role === context.initialRole)) : options
+  const picked = matches.find(w => w.id === selected)
+    ?? (intent ? defaultWorkflow(matches, intent) : undefined)
     ?? defaultWorkflow(options, operations?.[0] ?? 'edit_video')
     ?? defaultWorkflow(options)
   const variants = modelOptions(options, picked).version

@@ -25,30 +25,3 @@ test('expansion uses only selected sides and includes them in the limit', () => 
   assert.ok(width * height <= 1024 ** 2)
   assert.ok(width > 1100)
 })
-
-test('image workflows have localized examples for their scenes', async () => {
-  const { readFile } = await import('node:fs/promises')
-  const read = path => readFile(new URL(path, import.meta.url), 'utf8')
-  const labels = {
-    ...JSON.parse(await read('../src/locales/metadata.zh-CN.json')),
-    ...JSON.parse(await read('../src/locales/zh-CN.json')),
-  }
-  const catalog = JSON.parse(await read('../../shared/business/image_scenes.json'))
-  for (const mode of ['t2i', 'r2i', 'i2i']) {
-    const workflows = JSON.parse(await read('../../shared/business/workflows/' + mode + '.json'))
-    for (const [id, workflow] of Object.entries(workflows)) {
-      const profile = catalog.profiles[workflow.series]
-      const scenes = mode === 't2i' ? ['text'] : catalog.groups[profile[mode]]
-      for (const name of scenes) {
-        const scene = catalog.scenes[name]
-        assert.ok(labels[scene.name], name)
-        const example = profile.examples?.[name] ?? scene.example
-        assert.ok(labels[example], name)
-        if (scene.pair_example) {
-          assert.ok(workflow.inputs.length >= 2, id)
-          assert.ok(labels[scene.pair_example])
-        }
-      }
-    }
-  }
-})

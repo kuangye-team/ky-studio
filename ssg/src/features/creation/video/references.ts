@@ -1,16 +1,9 @@
-import references from '../../../../../shared/business/locales/references.json'
 import { kinds, type Asset, type Kind } from '../../assets/types'
 import type { AssetInput } from '../../jobs/types'
 import type { Workflow } from '../types'
 import type { Translate } from '../../../shared/i18n'
 
-function byKind(assets: Asset[], kind: Kind) {
-  return assets.filter((asset) => asset.kind === kind)
-}
-
 const mediaNames = { image: 'Images', video: 'Videos', audio: 'Audio clips' }
-const mention = new RegExp(references.mentionPattern, 'gi')
-const mentionKinds: Record<string, Kind> = references.labels as Record<string, Kind>
 
 export function referenceRequirements(workflow: Workflow, t: Translate, locale: string) {
   const limits = workflow.reference_limits
@@ -68,15 +61,4 @@ export function bindReferences(workflow: Workflow, assets: Asset[], t: Translate
   }
   if (assets.length < workflow.min_inputs) return { inputs, issue: t('Add at least one reference file.') }
   return { inputs }
-}
-
-export function referencePromptError(text: string, assets: Asset[], t: Translate, tagsOnly = false) {
-  for (const [label, native, , nativeNumber, alias, , number] of text.matchAll(mention)) {
-    if (tagsOnly && !native) continue
-    const kind = mentionKinds[(native || alias).toLowerCase()]
-    if (!byKind(assets, kind)[Number(nativeNumber || number) - 1]) {
-      return t('No media file matches “{{label}}” in your prompt. Check the number.', { label })
-    }
-  }
-  return ''
 }

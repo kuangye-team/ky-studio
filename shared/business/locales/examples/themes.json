@@ -1,0 +1,70 @@
+{
+  "stories": {
+    "soda": {
+      "noDialogue": true,
+      "title": {
+        "en": "Cherry soda",
+        "zh-CN": "樱桃汽水"
+      },
+      "levels": {
+        "Starter": "soda",
+        "More detail": "soda_detail",
+        "Cinematic": "soda_cinema"
+      },
+      "animate": {
+        "en": "Try Image to Video to have her lift the glass and take one small sip.",
+        "zh-CN": "出图后选「图生视频」，让她端起樱桃汽水，浅浅喝一口。"
+      },
+      "mix": {
+        "en": "Choose Qwen in Image from References. Add this portrait, then Sea train, to catch the train in the curve of the glass.",
+        "zh-CN": "「参考生图」选 Qwen。先放这张，再加一张「海上列车」，让列车映在汽水杯的弧面上。"
+      },
+      "editVideo": {
+        "en": "Try Video Editing to bring the sunset into her glass.",
+        "zh-CN": "生成后选「视频编辑」，把海边的晚霞映进杯子里。"
+      },
+      "edit": {
+        "en": "In Image Editing, move one drop a little lower on the glass. Use both images for a short clip.",
+        "zh-CN": "用「图像编辑」把杯壁上的水珠往下挪一点，再把两张图连成视频。"
+      }
+    },
+    "train": {
+      "noDialogue": true,
+      "title": {
+        "en": "Sea train",
+        "zh-CN": "海上列车"
+      },
+      "levels": {
+        "Starter": "train",
+        "More detail": "train_detail",
+        "Cinematic": "train_cinema"
+      },
+      "animate": {
+        "en": "Try Image to Video to let the train glide left with its reflection.",
+        "zh-CN": "出图后选「图生视频」，让列车带着倒影缓缓向左驶去。"
+      },
+      "mix": {
+        "en": "Choose Qwen in Image from References. Add this scene, then Cherry soda, to put her drink on the train windowsill.",
+        "zh-CN": "「参考生图」选 Qwen。先放这张，再加一张「樱桃汽水」，把那杯汽水放到车窗台上。"
+      },
+      "editVideo": {
+        "en": "Try Video Editing to give the train windows a warm glow.",
+        "zh-CN": "生成后选「视频编辑」，给车窗添一层暖黄灯光。"
+      },
+      "edit": {
+        "en": "In Image Editing, move the train and its reflection one window width to the left. Use both images for a short clip.",
+        "zh-CN": "用「图像编辑」把列车和倒影向左挪一扇车窗的宽度，再把两张图连成视频。"
+      }
+    }
+  },
+  "tips": {
+    "animatePair": {
+      "en": "After the edit, send both images to Image to Video together.",
+      "zh-CN": "改好后，可以把原图和新图一起带到「图生视频」。"
+    },
+    "movement": {
+      "en": "For motion transfer, choose a clip with a similar pose and a gentle movement, like quiet breathing.",
+      "zh-CN": "试试动作迁移，选一段姿势相近、只有轻微呼吸起伏的视频。"
+    }
+  }
+}

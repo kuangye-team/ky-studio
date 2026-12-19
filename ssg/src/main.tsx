@@ -18,6 +18,7 @@ import './features/models/workflow-files.css'
 import './app/workspace.css'
 import './shared/styles/themes.css'
 import './shared/styles/storybook.css'
+import './shared/styles/journal.css'
 import './shared/styles/space.css'
 import './app/desktop.css'
 

@@ -59,36 +59,38 @@ fn generation_sizes_reach_every_graph_and_respect_alignment() {
     }
 }
 
-#[test]
-fn scenes_bind_examples_and_reject_unavailable_modes() {
+fn check_examples(t: &Template, count: usize, examples: &Value, params: &Value) {
     let c = catalog();
-    let config: Value =
-        serde_json::from_str(include_str!("../../shared/business/image_scenes.json")).unwrap();
-    for t in &c.templates {
-        let w = &t.catalog;
-        if w["kind"] != "image" || w["mode"] == "t2i" || w["spec_id"] != w["default_spec"] {
-            continue;
-        }
-        let edit = w["mode"] == "i2i";
-        if edit {
-            assert!(bind(t, 2, "Change", json!({"image_scene":"pose"})).is_err());
-        }
-        for scene in w["choices"]["image_scene"].as_array().unwrap() {
-            let scene = scene.as_str().unwrap();
-            let spec = &config["scenes"][scene];
-            let mut params = json!({"image_scene":scene});
-            if edit {
-                assert_eq!(w["defaults"]["edit_size"], "original");
-                params["edit_size"] = "maximum".into();
+    let examples = examples.as_object().unwrap();
+    assert!(!examples.is_empty());
+    for (theme, example) in examples {
+        for lang in ["en", "zh-CN"] {
+            let case = format!("{} {params} {theme} {lang}", t.catalog["id"]);
+            let prompt = example[lang].as_str().expect(&case);
+            assert!(!prompt.trim().is_empty(), "{case}");
+            if count == 2 {
+                assert!(
+                    prompt.contains("@image1") && prompt.contains("@image2"),
+                    "{case}"
+                );
             }
-            let g = bind(t, 1, spec["example"].as_str().unwrap(), params).unwrap();
+            let g =
+                bind(t, count, prompt, params.clone()).unwrap_or_else(|e| panic!("{case}: {e}"));
             assert_eq!(
                 check_prompt(&g, &c.signatures, &c.model_inputs),
                 Vec::<String>::new(),
-                "{} {scene}",
-                w["id"]
+                "{case}"
             );
-            if edit {
+            if count == 0 {
+                // Disabling an optional prompt enhancer can move the prompt to another node.
+                let mut inputs = g
+                    .as_object()
+                    .unwrap()
+                    .values()
+                    .flat_map(|node| node["inputs"].as_object().unwrap().values());
+                assert!(inputs.any(|v| v == prompt), "{case}");
+            }
+            if t.catalog["mode"] == "i2i" {
                 assert_eq!(
                     g["edit_output"]["inputs"]["width"],
                     json!(["output_size", 0])
@@ -104,12 +106,55 @@ fn scenes_bind_examples_and_reject_unavailable_modes() {
                         .starts_with("min(1,")
                 );
             }
-            if scene == "outpaint" {
+            if params["image_scene"] == "outpaint" {
                 assert_eq!(g["expanded"]["inputs"]["left"], json!(["margin_0", 1]));
                 assert_eq!(g["expanded"]["inputs"]["top"], 0);
                 assert_eq!(g["blend"]["inputs"]["mask"], json!(["expanded", 1]));
             } else {
                 assert!(g.get("expanded").is_none());
+            }
+        }
+    }
+}
+
+#[test]
+fn scenes_bind_examples_and_reject_unavailable_modes() {
+    let c = catalog();
+    let [images, references, scenes] = [
+        include_str!("../../shared/business/locales/examples/image.json"),
+        include_str!("../../shared/business/locales/examples/reference.json"),
+        include_str!("../../shared/business/locales/examples/image-scenes.json"),
+    ]
+    .map(|source| serde_json::from_str::<Value>(source).unwrap());
+    for t in &c.templates {
+        let w = &t.catalog;
+        if w["kind"] != "image" || w["spec_id"] != w["default_spec"] {
+            continue;
+        }
+        let series = w["series_id"].as_str().unwrap();
+        if w["mode"] == "t2i" {
+            check_examples(t, 0, &images[series], &json!({}));
+            continue;
+        }
+        let edit = w["mode"] == "i2i";
+        if edit {
+            assert_eq!(w["defaults"]["edit_size"], "original");
+            assert!(bind(t, 2, "Change", json!({"image_scene":"pose"})).is_err());
+        }
+        for scene in w["choices"]["image_scene"].as_array().unwrap() {
+            let scene = scene.as_str().unwrap();
+            let examples = match scene {
+                "reference" => &references[references[series].as_str().unwrap_or(series)],
+                "sketch" if series == "z-image" => &scenes["edges"],
+                _ => &scenes[scene],
+            };
+            let mut params = json!({"image_scene":scene});
+            if edit {
+                params["edit_size"] = "maximum".into();
+            }
+            check_examples(t, 1, examples, &params);
+            if let Some(pair) = scenes.get(format!("{scene}_pair")) {
+                check_examples(t, 2, pair, &params);
             }
         }
         assert!(bind(t, 1, "Change", json!({"image_scene":"unknown"})).is_err());
@@ -137,7 +182,7 @@ fn picture_tags_normalize_in_positive_and_negative_prompts_with_scene_guidance()
         ("r2i/krea-2-turbo", "Picture 1", "Picture 2"),
     ] {
         let t = c.template(id).unwrap();
-        let g = bind(t, 2, "<Picture1> <picture2> <IMAGE 1>", json!({})).unwrap();
+        let g = bind(t, 2, "@image1 @image2 @image1", json!({})).unwrap();
         assert!(g.to_string().contains(&format!("{first} {second} {first}")));
         if t.catalog["mode"] == "i2i" {
             assert!(
@@ -147,7 +192,7 @@ fn picture_tags_normalize_in_positive_and_negative_prompts_with_scene_guidance()
                     .starts_with("min(1,")
             );
         }
-        for invalid in ["<picture0>", "<Picture 3>", "<Audio1>", "<video 1>"] {
+        for invalid in ["@image0", "@image3", "@audio1", "@video1"] {
             assert!(bind(t, 2, invalid, json!({})).is_err());
         }
     }
@@ -155,20 +200,20 @@ fn picture_tags_normalize_in_positive_and_negative_prompts_with_scene_guidance()
     let g = bind(
         q,
         2,
-        "Use the jacket from <Picture 2>",
-        json!({"negative_prompt":"avoid <Picture2>", "image_scene":"outfit"}),
+        "Use the jacket from @image2",
+        json!({"negative_prompt":"avoid @image2", "image_scene":"outfit"}),
     )
     .unwrap();
     assert_eq!(g["452"]["inputs"]["negative_prompt"], "avoid <image2>");
     let prompt = g["452"]["inputs"]["prompt"].as_str().unwrap();
     assert!(prompt.starts_with("Change only the clothing."));
     assert!(prompt.ends_with("\nUse the jacket from <image2>"));
-    assert!(bind(q, 1, "Edit", json!({"negative_prompt":"<Picture 2>"})).is_err());
+    assert!(bind(q, 1, "Edit", json!({"negative_prompt":"@image2"})).is_err());
     assert!(
         bind(
             c.template("t2i/qwen-image-2.1").unwrap(),
             0,
-            "<picture1>",
+            "@image1",
             json!({})
         )
         .is_err()

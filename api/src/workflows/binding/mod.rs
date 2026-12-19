@@ -7,7 +7,7 @@ use crate::{
     data::*,
     error::{Error, Result},
 };
-pub(super) use references::reference_prompt;
+pub(super) use references::{reference_prompt, without_video_mentions};
 
 fn model_path<'a>(paths: &'a Paths, file: &str) -> Result<&'a str> {
     paths
@@ -98,14 +98,7 @@ fn bind_media(
 
     let mut prune = graph::Prune::default();
     let (prefix, counts) = inputs::bind(&mut g, spec, names, v, &mut prune)?;
-    let normalize = |text: &str| {
-        reference_prompt(
-            text,
-            &counts,
-            json_str(&t.catalog["series_id"]),
-            json_str(&t.catalog["mode"]),
-        )
-    };
+    let normalize = |text: &str| reference_prompt(text, &counts, json_str(&t.catalog["series_id"]));
     let prompt = if t.catalog["kind"] == "video" {
         let normalized = normalize(prompt)?;
         if let Some(binding) = spec["erase_target"].as_array() {

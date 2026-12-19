@@ -1,0 +1,110 @@
+{
+  "soda": {
+    "opening": {
+      "en": "Bright color film portrait in a seaside soda shop. A 24-year-old East Asian woman faces the camera squarely, sweet influencer features, fair skin, ivory slip dress and red hair bow. Cherry soda rests on the wooden counter. She slowly lifts the glass upright in one hand.",
+      "zh-CN": "海边汽水店，明亮胶片人像。24岁东亚女子的脸和双肩正对镜头，清甜的网红脸，白皙的皮肤，象牙白吊带裙，小红蝴蝶结。木吧台上放着一杯樱桃汽水。她一手轻握杯身，缓缓端起，杯身保持竖直。"
+    },
+    "frame": {
+      "en": "Start from @image1. Keep her face, clothing and framing. She slowly lifts the glass upright in one hand.",
+      "zh-CN": "从 @image1 开始，保留她的长相、衣服和构图。她一手轻握杯身，缓缓端起，杯身保持竖直。"
+    },
+    "next": {
+      "en": "Closer in, she takes one small sip through the straw.",
+      "zh-CN": "切近，她用吸管浅浅喝一口。"
+    },
+    "sound": {
+      "en": "Distant surf continues across the cut.",
+      "zh-CN": "轻柔的潮声贯穿两镜。"
+    }
+  },
+  "train": {
+    "opening": {
+      "en": "Fixed side view in Hayao Miyazaki’s style. At sunset a red and cream two-car train glides slowly left with its reflection on the sea. Inside the train, a young woman in a straw hat sits by the first window, looking out at the sea.",
+      "zh-CN": "宫崎骏画风，固定侧面全景。夕阳下红黄相间的两节电车带着海中倒影缓缓向左行驶。戴草帽的少女坐在车厢内的第一扇车窗旁，静静望着窗外的海面。"
+    },
+    "frame": {
+      "en": "Keep the view and passenger pose in @image1. The train glides slowly left with its reflection. Keep her original gaze.",
+      "zh-CN": "保持 @image1 的取景和乘客坐姿。列车带着倒影缓缓向左滑行。保持原来的视线方向。"
+    },
+    "next": {
+      "en": "Close on the reflected windows, still gliding left at the same pace.",
+      "zh-CN": "切到水中窗影的近景，继续按原速向左移动。"
+    },
+    "sound": {
+      "en": "Soft wheels continue across the cut.",
+      "zh-CN": "车轮轻响贯穿两镜。"
+    }
+  },
+  "soda_detail": {
+    "opening": {
+      "en": "Bright 35mm color film inside a seaside soda shop. At eye level a 24-year-old East Asian woman faces the lens from the start, shoulders square. Fair skin, sweet refined influencer look, ivory slip dress, tiny red bow clip by her ear. Light from behind the camera fills both cheeks. Colored syrup bottles frame blue sea and clouds. Cherry soda rests on the wooden counter. She slowly lifts the glass upright in one hand.",
+      "zh-CN": "海边汽水店内，35毫米彩色胶片，明亮的平视正面半身像。24岁东亚女子的脸和双肩从开场起就正对镜头。甜美的网红脸，白皙的皮肤，穿象牙白吊带裙，耳侧小红蝴蝶结发夹。相机后方的光均匀照亮两颊。彩色糖浆瓶衬着窗外的蓝海白云。木吧台上放着一杯樱桃汽水。她一手轻握杯身，缓缓端起，杯身保持竖直。"
+    },
+    "frame": {
+      "en": "Hold the camera steady on the front-facing portrait in @image1. Keep her features, hair, outfit and the original daylight. She slowly lifts the glass upright in one hand.",
+      "zh-CN": "沿用 @image1 的正面人像，机位固定。保留她的五官、发型、衣服和原来的日光。她一手轻握杯身，缓缓端起，杯身保持竖直。"
+    },
+    "next": {
+      "en": "Cut closer as the straw reaches her lips. She takes one small sip and holds the glass there.",
+      "zh-CN": "吸管靠近唇边时切近。她轻抿一口，杯子停在原处。"
+    },
+    "sound": {
+      "en": "Distant surf continues across the cut.",
+      "zh-CN": "轻柔的潮声贯穿两镜。"
+    }
+  },
+  "train_detail": {
+    "opening": {
+      "en": "One wide shot in Hayao Miyazaki’s hand-drawn style. A red and cream two-car train faces left in full profile above its reflection on a sunset sea. A young woman in a blue dress and straw hat sits inside the train by the first window. She gazes out at the light on the sea. Both cars glide slowly left past a distant island.",
+      "zh-CN": "宫崎骏手绘画风，固定远景。晚霞下，红黄相间的两节电车的完整侧影与海中倒影相接。戴草帽的蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。远处是小岛，列车缓缓左行。"
+    },
+    "frame": {
+      "en": "Hold the camera angle and evening colors of @image1. The train and its reflection glide left at a slow, even pace. The passenger stays in the same pose and outfit. Keep her original gaze.",
+      "zh-CN": "保持 @image1 的视角和暮色。列车和水中倒影一起向左匀速缓行。乘客的坐姿与衣着保持不变。保持原来的视线方向。"
+    },
+    "next": {
+      "en": "Closer on the water below the first car. The golden window reflections continue left at the same speed. The train moves one window width in total.",
+      "zh-CN": "切近第一节车厢下方的海面，金色窗影继续按原速向左滑行。两镜合计移过一扇车窗的宽度。"
+    },
+    "sound": {
+      "en": "Gentle wheels and quiet water carry across both shots.",
+      "zh-CN": "车轮轻响和细碎水声贯穿两镜。"
+    }
+  },
+  "soda_cinema": {
+    "opening": {
+      "en": "A fixed eye-level portrait inside a seaside soda shop on bright 35mm color film. A 24-year-old East Asian woman faces the lens, shoulders square. Daylight from behind the camera fills both cheeks, with soft shadows beneath her hair. Fair skin, sweet refined influencer look, ivory slip dress, tiny red bow clip by her ear. Blue sea behind the bottles. Cherry soda on the wooden counter. She slowly lifts the glass upright in one hand.",
+      "zh-CN": "海边汽水店，明亮的35毫米彩色胶片，平视固定半身像。24岁东亚女子正面入画，脸和双肩始终正对镜头。相机后方的日光均匀照亮两颊，发丝下留着柔和浅影。甜美的网红脸，白皙的皮肤，象牙白吊带裙，耳侧一枚小红蝴蝶结发夹。蓝海映衬着木吧台上的樱桃汽水。她一手轻握杯身，缓缓端起，杯身保持竖直。"
+    },
+    "frame": {
+      "en": "Keep the framing, color and soft daylight of @image1. Her shoulders stay square to the lens, her gaze relaxed. Preserve her face, hair and clothing. She slowly lifts the glass upright in one hand.",
+      "zh-CN": "固定机位，保留 @image1 正面人像的构图、色彩和柔和的日光。她双肩正对镜头，目光放松，五官、发型和衣着如初。她一手轻握杯身，缓缓端起，杯身保持竖直。"
+    },
+    "next": {
+      "en": "Closer on the same hand. She takes one small sip through the straw and pauses against the soft blue bay.",
+      "zh-CN": "顺着端杯的动作切近，蓝海虚化。她含住吸管轻抿一口，杯子停在唇边。"
+    },
+    "sound": {
+      "en": "Distant surf continues across the cut.",
+      "zh-CN": "轻柔的潮声贯穿两镜。"
+    }
+  },
+  "train_cinema": {
+    "opening": {
+      "en": "Fixed wide shot at sea level in Hayao Miyazaki’s style. Both cars of a red and cream train are already in profile beneath peach clouds. Inside the first car, a young woman in a blue dress sits by the first window, shoulders relaxed, gazing out at the golden sea. A red ribbon circles her straw hat. The train glides slowly left with its reflection toward a distant island cottage.",
+      "zh-CN": "宫崎骏手绘动画风格，贴近海面的固定远景。桃色积云下，红黄相间的两节电车开场已从侧面完整入画。蓝裙少女坐在车厢内的第一扇车窗旁，双肩放松，静静望着窗外洒满金色余晖的海面。草帽上系着红缎带。列车带着海中倒影朝左前方岛上的白屋缓缓滑行。"
+    },
+    "frame": {
+      "en": "Open on the exact framing, color and light of @image1. The train glides left at a slow, steady pace, the windows lined up above their reflections. Preserve the passenger’s features, hat, clothing and seated pose. The horizon stays level. Keep her original gaze.",
+      "zh-CN": "从 @image1 的原构图、色彩和光线开始。列车缓缓向左匀速滑行，窗格与下方倒影一一对齐。乘客的长相、草帽、衣着与坐姿不变，海平线保持水平。保持原来的视线方向。"
+    },
+    "next": {
+      "en": "Cut closer to the reflection of that first window. Its amber edges continue left through fine blue lines at the same pace. The train covers one window width across both shots.",
+      "zh-CN": "切近第一扇车窗的倒影，琥珀色窗边穿过细蓝水纹，继续按原速左移。两镜合计只行进一扇车窗的宽度。"
+    },
+    "sound": {
+      "en": "Soft wheels and faint water continue across the cut.",
+      "zh-CN": "低低的车轮声与细微水声连贯不断。"
+    }
+  }
+}

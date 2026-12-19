@@ -1,0 +1,650 @@
+{
+  "last_frame": {
+    "soda": {
+      "en": "Keep the front-facing pose still. One droplet below the rim of the cherry soda glass on the counter slides slowly into place as in @image1.",
+      "zh-CN": "保持正面坐姿，樱桃汽水放在木吧台上。杯沿下的一滴水缓缓滑到 @image1 的位置。"
+    },
+    "train": {
+      "en": "The train and its reflection glide left into the position in @image1. Keep the camera fixed.",
+      "zh-CN": "列车带着倒影缓缓向左行驶，最后到达 @image1 中的位置。镜头固定。"
+    },
+    "soda_detail": {
+      "en": "Keep her front-facing pose and the soda glass on the wooden counter exactly as in @image1. In the soft light from the window, a single droplet just below the rim slowly slides down the glass by its own width into its final position. Soft, continuous surf.",
+      "zh-CN": "沿用 @image1 的正面人像构图，樱桃汽水仍在木吧台原位。敞窗透进柔光，只有杯沿下的一滴水缓缓滑到图中的位置，距离恰好是它自身的宽度。背景是轻柔连绵的潮声。"
+    },
+    "train_detail": {
+      "en": "Begin one window width to the right of the train’s final position in @image1. Glide left slowly, reflection directly beneath the cars. Hold the sunset and passenger’s pose steady.",
+      "zh-CN": "开场时列车比 @image1 的最终位置靠右一扇车窗的宽度。列车缓缓向左行驶，倒影紧随车身。保持晚霞和乘客的姿势不变。"
+    },
+    "soda_cinema": {
+      "en": "A bright film portrait at a seaside soda shop. Keep the woman’s face, front-facing pose, chestnut hair, red bow clip and ivory slip dress as in @image1. Soft frontal fill reveals both cheeks clearly. Sunlit details in the blue sea remain visible outside. On the wooden counter by the open window, a glass of ruby-red cherry soda stands out against the vivid water. Only one droplet beneath the rim slides down the glass by its own width into place. Keep the camera fixed.",
+      "zh-CN": "海边汽水店的胶片人像，明亮适中。沿用 @image1 里女子的面容、正面姿势、栗棕长发、红蝴蝶结发夹和象牙白吊带裙。正面补光柔和，两侧脸颊清晰可见。窗外海面的高光层次分明。敞窗边的木吧台上，鲜蓝的大海衬着一杯透亮的樱桃红汽水。只有杯沿下的一滴水沿杯壁缓缓下滑，移动自身的宽度，正好到达图中位置。机位固定。"
+    },
+    "train_cinema": {
+      "en": "Hold the framing, light and background of @image1. Start the train and its reflection one window width to the right of their final positions. Let them glide left at an even pace for the full shot, reaching the exact supplied image at the end. Preserve the shape of each window and the passenger’s face, hat and seated pose.",
+      "zh-CN": "保持 @image1 的构图、光线和背景。列车与倒影的起点在最终位置右侧一扇车窗宽处。整个镜头里缓缓匀速左行，最后一帧刚好与给定画面重合。窗格形状、乘客的长相、草帽与坐姿始终不变。"
+    }
+  },
+  "first_last_frame": {
+    "soda": {
+      "en": "From @image1 to @image2, only one droplet near the rim of the soda glass slides down a little. Keep her front-facing pose and expression still.",
+      "zh-CN": "从 @image1 到 @image2，只有汽水杯沿下的一滴水缓缓滑下一小段。正面姿势和表情不变。"
+    },
+    "train": {
+      "en": "From @image1 to @image2 glide the train and its reflection slowly left. Keep the camera still.",
+      "zh-CN": "从 @image1 到 @image2，列车和倒影一起缓缓向左移动。镜头固定。"
+    },
+    "soda_detail": {
+      "en": "Keep the front-facing portrait in @image1 still. On the wooden counter by the open window, one droplet just below the rim of the cherry soda glass slides slowly down by its own width to the position in @image2. Keep the gaze, camera and light fixed.",
+      "zh-CN": "沿用 @image1 的正面人像，樱桃汽水放在敞窗边的木吧台上。杯沿下的一滴水缓缓滑到 @image2 的位置，距离只有水珠自身的宽度。人物神情、光线和取景不变。"
+    },
+    "train_detail": {
+      "en": "Start on @image1 and reach @image2 in one steady shot. Move the train left by one window width with its reflection. Keep the passenger still in her seat and the sky unchanged.",
+      "zh-CN": "从 @image1 平稳接到 @image2。列车带着倒影匀速向左驶过一扇车窗的宽度。乘客保持坐姿，天空不变，镜头固定。"
+    },
+    "soda_cinema": {
+      "en": "Preserve the front-facing film portrait in @image1. Soft fill lights both sides of her face evenly. Window light catches the glass of ruby-red cherry soda on the counter. Only the droplet nearest the rim moves, sliding slowly down the outside by its own width to the exact spot in @image2. Its tiny reflection of the window stays clear. The woman’s gaze, pose, the other droplets and bubbles stay still. Keep the original framing and daylight.",
+      "zh-CN": "沿用 @image1 的汽水店正面胶片人像。柔和的补光照清两侧脸颊，敞窗透进的日光照亮木吧台上那杯樱桃红汽水。只有最靠近杯沿的水珠沿玻璃杯外壁缓缓滑向 @image2 的位置，距离恰好是水珠自身的宽度。珠中一点窗光始终清楚。女子的眼神、姿势、其余水珠和杯中气泡都留在原位，构图和光线不变。"
+    },
+    "train_cinema": {
+      "en": "Hold the exact framing of @image1. Over the full shot the train glides left by one window width to reach @image2. Both cars and their reflections move at the same constant pace. Preserve the window spacing, the passenger’s features, hat and seated pose. Keep the distant island, sky and light fixed all the way through.",
+      "zh-CN": "沿用 @image1 的固定取景。列车缓缓向左行驶，整个镜头刚好移过一扇车窗的宽度，抵达 @image2 的位置。两节车厢与倒影一起匀速移动。保持窗格间距、乘客的五官、草帽和坐姿不变。远岛、天空和光线始终不动。"
+    }
+  },
+  "storyboard": {
+    "soda": {
+      "en": "Connect @image1 to @image2 with one droplet inching down the soda glass. Keep her front-facing pose still.",
+      "zh-CN": "从 @image1 接到 @image2，人物保持正面静坐，只有汽水杯上一滴水缓缓往下滑。"
+    },
+    "train": {
+      "en": "Connect @image1 to @image2 with one slow leftward glide of the train and its reflection.",
+      "zh-CN": "从 @image1 接到 @image2，列车带着倒影缓缓向左滑行。"
+    },
+    "soda_detail": {
+      "en": "In the front-facing portrait from @image1, the glass of cherry soda rests on the wooden counter by the open window. Carry a single droplet slowly down the glass into @image2. Keep her expression, the window and the camera still. Quiet surf throughout.",
+      "zh-CN": "沿用 @image1 的正面构图，樱桃汽水放在敞窗边的木吧台上。让杯壁的一滴水缓缓滑到 @image2 的位置。人物神情、窗景和机位不变，潮声始终很轻。"
+    },
+    "train_detail": {
+      "en": "Link @image1 to @image2 in a single side view. The train glides one window width left with its reflection. The passenger stays seated under the same sunset.",
+      "zh-CN": "从 @image1 到 @image2 保持同一侧面视角。列车带着倒影向左缓缓移过一扇车窗的宽度。乘客静坐，晚霞不变。"
+    },
+    "soda_cinema": {
+      "en": "Keep the front-facing film portrait in @image1 with both cheeks clearly lit. Against the blue sea, a small red bow beside her ear echoes the cherry soda on the wooden counter. The droplet nearest the rim moves slowly down the glass by its own width to @image2, reflecting a sliver of sea. Keep the same gaze, pose and framing across the images. A bed of soft, even surf.",
+      "zh-CN": "沿用 @image1 的正面胶片人像，保留照亮两侧脸颊的柔和补光。鲜蓝的大海映衬着她耳侧的小红蝴蝶结和木吧台上的樱桃红汽水。杯沿下的一滴水映着一线海蓝，沿杯壁缓缓滑到 @image2 的位置，距离只有它自身的宽度。两幅画面里人物的眼神、姿势和取景一致。潮声轻而均匀。"
+    },
+    "train_cinema": {
+      "en": "Continue the side view in @image1 smoothly into @image2. Let the entire train move left one window width at a steady pace over the shot. Each window stays directly above its reflection. Keep the hand-painted cloud edges, horizon and island fixed. Preserve the passenger’s face, hat, clothing and seated pose.",
+      "zh-CN": "从 @image1 的侧面全景平稳接到 @image2。整列车全程向左匀速移过一扇车窗的宽度，水中倒影与上方窗格一一对齐。手绘云霞的边缘、海平线和小岛保持原位。乘客的五官、帽子、衣着和坐姿不变。"
+    }
+  },
+  "keyframes": {
+    "soda": {
+      "en": "From @image1 to @image2, keep her still and facing forward as a droplet slides slowly down the soda glass on the counter.",
+      "zh-CN": "从 @image1 到 @image2，人物保持正面静坐，吧台上只有一滴水沿汽水杯壁慢慢下滑。"
+    },
+    "train": {
+      "en": "Between @image1 and @image2 move the train slowly left with its reflection. Keep the sea level.",
+      "zh-CN": "从 @image1 到 @image2，列车和倒影一起慢慢左移，海平线保持水平。"
+    },
+    "soda_detail": {
+      "en": "Follow @image1 through to @image2 with the same front-facing portrait and steady camera. One droplet slides slowly down the glass of cherry soda on the wooden counter. Keep its path smooth and short.",
+      "zh-CN": "从 @image1 连到 @image2，保留正面人像的构图和固定机位。木吧台上的樱桃汽水杯外壁有一滴水，沿着很短的一段弧线缓缓滑下。"
+    },
+    "train_detail": {
+      "en": "Carry the train from @image1 to @image2 one window width to the left. Move its reflection the same distance. Hold the camera still and keep the passenger in the same pose.",
+      "zh-CN": "列车从 @image1 匀速向左驶到 @image2，行进一扇车窗的宽度，水中倒影移动相同距离。固定镜头，乘客的坐姿保持不变。"
+    },
+    "soda_cinema": {
+      "en": "Keep the front-facing portrait in @image1 completely still. On the wooden counter, a glass of ruby-red cherry soda stands out against the distant blue sea. Only the droplet nearest the rim glides down the glass by its own width to the position in @image2. Preserve the other droplets, focus and gentle frontal fill. A low murmur of waves.",
+      "zh-CN": "保持 @image1 的正面人像静止。木吧台上的樱桃红汽水清晰透亮，窗外是鲜蓝的海。只有最靠近杯沿的水珠缓缓下滑，移动自身的宽度，正好到达 @image2 的位置。其余水珠、焦点和正面柔光保持一致，耳畔一直是低低的潮声。"
+    },
+    "train_cinema": {
+      "en": "Let the train glide steadily left from @image1 to @image2 over the whole shot. Both cars travel one window width. Keep each reflected pane aligned with its window. Preserve the original proportions of the train, the passenger’s face, clothes and pose, the horizon and the sunset light. Fixed camera.",
+      "zh-CN": "从 @image1 到 @image2，全程两节车厢一起向左匀速缓行，刚好移过一扇车窗的宽度。水里的每一格窗影都贴着上方车窗移动。车身比例、乘客的五官、衣着和姿势始终如初。镜头固定，保留海平线和原来的夕照。"
+    }
+  },
+  "motion_transfer": {
+    "soda": {
+      "en": "The woman faces forward as in @image1 and imitates only the faint motion of breathing in @video1. Her gaze stays still.",
+      "zh-CN": "让 @image1 的女子保持正面，只模仿 @video1 中呼吸带来的细微起伏，眼神保持不变。"
+    },
+    "train": {
+      "en": "The passenger in @image1 imitates only the gentle breathing in @video1. Keep the train window still.",
+      "zh-CN": "让 @image1 的乘客只模仿 @video1 中轻轻呼吸的起伏。车窗保持不动。"
+    },
+    "soda_detail": {
+      "en": "In a fixed full-length portrait from the front, the woman in the ivory slip dress from @image1 imitates only the tiny movement of the shoulders with each breath in @video1. Keep her expression and stance still.",
+      "zh-CN": "正面全身，固定机位，@image1 里穿象牙白吊带裙的女子只模仿 @video1 中呼吸时肩头极轻的起伏。神情和站姿始终不变。"
+    },
+    "train_detail": {
+      "en": "Keep the passenger’s face, blue dress, straw hat and standing pose in @image1. She imitates only the slight breathing in @video1. Both shoes stay planted on the carriage floor.",
+      "zh-CN": "保持 @image1 里乘客的五官、蓝裙、草帽和站姿。她只模仿 @video1 里呼吸的轻微起伏，双脚始终站在车厢地板原处。"
+    },
+    "soda_cinema": {
+      "en": "Keep the woman from @image1 in her original front-facing stance at the seaside soda shop. Her gaze and the glass of cherry soda on the wooden counter remain still. She imitates only the slow breathing in @video1, barely visible in the folds of her ivory slip dress. Keep the full-length framing and the original light on her face.",
+      "zh-CN": "海边汽水店里，保留 @image1 中女子原来的正面站姿。她的视线和木吧台上的樱桃汽水始终不动。只模仿 @video1 中舒缓的呼吸，幅度小到只能从象牙白吊带裙的褶皱上看出来。保持全身构图和脸上原有的柔光，机位固定。"
+    },
+    "train_cinema": {
+      "en": "Frame the passenger in @image1 head to toe by the train window. Preserve her features, expression, straw hat and blue dress. She imitates only the quiet breathing in @video1, a barely visible rise and fall at the shoulders. Keep her feet planted, the sunset on the sea unchanged and the camera fixed.",
+      "zh-CN": "沿用 @image1 的车窗边全身构图，保留乘客的长相、神情、草帽和蓝裙。她只模仿 @video1 中轻柔的呼吸，肩头有几乎看不出的起伏。双脚始终站在原处，窗外海上的晚霞不变，镜头固定。"
+    }
+  },
+  "voice_reference": {
+    "soda": {
+      "en": "Keep the woman in @image1 still, facing forward. With lips closed she hums one soft, wordless note in the voice of @audio1.",
+      "zh-CN": "@image1 里的女子保持正面静止，双唇轻合，用 @audio1 的音色轻哼一个无词长音。"
+    },
+    "train": {
+      "en": "The passenger in @image1 hums one wordless note in the voice of @audio1. Her lips stay closed.",
+      "zh-CN": "让 @image1 里的乘客用 @audio1 的音色轻哼一个无词长音，双唇轻合。"
+    },
+    "soda_detail": {
+      "en": "In the fixed close-up from @image1, her face and shoulders stay square to the camera. With lips closed she hums one quiet, wordless note in the voice of @audio1. Keep her expression and the cherry soda on the wooden counter still.",
+      "zh-CN": "沿用 @image1 的固定近景。女子的脸和双肩始终正对镜头，双唇轻合，用 @audio1 的音色轻哼一个平稳的无词长音。神情不变，樱桃汽水留在木吧台原位。"
+    },
+    "train_detail": {
+      "en": "Keep the passenger’s face and straw hat from @image1 in a steady close-up by the train window. With lips closed she hums one gentle wordless note in the voice of @audio1.",
+      "zh-CN": "车窗边的固定近景，保留 @image1 里乘客的长相和草帽。她双唇轻合，用 @audio1 的音色轻轻哼一个没有歌词的长音。"
+    },
+    "soda_cinema": {
+      "en": "Keep the film portrait from @image1 at the seaside soda shop. Her face and shoulders remain square to the camera. Preserve her features, chestnut hair and little red bow. Soft frontal fill keeps both cheeks clear. The glass of cherry soda rests on the wooden counter against the blue sea. With lips gently closed she hums a single soft, sustained wordless note in the voice of @audio1. Keep the framing and expression still.",
+      "zh-CN": "保留 @image1 在海边汽水店的胶片人像。女子的脸和双肩始终正对镜头，五官、栗棕长发和耳侧的小红蝴蝶结保持原样。正面补光柔和，两侧脸颊清晰可见。鲜蓝的大海衬着木吧台上的樱桃红汽水。她双唇轻合，用 @audio1 的音色轻哼一个绵长的无词音。神情和机位始终不变。"
+    },
+    "train_cinema": {
+      "en": "Hold a quiet close-up of the passenger by the train window in @image1. Keep her face, blue dress, straw hat and red ribbon as pictured. Warm sunlight outlines the brim. In the voice of @audio1 she sustains one soft wordless hum, lips gently closed. Her gaze, posture and the light on her face stay steady.",
+      "zh-CN": "沿用 @image1 的车窗边乘客，固定近景，长相、蓝裙、草帽和红缎带保持原样。夕照勾亮帽檐。她双唇轻合，用 @audio1 的音色轻哼一个柔和的无词长音。目光、坐姿和脸上的光线始终不变。"
+    }
+  },
+  "speech_driven": {
+    "soda": {
+      "en": "The woman in @image1 stays still, facing forward. She hums with lips closed in sync with the wordless hum in @audio1.",
+      "zh-CN": "@image1 里的女子保持正面静止，双唇轻合，轻哼的节奏与 @audio1 中的无词哼唱同步。"
+    },
+    "train": {
+      "en": "The passenger in @image1 hums with closed lips in sync with the wordless hum in @audio1.",
+      "zh-CN": "让 @image1 里乘客的闭口轻哼与 @audio1 中的无词哼唱同步。"
+    },
+    "soda_detail": {
+      "en": "Keep the window portrait in @image1 with her face and shoulders square to the lens. She hums softly with lips closed, in sync with the wordless hum in @audio1. Her eyes, expression and the glass on the wooden counter stay still.",
+      "zh-CN": "保持 @image1 的窗边人像，脸和双肩始终正对镜头。她双唇轻合，轻哼的节奏与 @audio1 中的无词哼唱同步。她的眼神、表情和木吧台上的玻璃杯都保持不变。"
+    },
+    "train_detail": {
+      "en": "Keep the face and pose of the passenger in @image1 at the train window. Her gentle closed-mouth hum stays in sync with the wordless recording in @audio1. Hold the camera still.",
+      "zh-CN": "保持 @image1 里车窗边乘客的五官和坐姿。双唇轻合，轻哼的节奏与 @audio1 里的无词哼唱同步。镜头固定。"
+    },
+    "soda_cinema": {
+      "en": "Preserve the seaside soda shop portrait from @image1. The woman’s face and shoulders stay square to the camera in soft frontal light. Keep her features, ivory slip dress and red hair bow. Colored syrup bottles blur behind her. She hums with lips gently closed, in sync with the timing and phrasing of the wordless hum in @audio1. Her expression, posture and the framing stay still throughout.",
+      "zh-CN": "沿用 @image1 在海边汽水店的胶片人像。女子的脸和双肩正对镜头，柔和的正面补光照清两侧脸颊。保留她的五官、象牙白吊带裙和红蝴蝶结发夹，彩色糖浆瓶虚化在身后。她双唇轻合，轻哼的节奏和停顿都与 @audio1 的无词哼唱同步。神情、姿势和构图始终不变。"
+    },
+    "train_cinema": {
+      "en": "A steady close-up preserves the train passenger’s face, straw hat and quiet gaze from @image1. Her lips rest together as she hums softly in sync with the wordless hum in @audio1. Keep the exact rhythm of the recording, her seated pose and the soft reflected light of the sea under the brim.",
+      "zh-CN": "固定近景，保留 @image1 里车窗边乘客的五官、草帽和安静的目光。她双唇轻合，轻柔的哼唱与 @audio1 中的无词哼唱同步。全程沿用录音的节奏，保留坐姿和帽檐下柔和的海面反光。"
+    }
+  },
+  "reference_pair": {
+    "soda": {
+      "en": "Keep the front-facing woman and cherry soda on the wooden counter from @image1. Show the train from @image2 beyond the window. She lifts the glass and takes one small sip through the straw.",
+      "zh-CN": "保留 @image1 的正面人像和木吧台上的樱桃汽水。窗外是 @image2 的列车。她端起杯子，用吸管浅浅喝一口。"
+    },
+    "train": {
+      "en": "Keep the train passenger from @image1. Set the cherry soda from @image2 on her windowsill. Only the bubbles rise slowly. She gazes quietly out the window at the sea.",
+      "zh-CN": "保留 @image1 的列车乘客。把 @image2 的樱桃汽水放到车窗台上。只有杯里的气泡缓缓上升。她静静望着窗外的海面。"
+    },
+    "soda_detail": {
+      "en": "Keep the front-facing woman, red hair bow and cherry soda on the wooden counter from @image1. The train from @image2 rests on the sea beyond the shop window. She lifts the glass and takes one small sip through the straw. Fixed camera.",
+      "zh-CN": "保留 @image1 的正面人像、红蝴蝶结发夹和木吧台上的樱桃汽水。窗外海面上静静停着 @image2 里的列车。她端起杯子，用吸管浅浅喝一口。镜头固定。"
+    },
+    "train_detail": {
+      "en": "Keep the passenger and train window from @image1. Take only the cherry soda from @image2 for the sill. In a fixed close view of the sunset sea, tiny bubbles rise slowly in the glass. The passenger stays still. She gazes quietly out the window at the sea.",
+      "zh-CN": "保留 @image1 的乘客和车窗。只取 @image2 的樱桃汽水放在窗台上。以晚霞下的海面为背景，固定近景，乘客静坐，只有杯中细泡缓缓上升。她静静望着窗外的海面。"
+    },
+    "soda_cinema": {
+      "en": "Keep the original front-facing portrait, small red hair bow and glass of ruby cherry soda on the wooden counter from @image1. Reflect only the train from @image2 in the curved side of the glass. She lifts the glass and takes one small sip through the straw. The reflection follows the glass. Keep the light on her face, her expression and the droplet below the rim unchanged.",
+      "zh-CN": "沿用 @image1 的正面人像、小红蝴蝶结发夹和木吧台上的樱桃红汽水。只取 @image2 的列车，映在弧形杯壁上。她端起杯子，用吸管浅浅喝一口。倒影跟随杯身移动。女子脸上的光线、神情和杯沿下的水珠始终不变。"
+    },
+    "train_cinema": {
+      "en": "Frame the first passenger window of the train from @image1. Preserve the young woman’s face, straw hat, red ribbon and blue dress. Place only the cherry soda from @image2 on the sill beside her, its base casting a ruby oval on the wood. Hold the sunset sea, her pose and the glass steady. Only one thread of bubbles rises through the reflected light. She gazes quietly out the window at the sea.",
+      "zh-CN": "取 @image1 的第一扇车窗近景，保留少女的五官、草帽、红缎带和蓝裙。只把 @image2 的樱桃汽水放在她身旁的窗台上，杯底在木头上投下椭圆的红光。窗外暮色海面、人物坐姿和杯子都保持不动，只有一线细泡在杯中反光里缓缓上升。她静静望着窗外的海面。"
+    }
+  },
+  "reference_video": {
+    "soda": {
+      "en": "Use the framing of @video1. A 24-year-old East Asian woman with fair skin and an influencer look sits in a seaside soda shop, face and shoulders square to the camera. Soft frontal light, bright film tones. Cherry soda rests on the wooden counter. She lifts the glass and takes one small sip through the straw.",
+      "zh-CN": "沿用 @video1 的取景。海边汽水店里，24岁东亚女子，清甜网红脸，白皙的皮肤。脸和双肩正对镜头。正面柔光，明亮的胶片色调。木吧台上放着一杯樱桃汽水。她端起杯子，用吸管浅浅喝一口。"
+    },
+    "train": {
+      "en": "Use only the framing of @video1. A red and cream train glides left with its reflection on a sunset sea in Hayao Miyazaki’s style.",
+      "zh-CN": "只取 @video1 的构图。宫崎骏画风，晚霞下，红黄相间的电车带着海中倒影缓缓向左滑行。"
+    },
+    "soda_detail": {
+      "en": "Borrow only the framing of @video1. A 24-year-old East Asian woman sits at a seaside soda shop, face and shoulders square to the camera. Fair skin, a sweet influencer look, long chestnut hair with a small red bow and an ivory slip dress. Soft frontal fill lights both cheeks. Cherry soda rests on the wooden counter. She lifts the glass and takes one small sip through the straw. Bright, balanced film tones.",
+      "zh-CN": "只借用 @video1 的取景。海边汽水店里，24岁东亚女子正面坐，双肩正对镜头。清甜网红脸，白皙的皮肤，栗棕长发间别着小红蝴蝶结，身穿象牙白吊带裙。柔和的正面补光照清两侧脸颊。明亮适中的胶片色调，樱桃汽水放在木吧台上，她端起杯子，用吸管浅浅喝一口。"
+    },
+    "train_detail": {
+      "en": "Borrow the viewing angle from @video1. In Hayao Miyazaki’s style, show a red and cream two-car train in full profile over a shallow sea. A young woman in a blue dress and straw hat sits inside the train by the first window. She gazes out at the light on the sea. The train and its reflection glide left by one window width.",
+      "zh-CN": "只沿用 @video1 的取景角度。宫崎骏画风，浅海上是红黄相间的两节电车的完整侧影。戴草帽的蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。列车带着水中倒影缓缓向左行驶一扇车窗的宽度。"
+    },
+    "soda_cinema": {
+      "en": "Use only the framing of @video1. A bright, evenly exposed film portrait in a seaside soda shop. A 24-year-old East Asian woman sits with her face and shoulders square to the camera. Fair skin, a delicate influencer look, light makeup. A small red bow clips her long chestnut hair above an ivory slip dress. Soft frontal fill keeps both cheeks clear. Colored glass syrup bottles blur behind her. The blue sea outside retains detail in the sunlit crests. Droplets cling to the glass of ruby-red cherry soda on the counter. She lifts the glass and takes one small sip through the straw.",
+      "zh-CN": "只参考 @video1 的取景。海边汽水店的胶片人像，明亮适中。24岁东亚女子坐，脸和双肩正对镜头。精致网红脸，白皙的皮肤，淡妆，栗棕长发在耳侧别着小红蝴蝶结，身穿象牙白吊带裙。正面柔光补亮两侧脸颊，五官清晰。身后彩色玻璃糖浆瓶虚化，窗外鲜蓝的海上，向阳的浪尖仍有细节。木吧台上的樱桃红汽水杯沿下凝着水珠，她端起杯子，用吸管浅浅喝一口。"
+    },
+    "train_cinema": {
+      "en": "Take only the composition of @video1. Hold a fixed side view in Hayao Miyazaki’s hand-drawn style. A red and cream two-car train crosses a sea of reflected peach clouds, both ends in view. Inside the first car, a young woman in a blue dress sits by the first window, shoulders relaxed, gazing out at the golden sea. A red ribbon circles her straw hat. The train glides left by one window width over the entire shot, its warm reflection directly below.",
+      "zh-CN": "只用 @video1 的构图。宫崎骏手绘动画风格，固定侧面远景。浅海映满桃色晚霞，红黄相间的两节电车完整入画。蓝裙少女坐在车厢内的第一扇车窗旁，双肩放松，静静望着窗外洒满金色余晖的海面。草帽上系着红缎带。全程列车匀速向左滑过一扇车窗的宽度，暖色倒影始终紧贴车身正下方。"
+    }
+  },
+  "reference_audio": {
+    "soda": {
+      "en": "Use @audio1 for quiet ambience. In a seaside soda shop a 24-year-old East Asian woman with fair skin and an influencer look sits, face and shoulders square to the camera. A bright film portrait in soft frontal light. Cherry soda rests on the wooden counter. She lifts the glass and takes one small sip through the straw.",
+      "zh-CN": "用 @audio1 作轻柔的环境声。海边汽水店里，24岁东亚女子，清甜网红脸，白皙的皮肤。脸和双肩正对镜头，正面柔光，明亮的胶片质感。木吧台上放着一杯樱桃汽水。她端起杯子，用吸管浅浅喝一口。"
+    },
+    "train": {
+      "en": "Use the ambience of @audio1. A red and cream train glides left with its reflection across a sunset sea in Hayao Miyazaki’s style.",
+      "zh-CN": "取 @audio1 的环境声。宫崎骏画风，夕照下红黄相间的电车带着海中倒影缓缓左行。"
+    },
+    "soda_detail": {
+      "en": "Use @audio1 for the quiet ambience of a bright film portrait. A 24-year-old East Asian woman sits in a seaside soda shop, face and shoulders square to the camera. She has fair skin, a sweet influencer look, a red bow in long chestnut hair and an ivory slip dress. Soft frontal light keeps both cheeks clear. Cherry soda rests on the wooden counter. She lifts the glass and takes one small sip through the straw.",
+      "zh-CN": "明亮的胶片人像，环境声沿用 @audio1。海边汽水店里，24岁东亚女子穿象牙白吊带裙坐，脸和双肩正对镜头。清甜网红脸，白皙的皮肤，栗棕长发在耳侧别着红蝴蝶结。正面补光柔和，两边脸颊都清晰。木吧台上放着一杯樱桃汽水。她端起杯子，用吸管浅浅喝一口。"
+    },
+    "train_detail": {
+      "en": "Keep the ambience of @audio1 low. In Hayao Miyazaki’s style a red and cream two-car train faces left above its reflection. A young woman in a blue dress and straw hat sits inside the train by the first window. She gazes out at the light on the sea. The train glides one window width left over the sea. Fixed view.",
+      "zh-CN": "轻轻铺入 @audio1 的环境声。宫崎骏画风，红黄相间的两节电车侧对镜头，车头朝左，下方映着倒影。戴草帽的蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。固定镜头，列车沿海面向左缓缓移过一扇车窗的宽度。"
+    },
+    "soda_cinema": {
+      "en": "Use @audio1 as quiet, continuous ambience. A bright film close-up at the open window of a seaside soda shop. A 24-year-old East Asian woman sits, face and shoulders square to the camera. Fair skin, a polished influencer look and light makeup. A small red bow in long chestnut hair complements an ivory slip dress. Soft frontal fill shows both cheeks clearly. Colored syrup bottles blur behind her. Outside, soft silver highlights trace the blue waves. Cherry soda rests on the wooden counter. She lifts the glass and takes one small sip through the straw.",
+      "zh-CN": "用 @audio1 作轻柔连绵的环境声。海边汽水店敞窗前的胶片近景，明亮适中。24岁东亚女子坐，脸和双肩正对镜头。精致网红脸，白皙的皮肤，淡妆，象牙白吊带裙，栗棕长发在耳侧别着小红蝴蝶结。正面补光柔和，两侧脸颊清晰可见。身后虚化着彩色玻璃糖浆瓶，窗外蓝色波纹间的银亮高光层次分明。木吧台上放着一杯樱桃汽水，她端起杯子，用吸管浅浅喝一口。"
+    },
+    "train_cinema": {
+      "en": "Let the ambience of @audio1 continue throughout a fixed wide shot in Hayao Miyazaki’s style. The sea mirrors a red and cream two-car train in full profile under peach clouds. Inside the first car, a young woman in a blue dress sits by the first window, shoulders relaxed, gazing out at the golden sea. A red ribbon circles her straw hat. The train and its reflection glide left by one window width over the entire shot. A distant island stays fixed.",
+      "zh-CN": "让 @audio1 的环境声贯穿全程。宫崎骏画风，固定远景。桃色云霞下，海面映出红黄相间的两节电车的完整侧影。蓝裙少女坐在车厢内的第一扇车窗旁，双肩放松，静静望着窗外洒满金色余晖的海面。草帽上系着红缎带。整个镜头里列车带着倒影匀速向左行驶一扇车窗的宽度。远处小岛保持原位。"
+    }
+  },
+  "edit_video": {
+    "soda": {
+      "en": "Tint the sea in @video1 with a rose sunset. Keep her motion as she lifts the glass.",
+      "zh-CN": "给 @video1 窗外的大海染上玫瑰色晚霞。保留她端杯的动作。"
+    },
+    "train": {
+      "en": "Give the train windows in @video1 a soft amber glow. Keep the train’s pace.",
+      "zh-CN": "给 @video1 的车窗添一层暖黄灯光，保留列车原来的速度。"
+    },
+    "soda_detail": {
+      "en": "Give the view beyond the window in @video1 a coral sunset. Let a narrow reflection drift slowly over the glass of cherry soda. Preserve the woman’s fair complexion, expression and pose.",
+      "zh-CN": "把 @video1 窗外的海染上珊瑚色晚霞。樱桃汽水杯映着一道缓缓移动的霞光。保留女子白皙自然的肤色、原来的神情和姿势。"
+    },
+    "train_detail": {
+      "en": "Give the train windows in @video1 a soft amber glow. Keep the train’s pace. Let the sea reflect a dimmer patch of gold below each pane. Keep the passenger’s face and hat clear.",
+      "zh-CN": "给 @video1 的车窗添一层暖黄灯光，保留列车原来的速度。让海面在每格车窗下映出一块稍暗的金色窗影。乘客的脸和草帽依然清晰。"
+    },
+    "soda_cinema": {
+      "en": "Make the view beyond the window in @video1 a seaside sunset after rain. A narrow line of coral light curves around the glass of cherry soda. Let only this reflection slide slowly over the glass. Preserve the original soft light on her face, the fine folds of her ivory slip dress and the rich colors of the syrup bottles. Keep her original movement and expression.",
+      "zh-CN": "把 @video1 的窗外换成雨后的海边落日。木吧台上，玻璃杯外沿映着一弯珊瑚色的霞光。只有这道光沿樱桃汽水杯壁徐徐移动。保留原本照在脸上的柔光、象牙白吊带裙细细的褶皱和糖浆瓶鲜亮的颜色。人物的姿势和神情不变。"
+    },
+    "train_cinema": {
+      "en": "Give the train windows in @video1 a soft amber glow. Keep the train’s pace. Let the sea reflect a dimmer patch of gold below each pane. Keep the passenger’s face and hat clear. Keep the glow inside the glass, fading at the edges of the dark frames. Each reflection travels with its window. Preserve the original sunset and framing.",
+      "zh-CN": "给 @video1 的车窗添一层暖黄灯光，保留列车原来的速度。让海面在每格车窗下映出一块稍暗的金色窗影。乘客的脸和草帽依然清晰。灯光只留在玻璃内，在深色窗框边缘渐淡。每道倒影随对应的车窗移动。保留原来的晚霞与取景。"
+    }
+  },
+  "edit_video_pair": {
+    "soda": {
+      "en": "Use the light from @image1 in the soda shop in @video1. Preserve her movement with the glass.",
+      "zh-CN": "把 @image1 的光色用在 @video1 的汽水店里，保留她端杯的动作。"
+    },
+    "train": {
+      "en": "Use the warm light from @image1 in the train windows of @video1.",
+      "zh-CN": "把 @image1 的暖光用在 @video1 的列车窗内。"
+    },
+    "soda_detail": {
+      "en": "Use @image1 for the colors of the sea in @video1. Carry the same tint into the reflection on the glass of cherry soda. Keep her natural skin tone and her expression natural.",
+      "zh-CN": "按 @image1 的色彩重绘 @video1 窗外的大海，让同样的色调映在樱桃汽水杯上。她自然的肤色和神情保持原样。"
+    },
+    "train_detail": {
+      "en": "Use the warm light from @image1 in the train windows of @video1. Match its color in the reflected panes on the sea. Keep the train moving at the same pace.",
+      "zh-CN": "把 @image1 的暖光用在 @video1 的列车窗内。水面上的窗影也染上相同的暖色，列车按原速行驶。"
+    },
+    "soda_cinema": {
+      "en": "Take only the colors of the sea and sky from @image1 for the open window in @video1. Keep the horizon level with the wooden counter. The new colors curve around the glass of red cherry soda. Preserve the timing of her sip. Keep the original light on her face, the red hair bow and ivory slip dress true to the original.",
+      "zh-CN": "取 @image1 的海天色彩为 @video1 窗外的景色上色。海平线和木吧台平行，新的海色沿樱桃红汽水杯的弧面铺开。保留她端杯轻抿的节奏。她脸上的光线和安静的神情始终不变，发间的红蝴蝶结和象牙白吊带裙保持原色。"
+    },
+    "train_cinema": {
+      "en": "Use the warm light from @image1 in the train windows of @video1. Match its color in the reflected panes on the sea. Keep the train moving at the same pace. Keep the trim dark, with only a fine glint on the lower edges. Reflections stay softer than the glass. Preserve the passenger’s features, pose and hat and the original clouds.",
+      "zh-CN": "把 @image1 的暖光用在 @video1 的列车窗内。水面上的窗影也染上相同的暖色，列车按原速行驶。窗框保持深色，只有下沿沾着一线光。水中倒影比玻璃柔和。保留乘客的五官、坐姿、帽子和原有的云霞。"
+    }
+  },
+  "edit_video_frame": {
+    "soda": {
+      "en": "Carry the window light in the edited frame @image1 through the portrait in @video1.",
+      "zh-CN": "把 @image1 这一帧调好的窗光用到 @video1 整段静谧人像里。"
+    },
+    "train": {
+      "en": "Carry the amber windows from the edited frame @image1 throughout @video1.",
+      "zh-CN": "把 @image1 这一帧改好的暖黄车窗延续到整段 @video1。"
+    },
+    "soda_detail": {
+      "en": "Give the whole of @video1 the window light in the edited frame @image1. Keep the new reflection on the glass of cherry soda. Preserve the movement of her hand and glass.",
+      "zh-CN": "让 @video1 的窗光和改好的 @image1 一致。樱桃汽水杯映着新的窗景，保留她原来的神情和端杯的动作。"
+    },
+    "train_detail": {
+      "en": "Carry the amber windows from the edited frame @image1 throughout @video1. Keep the glow inside each frame. The reflected windows below stay aligned as the train moves.",
+      "zh-CN": "把 @image1 这一帧改好的暖黄车窗延续到整段 @video1。暖光留在每扇窗框内，列车行驶时水中倒影始终与车窗对齐。"
+    },
+    "soda_cinema": {
+      "en": "Apply the reflections in the edited frame @image1 throughout @video1, before and after that moment. A ribbon of blue sea curves around the glass. Preserve the slow, short path of the original droplet just below the rim. Keep her fair complexion, steady gaze, chestnut hair and ivory slip dress unchanged.",
+      "zh-CN": "以改好的 @image1 为准，把新的倒影延伸到 @video1 这一帧前后的画面。一道鲜蓝的海色贴着木吧台上玻璃杯的弧面，保留杯沿下原有水珠缓缓移动的短短轨迹。女子白皙自然的肤色、安静的眼神、栗棕长发和象牙白吊带裙都保持原样。"
+    },
+    "train_cinema": {
+      "en": "Carry the amber windows from the edited frame @image1 throughout @video1. Keep the glow inside each frame. The reflected windows below stay aligned as the train moves. Match the same brightness before and after that frame. Preserve the passenger’s silhouette, the red paint and the original speed against the distant island.",
+      "zh-CN": "把 @image1 这一帧改好的暖黄车窗延续到整段 @video1。暖光留在每扇窗框内，列车行驶时水中倒影始终与车窗对齐。这一帧前后的亮度保持一致。保留乘客的轮廓、砖红色车漆和列车驶过远岛时原有的速度。"
+    }
+  },
+  "replace_subject": {
+    "soda": {
+      "en": "Replace the woman at the window in @video1 with the woman from @image1. Keep the original glass movement.",
+      "zh-CN": "把 @video1 的窗边女子换成 @image1 的女子，保留她端杯的动作。"
+    },
+    "train": {
+      "en": "Replace the passenger in @video1 with the woman from @image1. Keep the window in front of her.",
+      "zh-CN": "把 @video1 的乘客换成 @image1 的女子，车窗仍在她前面。"
+    },
+    "soda_detail": {
+      "en": "Replace the woman by the window in @video1 with the woman from @image1. Keep her features, long chestnut hair and red bow clip. Preserve the original pose and the glass of cherry soda.",
+      "zh-CN": "用 @image1 的女子替换 @video1 里的窗边人。保留新人物的五官、栗棕长发和红蝴蝶结发夹。原有姿势和樱桃汽水保持不变。"
+    },
+    "train_detail": {
+      "en": "Replace the passenger in @video1 with the woman from @image1. Keep the window in front of her. Match the original seated pose and gaze. Keep her face and hair consistent as the train moves.",
+      "zh-CN": "把 @video1 的乘客换成 @image1 的女子，车窗仍在她前面。沿用原来的坐姿和视线，列车行驶时长相与发型保持一致。"
+    },
+    "soda_cinema": {
+      "en": "Replace only the woman at the window in @video1 with the woman from @image1. Keep her long chestnut hair, small red bow beside her ear and ivory slip dress. Preserve her fair skin and the soft original light on both cheeks. Preserve her steady expression and the original pose. Match the original timing of her sip.",
+      "zh-CN": "只把 @video1 的窗边女子换成 @image1 的人。保留她的栗棕长发、耳侧小红蝴蝶结和象牙白吊带裙。白皙的皮肤和两侧脸颊上的柔光保持原样。她神情恬静，姿势沿用原片。保留原片里轻抿一口的动作。"
+    },
+    "train_cinema": {
+      "en": "Replace the passenger in @video1 with the woman from @image1. Keep the window in front of her. Match the original seated pose and gaze. Keep her face and hair consistent as the train moves. Preserve the blue dress, straw hat and red ribbon. Match the shade under the brim and the warm edge of light on her cheek. Leave the sea and window reflections untouched.",
+      "zh-CN": "把 @video1 的乘客换成 @image1 的女子，车窗仍在她前面。沿用原来的坐姿和视线，列车行驶时长相与发型保持一致。保留蓝裙、草帽和红缎带。衔接帽檐下的阴影和脸颊边的暖光。海面和窗户倒影保持原样。"
+    }
+  },
+  "replace_subject_frame": {
+    "soda": {
+      "en": "Use the woman in the edited frame @image1 throughout @video1. Keep the original glass movement.",
+      "zh-CN": "整段 @video1 都用 @image1 这一帧改好的人物，保留汽水。"
+    },
+    "train": {
+      "en": "Keep the passenger from the edited frame @image1 in the same window throughout @video1.",
+      "zh-CN": "整段 @video1 的同一扇车窗里都用 @image1 这一帧换好的乘客。"
+    },
+    "soda_detail": {
+      "en": "Apply the new face and long chestnut hair from the edited frame @image1 throughout @video1. Keep the red bow on the same side and the expression natural. Keep the original movement of her hand and the glass.",
+      "zh-CN": "让 @video1 中女子的脸和栗棕长发与改好的 @image1 一致。红蝴蝶结始终别在同一侧，神情安静，端杯的动作沿用原片。"
+    },
+    "train_detail": {
+      "en": "Keep the passenger from the edited frame @image1 in the same window throughout @video1. Carry her features, hat and seated pose through the frames before and after the edit.",
+      "zh-CN": "整段 @video1 的同一扇车窗里都用 @image1 这一帧换好的乘客。这一帧前后都沿用她的五官、草帽和坐姿。"
+    },
+    "soda_cinema": {
+      "en": "Carry the woman’s appearance in the edited frame @image1 through the entire clip in @video1. Keep her fair skin, light makeup, chestnut hair and the red bow clip beside her ear consistent in the original light. Preserve her expression and the timing of her sip. Keep the same grip and glass angle throughout the lift.",
+      "zh-CN": "把 @image1 这一帧改好的人物造型用到整段 @video1。原来的光线下，女子白皙的皮肤、清淡的妆容、栗棕长发和耳侧小红蝴蝶结始终一致。保留她原本的神情和轻抿一口的节奏，端杯时手指和杯身的角度与原片一致。"
+    },
+    "train_cinema": {
+      "en": "Keep the passenger from the edited frame @image1 in the same window throughout @video1. Carry her features, hat and seated pose through the frames before and after the edit. Keep the sill in front of her arms and match the shadow under the brim. Preserve the window spacing, reflected light and the train’s original path over the sea.",
+      "zh-CN": "整段 @video1 的同一扇车窗里都用 @image1 这一帧换好的乘客。这一帧前后都沿用她的五官、草帽和坐姿。窗台仍挡在手臂前方，帽檐下的阴影自然衔接。保留窗格间距、反光和列车在海面上的行驶轨迹。"
+    }
+  },
+  "extend_video": {
+    "soda": {
+      "en": "Continue the front-facing portrait. After one small sip she holds the glass near her lips.",
+      "zh-CN": "延续正面人像。她轻抿一口后，杯子停在唇边。"
+    },
+    "train": {
+      "en": "Continue the train’s slow glide to the left with its reflection. Keep the passenger seated and the view steady.",
+      "zh-CN": "列车带着倒影继续缓缓向左行驶，乘客保持坐姿，镜头平稳。"
+    },
+    "soda_detail": {
+      "en": "Continue the fixed shot at the soda shop window. She has just taken a small sip of cherry soda. Keep the glass upright near her lips in the same hand. Soft surf continues.",
+      "zh-CN": "延续海边汽水店窗前的固定镜头。她刚轻抿了一口樱桃汽水，仍用同一只手握住杯身，杯子竖直停在唇边。远处潮声轻柔。"
+    },
+    "train_detail": {
+      "en": "Keep the original side view, passenger and sunset colors. Let the train continue left on the sea at its current pace, each window moving with its reflection. Hold the camera steady.",
+      "zh-CN": "保持原来的侧面构图、乘客和晚霞色彩。列车按原速沿海面继续向左滑行，每扇车窗都带着倒影一起移动。镜头固定。"
+    },
+    "soda_cinema": {
+      "en": "Continue the front-facing film portrait in the seaside soda shop. After one small sip she pauses with the straw at her lips. The same hand holds the cherry soda upright. Preserve her features, chestnut hair, red bow clip and ivory dress. Keep the original framing, the soft light on both cheeks and the detail in the bright waves. Distant surf continues.",
+      "zh-CN": "延续海边汽水店的正面胶片近景。她刚轻抿了一口，吸管仍停在唇边，同一只手稳稳握住竖直的樱桃汽水杯。保留她的五官、栗棕长发、红蝴蝶结发夹和象牙白吊带裙。构图和两颊的柔光保持原样，窗外海浪的高光依旧层次分明。远处潮声轻柔绵长。"
+    },
+    "train_cinema": {
+      "en": "Continue the existing shot without a pause. The train keeps gliding left at its original pace, with each reflection moving beneath its window. Preserve the shape and spacing of the cars, the passenger’s face, hat, clothing and pose. Keep the sea horizon, island and painted cloud shadows steady in the original light.",
+      "zh-CN": "紧接原镜头，列车按原速继续向左行驶，每一格倒影都随上方的车窗一起移动。保持车厢的形状与间距，保留乘客的长相、帽子、衣着和坐姿。沿用原来的光线，海平线、小岛和手绘云影保持原位。"
+    }
+  },
+  "change_outfit": {
+    "soda": {
+      "en": "Replace the ivory slip dress in @video1 with pale sea-blue satin trimmed with tiny pearls.",
+      "zh-CN": "把 @video1 里的象牙白吊带裙换成缀着小珍珠的浅海蓝缎面裙。"
+    },
+    "train": {
+      "en": "Change the passenger’s blue dress in @video1 to an ivory sailor dress.",
+      "zh-CN": "把 @video1 里乘客的蓝色连衣裙换成象牙白水手裙。"
+    },
+    "soda_detail": {
+      "en": "Give the woman by the window in @video1 a pale sea-blue satin dress with narrow shoulder ties and tiny pearls along the neckline. Keep her red hair bow, original movement and the glass.",
+      "zh-CN": "给 @video1 的窗边女子换上浅海蓝缎面裙，肩头系细丝带，领口缀小珍珠。保留红蝴蝶结发夹、原来的姿势和玻璃杯。"
+    },
+    "train_detail": {
+      "en": "Change the passenger’s blue dress in @video1 to an ivory sailor dress. Edge the collar in navy and keep her straw hat and red ribbon in place.",
+      "zh-CN": "把 @video1 里乘客的蓝色连衣裙换成象牙白水手裙。衣领镶藏蓝色细边，草帽和红缎带留在原位。"
+    },
+    "soda_cinema": {
+      "en": "Change only the ivory slip dress in @video1 to pale sea-blue satin. Fine ribbon ties rest on the shoulders and tiny pearls follow the curve of the neckline. The window light reveals the folds under her long chestnut hair. Let the fabric follow her arm as she lifts the glass. Preserve her face. Match the original timing of her sip.",
+      "zh-CN": "只把 @video1 里的象牙白吊带裙换成浅海蓝缎面裙。肩头系细丝带，弧形领口缀一排小珍珠。窗光照亮栗棕长发下的裙褶，缎面随着端杯的手臂自然起伏。保留她的五官和姿势，端杯轻抿的节奏与原片一致。"
+    },
+    "train_cinema": {
+      "en": "Change the passenger’s blue dress in @video1 to an ivory sailor dress. Edge the collar in navy and keep her straw hat and red ribbon in place. Follow the existing folds beneath the brim’s shadow. Keep the sleeves behind the sill, with soft blue light from the sea along the cuffs. Preserve her pose and the train’s pace.",
+      "zh-CN": "把 @video1 里乘客的蓝色连衣裙换成象牙白水手裙。衣领镶藏蓝色细边，草帽和红缎带留在原位。顺着帽檐阴影下原有的衣褶铺开布料。袖子仍在窗台后方，袖口映着柔和的海蓝色。保持坐姿和车速不变。"
+    }
+  },
+  "change_outfit_pair": {
+    "soda": {
+      "en": "Dress the woman by the counter in @video1 in the blue satin dress from @image1. Keep her pose.",
+      "zh-CN": "给 @video1 吧台边的女子换上 @image1 的蓝色缎面裙，姿势保持原样。"
+    },
+    "train": {
+      "en": "Dress the passenger in @video1 in the sailor dress from @image1.",
+      "zh-CN": "给 @video1 里的乘客换上 @image1 的水手裙。"
+    },
+    "soda_detail": {
+      "en": "Fit the satin dress from @image1 to the woman by the window in @video1. Keep the shoulder ribbons and the tiny pearls at her neckline. Preserve her red hair clip and the glass on the counter.",
+      "zh-CN": "让 @video1 里的窗边女子穿上 @image1 的缎面裙。保留裙子肩头的丝带和领口的小珍珠，原片里的红发夹和玻璃杯不变。"
+    },
+    "train_detail": {
+      "en": "Dress the passenger in @video1 in the sailor dress from @image1. Transfer only the dress, including its navy trim. Keep the passenger’s straw hat and seated pose.",
+      "zh-CN": "给 @video1 里的乘客换上 @image1 的水手裙。只取裙子和藏蓝色滚边，保留乘客的草帽与坐姿。"
+    },
+    "soda_cinema": {
+      "en": "Take only the dress from @image1. Fit its pale sea-blue satin, shoulder ties and pearl trim to the woman in @video1. Her chestnut hair lies over the strap and the window light brings out a thin highlight on each fold. Preserve the original pose and expression. Preserve the original motion of her hand and glass.",
+      "zh-CN": "只取 @image1 的浅海蓝缎面裙，给 @video1 里的女子换上，保留肩头系带和珍珠滚边。栗棕发丝依旧搭在肩带上，窗光在每道裙褶上留下一线高光。保留原来的姿势和神情，保留原片里轻抿一口的动作。"
+    },
+    "train_cinema": {
+      "en": "Dress the passenger in @video1 in the sailor dress from @image1. Transfer only the dress, including its navy trim. Keep the passenger’s straw hat and seated pose. Fit the collar around her shoulders. Follow the original folds and match the reflection of the sea along the sleeves. Keep the train windows and the red ribbon unchanged.",
+      "zh-CN": "给 @video1 里的乘客换上 @image1 的水手裙。只取裙子和藏蓝色滚边，保留乘客的草帽与坐姿。领口贴合肩线，沿用原有的衣褶，袖口衔接海面的反光。列车的窗格和帽上的红缎带保持不变。"
+    }
+  },
+  "change_outfit_frame": {
+    "soda": {
+      "en": "Carry the blue satin dress from the edited frame @image1 through @video1. Keep the cherry soda.",
+      "zh-CN": "让 @video1 的女子全程穿着 @image1 这一帧改好的蓝裙，保留樱桃汽水。"
+    },
+    "train": {
+      "en": "Keep the sailor dress from the edited frame @image1 throughout @video1.",
+      "zh-CN": "整段 @video1 都沿用 @image1 这一帧换好的水手裙。"
+    },
+    "soda_detail": {
+      "en": "Use the satin dress from the edited frame @image1 throughout @video1. Keep the same pale sea blue, the tiny pearls along the neckline and the original window light.",
+      "zh-CN": "整段 @video1 都沿用 @image1 这一帧改好的缎面裙。保持浅海蓝的色调、领口的小珍珠和原先的窗光。"
+    },
+    "train_detail": {
+      "en": "Keep the sailor dress from the edited frame @image1 throughout @video1. Match the navy trim and the folds at the passenger’s shoulders as the train moves.",
+      "zh-CN": "整段 @video1 都沿用 @image1 这一帧换好的水手裙。列车行驶时，领口藏蓝色滚边和肩头的衣褶保持一致。"
+    },
+    "soda_cinema": {
+      "en": "Extend the blue satin dress from @image1 to the moments before and after that edited frame in @video1. Keep the satin ribbons at the same points on her shoulders. The tiny pearls along the neckline stay distinct in the window light. Preserve the folds beneath her hair and the timing of her sip.",
+      "zh-CN": "把 @image1 里改好的蓝色缎面裙延续到 @video1 这一帧的前后。细丝带一直系在肩头相同的位置，窗光下领口的小珍珠颗颗分明。发丝下的裙褶保持原样，保留她轻抿一口的节奏。"
+    },
+    "train_cinema": {
+      "en": "Keep the sailor dress from the edited frame @image1 throughout @video1. Match the navy trim and the folds at the passenger’s shoulders as the train moves. Use the same ivory cotton before and after that frame. Match the shade from the straw hat and soft light along the cuffs. Preserve her face, posture and the passing sea.",
+      "zh-CN": "整段 @video1 都沿用 @image1 这一帧换好的水手裙。列车行驶时，领口藏蓝色滚边和肩头的衣褶保持一致。这一帧前后都保留象牙白棉布的质感，衔接草帽投下的阴影和袖口柔光。保留乘客的长相、姿势和窗外掠过的海面。"
+    }
+  },
+  "change_outfit_mask": {
+    "soda": {
+      "en": "A pale sea-blue satin dress edged with tiny pearls.",
+      "zh-CN": "浅海蓝缎面连衣裙，领口缀小珍珠。",
+      "target": {
+        "en": "ivory slip dress",
+        "zh-CN": "象牙白吊带裙"
+      }
+    },
+    "train": {
+      "en": "An ivory cotton sailor dress with a navy collar.",
+      "zh-CN": "象牙白棉布水手裙，藏蓝色衣领。",
+      "target": {
+        "en": "blue dress",
+        "zh-CN": "蓝色连衣裙"
+      }
+    },
+    "soda_detail": {
+      "en": "A pale sea-blue satin dress with narrow ribbons at the shoulders. Tiny pearls trim the curved neckline in the soft window light.",
+      "zh-CN": "浅海蓝缎面连衣裙，细丝带在肩头打结。弧形领口缀着一排小珍珠，映着柔和的窗光。",
+      "target": {
+        "en": "ivory slip dress",
+        "zh-CN": "象牙白吊带裙"
+      }
+    },
+    "train_detail": {
+      "en": "An ivory cotton sailor dress with a navy collar. Two fine white stripes follow the collar. Loose short sleeves fall in soft folds.",
+      "zh-CN": "象牙白棉布水手裙，藏蓝色衣领。领边缀两道细白条纹，宽松短袖自然垂下柔软的褶皱。",
+      "target": {
+        "en": "blue dress",
+        "zh-CN": "蓝色连衣裙"
+      }
+    },
+    "soda_cinema": {
+      "en": "A pale sea-blue satin dress with delicate shoulder bows and a single row of seed pearls along the neckline. Window light picks out a fine edge on each fold. The satin and pearl trim stay still. Only a narrow reflection of the sea drifts slowly over the fabric.",
+      "zh-CN": "浅海蓝缎面连衣裙，肩头系纤细的蝴蝶结，领口镶一排米粒珍珠。窗光勾出每道裙褶的边缘。缎面和珍珠滚边静静不动，只有一线海面的反光缓缓掠过布料。",
+      "target": {
+        "en": "ivory slip dress",
+        "zh-CN": "象牙白吊带裙"
+      }
+    },
+    "train_cinema": {
+      "en": "An ivory cotton sailor dress with a navy collar. Two fine white stripes follow the collar. Loose short sleeves fall in soft folds. Fine cotton threads catch the warm light at the shoulder seam. The folds below stay pale blue in the shade, with a narrow stitched hem around each cuff.",
+      "zh-CN": "象牙白棉布水手裙，藏蓝色衣领。领边缀两道细白条纹，宽松短袖自然垂下柔软的褶皱。肩缝处细密的棉线映着暖光，下方衣褶的阴影泛着浅蓝，袖口各有一圈细窄的缝边。",
+      "target": {
+        "en": "blue dress",
+        "zh-CN": "蓝色连衣裙"
+      }
+    }
+  },
+  "erase": {
+    "soda": {
+      "en": "Remove the “red bow hair clip” from @video1. Fill the gap with chestnut hair.",
+      "zh-CN": "去掉 @video1 里的“红蝴蝶结发夹”。用栗棕色发丝补齐。"
+    },
+    "train": {
+      "en": "Remove the “red ribbon” from the straw hat in @video1. Fill the gap with woven straw.",
+      "zh-CN": "去掉 @video1 中草帽上的“红缎带”。用草编纹理补齐。"
+    },
+    "soda_detail": {
+      "en": "Erase the “red bow hair clip” from @video1. Continue the sweep of her long chestnut hair beside her ear. Match the sunlight and shade on the surrounding strands.",
+      "zh-CN": "移除 @video1 里的“红蝴蝶结发夹”。顺着耳侧栗棕长发的走向补出发丝，明暗和周围头发保持一致。"
+    },
+    "train_detail": {
+      "en": "Erase the “red ribbon” from the straw hat in @video1. Continue the straw weave around the crown, keeping the brim shadow and the movement of the train.",
+      "zh-CN": "移除 @video1 里草帽上的“红缎带”。沿帽身接好编织纹理，保留帽檐下的阴影和列车原来的行驶动作。"
+    },
+    "soda_cinema": {
+      "en": "Remove the “red bow hair clip” from @video1. Rebuild the layers of chestnut hair beside her ear in the direction of the surrounding strands. Match the sunlight on the outer strands and the shadows beneath. Keep her hairline and face still. Preserve only the original faint movement at the tips.",
+      "zh-CN": "去掉 @video1 中的“红蝴蝶结发夹”。沿着周围发丝的方向在耳侧补出层层栗棕长发，外层映着窗光，内层留着细腻的阴影。发际线和面容保持原样，只保留原来发梢极轻的微动。"
+    },
+    "train_cinema": {
+      "en": "Remove the “red ribbon” from the straw hat in @video1. Rebuild the narrow rows of woven straw around the crown, following its curve through every frame. Match the sunset along the rim and the cooler shade under the brim. Preserve the passenger’s face and the original movement of the train and reflection.",
+      "zh-CN": "去掉 @video1 里草帽上的“红缎带”。每一帧都顺着帽身的弧度接好一圈圈细密的草编纹理，衔接帽边的夕照和帽檐下的冷色阴影。保留乘客的五官、列车和倒影原来的移动轨迹。"
+    }
+  },
+  "erase_frame": {
+    "soda": {
+      "en": "Remove the red bow hair clip in @video1 as shown in @image1. Keep the chestnut hair.",
+      "zh-CN": "照着改好的 @image1，去掉整段 @video1 中的红蝴蝶结发夹，保留栗棕长发。"
+    },
+    "train": {
+      "en": "Keep the straw hat free of its red ribbon throughout @video1 as in the edited frame @image1.",
+      "zh-CN": "沿用 @image1 这一帧改好的草帽，整段 @video1 都去掉红缎带。"
+    },
+    "soda_detail": {
+      "en": "Use the edited frame @image1 to remove the red bow hair clip throughout @video1. Preserve the restored chestnut hair by her ear and the sunlight on the fine strands.",
+      "zh-CN": "参考改好的 @image1，移除整段 @video1 里的红蝴蝶结发夹。沿用补好的耳侧栗棕长发和发丝间的日光。"
+    },
+    "train_detail": {
+      "en": "Use the repaired straw weave from @image1 in place of the red ribbon throughout @video1. Follow the hat as the train moves. Preserve the original light.",
+      "zh-CN": "照着 @image1 这一帧，用补好的草编纹理替代整段 @video1 里的红缎带。帽子随列车移动，保留原来的光线。"
+    },
+    "soda_cinema": {
+      "en": "Remove the red bow hair clip in @video1 both before and after the edited frame @image1. Follow the restored curve of her chestnut hair. Keep each layer still in the original light, preserving only the existing faint movement at the tips. Keep her original expression and the outline of the glass on the counter.",
+      "zh-CN": "照着改好的 @image1，去掉整段 @video1 的红蝴蝶结发夹。沿用补好的栗棕长发弧度，原来的光线下头发层次分明，只保留原有发梢的细微摆动。女子的神情和木吧台上玻璃杯的轮廓都保持原样。"
+    },
+    "train_cinema": {
+      "en": "Carry the ribbon removal in the edited frame @image1 through the frames before and after it in @video1. Keep the restored straw weave aligned with the curve of the crown and the narrow shadow under the brim. Preserve the passenger’s expression and the train’s original pace across the sea.",
+      "zh-CN": "照着 @image1 里去掉红缎带的效果，处理 @video1 中这一帧前后的画面。补好的草编纹理始终顺着帽身的弧度，帽檐下留一道窄影。乘客的神情不变，列车仍按原来的速度驶过海面。"
+    }
+  },
+  "restore": {
+    "soda": {
+      "en": "a faded summer portrait of a young East Asian woman beside a glass of cherry soda on a wooden counter",
+      "zh-CN": "褪色的夏日影像，年轻东亚女子坐在窗前，木吧台上放着樱桃汽水"
+    },
+    "train": {
+      "en": "a scratched hand-drawn film of a red and cream train crossing the sea at sunset",
+      "zh-CN": "带划痕的手绘动画旧片，红黄相间的电车驶过晚霞下的海面"
+    },
+    "soda_detail": {
+      "en": "a scratched film of a seaside soda shop, a young East Asian woman seated in an ivory slip dress, a red bow in her chestnut hair as she lifts her cherry soda for a small sip",
+      "zh-CN": "海边汽水店的旧胶片有几道划痕，年轻东亚女子穿象牙白吊带裙坐在窗前，栗棕发间别着红蝴蝶结。她端起木吧台上的樱桃汽水轻抿一口"
+    },
+    "train_detail": {
+      "en": "a faded hand-drawn film with fine scratches, a red and cream two-car train moving slowly left across the sea, a passenger in a straw hat at the first window and a reflection beneath the train",
+      "zh-CN": "褪色的手绘动画旧片带有细小划痕，红黄相间的两节电车缓缓向左驶过海面，第一扇车窗里有戴草帽的乘客，车身下方是倒影"
+    },
+    "soda_cinema": {
+      "en": "a faded summer film with fine scratches. At the open window of a seaside soda shop, a 24-year-old East Asian woman sits in an ivory slip dress. Soft fill shows both cheeks clearly, with a small red bow in her chestnut hair. Glass syrup bottles line the shelf behind her. She lifts the cherry soda from the wooden counter and takes one small sip",
+      "zh-CN": "褪色的夏日胶片带着细长划痕。海边汽水店的敞窗边，24岁东亚女子穿象牙白吊带裙坐在窗前。正面柔光照亮白皙的皮肤，两侧脸颊都很清楚，栗棕发间别着小红蝴蝶结。身后的木架上摆着一排玻璃糖浆瓶，她端起木吧台上的樱桃汽水轻抿一口"
+    },
+    "train_cinema": {
+      "en": "a worn hand-drawn film with dust and fine scratches across peach clouds, a red and cream two-car train gliding slowly left over shallow water, a young woman in a blue dress and a straw hat with a red ribbon seated by the first passenger window, amber reflections moving with the windows and a white island cottage in the distance",
+      "zh-CN": "手绘动画旧片，桃色云霞处有灰尘和细微划痕，红黄相间的两节电车向左缓缓驶过浅海，第一扇车窗边坐着蓝裙少女，草帽上系着红缎带，琥珀色窗影随车移动，远处小岛上有间白屋"
+    }
+  },
+  "deblur": {
+    "soda": {
+      "en": "an out-of-focus portrait of a young East Asian woman with cherry soda on the wooden counter beside her",
+      "zh-CN": "窗边人像失焦，年轻东亚女子静坐，身旁的木吧台上放着樱桃汽水"
+    },
+    "train": {
+      "en": "an out-of-focus side view of a red and cream train moving left on a sunset sea",
+      "zh-CN": "失焦的列车侧面远景，红黄相间的电车向左驶过夕阳下的海面"
+    },
+    "soda_detail": {
+      "en": "an out-of-focus close-up of a young East Asian woman with a small red bow in her chestnut hair, lifting her cherry soda for a small sip",
+      "zh-CN": "窗边近景失焦，年轻东亚女子的栗棕长发间别着红蝴蝶结，她端起木吧台上的樱桃汽水轻抿一口"
+    },
+    "train_detail": {
+      "en": "an out-of-focus hand-drawn seaside scene, two red and cream train cars gliding slowly left under pink clouds, a passenger in a straw hat by the first window and rows of reflected windows below",
+      "zh-CN": "失焦的手绘海景，红黄相间的两节电车在粉色云霞下缓缓左行，戴草帽的乘客坐在第一扇车窗边，海面上映着一排车窗"
+    },
+    "soda_cinema": {
+      "en": "an out-of-focus film portrait at a seaside soda shop. A 24-year-old East Asian woman sits in an ivory slip dress. Both cheeks are evenly lit, with fair skin, light makeup and fine strands of chestnut hair by her ear. Against the vivid blue sea she lifts her ruby cherry soda for one small sip",
+      "zh-CN": "海边汽水店的胶片人像失焦。24岁东亚女子穿象牙白吊带裙坐在窗前，柔光均匀照在两侧脸颊上，白皙的皮肤，清淡的妆容，耳边有栗棕色的细碎发丝。窗外是鲜蓝的海，她端起樱桃红汽水轻抿一口"
+    },
+    "train_cinema": {
+      "en": "an out-of-focus hand-drawn summer sunset, a red and cream two-car train gliding slowly left in full side view, fine dark window frames around a young woman in a blue dress and straw hat with a red ribbon, a line of gold on the roof, softer reflections directly below the windows and a distant white cottage across the sea",
+      "zh-CN": "失焦的手绘夏日黄昏，红黄相间的两节电车的完整侧影缓缓左移，深色细窗框里坐着穿蓝裙、戴红缎带草帽的少女，车顶有一线金光，车窗正下方是略柔和的倒影，隔海远处有一间白屋"
+    }
+  }
+}

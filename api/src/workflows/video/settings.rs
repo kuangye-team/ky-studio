@@ -5,11 +5,14 @@ use crate::{
 };
 use serde_json::json;
 
-const RATIOS: [(&str, &str, i64, i64); 4] = [
+const RATIOS: [(&str, &str, i64, i64); 7] = [
     ("16:9", "16:9 (Widescreen)", 16, 9),
     ("9:16", "9:16 (Portrait Widescreen)", 9, 16),
     ("1:1", "1:1 (Square)", 1, 1),
     ("4:3", "4:3 (Standard)", 4, 3),
+    ("3:4", "3:4 (Portrait Standard)", 3, 4),
+    ("3:2", "3:2 (Photo)", 3, 2),
+    ("2:3", "2:3 (Portrait Photo)", 2, 3),
 ];
 
 pub(in crate::workflows) fn configure(
@@ -75,7 +78,11 @@ pub(in crate::workflows) fn configure(
             .as_object_mut()
             .unwrap()
             .entry("aspect_ratio")
-            .or_insert_with(|| json!(["source", "16:9", "9:16", "1:1", "4:3"]));
+            .or_insert_with(|| {
+                let mut ratios = vec!["source"];
+                ratios.extend(RATIOS.map(|r| r.0));
+                json!(ratios)
+            });
         Some((
             v["megapixels"].as_f64().unwrap_or(0.98) * 1048576.,
             v["resolution_steps"].as_f64().unwrap_or(32.),

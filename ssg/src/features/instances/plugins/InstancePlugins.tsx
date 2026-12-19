@@ -27,6 +27,7 @@ interface Plugin {
   required: boolean
   name: string
   version?: string
+  registry_version?: string
   status: PluginStatus
   can_online_install: boolean
   can_online_reinstall: boolean
@@ -225,7 +226,11 @@ export default function InstancePlugins({ instanceId, status, visible }: {
           <div className="modal-body">
             <p className="prompt-text">
               {confirm.action === 'online_reinstall'
-                ? t('Manager will replace this plugin with the latest registry release. Back up local changes first.')
+                ? confirm.plugin.registry_version
+                  ? t('Manager will install version {{version}} of this plugin. Back up local changes first.', {
+                      version: confirm.plugin.registry_version,
+                    })
+                  : t('Manager will replace this plugin with the latest registry release. Back up local changes first.')
                 : confirm.plugin.id === 'comfyui-manager'
                   ? t(
                       'The Manager version recommended by ComfyUI will be installed. Any existing Manager folder will be backed up.',
@@ -236,7 +241,7 @@ export default function InstancePlugins({ instanceId, status, visible }: {
             </p>
             <p className="prompt-text">
               {confirm.plugin.status === 'disabled' && confirm.plugin.id !== 'comfyui-manager'
-                ? t('The plugin will stay disabled until you enable it.')
+                ? t('Reinstalling will enable the plugin. Restart ComfyUI to load it.')
                 : t('Restart ComfyUI after reinstalling to use the new files.')}
             </p>
             <div className="actions end wrap">

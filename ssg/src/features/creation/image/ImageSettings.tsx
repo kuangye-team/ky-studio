@@ -4,19 +4,9 @@ import { ModelChoices } from '../ModelSelector'
 import { useTranslation } from '../../../shared/i18n'
 import type { Workflow } from '../types'
 import { editDimensions, type Size } from './size'
-import catalog from '../../../../../shared/business/image_scenes.json'
 
 type Values = Record<string, string | number>
 type Props = { workflow: Workflow; values: Values; update: (key: string, value: string) => void }
-type Scene = { example: string; pair_example?: string }
-const profiles: Record<string, { step: number; examples?: Record<string, string> }> = catalog.profiles
-const scenes: Record<string, Scene> = catalog.scenes
-
-export function imageExample(series: string, scene: string, count: number) {
-  const entry = scenes[scene]
-  const example = profiles[series]?.examples?.[scene]
-  return example ?? (count > 1 && entry.pair_example ? entry.pair_example : entry.example)
-}
 
 export function useEditPreview(url: string | undefined, mp: number | undefined, values: Values) {
   const [source, setSource] = useState<Size & { url: string }>()

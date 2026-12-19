@@ -1,6 +1,7 @@
 import { useEffect, useImperativeHandle, useRef, useState, type Ref } from 'react'
 import { modes, promptHint } from './modes'
 import { useQueryClient } from '@tanstack/react-query'
+import type { Kind } from '../assets/types'
 import { useAssetsByIds } from '../assets/queries'
 import { message } from '../../shared/api/client'
 import { useWorkflowDetail, workflowDetail } from './queries'
@@ -10,6 +11,7 @@ import type { Mode, Workflow, WorkflowOption } from './types'
 import { sourceMessage, useTranslation } from '../../shared/i18n'
 import { resolveModelFiles } from '../models/files'
 import { readPreference, usePreference, usePreferenceKey, writePreference } from '../../shared/preferences'
+import { promptExamples, themeForPrompt, type PromptExample } from './prompt/examples'
 import { shotPrompt, type ShotDraft } from './video/shotPrompt'
 import { useVideoSize } from './video/useVideoSize'
 import { editDimensions } from './video/scenes'
@@ -17,11 +19,13 @@ import { useWorkflowFiles } from '../models/queries'
 import { bindInputs, fitImages, initialMedia, referenceCapacity, visibleSlots } from './inputBinding'
 import { inheritParameters, settingsFor, type ParameterValues } from './parameterPolicy'
 import { activeValues, fileOverrides, jobPayload } from './payload'
+import { buildMediaReferences, renumberMentions } from './references/mentions'
 import { validateCreation } from './validation'
-import { initialSelection, selectVoiceVersion, selectWorkflow } from './workflowSelection'
+import { initialPrompts, initialSelection, selectVoiceVersion, selectWorkflow } from './workflowSelection'
 
 export interface Draft {
   mode: Mode
+  exampleTheme?: string
   shotDraft?: ShotDraft
   prompt?: string
   inputs?: AssetInput[]
@@ -73,11 +77,18 @@ export function useCreation({ mode, instance, workflows, draft, draftSnapshot, n
   const [switching, setSwitching] = useState(false)
   const info = modes.find(item => item.id === mode)!
   const preferenceKey = usePreferenceKey('create', mode, 'model')
-  const [{ selected, settings }, setSelection] = useState(() => initialSelection(draft, readPreference(preferenceKey, {})))
-  const [freePrompt, setPrompt] = usePreference(usePreferenceKey('create', mode, 'prompt'), '', draft?.prompt)
-  const [methodDrafts, setMethodDrafts] = usePreference<Record<string, Pick<Draft, 'prompt' | 'workflow_id' | 'params'>>>(
-    usePreferenceKey('create', mode, 'methods'), {},
-  )
+  const promptKey = usePreferenceKey('create', mode, 'prompt')
+  const methodsKey = usePreferenceKey('create', mode, 'methods')
+  const [initial] = useState(() => {
+    const saved = readPreference(preferenceKey, {})
+    return {
+      selection: initialSelection(draft, saved),
+      ...initialPrompts(draft, saved, readPreference(promptKey, ''), readPreference(methodsKey, {})),
+    }
+  })
+  const [{ selected, settings, initialRole }, setSelection] = useState(initial.selection)
+  const [freePrompt, setPrompt] = usePreference(promptKey, '', initial.prompt)
+  const [methodDrafts, setMethodDrafts] = usePreference<typeof initial.methods>(methodsKey, {}, initial.methods)
   const emptyShots: ShotDraft = { enabled: false, shots: [], sound: '' }
   const [shotDraft, changeShots] = usePreference(usePreferenceKey('create', mode, 'shots'), emptyShots,
     draft?.shotDraft ?? (draft?.prompt !== undefined ? emptyShots : undefined))
@@ -90,7 +101,7 @@ export function useCreation({ mode, instance, workflows, draft, draftSnapshot, n
   const materialById = new Map(assets.map(asset => [asset.id, asset]))
   const materials = media.materialIds.flatMap(id => materialById.get(id) ?? [])
   const selection = selectWorkflow(workflows, {
-    mode, selected, settings, intent: draft?.operation, materials, prompt: freePrompt,
+    mode, selected, settings, initialRole, intent: draft?.operation, materials, prompt: freePrompt,
   })
   const { options, activeMethod } = selection
   const choiceId = selection.workflow?.id
@@ -102,12 +113,49 @@ export function useCreation({ mode, instance, workflows, draft, draftSnapshot, n
   const promptLabel = promptHint(info, workflow?.operation)
   const useShots = workflow?.multishot && shotDraft.enabled
   const prompt = useShots ? shotPrompt(shotDraft, t) : freePrompt
+  const exampleKey = usePreferenceKey('create', 'example-theme')
+  const [exampleTheme, selectTheme] = useState(() => draft?.exampleTheme ??
+    themeForPrompt(shotDraft.enabled ? shotDraft.shots[0]?.text : freePrompt) ??
+    (mode === 't2i' || mode === 't2v' ? undefined : readPreference<string | undefined>(exampleKey, undefined)))
   const values = workflow ? activeValues(workflow, params) : {}
   const videoSource = useVideoSize(workflow?.edit_video && media.slotIds.source_video
     ? materialById.get(media.slotIds.source_video)?.url : undefined)
-  const videoSize = videoSource && workflow?.edit_video && editDimensions(videoSource.width, videoSource.height, workflow.edit_video, values)
+  const videoSize = videoSource && workflow?.edit_video && editDimensions(videoSource, values)
   const { inputs, referenceIssue } = workflow ? bindInputs(workflow, media, materials, t, locale) : { inputs: [] }
   const boundMedia = mode === 'r2v' ? materials : inputs.flatMap(i => materialById.get(i.asset_id) ?? [])
+  const mediaKinds = boundMedia.map(asset => asset.kind)
+  const examples = workflow && workflow.kind !== 'audio'
+    ? promptExamples(workflow, String(values.image_scene ?? 'text'), mediaKinds, locale, useShots) : []
+  const [applied, setApplied] = useState<PromptExample>()
+  const replacement = applied && examples.find(item => item.theme === applied.theme)
+  // Only follow model, language and input changes while the inserted example is untouched.
+  useEffect(() => {
+    if (!applied) return
+    const unchanged = applied.shots ? useShots && applied.shots === shotDraft : !useShots && freePrompt === applied.text
+    if (!unchanged || !replacement || (applied.target && values.target !== applied.target)) {
+      setApplied(undefined)
+    } else if (applied.text !== replacement.text) {
+      if (replacement.shots) changeShots(replacement.shots)
+      else setPrompt(replacement.text)
+      if (replacement.target) setParams({ ...params, target: replacement.target })
+      setApplied(replacement)
+    }
+  }, [applied, replacement, freePrompt, useShots, shotDraft, values.target])
+  const ideas = {
+    examples,
+    theme: exampleTheme,
+    select: selectTheme,
+    apply(example: PromptExample) {
+      setApplied(example)
+      selectTheme(example.theme)
+      writePreference(exampleKey, example.theme)
+      if (example.target) setParams({ ...params, target: example.target })
+      if (example.shots) changeShots(example.shots)
+    },
+  }
+  const references = workflow
+    ? buildMediaReferences(workflow, media, materialById, selectionAssets.isPending)
+    : { items: [], loading: true }
   const requestBody = workflow && jobPayload(workflow, prompt, inputs, values, files.changes)
   const formKey = JSON.stringify([workflow?.id, values, prompt, inputs, files.pathEdits])
 
@@ -116,7 +164,7 @@ export function useCreation({ mode, instance, workflows, draft, draftSnapshot, n
   }, [preferenceKey, template, settings, selectionAssets.isPending, detail.isPlaceholderData])
 
   useImperativeHandle(draftSnapshot, () => ({
-    mode, prompt: freePrompt, shotDraft,
+    mode, prompt: freePrompt, shotDraft, exampleTheme,
     inputs: workflow ? inputs : draft?.inputs,
     material_ids: mode === 'r2v' ? media.materialIds : undefined,
     workflow_id: workflow?.id ?? selected,
@@ -127,7 +175,7 @@ export function useCreation({ mode, instance, workflows, draft, draftSnapshot, n
   }))
 
   function setParams(values: ParameterValues) {
-    setSelection({ selected, settings: { workflowId: workflow?.id, values, editing: true } })
+    setSelection({ selected: initialRole ? workflow?.id : selected, settings: { workflowId: workflow?.id, values, editing: true } })
   }
 
   async function chooseModel(id: string, method?: string) {
@@ -174,9 +222,29 @@ export function useCreation({ mode, instance, workflows, draft, draftSnapshot, n
     setMedia(old => ({ ...old, slotIds: { ...old.slotIds, [role]: id } }))
   }
 
+  function changeList(ids: string[], addedKind?: Kind) {
+    const free = mode === 'r2v'
+    const previous = free ? media.materialIds : media.references
+    if (ids.length <= previous.length) {
+      const next = !free && media.original ? [media.original, ...ids] : ids
+      const rewrite = renumberMentions(references, next)
+      setPrompt(rewrite)
+      if (typeof params.negative_prompt === 'string') {
+        const negative = rewrite(params.negative_prompt)
+        if (negative !== params.negative_prompt) setParams({ ...params, negative_prompt: negative })
+      }
+    }
+    if (free) {
+      const materialKinds = Object.fromEntries(ids.map(id => [id, media.materialKinds[id] ?? addedKind]))
+      setMedia(old => ({ ...old, materialIds: ids, materialKinds }))
+    } else {
+      setMedia(old => ({ ...old, references: ids }))
+    }
+  }
+
   function validate() {
     if (workflow && requestBody) return validateCreation(workflow, requestBody, {
-      media: boundMedia, referenceIssue, shots: useShots ? shotDraft : undefined,
+      references, referenceIssue, shots: useShots ? shotDraft : undefined,
       videoSource, audioHint: promptLabel,
     }, t, sourceMessage)
   }
@@ -185,15 +253,15 @@ export function useCreation({ mode, instance, workflows, draft, draftSnapshot, n
     assets, detail, loadingSelection: switching || selectionAssets.isPending || detail.isPlaceholderData,
     info, selection: { ...selection, workflow }, chooseModel, files, params, values, setParams, videoSource, videoSize,
     freePrompt, setPrompt, prompt, promptLabel, useShots, shotDraft, changeShots,
-    media, inputs, referenceIssue, editSlot,
+    media, inputs, references, referenceIssue, editSlot,
     originalUrl: media.original ? materialById.get(media.original)?.url : undefined,
-    mediaKinds: boundMedia.map(asset => asset.kind),
+    mediaKinds, ideas,
     mediaSlots: visibleSlots(workflow),
     maxReferences: referenceCapacity(workflow),
     setOriginal: (original?: string) => setMedia(old => ({ ...old, original })),
     addReference: (id: string) => setMedia(old => ({ ...old, references: [...old.references, id] })),
-    removeReference: (id: string) => setMedia(old => ({ ...old, references: old.references.filter(v => v !== id) })),
-    changeMaterials: (materialIds: string[]) => setMedia(old => ({ ...old, materialIds })),
+    removeReference: (id: string) => changeList(media.references.filter(v => v !== id)),
+    changeMaterials: changeList,
     formKey, requestBody, validate,
   }
 }

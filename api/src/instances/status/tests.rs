@@ -41,6 +41,23 @@ async fn get_json(s: &AppState, uri: &str) -> Value {
 }
 
 #[tokio::test]
+async fn unreachable_remote_service_is_not_reported_as_stopped() {
+    let (_data, s) = workspace(Router::new()).await;
+    let uri = "/api/instances/default/status?refresh=true";
+    assert_eq!(get_json(&s, uri).await["status"], "stopped");
+    s.db()
+        .unwrap()
+        .execute(
+            "UPDATE instances SET profile=json_set(profile,'$.kind','remote')",
+            [],
+        )
+        .unwrap();
+    let remote = get_json(&s, uri).await;
+    assert_eq!(remote["status"], "error");
+    assert_eq!(remote["can_start"], false);
+}
+
+#[tokio::test]
 async fn shares_probes_between_batch_stream_and_manual_checks_and_refreshes_metadata() {
     let counters = Arc::new([
         AtomicUsize::new(0),
@@ -112,8 +129,45 @@ async fn shares_probes_between_batch_stream_and_manual_checks_and_refreshes_meta
     .unwrap();
     let after = get_json(&s, "/api/instances/statuses?ids=default").await;
     assert_eq!(after["statuses"]["default"]["name"], "Edited");
-    assert!(after["statuses"]["default"].get("scene").is_none());
-    assert_eq!(counts(), [4, 2, 2]);
+    assert_eq!(after["statuses"]["default"]["scene"], "autodl-app");
+    assert_eq!(after["statuses"]["default"]["can_restart"], true);
+    assert_eq!(counts(), [4, 2, 4]);
+}
+
+#[tokio::test]
+async fn local_refresh_updates_the_saved_scene_and_keeps_it_when_the_plugin_is_unavailable() {
+    let available = Arc::new(std::sync::atomic::AtomicBool::new(false));
+    let plugin = available.clone();
+    let (_data, s) = workspace(
+        Router::new()
+            .route(
+                "/system_stats",
+                get(|| async { Json(json!({"system":{}})) }),
+            )
+            .route(
+                "/studio-manager/instance",
+                get(move || async move {
+                    if plugin.load(Ordering::SeqCst) {
+                        Ok(Json(json!({"scene":"autodl-app"})))
+                    } else {
+                        Err(axum::http::StatusCode::NOT_FOUND)
+                    }
+                }),
+            ),
+    )
+    .await;
+    for (online, expected) in [
+        (false, "standard"),
+        (true, "autodl-app"),
+        (false, "autodl-app"),
+    ] {
+        available.store(online, Ordering::SeqCst);
+        let status = get_json(&s, "/api/instances/default/status?refresh=true").await;
+        assert_eq!(status["status"], "running");
+        let saved = registry::profile(&s, None).unwrap();
+        assert_eq!(saved.kind, "local");
+        assert_eq!(saved.scene, expected);
+    }
 }
 
 #[tokio::test]

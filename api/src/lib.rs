@@ -59,9 +59,9 @@ impl std::ops::Deref for AppState {
 impl AppState {
     /// Opens storage and loads the workflow resources without starting a server or engine.
     pub fn open(config: Config) -> Result<Self> {
-        std::fs::create_dir_all(config.data_dir.join("media"))?;
         let resources = resources::Resources::open(&config.resource_dir)?;
         let catalog = workflows::Catalog::from_resources(&resources)?;
+        std::fs::create_dir_all(config.data_dir.join("media"))?;
         let state = Self(Arc::new(Studio {
             components: components::Runtime::open(&config.data_dir),
             config,

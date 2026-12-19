@@ -171,6 +171,8 @@ class SetupTests(unittest.TestCase):
                     environment, "package_version", side_effect=[None, "4.5", "4.5"]
                 ),
                 patch.object(environment, "step") as step,
+                patch.object(environment, "reusable_torch", return_value=None) as probe,
+                patch.object(environment, "install_torch") as install_torch,
                 patch.object(subprocess, "run", return_value=completed) as run,
             ):
                 environment.run(request)
@@ -187,6 +189,10 @@ class SetupTests(unittest.TestCase):
                     ],
                 )
                 self.assertIn("venv", run.call_args_list[0].args[0])
+                executable = "Scripts/python.exe" if os.name == "nt" else "bin/python"
+                target = root / ".venv" / executable
+                probe.assert_called_once_with(target, CONFIG["torch"]["supported"])
+                install_torch.assert_called_once_with(target, request["settings"])
                 self.assertTrue(all(Path(p).is_dir() for p in folders.values()))
                 saved = Path(folders["output"]) / "keep.txt"
                 saved.write_text("keep")
@@ -349,7 +355,7 @@ class SetupTests(unittest.TestCase):
             self.assertEqual(pip.call_args.kwargs["cwd"].name, "ComfyUI-GGUF-26-12-09")
             self.assertTrue((target / "quant_ops.py").is_file())
 
-    def test_plugin_retry_enable_and_discovery(self):
+    def test_plugin_retry_automatically_enables_and_discovers_the_installation(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "main.py").touch()
@@ -394,12 +400,12 @@ class SetupTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "package download failed"):
                     manage("install")
                 self.assertEqual(manage("inspect")[STUDIO["id"]], "missing")
-                self.assertEqual(manage("install"), "disabled")
+                self.assertEqual(manage("install"), "pending")
                 pip, script = run.call_args_list[-2:]
                 self.assertEqual(pip.args[0][-2:], ["-r", "requirements.txt"])
                 self.assertEqual(Path(script.args[0][-1]).name, "install.py")
-                self.assertEqual(manage("inspect")[STUDIO["id"]], "disabled")
-                self.assertEqual(manage("enable"), "pending")
+                self.assertEqual(manage("inspect")[STUDIO["id"]], "pending")
+                self.assertFalse((nodes / ".disabled").exists())
                 self.assertTrue((nodes / STUDIO["name"] / "speech/nodes.py").is_file())
                 self.assertEqual(manage("install"), "pending")
                 self.assertEqual(run.call_count, 3)
@@ -537,21 +543,19 @@ class SetupTests(unittest.TestCase):
             ) as fetch,
             patch.object(sys, "stderr", io.StringIO()),
         ):
-            self.assertEqual(environment.manage_plugin(request), "disabled")
+            self.assertEqual(environment.manage_plugin(request), "pending")
         self.assertEqual(
             [urlparse(call.args[0].full_url).hostname for call in fetch.call_args_list],
             ["github.com", "cdn.kuangye.team"],
         )
-        request["action"] = "enable"
-        self.assertEqual(environment.manage_plugin(request), "pending")
         plugin = Path(request["root"]) / "custom_nodes/comfyui-gguf-reboot"
         self.assertTrue((plugin / "__init__.py").is_file())
 
-    def test_reinstall_preserves_location_state_and_backup(self):
-        for folder, status in [
-            ("comfyui-gguf-reboot", "pending"),
-            (".disabled/comfyui_gguf_reboot@1.0", "disabled"),
-            ("comfyui-gguf-reboot.disabled", "disabled"),
+    def test_reinstall_activates_new_files_and_backs_up_the_original(self):
+        for folder in [
+            "comfyui-gguf-reboot",
+            ".disabled/comfyui_gguf_reboot@1.0",
+            "comfyui-gguf-reboot.disabled",
         ]:
             with self.subTest(folder=folder):
                 req = self.plugin_request(GGUF["id"])
@@ -565,16 +569,48 @@ class SetupTests(unittest.TestCase):
                     patch("urllib.request.urlopen", return_value=response(archive)),
                     patch.object(environment, "install_pip") as pip,
                 ):
-                    self.assertEqual(environment.manage_plugin(req), status)
+                    self.assertEqual(environment.manage_plugin(req), "pending")
                     pip.assert_called_once()
-                self.assertTrue((target / "new.py").is_file())
+                active = root / "custom_nodes" / GGUF["name"]
+                self.assertTrue((active / "new.py").is_file())
+                if target != active:
+                    self.assertFalse(target.exists())
                 backups = list((root / ".studio-plugin-backups").glob("*/*"))
                 self.assertEqual(len(backups), 1)
                 self.assertEqual((backups[0] / "settings").read_text(), "keep")
                 seen = environment.manage_plugin({**req, "action": "inspect"})
-                self.assertEqual(seen[req["plugin"]], status)
+                self.assertEqual(seen[req["plugin"]], "pending")
                 self.assertIn(req["plugin"], seen["reinstallable"])
                 self.assertFalse(seen["installed"])
+
+    def test_disabled_reinstall_respects_conflicts_and_restores_the_disabled_copy(self):
+        req = self.plugin_request(GGUF["id"])
+        nodes = Path(req["root"]) / "custom_nodes"
+        old = nodes / ".disabled" / GGUF["name"]
+        old.mkdir(parents=True)
+        (old / "__init__.py").write_text("old")
+        active = nodes / GGUF["name"]
+        active.mkdir()
+        with self.assertRaisesRegex(ValueError, "occupied"):
+            environment.manage_plugin(req)
+        active.rmdir()
+        rename = Path.rename
+
+        def swap(source, dest):
+            if dest == active:
+                raise OSError("Cannot publish the new plugin")
+            return rename(source, dest)
+
+        with (
+            patch("urllib.request.urlopen", return_value=response(self.gguf_archive())),
+            patch.object(Path, "rename", swap),
+            self.assertRaisesRegex(OSError, "Cannot publish"),
+        ):
+            environment.manage_plugin(req)
+        self.assertEqual((old / "__init__.py").read_text(), "old")
+        self.assertFalse(active.exists())
+        self.assertEqual(environment.manage_plugin({**req, "action": "enable"}), "pending")
+        self.assertEqual((active / "__init__.py").read_text(), "old")
 
     def test_reinstall_restores_original_when_preparation_or_swap_fails(self):
         req = self.plugin_request(STUDIO["id"])
@@ -770,6 +806,7 @@ class SetupTests(unittest.TestCase):
                 patch.dict(os.environ),
                 patch.object(environment, "step"),
                 patch.object(environment, "install_plugins"),
+                patch.object(environment, "reusable_torch", return_value="2.10.0"),
                 patch.object(subprocess, "run", return_value=subprocess.CompletedProcess([], 0)),
                 patch(
                     "urllib.request.urlopen",
@@ -788,6 +825,7 @@ class SetupTests(unittest.TestCase):
                     input="",
                     output="",
                     comfyui=CONFIG["comfyui"],
+                    torch=CONFIG["torch"],
                 )
                 environment.run(request)
                 config = root / "user/__manager/config.ini"
@@ -949,7 +987,7 @@ class SetupTests(unittest.TestCase):
         )
         self.assertTrue(
             all(
-                u.endswith("/Comfy-Org/ComfyUI/archive/refs/tags/v0.47.0.tar.gz")
+                u.endswith("/Comfy-Org/ComfyUI/archive/refs/tags/v0.49.0.tar.gz")
                 for u in urls
             )
         )
@@ -959,7 +997,7 @@ class SetupTests(unittest.TestCase):
             patch(
                 "urllib.request.urlopen",
                 return_value=response(
-                    self.archive("main.py", "requirements.txt", project="ComfyUI-0.47.0")
+                    self.archive("main.py", "requirements.txt", project="ComfyUI-0.49.0")
                 ),
             ) as fetch,
         ):
@@ -1056,6 +1094,18 @@ class SetupTests(unittest.TestCase):
             self.assertEqual(
                 [c.args[0].full_url for c in fetch.call_args_list], build["urls"]
             )
+
+    def test_missing_pip_is_not_a_download_failure(self):
+        failure = subprocess.CompletedProcess(
+            [], 1, stderr="/usr/bin/python3: No module named pip\n"
+        )
+        with (
+            patch.object(sys, "stderr", io.StringIO()),
+            patch.object(subprocess, "run", return_value=failure) as run,
+            self.assertRaisesRegex(ValueError, "environment cannot install packages"),
+        ):
+            environment.install_pip("python", ["first", "second"], "-r", "requirements.txt")
+        run.assert_called_once()
 
     def test_missing_version_reports_the_actual_pin_when_no_source_can_provide_it(self):
         index = "https://mirror.invalid/simple/"
@@ -1178,6 +1228,49 @@ class SetupTests(unittest.TestCase):
                 self.assertEqual(
                     [c.args[0][3] for c in run.call_args_list], ["install", "install"]
                 )
+
+    def test_selected_python_keeps_its_cuda_torch_without_requiring_torchaudio(self):
+        request = self.plugin_request("comfyui-manager")
+        request.pop("plugin")
+        request.update(action="install", port=0, remote=False)
+        settings = request["settings"]
+        settings.update(
+            python=sys.executable, venv=False, models="", input="", output="",
+            comfyui=CONFIG["comfyui"], torch=CONFIG["torch"], plugins=[],
+        )
+        with (
+            patch.dict(os.environ),
+            patch.object(environment, "step"),
+            patch.object(environment, "package_version", return_value="2.8.0+cu128") as version,
+            patch.object(environment, "install_torch") as install,
+            patch.object(environment, "install_pip") as pip,
+            patch.object(subprocess, "run", return_value=subprocess.CompletedProcess([], 0)) as run,
+        ):
+            environment.run(request)
+            python = Path(sys.executable)
+            version.assert_called_once_with(python, "torch")
+            self.assertEqual(run.call_args.args[0], [python, "-I", "-c", "import torch"])
+            install.assert_not_called()
+            pip.assert_called_once_with(
+                python, settings["indexes"], "-r", Path(request["root"]) / "requirements.txt",
+                "torch==2.8.0+cu128",
+            )
+
+    def test_torch_reuse_requires_a_supported_series_and_working_import(self):
+        with (
+            patch.object(environment, "package_version") as version,
+            patch.object(subprocess, "run") as run,
+        ):
+            for installed in [None, "2.1.0", "2.10.0rc1", "2.11.0+cu128"]:
+                version.return_value = installed
+                self.assertIsNone(environment.reusable_torch("python", ["2.10"]))
+            run.assert_not_called()
+            for installed in ["2.10.0", "2.10.1+cpu", "2.10.0+rocm6.4"]:
+                version.return_value = installed
+                run.return_value.returncode = 0
+                self.assertEqual(environment.reusable_torch("python", ["2.10"]), installed)
+            run.return_value.returncode = 1
+            self.assertIsNone(environment.reusable_torch("python", ["2.10"]))
 
     def test_pip_tries_configured_order_and_keeps_torch_index_separate(self):
         indexes = [s["url"] for s in CONFIG["pip"]["sources"]]

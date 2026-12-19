@@ -20,12 +20,11 @@ pub(in crate::workflows) fn bind(
 ) -> Result<Value> {
     let w = &t.catalog;
     let series = json_str(&w["series_id"]);
-    let mode = json_str(&w["mode"]);
     let counts = HashMap::from([("image".into(), names.len())]);
     let instruction = super::instruction(json_str(&v["image_scene"]), prompt);
-    let prompt = Value::String(reference_prompt(&instruction, &counts, series, mode)?);
+    let prompt = Value::String(reference_prompt(&instruction, &counts, series)?);
     if let Some(text) = v["negative_prompt"].as_str() {
-        v["negative_prompt"] = reference_prompt(text, &counts, series, mode)?.into();
+        v["negative_prompt"] = reference_prompt(text, &counts, series)?.into();
     }
     let mut g = t.graph.clone();
     let mut prune = graph::Prune::default();

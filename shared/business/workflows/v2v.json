@@ -122,7 +122,7 @@
     "operation": "erase",
     "parameters": {"duration": {"bind": [["clip", "duration"]]}, "seed": {"bind": [["noise", "noise_seed"]], "default": -1}},
     "hint": "Start with what to remove, then describe what should appear behind it. Put the object in quotes for a precise match.",
-    "placeholder": "Remove the traffic cone and continue the paving stones behind it.",
+    "placeholder": "What should disappear, and what should be behind it?",
     "prompt_template": "{prompt} Continuous background texture, steady lighting and the original camera motion.",
     "erase_target": ["target", "text"]
   },
@@ -156,7 +156,7 @@
     "operation": "erase",
     "parameters": {"duration": {"bind": [["clip", "duration"]]}, "seed": {"bind": [["noise", "noise_seed"]], "default": -1}},
     "hint": "Start with what to remove, then describe what should appear behind it. Put the object in quotes for a precise match.",
-    "placeholder": "Remove the traffic cone and continue the paving stones behind it.",
+    "placeholder": "What should disappear, and what should be behind it?",
     "prompt_template": "{prompt} Continuous background texture, steady lighting and the original camera motion.",
     "erase_target": ["target", "text"]
   },
@@ -237,7 +237,7 @@
     "documentation": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Restore",
     "prompt_template": "Restore this archive footage of {prompt} with natural color, clear textures and consistent light. Remove scratches, dirt, flicker and compression damage. Preserve original movement and period details.",
     "hint": "Describe the footage and any damage. Mention if it is out of focus.",
-    "placeholder": "For example, a family picnic with scratches and faded colors.",
+    "placeholder": "Describe the scene and anything that looks damaged or blurry…",
     "layout": {
       "replace_files": {"loras:ltx-2.5-ic-lora-deblur-0.9:22b:bf16": "loras:ltx-2.5-ic-lora-restore-1.0:22b:bf16"},
       "inputs": {"39": {"filename_prefix": "v2v/ltx-2.5-restore"}}
@@ -263,7 +263,7 @@
     "optional_prompt": true,
     "prompt_template": "Reference shows {prompt} with defocused edges and soft detail. Edited shows the same view in precise focus. DEBLUR {prompt}. Keep all subjects, motion and framing unchanged.",
     "prompt_default": "the original scene",
-    "placeholder": "For example, a family picnic with scratches and faded colors.",
+    "placeholder": "Describe the scene and anything that looks damaged or blurry…",
     "repair_type": "Out of focus"
   },
   "minimax-h3-fast-extend": {
@@ -324,7 +324,7 @@
       {"node": "reference", "kind": "image", "role": "subject_reference", "label": "Character image"}
     ],
     "prompt_template": "[video editing] Replace the specified person in <Video 1> with the character from <Picture 1>. {prompt}. Keep the original performance, camera, setting and other people. Maintain the new character's appearance throughout.",
-    "placeholder": "For example, replace the dancer on the left and keep her movements.",
+    "placeholder": "Who should be replaced? Describe the person who takes their place…",
     "hint": "Add a photo of the new character and describe who to replace. The original sound is kept.",
     "layout": {
       "nodes": {"reference": {"class_type": "LoadImage", "inputs": {"image": "character.png"}}},
@@ -403,7 +403,7 @@
       {"node": "reference", "kind": "image", "role": "subject_reference", "label": "Character image"}
     ],
     "prompt_template": "[video editing] Replace the specified person in <Video 1> with the character from <Picture 1>. {prompt}. Keep the original performance, camera, setting and other people. Maintain the new character's appearance throughout.",
-    "placeholder": "For example, replace the dancer on the left and keep her movements.",
+    "placeholder": "Who should be replaced? Describe the person who takes their place…",
     "hint": "Add a photo of the new character and describe who to replace. The original sound is kept.",
     "layout": {
       "nodes": {"reference": {"class_type": "LoadImage", "inputs": {"image": "character.png"}}},
@@ -431,7 +431,7 @@
     "documentation": "https://huggingface.co/alibaba-pai/MiniMax-H3-Fun-Controlnet-Union-2.0",
     "prompt_template": "[video editing] Remove the tracked object and its shadow from <Video 1>. {prompt} Reconstruct the revealed background consistently throughout the shot. Preserve everything else.",
     "hint": "Start with what to remove, then describe what should appear behind it. Put the object in quotes for a precise match.",
-    "placeholder": "Remove the traffic cone and continue the paving stones behind it.",
+    "placeholder": "What should disappear, and what should be behind it?",
     "erase_target": ["person", "text"]
   },
   "minimax-h3-swap": {

@@ -1,0 +1,392 @@
+{
+  "reference_pair": {
+    "soda": {
+      "en": "Keep the woman and cherry soda on the wooden counter from @image1. Show the train from @image2 on the sea outside the window.",
+      "zh-CN": "保留 @image1 的女子和木吧台上的樱桃汽水。窗外海面上是 @image2 的列车。"
+    },
+    "train": {
+      "en": "Keep the passenger and train window from @image1. She gazes out the window at the sea. Place the cherry soda from @image2 on her windowsill.",
+      "zh-CN": "保留 @image1 的乘客和车窗，把 @image2 的樱桃汽水放在她身旁的窗台上。她静静望着窗外的海面。"
+    },
+    "soda_detail": {
+      "en": "Preserve the front-facing woman, red hair bow and ivory slip dress in @image1. Frame the train from @image2 across the blue bay through the soda shop window. Keep the wooden counter, cherry soda and light on her face unchanged.",
+      "zh-CN": "保留 @image1 的正面人像、红蝴蝶结发夹和象牙白吊带裙。透过汽水店的窗户，能看到 @image2 的列车横过蓝色海湾。木吧台、樱桃汽水和她脸上的光线不变。"
+    },
+    "train_detail": {
+      "en": "Keep the passenger and train window from @image1. She gazes out the window at the sea. Place the cherry soda from @image2 on her windowsill. Keep her face, straw hat, red ribbon and blue dress. Fit the glass below her chin, clear of her face. Show the sunset sea outside.",
+      "zh-CN": "保留 @image1 的乘客和车窗，把 @image2 的樱桃汽水放在她身旁的窗台上。她静静望着窗外的海面。保留五官、草帽、红缎带和蓝裙。杯口低于下巴，避开脸部，窗外是晚霞下的浅海。"
+    },
+    "soda_cinema": {
+      "en": "Keep the natural film colors of the seaside soda shop in @image1. Preserve the woman’s features, quiet expression, pose, red bow clip and ivory slip dress. Reflect only the train from @image2 in the curved side of the cherry soda glass on the wooden counter. Let the tiny golden windows follow the curve just below the droplet. Preserve the bubbles, the light on her face and the blue sea outside.",
+      "zh-CN": "沿用 @image1 海边汽水店的自然胶片色彩，保留女子的五官、安静的神情、姿势、红蝴蝶结发夹和象牙白吊带裙。只取 @image2 的列车，映在木吧台上那杯樱桃汽水的弧形杯壁上。一排小小的金色窗格沿着杯壁弯曲，刚好落在水珠下方。保留气泡、她脸上的光线和窗外的蓝海。"
+    },
+    "train_cinema": {
+      "en": "Keep the passenger and train window from @image1. She gazes out the window at the sea. Place the cherry soda from @image2 on her windowsill. Keep her face, straw hat, red ribbon and blue dress. Fit the glass below her chin, clear of her face. Show the sunset sea outside. Render the drink in the train’s hand-painted style. The base casts a ruby oval on the wood. A tiny droplet below the rim reflects the island cottage.",
+      "zh-CN": "保留 @image1 的乘客和车窗，把 @image2 的樱桃汽水放在她身旁的窗台上。她静静望着窗外的海面。保留五官、草帽、红缎带和蓝裙。杯口低于下巴，避开脸部，窗外是晚霞下的浅海。用列车原有的手绘画风描绘汽水，杯底在木头上投下椭圆的红光。杯沿下的一滴水珠里映着岛上的白屋。"
+    }
+  },
+  "sketch": {
+    "soda": {
+      "en": "Color the seaside soda shop sketch in @image1 with vivid washes. Fair skin, a red bow clip, an ivory slip dress and ruby-red cherry soda on the wooden counter.",
+      "zh-CN": "沿 @image1 的海边汽水店线稿画夏日水彩。肤色白皙，小红蝴蝶结发夹、象牙白吊带裙，木吧台上放着一杯樱桃红汽水。"
+    },
+    "train": {
+      "en": "Follow the lines in @image1 for a hand-drawn red and cream train on a sunset sea in Hayao Miyazaki’s style.",
+      "zh-CN": "沿着 @image1 的线稿，画出晚霞下海上的红黄相间的电车，宫崎骏手绘画风。"
+    },
+    "soda_detail": {
+      "en": "Follow the outlines of @image1. Give both cheeks a light, delicate wash and suggest a faint shadow under the chin. Chestnut hair, a red bow by the ear and an ivory slip dress. Leave a tiny dot of white for the droplet below the rim of the cherry soda on the counter. Keep the sea blue.",
+      "zh-CN": "沿 @image1 的轮廓上色。白皙双颊薄薄铺色，下巴留一点浅影。长发栗棕，耳边蝴蝶结朱红，吊带裙象牙白。木吧台上是一杯樱桃红汽水，杯沿下的水珠留出一点纸白。窗外海面保持湛蓝。"
+    },
+    "train_detail": {
+      "en": "Follow the lines in @image1 for a hand-drawn red and cream train on a sunset sea in Hayao Miyazaki’s style. Keep both cars in profile. A young woman in a blue dress and straw hat with a red ribbon sits by the first passenger window. She gazes out the window at the sea. Peach clouds fill the sky.",
+      "zh-CN": "沿着 @image1 的线稿，画出晚霞下海上的红黄相间的电车，宫崎骏手绘画风。两节车厢保持侧面，第一扇车窗边坐着戴红缎带草帽的蓝裙少女。她静静望着窗外的海面。天空铺满桃色云霞。"
+    },
+    "soda_cinema": {
+      "en": "Finish the seaside soda shop sketch in @image1 as a hand-painted film still. Keep the woman’s features, pose and the glass in place. Fine lines define her chestnut hair beneath the red bow. Daylight reveals both cheeks and a trace of shadow under the jaw. Pale gray strokes keep the folds of her ivory dress visible in the light. On the wooden counter the cherry soda glows red, one bright droplet below its rim. Let blue water show between the colored syrup bottles.",
+      "zh-CN": "把 @image1 的海边汽水店线稿画成手绘电影画面，保留女子的五官、姿势和杯子的位置。用细线勾出红蝴蝶结下散落的栗棕长发。柔和日光照亮白皙双颊，下颌一抹浅影。用淡灰细线保留象牙白裙亮处的褶皱。木吧台上的樱桃汽水透出鲜红，杯沿下的一滴水珠格外亮。彩色玻璃糖浆瓶之间露出蓝色海面。"
+    },
+    "train_cinema": {
+      "en": "Follow the lines in @image1 for a hand-drawn red and cream train on a sunset sea in Hayao Miyazaki’s style. Keep both cars in profile. A young woman in a blue dress and straw hat with a red ribbon sits by the first passenger window. She gazes out the window at the sea. Peach clouds fill the sky. Use fine brown lines along the windows and softer edges in their reflection. Leave pale paper showing along the sunlit roof. Keep the original horizon and window spacing.",
+      "zh-CN": "沿着 @image1 的线稿，画出晚霞下海上的红黄相间的电车，宫崎骏手绘画风。两节车厢保持侧面，第一扇车窗边坐着戴红缎带草帽的蓝裙少女。她静静望着窗外的海面。天空铺满桃色云霞。细棕线勾出窗格，水里的窗影边缘更柔和。车顶受光处留一线纸白。保留原来的海平线和车窗间距。"
+    }
+  },
+  "edges": {
+    "soda": {
+      "en": "Summer ink drawing of a seaside soda shop. A young East Asian woman with fair skin, a red bow in her chestnut hair and an ivory slip dress. Soft light on both cheeks, ruby cherry soda on the wooden counter, blue sea beyond.",
+      "zh-CN": "夏日海边汽水店，细线勾边。年轻东亚女子肤色白皙，栗棕长发别着红蝴蝶结，身穿象牙白吊带裙。柔光照亮两颊。木吧台上是一杯樱桃红汽水，远处海水湛蓝。"
+    },
+    "train": {
+      "en": "Fine ink outlines in Hayao Miyazaki’s style. A red and cream two-car train in profile above its reflection on the sea.",
+      "zh-CN": "宫崎骏画风，细墨线勾出红黄相间的两节电车的侧影和浅海里的倒影。"
+    },
+    "soda_detail": {
+      "en": "A summer screen print of a 24-year-old East Asian woman at a seaside soda shop. Fine lines trace her chestnut hair and the red bow clip above one ear. Both fair cheeks are bright with a faint shadow under the chin. Pale blue shading defines the folds of the ivory dress. A white dot marks a droplet on the red cherry soda glass on the wooden counter. Clear blue sea.",
+      "zh-CN": "夏日丝网版画。海边汽水店里，24岁东亚女子的栗棕长发用细线勾勒，耳边一枚小红蝴蝶结。白皙双颊明亮清晰，下巴留一点浅影。用淡蓝阴影勾出象牙白裙的褶皱。木吧台上，樱桃红汽水杯沿下的一滴水珠用白点画出。窗外海水湛蓝。"
+    },
+    "train_detail": {
+      "en": "Fine ink outlines in Hayao Miyazaki’s style. A red and cream two-car train in profile above its reflection on the sea. A young woman in a blue dress sits at the first passenger window, a red ribbon on her straw hat. She gazes out the window at the sea. Gold along the roof stands out against peach clouds.",
+      "zh-CN": "宫崎骏画风，细墨线勾出红黄相间的两节电车的侧影和浅海里的倒影。第一扇车窗边坐着蓝裙少女，草帽系着红缎带。她静静望着窗外的海面。桃色云霞衬出车顶的金边。"
+    },
+    "soda_cinema": {
+      "en": "A hand-drawn film still inside a seaside soda shop. Fine brown lines trace the strands of long chestnut hair around a red bow clip by the young woman’s ear. Soft daylight reaches both sides of her fair face, with delicate shadows below the cheekbones. Fine hatching preserves the folds of her ivory slip dress in the highlights. A drop glints below the rim of the red cherry soda on the wooden counter. Through the colored syrup bottles the sea is a rich blue with strokes of white foam.",
+      "zh-CN": "海边汽水店里的手绘电影画面。用棕色细线勾出年轻女子的栗棕长发，耳边别一枚小红蝴蝶结。柔和日光照亮白皙的两颊，颧骨下留着细腻的浅影。象牙白吊带裙的亮面用细密排线保留衣褶。木吧台上，樱桃红汽水杯沿下的一滴水珠格外亮。越过彩色玻璃糖浆瓶，浓郁的蓝色海面上几笔白线画出浪花。"
+    },
+    "train_cinema": {
+      "en": "Fine ink outlines in Hayao Miyazaki’s style. A red and cream two-car train in profile above its reflection on the sea. A young woman in a blue dress sits at the first passenger window, a red ribbon on her straw hat. She gazes out the window at the sea. Gold along the roof stands out against peach clouds. Keep each dark frame distinct. Echo its outline below in short strokes of muted blue, leaving thin strips of reflected light between them. The sea hides the tracks.",
+      "zh-CN": "宫崎骏画风，细墨线勾出红黄相间的两节电车的侧影和浅海里的倒影。第一扇车窗边坐着蓝裙少女，草帽系着红缎带。她静静望着窗外的海面。桃色云霞衬出车顶的金边。深色窗框一格格清楚分开，下方用灰蓝短笔触勾出相应的窗影，笔触间留出细细的反光。浅海没过铁轨。"
+    }
+  },
+  "composition": {
+    "soda": {
+      "en": "Cherry soda on a wooden counter. Behind it, a fair-skinned young East Asian woman with a sweet, refined influencer look sits in an ivory slip dress. Bright blue water beyond the soda shop window. Natural color film.",
+      "zh-CN": "近处木吧台上一杯樱桃红汽水，稍后方是穿象牙白吊带裙的年轻东亚女子，清甜精致的网红脸，皮肤白皙。汽水店窗外海水湛蓝，自然彩色胶片感。"
+    },
+    "train": {
+      "en": "In Hayao Miyazaki’s style, a red and cream train above a sea of reflections, a distant island and a peach sky.",
+      "zh-CN": "宫崎骏画风，近处是海中倒影，中间是红黄相间的电车，远方有小岛和桃色云霞。"
+    },
+    "soda_detail": {
+      "en": "A glass of red cherry soda rests on the wooden counter in the foreground. Just behind it a young East Asian woman with a sweet, refined influencer look wears an ivory slip dress and a red bow in her chestnut hair. Soft daylight reveals both sides of her fair face and a faint shadow beneath the chin. Beyond the soda shop window white sails stand out against a blue bay. Natural color film.",
+      "zh-CN": "前景的木吧台上放着樱桃红汽水。稍后方是年轻东亚女子，清甜精致的网红脸，身穿象牙白吊带裙，栗棕长发间别着小红蝴蝶结。自然日光照亮白皙双颊，下巴留一道浅影。汽水店窗外，蓝色海湾上白帆清晰。自然彩色胶片感。"
+    },
+    "train_detail": {
+      "en": "In Hayao Miyazaki’s style, a red and cream train above a sea of reflections, a distant island and a peach sky. Frame both cars in profile, facing left. A young woman in a blue dress and a straw hat with a red ribbon sits at the first passenger window. She gazes out the window at the sea.",
+      "zh-CN": "宫崎骏画风，近处是海中倒影，中间是红黄相间的电车，远方有小岛和桃色云霞。两节车厢侧面完整入画，车头朝左，蓝裙少女戴着红缎带草帽，静坐在第一扇车窗边。她静静望着窗外的海面。"
+    },
+    "soda_cinema": {
+      "en": "Inside a seaside soda shop the wooden counter runs from the near corner to the window. A glass of ruby-red cherry soda stands in front, a drop below its rim. Behind it sits a 24-year-old East Asian woman with fair skin and a sweet, refined influencer look. Soft daylight reveals fine skin texture on both cheeks. Her ivory slip dress retains its folds in the light. A small red bow punctuates long chestnut hair by her ear. Beyond the colored syrup bottles a distant lighthouse stands out against the deep blue sea. Natural color film.",
+      "zh-CN": "海边汽水店内，木吧台从近处伸向窗边。前景是一杯樱桃红汽水，杯沿下凝着一颗水珠。稍后方坐着一位24岁东亚女子，有一张清甜精致的网红脸，皮肤白皙，柔和日光下两颊明亮，肤纹细腻。象牙白吊带裙的亮处仍看得见衣褶。一枚小红蝴蝶结别在耳边的栗棕长发里。越过彩色玻璃糖浆瓶，远处的白灯塔衬着深蓝海面。自然彩色胶片感。"
+    },
+    "train_cinema": {
+      "en": "In Hayao Miyazaki’s style, a red and cream train above a sea of reflections, a distant island and a peach sky. Frame both cars in profile, facing left. A young woman in a blue dress and a straw hat with a red ribbon sits at the first passenger window. She gazes out the window at the sea. Keep a strip of open water between the cab and the tiny white cottage on the island. Below the sharp gold edge of the roof, the reflected windows blur into soft amber bands in the foreground.",
+      "zh-CN": "宫崎骏画风，近处是海中倒影，中间是红黄相间的电车，远方有小岛和桃色云霞。两节车厢侧面完整入画，车头朝左，蓝裙少女戴着红缎带草帽，静坐在第一扇车窗边。她静静望着窗外的海面。在车头和远岛的小白屋之间留一片空海。车顶的金边清晰分明，近处水面的窗影渐渐散成柔和的琥珀色光带。"
+    }
+  },
+  "style": {
+    "soda": {
+      "en": "In the style of @image1, a fair-skinned East Asian woman with a sweet, refined influencer look sits in a seaside soda shop. Eye-level view, face and shoulders square to the camera. An ivory slip dress, a red hair bow, cherry soda on the counter and a blue bay.",
+      "zh-CN": "沿用 @image1 的画风。海边汽水店里，东亚女子有一张清甜精致的网红脸，皮肤白皙。脸和双肩正对平视镜头。象牙白吊带裙，耳边一枚小红蝴蝶结。木吧台上是樱桃汽水，窗外蓝色海湾。"
+    },
+    "train": {
+      "en": "Use the colors and brushwork of @image1 for a red and cream two-car train on a sunset sea.",
+      "zh-CN": "借用 @image1 的色彩和笔触，画晚霞下浅海上的红黄相间的两节电车。"
+    },
+    "soda_detail": {
+      "en": "Borrow the palette and texture of @image1. A young East Asian woman with fair skin and a sweet, refined influencer look sits at a seaside soda shop. Her face and shoulders are square to the eye-level camera. Soft light on both cheeks, a red bow by one ear in long chestnut hair. An ivory slip dress. On the wooden counter a drop gleams on the red cherry soda glass against the blue sea.",
+      "zh-CN": "借用 @image1 的色彩和质感。海边汽水店里，年轻东亚女子有一张清甜精致的网红脸。脸和双肩正对平视镜头，白皙两颊明亮，下颌留浅影。栗棕长发垂在象牙白吊带裙上，耳边一枚小红蝴蝶结。木吧台上一杯透红的樱桃汽水，杯沿下的水珠映着蓝海。"
+    },
+    "train_detail": {
+      "en": "Use the colors and brushwork of @image1 for a red and cream two-car train on a sunset sea. Frame both cars in full profile, nose left. A young woman in a blue dress and straw hat with a red ribbon sits by the first passenger window. She gazes out the window at the sea.",
+      "zh-CN": "借用 @image1 的色彩和笔触，画晚霞下浅海上的红黄相间的两节电车。整列车侧对镜头，车头朝左，首尾完整。第一扇车窗边静坐着戴红缎带草帽的蓝裙少女。她静静望着窗外的海面。"
+    },
+    "soda_cinema": {
+      "en": "Borrow only the way @image1 renders light and texture. In a seaside soda shop a 24-year-old East Asian woman with a sweet, refined influencer look sits at the window. Face and shoulders square to the eye-level camera, tiny red bow by her ear, long chestnut hair. Daylight reveals natural texture on both fair cheeks and delicate shadows beneath her cheekbones. Keep detail in the sunlit folds of her ivory slip dress. A glass of red cherry soda stands on the wooden counter. A drop mirrors the awning. White sails appear between green and amber syrup bottles against vivid blue water.",
+      "zh-CN": "只借用 @image1 表现光影和材质的方式。海边汽水店里，一位24岁东亚女子静坐窗前，脸和双肩正对平视镜头。她有一张清甜精致的网红脸，栗棕长发自然垂落，耳边别着小红蝴蝶结。白皙双颊明亮清晰，肤纹自然，颧骨下留一点浅影。象牙白吊带裙的亮处仍看得清衣褶。木吧台上放着一杯樱桃红汽水，杯沿下的一滴水珠映着遮阳篷。透过绿色和琥珀色的玻璃糖浆瓶，能望见蓝海上的白帆。"
+    },
+    "train_cinema": {
+      "en": "Use the colors and brushwork of @image1 for a red and cream two-car train on a sunset sea. Frame both cars in full profile, nose left. A young woman in a blue dress and straw hat with a red ribbon sits by the first passenger window. She gazes out the window at the sea. Let the roof catch a thin line of gold against violet cloud shadows. Echo each window in softer strokes on the water. Keep a distant white island cottage clear of the cab.",
+      "zh-CN": "借用 @image1 的色彩和笔触，画晚霞下浅海上的红黄相间的两节电车。整列车侧对镜头，车头朝左，首尾完整。第一扇车窗边静坐着戴红缎带草帽的蓝裙少女。她静静望着窗外的海面。紫色云影衬出车顶一线金光。水中每扇窗户的倒影都用更柔和的笔触画出。远岛上的白屋与车头之间留出空隙。"
+    }
+  },
+  "style_pair": {
+    "soda": {
+      "en": "Use the colors of @image1 and texture of @image2 for an eye-level portrait at a seaside soda shop. A woman with fair skin and a sweet, refined influencer look faces the camera, shoulders square. Ivory dress, red bow clip and cherry soda on the counter.",
+      "zh-CN": "用 @image1 的配色和 @image2 的质感画海边汽水店的平视人像。女子有一张清甜精致的网红脸，皮肤白皙，脸和双肩正对镜头。象牙白裙、红蝴蝶结发夹，木吧台上放着樱桃汽水。"
+    },
+    "train": {
+      "en": "Use the palette of @image1 and the texture of @image2 for a two-car train on a sunset sea.",
+      "zh-CN": "用 @image1 的配色和 @image2 的质感来画晚霞下海上的两节电车。"
+    },
+    "soda_detail": {
+      "en": "Take the light from @image1 and texture from @image2. A young East Asian woman with a sweet, refined influencer look sits at a seaside soda shop window, face and shoulders square to the eye-level camera. Both fair cheeks are clearly visible. A little red bow clips her chestnut hair above an ivory slip dress. Cherry soda on the wooden counter glows ruby red against the blue sea.",
+      "zh-CN": "光影参考 @image1，质感参考 @image2。年轻东亚女子静坐在海边汽水店窗前，脸和双肩正对平视镜头。清甜精致的网红脸，两颊白皙明亮。栗棕长发垂在象牙白吊带裙上，耳边一枚小红蝴蝶结。木吧台上的樱桃汽水衬着蓝色海面，透出宝石般的红。"
+    },
+    "train_detail": {
+      "en": "Use the palette of @image1 and the texture of @image2 for a two-car train on a sunset sea. The red and cream train faces left in full profile. A young woman in a blue dress and straw hat with a red ribbon sits by the first passenger window. She gazes out the window at the sea.",
+      "zh-CN": "用 @image1 的配色和 @image2 的质感来画晚霞下海上的两节电车。红黄相间的列车侧面完整入画，车头朝左，第一扇车窗边坐着戴红缎带草帽的蓝裙少女。她静静望着窗外的海面。"
+    },
+    "soda_cinema": {
+      "en": "Borrow the color harmony of @image1 and the texture of @image2 for an eye-level portrait in a seaside soda shop. A 24-year-old East Asian woman with fair skin and a sweet, refined influencer look sits with face and shoulders square to the camera. Soft daylight reaches both cheeks, leaving shallow shadows below the cheekbones. A tiny red bow stands out in her chestnut hair above one ear. Keep the weave of her ivory slip dress visible. A droplet on the cherry soda glass mirrors the blue sea. Colored syrup bottles blur behind the wooden counter.",
+      "zh-CN": "沿用 @image1 的配色和 @image2 的质感画海边汽水店的平视人像。24岁东亚女子静坐窗边，脸和双肩正对镜头。她有一张清甜精致的网红脸，皮肤白皙，两颊光线明亮，颧骨下留浅影。栗棕长发自然垂落，耳边别着一枚小红蝴蝶结。象牙白吊带裙的亮处保留细腻织纹。木吧台上，樱桃红汽水杯沿下的一滴水珠映着亮蓝的海，后方彩色玻璃糖浆瓶微微虚化。"
+    },
+    "train_cinema": {
+      "en": "Use the palette of @image1 and the texture of @image2 for a two-car train on a sunset sea. The red and cream train faces left in full profile. A young woman in a blue dress and straw hat with a red ribbon sits by the first passenger window. She gazes out the window at the sea. Keep crisp outlines around the doors, softer edges where the sea reflects the windows. A white cottage on the far left island catches the same warm light as the train roof.",
+      "zh-CN": "用 @image1 的配色和 @image2 的质感来画晚霞下海上的两节电车。红黄相间的列车侧面完整入画，车头朝左，第一扇车窗边坐着戴红缎带草帽的蓝裙少女。她静静望着窗外的海面。车门边缘清晰，海里的窗影更柔和。车顶映着暖光，左前方岛上的白屋也沾着一点相同的光。"
+    }
+  },
+  "edit": {
+    "soda": {
+      "en": "Move just one droplet near the rim of the glass in @image1 slightly lower. Keep her expression, pose and framing unchanged.",
+      "zh-CN": "只把 @image1 杯壁上靠近杯沿的一颗水珠往下移一点，人物神情、姿势和构图不变。"
+    },
+    "train": {
+      "en": "Move the train and its reflection in @image1 one window width to the left. Keep the camera fixed.",
+      "zh-CN": "把 @image1 的列车和倒影一起向左挪一扇车窗的宽度。保持取景不变。"
+    },
+    "soda_detail": {
+      "en": "In @image1, move one bead of condensation just below the rim of the cherry soda glass down by its own width. Keep the glass fixed on the wooden counter. Preserve the woman’s expression, pose and the entire composition.",
+      "zh-CN": "只调整 @image1 里樱桃汽水杯外壁靠近杯沿的一颗水珠，往下移一点，距离约等于它的宽度。杯子仍在木吧台原位，人物神情、姿势和整幅构图都不变。"
+    },
+    "train_detail": {
+      "en": "Move the train and its reflection in @image1 one window width to the left. Keep the camera fixed. Keep both cars level and each reflected pane directly under its window. Preserve the passenger’s pose, hat, the sky and the island.",
+      "zh-CN": "把 @image1 的列车和倒影一起向左挪一扇车窗的宽度。保持取景不变。两节车厢保持水平，水中每一格窗影都在原窗的正下方。乘客的坐姿、草帽、天空和小岛不变。"
+    },
+    "soda_cinema": {
+      "en": "Edit a single droplet on the outside of the cherry soda glass in @image1. Move the one closest to the rim down by its own width, preserving its shape and tiny window reflection. Leave the original spot clear. Keep all other droplets, bubbles and the glass on the wooden counter fixed. Preserve her features, expression, pose, lighting and framing exactly.",
+      "zh-CN": "只调整 @image1 中樱桃汽水杯外壁最靠近杯沿的那颗水珠。把它向下移一个水珠的宽度，保留圆润的形状和映在里面的一点窗光，原处恢复透明。其余水珠、杯中气泡和木吧台上的玻璃杯都留在原位。五官、神情、姿势、光线和构图完全不变。"
+    },
+    "train_cinema": {
+      "en": "Move the train and its reflection in @image1 one window width to the left. Keep the camera fixed. Keep both cars level and each reflected pane directly under its window. Preserve the passenger’s pose, hat, the sky and the island. Fill the space behind the train with the surrounding sea and cloud colors. Preserve the window spacing, the gold edge of the roof and the original brightness of the reflections.",
+      "zh-CN": "把 @image1 的列车和倒影一起向左挪一扇车窗的宽度。保持取景不变。两节车厢保持水平，水中每一格窗影都在原窗的正下方。乘客的坐姿、草帽、天空和小岛不变。车尾原来的位置自然补出相邻的海面和云色。保留窗格间距、车顶的一线金光和倒影原有的明暗。"
+    }
+  },
+  "outfit": {
+    "soda": {
+      "en": "Replace the ivory slip dress in @image1 with a pale sea-blue satin dress edged in tiny pearls.",
+      "zh-CN": "把 @image1 的象牙白吊带裙换成浅海蓝缎裙，领口缀小珍珠。"
+    },
+    "train": {
+      "en": "Change the blue dress in @image1 to an ivory sailor dress. Keep the passenger’s straw hat.",
+      "zh-CN": "把 @image1 的蓝色连衣裙换成象牙白水手裙，保留乘客的草帽。"
+    },
+    "soda_detail": {
+      "en": "Change only the ivory slip dress in @image1 to a pale sea-blue satin dress. Tie narrow ribbons at the shoulders and edge the neckline with tiny pearls. Keep her red bow clip and the cherry soda on the counter unchanged.",
+      "zh-CN": "只把 @image1 的象牙白吊带裙换成浅海蓝缎面连衣裙，肩头系细丝带，领口缀一排小珍珠。保留红蝴蝶结发夹和吧台上的樱桃汽水。"
+    },
+    "train_detail": {
+      "en": "Change the blue dress in @image1 to an ivory sailor dress. Keep the passenger’s straw hat. Add a navy collar edged with two white stripes. Keep the red ribbon, her seated pose and the train window unchanged.",
+      "zh-CN": "把 @image1 的蓝色连衣裙换成象牙白水手裙，保留乘客的草帽。藏蓝色衣领镶两道白边。红缎带、坐姿和车窗保持不变。"
+    },
+    "soda_cinema": {
+      "en": "Replace the ivory slip dress in @image1 with pale sea-blue satin. Tie narrow ribbons at the shoulders and sew tiny pearls along the curved neckline. Keep the folds in the same places. The original light leaves a soft streak across the satin and one bright point on each pearl. Preserve her features, red hair bow, expression and pose. Leave the glass fixed on the wooden counter.",
+      "zh-CN": "把 @image1 里的象牙白吊带裙换成浅海蓝色缎面连衣裙，肩头系细丝带，弧形领口缀一圈小珍珠。让衣褶仍落在原处，沿用原来的光线，在缎面上留下一道柔亮的光带，每颗珍珠只映一点亮光。保留五官、红蝴蝶结发夹、神情和姿势，玻璃杯仍放在木吧台原位。"
+    },
+    "train_cinema": {
+      "en": "Change the blue dress in @image1 to an ivory sailor dress. Keep the passenger’s straw hat. Add a navy collar edged with two white stripes. Keep the red ribbon, her seated pose and the train window unchanged. Let the cotton follow the original folds at the shoulder. Match the warm light on the sleeves and the cool shadow beneath the brim. Keep her features and the reflected sea light intact.",
+      "zh-CN": "把 @image1 的蓝色连衣裙换成象牙白水手裙，保留乘客的草帽。藏蓝色衣领镶两道白边。红缎带、坐姿和车窗保持不变。棉布贴着肩头原来的褶皱，衔接袖口的暖光和帽檐下的冷色阴影。保留她的五官和海面的反光。"
+    }
+  },
+  "outfit_pair": {
+    "soda": {
+      "en": "Dress the woman in @image1 in the outfit from @image2. Keep her red hair bow and the glass on the wooden counter.",
+      "zh-CN": "给 @image1 的女子换上 @image2 的衣服，保留红蝴蝶结发夹和木吧台上的杯子。"
+    },
+    "train": {
+      "en": "Give the train passenger in @image1 the outfit from @image2. Keep her straw hat.",
+      "zh-CN": "给 @image1 的列车乘客换上 @image2 的衣服。保留草帽。"
+    },
+    "soda_detail": {
+      "en": "Give the woman in @image1 only the clothing from @image2. Preserve the cut and fabric, fitting the neckline to her shoulders. Keep her expression, pose and red bow clip unchanged. Leave the cherry soda on the wooden counter.",
+      "zh-CN": "只给 @image1 的女子换上 @image2 的衣服。保留衣服的剪裁和面料，领口自然贴合肩线。人物神情、姿势和红蝴蝶结发夹不变。木吧台上的樱桃汽水留在原位。"
+    },
+    "train_detail": {
+      "en": "Give the train passenger in @image1 the outfit from @image2. Keep her straw hat. Match the cut, fabric and seams of the new outfit to her seated pose. Keep her face and red ribbon unchanged.",
+      "zh-CN": "给 @image1 的列车乘客换上 @image2 的衣服。保留草帽。沿用新衣的剪裁、面料和缝线，贴合原来的坐姿。五官与红缎带不变。"
+    },
+    "soda_cinema": {
+      "en": "Keep the woman’s features, expression, pose and setting from @image1. Transfer only the outfit from @image2, matching its neckline, seams and fabric. Let her hair overlap the new shoulder line naturally. Follow the window light and shadow across the new folds. Keep the red bow clip and the glass of ruby-red cherry soda on the wooden counter.",
+      "zh-CN": "保留 @image1 里女子的五官、神情、姿势和环境，只换上 @image2 的服装，还原领口、缝线和面料纹理。让原来的长发自然搭在新衣肩线上，顺着窗光的方向铺开新衣褶皱上的明暗。红蝴蝶结发夹和木吧台上的樱桃红汽水都留在原位。"
+    },
+    "train_cinema": {
+      "en": "Give the train passenger in @image1 the outfit from @image2. Keep her straw hat. Match the cut, fabric and seams of the new outfit to her seated pose. Keep her face and red ribbon unchanged. Keep the sleeves behind the sill. Carry the sunset onto the upper folds, with a touch of reflected blue along the lower edge. Preserve the train and its reflection.",
+      "zh-CN": "给 @image1 的列车乘客换上 @image2 的衣服。保留草帽。沿用新衣的剪裁、面料和缝线，贴合原来的坐姿。五官与红缎带不变。袖子仍在窗台后方，衣褶上方映着夕阳，下沿沾着海面反射的一点蓝光。保留列车和水中倒影。"
+    }
+  },
+  "replace": {
+    "soda": {
+      "en": "Replace the red bow clip in @image1 with two tiny glass cherries on a hairpin.",
+      "zh-CN": "把 @image1 的红蝴蝶结发夹换成缀着两颗玻璃樱桃的发夹。"
+    },
+    "train": {
+      "en": "Replace the red ribbon on the straw hat in @image1 with a navy scarf.",
+      "zh-CN": "把 @image1 草帽上的红缎带换成藏蓝色丝巾。"
+    },
+    "soda_detail": {
+      "en": "Replace the red hair bow in @image1 with one clip shaped like two translucent cherries. Match the original size and angle. A strand of her hair rests across the green stem. Keep the dress unchanged.",
+      "zh-CN": "把 @image1 的红蝴蝶结发夹换成一枚挂着两颗半透明樱桃的发夹。大小和角度不变，一缕发丝自然搭在绿梗上。保留原来的裙子。"
+    },
+    "train_detail": {
+      "en": "Replace the red ribbon on the straw hat in @image1 with a navy scarf. Wrap it around the crown in the same position, with a small knot above the passenger’s ear. Keep the brim and her pose unchanged.",
+      "zh-CN": "把 @image1 草帽上的红缎带换成藏蓝色丝巾。丝巾沿原来的位置绕帽身一圈，在耳朵上方打一个小结。帽檐和乘客的姿势不变。"
+    },
+    "soda_cinema": {
+      "en": "Replace only the red hair bow in @image1 with two tiny ruby glass cherries on a single fine gold clip. Tuck the stem into the same lock of hair. Each cherry catches the window as a curved white glint and casts a faint red shadow on the strands below. Keep her expression, her ivory dress and the glass on the wooden counter intact.",
+      "zh-CN": "只把 @image1 的红蝴蝶结发夹换成一枚细金夹，上面缀两颗红宝石色的玻璃樱桃。樱桃梗藏在原来那束头发里。两颗樱桃各映出一道弯弯的白色窗光，在下方发丝上投下淡红阴影。保留女子的神情、象牙白裙和木吧台上的玻璃杯。"
+    },
+    "train_cinema": {
+      "en": "Replace the red ribbon on the straw hat in @image1 with a navy scarf. Wrap it around the crown in the same position, with a small knot above the passenger’s ear. Keep the brim and her pose unchanged. Set a narrow shadow under the knot on the straw weave. The upper fold catches a line of sunset. Preserve the face, blue dress, train window and light on the sea.",
+      "zh-CN": "把 @image1 草帽上的红缎带换成藏蓝色丝巾。丝巾沿原来的位置绕帽身一圈，在耳朵上方打一个小结。帽檐和乘客的姿势不变。小结下方的草编纹理上留一道窄影，丝巾上缘的褶皱映着一线夕照。保留五官、蓝裙、车窗和海面上的光。"
+    }
+  },
+  "replace_pair": {
+    "soda": {
+      "en": "Replace the woman in @image1 with the woman from @image2. Keep the cherry soda on the wooden counter.",
+      "zh-CN": "把 @image1 里的女子换成 @image2 的女子，保留木吧台上的樱桃汽水。"
+    },
+    "train": {
+      "en": "Replace the passenger in @image1 with the woman from @image2. Keep the same seat.",
+      "zh-CN": "把 @image1 的乘客换成 @image2 的女子，座位不变。"
+    },
+    "soda_detail": {
+      "en": "Replace the woman at the window in @image1 with the woman from @image2. Use the new woman’s face and hairstyle. Match the original pose and the window light. Keep the glass on the wooden counter.",
+      "zh-CN": "把 @image1 窗边的女子换成 @image2 的女子，沿用新人物的五官和发型。保持原来的姿势和脸颊上的窗光，玻璃杯仍放在木吧台上。"
+    },
+    "train_detail": {
+      "en": "Replace the passenger in @image1 with the woman from @image2. Keep the same seat. Preserve her facial features and hair. Match the original seated pose, blue dress, straw hat and red ribbon.",
+      "zh-CN": "把 @image1 的乘客换成 @image2 的女子，座位不变。保留新人物的五官和发型。沿用原来的坐姿、蓝裙、草帽和红缎带。"
+    },
+    "soda_cinema": {
+      "en": "Replace only the woman in @image1 with the woman from @image2. Keep the original ivory slip dress and red bow clip. Use her own features and hair while matching the original pose and expression. Keep the original light on her face and the soft shadow under her jaw. Leave the ruby-red cherry soda on the wooden counter and the distant sea unchanged.",
+      "zh-CN": "只把 @image1 的女子换成 @image2 的女子。保留原图的象牙白吊带裙和红蝴蝶结发夹。五官和发型以新人物为准，姿势、神情与原图一致。延续原图的面部光线和下颌浅影，木吧台上的樱桃红汽水和远海都不变。"
+    },
+    "train_cinema": {
+      "en": "Replace the passenger in @image1 with the woman from @image2. Keep the same seat. Preserve her facial features and hair. Match the original seated pose, blue dress, straw hat and red ribbon. Fit the brim’s shadow to her face. Match the soft blue light from the water beneath her chin. Keep the sill in front of her arms and preserve the train and the island.",
+      "zh-CN": "把 @image1 的乘客换成 @image2 的女子，座位不变。保留新人物的五官和发型。沿用原来的坐姿、蓝裙、草帽和红缎带。帽檐阴影贴合脸型，下巴处衔接海面映来的浅蓝柔光。窗台仍在手臂前方，列车和远岛保持原样。"
+    }
+  },
+  "colorize": {
+    "soda": {
+      "en": "Colorize @image1 with naturally fair skin, ruby-red cherry soda, an ivory dress and a bright blue sea.",
+      "zh-CN": "给 @image1 上色，肤色自然白皙，汽水樱桃红，裙子象牙白，海水亮蓝。"
+    },
+    "train": {
+      "en": "Color the train in @image1 brick red and cream, the sunset peach and the sea blue.",
+      "zh-CN": "把 @image1 的列车涂成砖红配奶黄，晚霞染成桃色，海水染成蓝色。"
+    },
+    "soda_detail": {
+      "en": "Tint @image1 like a summer photograph on color film. Use a chestnut shade for her long hair, red for the bow clip and a natural fair tone for her skin. Leave the dress ivory. A glass of ruby-red cherry soda sits on a honey-colored wooden counter.",
+      "zh-CN": "给 @image1 染上夏日彩色胶片的色调。长发栗棕，蝴蝶结发夹鲜红，肤色自然白皙，裙子象牙白。木吧台用蜜色，玻璃杯里的樱桃汽水通透鲜红。"
+    },
+    "train_detail": {
+      "en": "Color the train in @image1 brick red and cream, the sunset peach and the sea blue. Give the passenger a blue dress and a straw hat with a red ribbon. Add lavender to the cloud shadows and amber to the windows.",
+      "zh-CN": "把 @image1 的列车涂成砖红配奶黄，晚霞染成桃色，海水染成蓝色。乘客穿蓝裙，草帽系着红缎带。云底铺一层淡紫，窗格染成琥珀色。"
+    },
+    "soda_cinema": {
+      "en": "Colorize the seaside soda shop in @image1. Keep the skin naturally fair, the hair chestnut and the slip dress ivory. Repeat the rich red of her bow clip in the translucent cherry soda. Green and amber syrup bottles cast faint colored shadows across the wood. Keep the sea a vivid blue. Preserve the original skin texture and film grain, with detail in both highlights and shadows.",
+      "zh-CN": "给 @image1 的海边汽水店上色。肤色自然白皙，头发栗棕，吊带裙象牙白。发间蝴蝶结的鲜红与杯里透亮的樱桃汽水呼应。绿色和琥珀色的玻璃糖浆瓶在木吧台上投下淡淡的彩色阴影。窗外海面亮蓝，保留原有的肤纹和胶片颗粒，亮处与暗处都有细节。"
+    },
+    "train_cinema": {
+      "en": "Color the train in @image1 brick red and cream, the sunset peach and the sea blue. Give the passenger a blue dress and a straw hat with a red ribbon. Add lavender to the cloud shadows and amber to the windows. Use quieter versions of the same colors in the water, keeping each reflected window aligned. Retain the original ink lines, paper grain and the narrow highlights on the roof.",
+      "zh-CN": "把 @image1 的列车涂成砖红配奶黄，晚霞染成桃色，海水染成蓝色。乘客穿蓝裙，草帽系着红缎带。云底铺一层淡紫，窗格染成琥珀色。倒影沿用车身配色，颜色略淡，每格窗影上下对齐。保留原来的墨线、纸纹和车顶细长的高光。"
+    }
+  },
+  "restore": {
+    "soda": {
+      "en": "Clean the scratches in @image1. Keep the fine bubbles in the soda.",
+      "zh-CN": "修复 @image1 的划痕，保留汽水里细小的气泡。"
+    },
+    "train": {
+      "en": "Repair scratches in @image1 without losing the hand-drawn train outlines.",
+      "zh-CN": "修复 @image1 的划痕，保留列车的手绘轮廓。"
+    },
+    "soda_detail": {
+      "en": "Restore the portrait in @image1. Remove dust and mend the broken edge of the glass. Bring back the fine hair around the red bow without smoothing her cheeks or changing the film grain.",
+      "zh-CN": "修复 @image1 的人像，清除灰尘，接好杯沿的断线。找回红蝴蝶结周围的细发，保留脸颊原有的皮肤质感和胶片颗粒。"
+    },
+    "train_detail": {
+      "en": "Repair scratches in @image1 without losing the hand-drawn train outlines. Continue the original lines of the window frames and roof. Remove dust from the sky while preserving the paper grain.",
+      "zh-CN": "修复 @image1 的划痕，保留列车的手绘轮廓。按原线条修补窗框和车顶。清除天空里的灰尘，保留纸张纹理。"
+    },
+    "soda_cinema": {
+      "en": "Repair the seaside portrait in @image1. Clear dust from the window and scratches from the woman’s hair. Follow the surviving strands around her red bow clip. Recover the glass rim and individual bubbles in the cherry soda on the wooden counter. Preserve her features, expression, natural skin texture, clothing and the soft focus of the waves. Keep the original colors and framing.",
+      "zh-CN": "修复 @image1 的海边写真。清理窗上的尘点和头发上的划痕，沿红蝴蝶结发夹附近完好的发丝补齐纹理。找回玻璃杯的边缘和樱桃汽水里一颗颗细小的气泡。保留五官、神情、自然的皮肤纹理、原有服装和远处海浪的虚化程度。色彩和构图不变。"
+    },
+    "train_cinema": {
+      "en": "Repair scratches in @image1 without losing the hand-drawn train outlines. Continue the original lines of the window frames and roof. Remove dust from the sky while preserving the paper grain. Use intact sections to restore the straw hat and fine red ribbon. Keep the passenger’s features, the soft cloud edges and the broken lines of reflected windows untouched.",
+      "zh-CN": "修复 @image1 的划痕，保留列车的手绘轮廓。按原线条修补窗框和车顶。清除天空里的灰尘，保留纸张纹理。参照完好的部分修补草帽和细红缎带。乘客的五官、柔和的云边和水中断续的窗影都保持原样。"
+    }
+  },
+  "erase": {
+    "soda": {
+      "en": "Remove the red bow clip from @image1. Fill the gap with the surrounding hair.",
+      "zh-CN": "去掉 @image1 的红蝴蝶结发夹，顺着周围的发丝补齐空缺。"
+    },
+    "train": {
+      "en": "Remove the red ribbon from the straw hat in @image1. Fill in the woven straw.",
+      "zh-CN": "去掉 @image1 草帽上的红缎带，补回草编纹理。"
+    },
+    "soda_detail": {
+      "en": "Erase the red bow clip and its shadow in @image1. Continue the surrounding strands across the gap. Preserve the loose hairs caught in the light and her original hairline.",
+      "zh-CN": "擦掉 @image1 的红蝴蝶结发夹和投影，顺着周围的长发补齐缺口，保留阳光下翘起的碎发和原本的发际线。"
+    },
+    "train_detail": {
+      "en": "Remove the red ribbon from the straw hat in @image1. Fill in the woven straw. Follow the curve of the crown. Remove the knot’s shadow and keep the outline of the hat intact.",
+      "zh-CN": "去掉 @image1 草帽上的红缎带，补回草编纹理。沿帽身弧度衔接编纹，消去绳结的阴影，保留原有的帽子轮廓。"
+    },
+    "soda_cinema": {
+      "en": "Erase only the red bow clip from @image1, including its shadow and the red reflection on nearby strands. Reconnect the surrounding strands along their natural part, matching the original hair color and soft highlights. Preserve her face, expression, hairstyle, dress and the cherry soda on the wooden counter.",
+      "zh-CN": "只去掉 @image1 里的红蝴蝶结发夹，连同它的投影和染在周围发丝上的红光一起清理。沿自然分缝接好发丝，延续原来的发色和柔和亮泽。女子的五官、神情、发型、裙子和木吧台上的樱桃汽水都保持原样。"
+    },
+    "train_cinema": {
+      "en": "Remove the red ribbon from the straw hat in @image1. Fill in the woven straw. Follow the curve of the crown. Remove the knot’s shadow and keep the outline of the hat intact. Continue the light from the surrounding strands across the restored area. Keep the shade beneath the brim, the passenger’s features, her blue dress and the train window unchanged.",
+      "zh-CN": "去掉 @image1 草帽上的红缎带，补回草编纹理。沿帽身弧度衔接编纹，消去绳结的阴影，保留原有的帽子轮廓。补好的部分与周围草茎的明暗自然衔接。帽檐下的阴影、乘客的长相、蓝裙和车窗保持不变。"
+    }
+  },
+  "outpaint": {
+    "soda": {
+      "en": "Extend the seaside window in @image1, continuing the sunlit water to the edges.",
+      "zh-CN": "向外延展 @image1 的海景窗和阳光下闪亮的海面。"
+    },
+    "train": {
+      "en": "Extend the sea and painted sunset beyond the edges of @image1. Keep the train intact.",
+      "zh-CN": "向 @image1 画面外延伸浅海和手绘晚霞，保留原来的列车。"
+    },
+    "soda_detail": {
+      "en": "Expand the view in @image1 past the soda shop window. Continue the sunlit wood and turquoise water, keeping the horizon level. Leave the woman and her glass exactly where they are.",
+      "zh-CN": "沿 @image1 的汽水店窗边向外扩展，接上阳光下的木窗框和碧蓝海面，海平线保持水平。女子和她的玻璃杯留在原位。"
+    },
+    "train_detail": {
+      "en": "Extend the sea and painted sunset beyond the edges of @image1. Keep the train intact. Continue the level horizon and the fine blue ripples in the same direction. Keep the two cars and their reflection within the original area.",
+      "zh-CN": "向 @image1 画面外延伸浅海和手绘晚霞，保留原来的列车。水平延伸海平线，细蓝色水纹沿原来的方向接出去。两节车厢和倒影都留在原图范围内。"
+    },
+    "soda_cinema": {
+      "en": "Fill the new margins of @image1 with the rest of the seaside soda shop. Follow the perspective of the window frame and keep the horizon level. Continue the broken reflections of sunlight on the wood. Beyond the glass, the waves grow softer toward the horizon. Keep the original portrait intact, with no extra people or drinks.",
+      "zh-CN": "在 @image1 的留白处补全海边汽水店。顺着木窗框原有的透视向外延展，保持海平线水平，窗框上斑驳的水纹光自然接续。窗外的波浪越靠近天际越柔和。原来的人像完整保留，不增加人物或饮料。"
+    },
+    "train_cinema": {
+      "en": "Extend the sea and painted sunset beyond the edges of @image1. Keep the train intact. Continue the level horizon and the fine blue ripples in the same direction. Keep the two cars and their reflection within the original area. Let the peach clouds fade to violet in the distance. Match the reflected cloud colors below. Keep the original passenger, island and window spacing with no extra cars.",
+      "zh-CN": "向 @image1 画面外延伸浅海和手绘晚霞，保留原来的列车。水平延伸海平线，细蓝色水纹沿原来的方向接出去。两节车厢和倒影都留在原图范围内。远方的桃色云霞渐渐转紫，下方海面映出相同的云色。保留原来的乘客、小岛和车窗间距，不增加车厢。"
+    }
+  }
+}

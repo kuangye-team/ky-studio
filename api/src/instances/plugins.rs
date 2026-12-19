@@ -135,7 +135,7 @@ fn describe_disk(plugin: &str, status: &str, remote: bool) -> Value {
         ),
         _ => (
             "pending",
-            "The plugin files are ready. Start or restart ComfyUI, then check again.",
+            "The plugin is enabled. Start or restart ComfyUI to load it.",
             false,
             false,
         ),
@@ -296,7 +296,7 @@ impl Manager {
     }
 }
 
-async fn online_change(e: &Engine, registry: &str, kind: &str) -> Result<()> {
+async fn online_change(e: &Engine, registry: &str, version: &str, kind: &str) -> Result<()> {
     let queue = e.read("v2/manager/queue/status").await.unwrap_or_default();
     if queue["pending_count"] != 0
         || queue["in_progress_count"] != 0
@@ -309,7 +309,7 @@ async fn online_change(e: &Engine, registry: &str, kind: &str) -> Result<()> {
     let id = uuid::Uuid::new_v4().to_string();
     let task = json!({
         "ui_id":id, "client_id":"studio", "kind":kind,
-        "params":{"id":registry,"version":"latest","selected_version":"latest","mode":"cache","channel":"default"}
+        "params":{"id":registry,"version":version,"selected_version":version,"mode":"cache","channel":"default"}
     });
     for (path, body) in [("task", task), ("start", json!({}))] {
         let response = e
@@ -564,6 +564,9 @@ async fn inspect(e: &Engine) -> Result<(Value, Option<Value>)> {
                     "This plugin cannot be reinstalled here. Check the plugin list again.",
                 )
             });
+        if let Some(version) = &plugin.registry_version {
+            state["registry_version"] = version.as_str().into();
+        }
         state["online_reason"] = json!(limit);
         state["can_online_install"] = json!(!reinstall && limit.is_none());
         state["can_online_reinstall"] = json!(reinstall && limit.is_none());
@@ -655,7 +658,9 @@ async fn change(
     }
     let (states, stats) = inspect(&e).await?;
     let current = &states[&plugin];
-    if current[format!("can_{action}")] != true {
+    if current[format!("can_{action}")] != true
+        && !(action == "install" && current["can_enable"] == true)
+    {
         if action.starts_with("online_") {
             return Err(Error::conflict(
                 current["online_reason"]
@@ -671,8 +676,7 @@ async fn change(
         if matches!(
             crate::data::json_str(&current["status"]),
             "enabled" | "pending"
-        ) || action == "install" && current["status"] == "disabled"
-        {
+        ) {
             return Ok(Json(current.clone()));
         }
         return Err(Error::conflict(
@@ -687,7 +691,9 @@ async fn change(
             .registry_id
             .as_deref()
             .ok_or_else(|| Error::invalid("Choose a valid plugin action."))?;
-        online_change(&e, registry, kind).await?;
+        // Manager resolves "latest" from its cache, which can lag behind new releases.
+        let version = spec.registry_version.as_deref().unwrap_or("latest");
+        online_change(&e, registry, version, kind).await?;
         json!("pending")
     } else {
         files(&e, &action, &plugin, stats.as_ref(), None).await?
@@ -800,7 +806,14 @@ mod tests {
         let registry = Some("comfyui-gguf-reboot");
         assert!(manager.online_limit(registry, false, &disk).is_some());
         manager.version = Some((4, 4));
-        assert!(manager.online_limit(registry, false, &disk).is_none());
+        for plugin in COMFY.plugins.iter().filter(|plugin| plugin.id != MANAGER) {
+            let id = plugin.registry_id.as_deref();
+            assert!(
+                manager.online_limit(id, false, &disk).is_none(),
+                "{}",
+                plugin.id
+            );
+        }
         assert!(manager.online_limit(registry, true, &disk).is_some());
         manager.version = Some((4, 5));
         assert!(manager.online_limit(registry, true, &disk).is_none());

@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" preserveAspectRatio="none">
-  <g stroke="#7db3ff" fill="none">
-    <path d="M0 .5H60M.5 0V60" opacity=".13"/>
-    <path d="M.5 3V.5H3M.5 57V60M57 .5H60" opacity=".42"/>
-  </g>
-</svg>

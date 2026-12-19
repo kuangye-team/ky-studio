@@ -6,52 +6,63 @@ use crate::{
 use serde_json::json;
 use std::{collections::HashMap, sync::LazyLock};
 
+// The web editor uses the same scanner. Uncaptured matches skip code, URLs
+// and email prefixes while still allowing adjacent mentions.
+fn replace_mentions(
+    prompt: &str,
+    mut replace: impl FnMut(&str, &str, usize) -> Result<String>,
+) -> Result<String> {
+    static REFERENCES: LazyLock<fancy_regex::Regex> = LazyLock::new(|| {
+        let rules: Value = serde_json::from_str(include_str!(
+            "../../../../shared/business/locales/references.json"
+        ))
+        .expect("valid reference rules");
+        fancy_regex::Regex::new(&format!("(?i){}", json_str(&rules["mentionPattern"])))
+            .expect("valid reference pattern")
+    });
+    let mut out = String::new();
+    let mut last = 0;
+    for hit in REFERENCES.captures_iter(prompt) {
+        let c = hit.map_err(|_| Error::invalid("Check the media numbers."))?;
+        let Some(kind) = c.get(1) else { continue };
+        let m = c.get(0).unwrap();
+        let n = c[2].parse::<usize>().unwrap_or(0);
+        out.push_str(&prompt[last..m.start()]);
+        out.push_str(&replace(
+            m.as_str(),
+            &kind.as_str().to_ascii_lowercase(),
+            n,
+        )?);
+        last = m.end();
+    }
+    out.push_str(&prompt[last..]);
+    Ok(out)
+}
+
+pub(in crate::workflows) fn without_video_mentions(prompt: &str) -> Result<String> {
+    replace_mentions(prompt, |raw, kind, _| {
+        Ok(if kind == "video" { "" } else { raw }.to_owned())
+    })
+}
+
 pub(in crate::workflows) fn reference_prompt(
     prompt: &str,
     counts: &HashMap<String, usize>,
     series: &str,
-    mode: &str,
 ) -> Result<String> {
-    static REFERENCES: LazyLock<(fancy_regex::Regex, Value)> = LazyLock::new(|| {
-        let locale: Value = serde_json::from_str(include_str!(
-            "../../../../shared/business/locales/references.json"
-        ))
-        .expect("valid reference locale");
-        let pattern = format!("(?i){}", json_str(&locale["mentionPattern"]));
-        let regex = fancy_regex::Regex::new(&pattern).expect("valid reference pattern");
-        (regex, locale["labels"].clone())
-    });
-    let (regex, labels) = &*REFERENCES;
-    let mut out = String::new();
-    let mut last = 0;
-    for hit in regex.captures_iter(prompt) {
-        let c = hit.map_err(|_| Error::invalid("Check the media numbers."))?;
-        let m = c.get(0).unwrap();
-        // Bare numbers in ordinary image descriptions can be dates or measurements.
-        if mode != "r2v" && c.get(1).is_none() {
-            continue;
-        }
-        let tag = c.get(1).or(c.get(4)).unwrap().as_str().to_lowercase();
-        let n = c
-            .get(3)
-            .or(c.get(6))
-            .unwrap()
-            .as_str()
-            .parse::<usize>()
-            .unwrap_or(0);
-        let (kind, label) = match json_str(&labels[&tag]) {
-            "image" => ("image", "Picture"),
-            "video" => ("video", "Video"),
-            _ => ("audio", "Audio"),
+    replace_mentions(prompt, |raw, kind, n| {
+        let label = match kind {
+            "image" => "Picture",
+            "video" => "Video",
+            _ => "Audio",
         };
         if n == 0 || n > *counts.get(kind).unwrap_or(&0) {
             return Err(Error::invalid(format!(
                 "No media file matches “{}”. Check the number.",
-                m.as_str()
+                raw
             )));
         }
-        out.push_str(&prompt[last..m.start()]);
-        out.push_str(&match series {
+        Ok(match series {
             "qwen-image" => format!("<image{n}>"),
             "flux-3-image-klein" => format!("<ref_image_{}>", n - 1),
             "krea-2" => format!("Picture {n}"),
@@ -63,11 +74,8 @@ pub(in crate::workflows) fn reference_prompt(
             "ltx-2.5" if kind == "image" => format!("Image {n}"),
             _ if kind == "image" => format!("image {n}"),
             _ => format!("{} {n}", label.to_lowercase()),
-        });
-        last = m.end();
-    }
-    out.push_str(&prompt[last..]);
-    Ok(out)
+        })
+    })
 }
 
 /// Preserve panel order and fit each image without cropping faces or props.
@@ -138,22 +146,25 @@ mod tests {
     use super::*;
 
     #[test]
-    fn reference_numbers_resolve_in_both_languages() {
-        let locale: Value = serde_json::from_str(include_str!(
-            "../../../../shared/business/locales/references.json"
-        ))
-        .unwrap();
-        let chinese_image = object(&locale["labels"])
-            .iter()
-            .find(|(alias, kind)| !alias.is_ascii() && json_str(kind) == "image")
-            .unwrap()
-            .0;
-        let counts = HashMap::from([("image".into(), 2), ("audio".into(), 1)]);
-        let prompt = format!("{chinese_image}1 and Image 2 speak using <Audio 1>. Use video 16:9.");
+    fn only_explicit_mentions_are_bound() {
+        let counts = HashMap::from([("image".into(), 12), ("audio".into(), 1)]);
+        let bind = |s: &str| reference_prompt(s, &counts, "pika-h3-flex");
         assert_eq!(
-            reference_prompt(&prompt, &counts, "pika-h3-flex", "r2v").unwrap(),
-            "<Picture 1> and <Picture 2> speak using <Audio 1>. Use video 16:9."
+            bind("@image12@audio1, @IMAGE2!").unwrap(),
+            "<Picture 12><Audio 1>, <Picture 2>!"
         );
-        assert!(reference_prompt("Image 3", &counts, "pika-h3-flex", "r2v").is_err());
+        for text in [
+            "Image 3",
+            "user@image1.com",
+            "@image12abc",
+            "@name",
+            "`@audio2`",
+            "https://x.test/@image2",
+        ] {
+            assert_eq!(bind(text).unwrap(), text);
+        }
+        for invalid in ["@image0", "@audio2", "@video1", "@image13"] {
+            assert!(bind(invalid).is_err());
+        }
     }
 }

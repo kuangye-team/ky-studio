@@ -4,9 +4,21 @@ import { load } from './load.mjs'
 import { QueryClient } from '@tanstack/react-query'
 
 const { engineKey } = await load('features/instances/keys')
+const { sceneLabel, hasPublicLibrary } = await load('features/instances/scenes')
 const { readStatus, statusInterval } = await load('features/instances/status')
 const running = { instance_id: 'a', status: 'running' }
 const stopped = { instance_id: 'b', status: 'stopped' }
+
+test('the reported scene determines the label and public model availability', () => {
+  for (const [scene, label, available] of [
+    ['standard', 'Standard instance', false],
+    ['autodl-container', 'AutoDL container', true],
+    ['autodl-app', 'AutoDL app', true],
+  ]) {
+    assert.equal(sceneLabel(scene), label)
+    assert.equal(hasPublicLibrary(scene), available)
+  }
+})
 
 function read(client, id, refresh = false) {
   const instance = { id }

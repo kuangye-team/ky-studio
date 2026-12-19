@@ -17,10 +17,10 @@ use std::{
 use tokio::{sync::Mutex as AsyncMutex, time::Instant};
 
 const STATUS_TTL: Duration = Duration::from_secs(2);
-const REMOTE_TTL: Duration = Duration::from_secs(60);
+const METADATA_TTL: Duration = Duration::from_secs(60);
 const BATCH_WAIT: Duration = Duration::from_millis(1500);
 
-struct Remote {
+struct Metadata {
     checked: Instant,
     manager: bool,
     scene: Option<String>,
@@ -29,7 +29,7 @@ struct Remote {
 #[derive(Default)]
 struct Snapshot {
     status: Option<(Instant, Value)>,
-    remote: Option<Remote>,
+    metadata: Option<Metadata>,
 }
 
 // Replace the entire slot on edits or lifecycle changes. A pending probe on the
@@ -80,26 +80,30 @@ async fn check(s: &AppState, id: Option<&str>, refresh: bool) -> Result<Value> {
 
 async fn read(s: &AppState, e: &Engine, snapshot: &mut Snapshot, refresh: bool) -> Result<Value> {
     let stats = e.stats().await;
-    if stats.is_none() || e.profile.kind != "remote" {
-        snapshot.remote = None;
+    if stats.is_none() {
+        snapshot.metadata = None;
     } else if refresh
         || snapshot
-            .remote
+            .metadata
             .as_ref()
-            .is_none_or(|r| r.checked.elapsed() >= REMOTE_TTL)
+            .is_none_or(|m| m.checked.elapsed() >= METADATA_TTL)
     {
-        let (manager, info) = tokio::join!(plugins::manager_prefix(e), e.studio_info());
-        snapshot.remote = Some(Remote {
+        // Only remote restarts require ComfyUI-Manager. Any host can report its scene.
+        let (manager, info) = tokio::join!(
+            async { e.profile.kind == "remote" && plugins::manager_prefix(e).await.is_some() },
+            e.studio_info()
+        );
+        snapshot.metadata = Some(Metadata {
             checked: Instant::now(),
-            manager: manager.is_some(),
+            manager,
             scene: Engine::scene(s, &info),
         });
     }
-    let remote = snapshot.remote.as_ref();
+    let metadata = snapshot.metadata.as_ref();
     let mut status = e
-        .describe(stats.as_ref(), remote.is_some_and(|r| r.manager))
+        .describe(stats.as_ref(), metadata.is_some_and(|m| m.manager))
         .await?;
-    if let Some(scene) = remote.and_then(|r| r.scene.as_ref()) {
+    if let Some(scene) = metadata.and_then(|m| m.scene.as_ref()) {
         status["scene"] = json!(scene);
     }
     Ok(status)
@@ -109,7 +113,7 @@ fn save_scene(s: &AppState, e: &Engine, scene: &str) -> Result<()> {
     // The connection may change between the last check and this transaction.
     s.db()?.execute(
         "UPDATE instances SET profile=json_set(profile,'$.scene',?1)
-         WHERE id=?2 AND json_extract(profile,'$.kind')='remote'
+         WHERE id=?2 AND json_extract(profile,'$.kind')=json_extract(?5,'$.kind')
          AND json_extract(profile,'$.url')=?3 AND json_extract(profile,'$.scene')=?4
          AND json_extract(profile,'$.ssh') IS json_extract(?5,'$.ssh')",
         params![

@@ -18,7 +18,7 @@ function compatible(workflow: Workflow, values: ParameterValues) {
     if (hiddenText || accepts(workflow.parameter_schema[key], value)) kept[key] = value
   }
   if (workflow.edit_video && kept.edit_size === 'custom' && (!kept.edit_width || !kept.edit_height)) {
-    kept.edit_size = 'maximum'
+    kept.edit_size = 'original'
     delete kept.edit_width
     delete kept.edit_height
   }
@@ -49,12 +49,11 @@ export function inheritParameters(
   if (next.edit_video && values.edit_size) {
     kept.edit_size = values.edit_size
     if (values.edit_size === 'custom' && source) {
-      const max = editDimensions(source.width, source.height, next.edit_video, { edit_size: 'maximum' })
-      const size = editDimensions(source.width, source.height, next.edit_video, values)
-      if (validEditSize(source, max, size)) {
+      const size = editDimensions(source, values)
+      if (validEditSize(source, size)) {
         kept.edit_width = size.width
         kept.edit_height = size.height
-      } else kept.edit_size = 'maximum'
+      } else kept.edit_size = 'original'
     }
   }
   if (next.mode === 'i2i') {

@@ -344,21 +344,57 @@
 .edit-size .field-help { display: block; }
 .edit-size .field-help + .model-choices { margin-top: 16px; }
 .edit-size output { display: block; margin-top: 6px; font-size: 13px; font-variant-numeric: tabular-nums; }
-.prompt-example {
+.prompt-ideas {
+  min-width: 0;
+  background: var(--surface);
+  border-radius: var(--radius-control);
+  color: var(--muted);
+  font-size: 13px;
+}
+.idea-heading {
+  display: grid;
+  gap: 2px;
+  padding: 2px 8px 0;
+}
+.idea-stories { display: flex; }
+.idea-stories button, .idea-heading .choice-segments button {
+  min-height: 44px;
+  padding-inline: 4px;
+  font-size: 13px;
+}
+.idea-stories button {
   display: flex;
-  flex-direction: column;
-  text-align: left;
-  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 1;
+  border-bottom: 2px solid transparent;
+}
+.idea-stories button:is(:hover, [aria-checked=true]) { color: var(--accent); }
+.idea-stories button[aria-checked=true] { font-weight: 600; border-color: currentColor; }
+.idea-heading .choice-segments { width: 100%; }
+.idea-heading .choice-segments button { flex: 1; }
+.prompt-example {
+  display: block;
   width: 100%;
   padding: 10px 12px;
+  text-align: left;
+  color: var(--ink);
+  font-size: inherit;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
   border-radius: var(--radius-control);
-  background: var(--surface);
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.55;
 }
-.prompt-example strong { display: flex; gap: 6px; align-items: center; color: var(--accent); }
-.prompt-example:hover, .prompt-example:focus-visible { background: var(--accent-soft); }
+.prompt-example strong { display: flex; align-items: center; gap: 5px; margin-top: 5px; color: var(--accent); }
+.prompt-example:hover strong { text-decoration: underline; }
+.idea-tip { margin: 0 12px; padding: 8px 0; font-size: 12px; line-height: 1.5; border-top: 1px solid var(--line); }
+@container settings (min-width: 480px) {
+  .idea-heading { grid-template-columns: 1fr 1fr; gap: 8px; align-items: center; padding-top: 6px; }
+  .idea-heading .choice-segments button { flex: auto; }
+}
+@media (min-width: 961px) and (pointer: fine) {
+  .idea-stories button, .idea-heading .choice-segments button { min-height: 32px; }
+}
 .input-thumb small { white-space: nowrap; }
 
 .video-dimensions {

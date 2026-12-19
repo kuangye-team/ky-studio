@@ -1,0 +1,132 @@
+{
+  "qwen-image": {
+    "soda": {
+      "en": "A color film postcard from a ferry soda bar. Keep the fair skin, features, red bow clip and ivory slip dress from @image1. Eye-level view, face and shoulders square to the camera. Soft daylight on both cheeks. A dewy glass of red cherry soda on the wooden counter, blue sea beyond.",
+      "zh-CN": "渡轮汽水吧的彩色胶片明信片。保留 @image1 的五官、白皙肤色、红蝴蝶结发夹和象牙白吊带裙。平视拍摄，脸和双肩正对镜头，两颊光线柔和。木吧台上放着一杯带水珠的樱桃红汽水，窗外碧海。"
+    },
+    "train": {
+      "en": "Keep the passenger’s face, blue dress and straw hat with its red ribbon from @image1. She gazes out the window at the sunlit sea, shoulders relaxed. Draw her at the open window of a red and cream train on a sunset sea in Hayao Miyazaki’s style.",
+      "zh-CN": "保留 @image1 里乘客的五官、蓝裙和红缎带草帽。她双肩放松，静静望着窗外波光粼粼的海面。宫崎骏画风，晚霞下的浅海上，她坐在红黄相间的电车敞开的窗边。"
+    },
+    "soda_detail": {
+      "en": "Keep the woman’s features, long chestnut hair, small red bow above one ear and ivory slip dress from @image1. She stands at the ferry soda bar, face and shoulders square to the eye-level camera. Full length, both white shoes visible. Daylight fills both sides of her fair face with a soft shadow under the chin. A glass of ruby-red cherry soda rests on the wooden counter, a glint of light in the droplet below its rim. White foam streaks the blue sea. Natural color film.",
+      "zh-CN": "保留 @image1 里女子的五官、栗棕长发、耳边小红蝴蝶结和象牙白吊带裙。她静立在渡轮汽水吧，脸和双肩正对平视镜头，全身入镜，两只白鞋完整可见。白皙的两颊清晰明亮，下巴留一点浅影。木吧台上一杯透红的樱桃汽水，杯沿下水珠晶亮。亮蓝海面拖着一道白浪。自然彩色胶片感。"
+    },
+    "train_detail": {
+      "en": "In Hayao Miyazaki’s style, show the woman from @image1 standing inside the red and cream train by a wide window. She gazes out the window at the soft glints on the sea. Keep her features, straw hat, red ribbon and blue dress. Frame her full length, both shoes visible on the wood floor. The sunset sea lights her face. An island cottage is visible at left.",
+      "zh-CN": "宫崎骏画风，@image1 的少女静立在红黄相间的电车的宽窗旁，保留五官、草帽、红缎带和蓝裙。她静静望着窗外海面上的波光。全身入画，木地板上的两只鞋都看得见。窗外海面反射的夕阳映亮她的脸，左边远处是一间岛上白屋。"
+    },
+    "soda_cinema": {
+      "en": "Create a travel poster for the last ferry of summer from an eye-level color film portrait. Keep the face, long chestnut hair, red bow clip above one ear and ivory slip dress from @image1. The woman sits at the soda bar with her face and shoulders square to the camera. Soft daylight fills both sides of her fair face, showing fine skin texture and a faint shadow beneath her jaw. A glass of ruby-red cherry soda rests on the wooden counter. A bead below the rim reflects a white sail. Preserve detail in the highlights and the blue bay between colored syrup bottles. One red handwritten title in the sky, “Island Breeze”.",
+      "zh-CN": "用平视拍摄的彩色胶片人像做夏日末班渡轮的旅行海报。保留 @image1 的五官、栗棕长发、耳边小红蝴蝶结发夹和象牙白吊带裙。女子坐在汽水吧，脸和双肩正对镜头。柔和日光照亮两颊，白皙肌肤看得清细微纹理，下颌留一层浅影。木吧台上放着一杯樱桃红汽水，杯沿下的一滴水珠里映着白帆。保留木纹亮处的细节，彩色玻璃糖浆瓶之间露出亮蓝海湾。天空只写红色手写标题“岛风”。"
+    },
+    "train_cinema": {
+      "en": "Make a summer travel poster in Hayao Miyazaki’s hand-drawn style. Preserve the face, blue dress, straw hat and red ribbon from @image1. She gazes out the window at the sunlit sea, shoulders relaxed. She sits inside the red and cream train behind the first window. A white cottage stands on the far left island. The sea reflects the brim of her hat just beneath the carriage. Peach clouds rise above a violet horizon. Leave open sky at upper left for one handwritten title, “Sea Train”.",
+      "zh-CN": "宫崎骏手绘风格的夏日旅行海报。保留 @image1 的五官、蓝裙、草帽和红缎带。她双肩放松，静静望着窗外波光粼粼的海面。少女坐在红黄相间的电车里，第一扇车窗框住她的脸。左前方的小岛上有间白屋。车厢下方的海面映出她的帽檐。紫色天际线上堆着桃色积云，画面左上方留出一片天空，只写一个手写标题“海上列车”。"
+    }
+  },
+  "flux-2-klein": {
+    "soda": {
+      "en": "An eye-level color film portrait in a beach hut soda shop. Keep the woman’s face and fair skin from @image1. Face and shoulders square to the camera, red hair bow, ivory slip dress. Both cheeks softly lit. A glass of ruby-red cherry soda beads with dew on the wooden counter. Blue bay outside.",
+      "zh-CN": "沙滩边汽水店里的平视胶片照。保留 @image1 的五官和白皙肤色。女子的脸和双肩正对镜头，耳边别着红蝴蝶结，身穿象牙白吊带裙。两颊光线柔和。木吧台上放着带水珠的樱桃红汽水，窗外海湾湛蓝。"
+    },
+    "train": {
+      "en": "Sunlight from the sea warms the passenger from @image1 at the red and cream train window. She gazes out the window at the sunlit sea, shoulders relaxed. Keep her face, blue dress and straw hat with a red ribbon. Hayao Miyazaki style.",
+      "zh-CN": "宫崎骏画风，海面反射的夕照映亮红黄相间的电车窗边的少女。沿用 @image1 的五官、蓝裙和红缎带草帽。她双肩放松，静静望着窗外波光粼粼的海面。"
+    },
+    "soda_detail": {
+      "en": "Full-length color film portrait of the woman from @image1 beside a beach hut soda counter. Keep her features. She stands with face and shoulders square to the eye-level camera, visible from the red bow in her chestnut hair to both white shoes below her ivory slip dress. The striped awning softens the daylight on both sides of her fair face. A glass of ruby-red cherry soda rests on the counter, a blue stripe reflected in a drop below the rim. The sea stays deep blue.",
+      "zh-CN": "海边小屋汽水店的全身彩色胶片照。保留 @image1 里女子的五官。她站在木吧台旁，脸和双肩正对平视镜头，从栗棕长发间的小红蝴蝶结到象牙白吊带裙下的两只白鞋都清晰可见。条纹篷滤过日光，白皙的两颊明亮，颧骨下略有浅影。樱桃红汽水杯沿下的一颗水珠映着蓝色条纹。窗外海水湛蓝。"
+    },
+    "train_detail": {
+      "en": "In the red and cream train, warm light from the sea reaches both shoes of the woman from @image1. She gazes out the window at the soft glints on the sea. Show her standing head to toe beside the window in the same blue dress, straw hat and red ribbon. Preserve her face. A soft shadow lies beneath the brim. Hand-painted in Hayao Miyazaki’s style.",
+      "zh-CN": "宫崎骏手绘风格。红黄相间的电车里，@image1 的少女静立窗前，全身入画，海面反照的暖光一直铺到双鞋。她静静望着窗外海面上的波光。沿用原来的五官、蓝裙、草帽和红缎带。帽檐下留一道柔和浅影。"
+    },
+    "soda_cinema": {
+      "en": "A close portrait on natural color film inside a beach hut soda shop. Keep the woman’s features, loose chestnut hair, little red bow clip by her ear and ivory slip dress from @image1. At eye level her face and shoulders are square to the camera. A canvas awning softens the sun. Daylight reflected from the counter lights both cheeks, revealing fine texture on fair skin and shallow shadows beneath her cheekbones. On the wooden counter a droplet on the cherry soda glass mirrors the awning. Keep the bright weave of the canvas visible. Green and amber syrup bottles blur against the vivid blue sea.",
+      "zh-CN": "在海边小屋改成的汽水店里拍一张自然彩色胶片近照。保留 @image1 的五官、自然垂落的栗棕长发、耳边小红蝴蝶结发夹和象牙白吊带裙。平视拍摄，脸和双肩正对镜头。帆布篷滤过阳光，吧台的反光照亮两颊，白皙肌肤有细微纹理，颧骨下留浅影。木吧台上，樱桃红汽水杯沿下的水珠映出遮阳篷的条纹。亮处仍能看清帆布织纹。绿色和琥珀色的糖浆瓶虚化在湛蓝海面前。"
+    },
+    "train_cinema": {
+      "en": "A hand-painted close view in Hayao Miyazaki’s style from just outside the red and cream train. Preserve the face, blue cotton dress, straw hat and red ribbon of the woman in @image1. She gazes out the window at the sunlit sea, shoulders relaxed. The sea casts pale blue light under her chin. A thin strip of sunset gold picks out the frayed straw brim. In the pane beside her a white island cottage is reflected against violet clouds, clear of her face.",
+      "zh-CN": "宫崎骏风格的手绘近景，从红黄相间的电车窗外望进去。保留 @image1 里少女的五官、蓝色棉裙、草帽和红缎带。她双肩放松，静静望着窗外波光粼粼的海面。浅海的蓝色反光映在下巴，夕照勾亮帽檐几根细碎的草茎。旁边一扇玻璃映出紫色云影下的岛上白屋，倒影避开她的脸。"
+    }
+  },
+  "flux-3-image-klein": {
+    "soda": {
+      "en": "At a ferry soda bar the woman from @image1 faces the eye-level camera, shoulders square. Keep her features, fair skin, red bow clip and ivory slip dress. Both cheeks are softly lit. A dewy glass of red cherry soda rests on the wooden counter. A porthole frames the blue sea. Natural color film.",
+      "zh-CN": "渡轮汽水吧的彩色胶片照。保留 @image1 的五官、白皙肌肤、红蝴蝶结发夹和象牙白吊带裙。女子的脸和双肩正对平视镜头，两颊明亮。木吧台上的樱桃红汽水凝着水珠，圆窗框住蓝海。"
+    },
+    "train": {
+      "en": "From the aisle of a red and cream train, frame the woman from @image1 against the sunset sea. She gazes out the window at the soft glints on the sea. Keep her face, blue dress and straw hat with a red ribbon. Hayao Miyazaki style.",
+      "zh-CN": "宫崎骏画风。从红黄相间的电车的过道望向 @image1 的少女，身后是晚霞下的海。她静静望着窗外海面上的波光。保留她的长相、蓝裙和红缎带草帽。"
+    },
+    "soda_detail": {
+      "en": "The woman from @image1 stands at right in the ferry soda bar. Her face and shoulders are square to the eye-level camera. Keep her features, long chestnut hair and ivory slip dress. Full-length view from the red bow by her ear to both white shoes. Soft light reaches both sides of her fair face with a faint shadow under the chin. At left the red cherry soda rests on a wooden counter, a drop below its rim. A white sail stands out against the blue sea through the porthole. Natural film colors.",
+      "zh-CN": "渡轮汽水吧里，@image1 的女子站在画面右侧，脸和双肩正对平视镜头。保留她的五官、栗棕长发和象牙白吊带裙。全身入镜，从耳边小红蝴蝶结到两只白鞋都看得清。白皙的两颊明亮清晰，下巴留浅影。左侧木吧台放着一杯樱桃红汽水，杯沿下凝着水珠。圆窗里的蓝海上露出一叶白帆。自然彩色胶片感。"
+    },
+    "train_detail": {
+      "en": "A full-length view down the red and cream train aisle in Hayao Miyazaki’s style. The young woman from @image1 stands by a sea-facing window. She gazes out the window at the soft glints on the sea. Preserve her face, blue dress, straw hat and red ribbon. Both shoes are visible in a patch of gold on the floor. Across the water a tiny white house sits beneath peach clouds.",
+      "zh-CN": "宫崎骏画风，沿红黄相间的电车的过道望去，@image1 的少女静立在朝海的车窗边。她静静望着窗外海面上的波光。保留五官、蓝裙、草帽和红缎带。全身入画，地板上金色光斑里的两只鞋都清晰可见。隔海相望，桃色晚霞下有间小白屋。"
+    },
+    "soda_cinema": {
+      "en": "A summer still on color film at the ferry soda bar. Keep the face, long chestnut hair, little red bow by one ear and ivory slip dress from @image1. The woman sits at right. Her face and both shoulders are square to the eye-level camera. Soft daylight falls evenly across her fair skin, leaving a shallow shadow beneath each cheekbone. Keep the fine weave of her dress visible in the highlights. At lower left ruby-red cherry soda rests on the wooden counter. A white sail appears twice, on the vivid blue sea and upside down in a droplet below the rim. Colored syrup bottles soften at the edges.",
+      "zh-CN": "渡轮汽水吧的夏日彩色胶片画面。保留 @image1 里女子的五官、栗棕长发、耳边小红蝴蝶结和象牙白吊带裙。她坐在画面右侧，脸和双肩正对平视镜头。日光均匀照亮白皙肌肤，颧骨下留着浅影，裙子亮处还能看清织纹。左下方的木吧台上放着一杯樱桃红汽水。白帆出现两次，一次在亮蓝海面上，一次倒映在杯沿下的一滴水珠里。画面边缘的彩色玻璃糖浆瓶轻轻虚化。"
+    },
+    "train_cinema": {
+      "en": "A wide summer frame in Hayao Miyazaki’s style. Through the open first window of a red and cream train, the young woman from @image1 sits inside the carriage. She gazes out the window at the sunlit sea, shoulders relaxed. Keep her face and blue dress, the red ribbon on her straw hat and the curve of its brim. Sunlight grazes the enamel sill. A dark wooden seat frames her shoulder. Across the aisle the opposite window neatly frames an island cottage beneath a mountain of peach clouds.",
+      "zh-CN": "宫崎骏画风的夏日宽幅剧照。从红黄相间的电车敞开的第一扇车窗望去，@image1 的少女静坐在车厢内。她双肩放松，静静望着窗外波光粼粼的海面。保留她的五官、蓝裙、草帽上的红缎带和帽檐弧度。斜阳擦过搪瓷窗台，深色木椅衬出肩头。隔着过道，对面车窗刚好框住岛上的小白屋和屋顶上方山一般的桃色积云。"
+    }
+  },
+  "minimax-h3-image": {
+    "soda": {
+      "en": "Photograph the woman from @image1 at the pier soda shop. Keep her features, fair skin, red hair bow and ivory slip dress. Eye-level portrait, face and shoulders square to the camera. Both cheeks are clearly lit. On the wooden counter, a droplet on the cherry soda glass reflects the sea. Blue sea, natural film colors.",
+      "zh-CN": "码头边的汽水店。保留 @image1 的五官、白皙肤色、红蝴蝶结发夹和象牙白吊带裙。平视拍摄，脸和双肩正对镜头，两颊清晰明亮。木吧台上，樱桃红汽水杯沿下的一滴水珠映着蓝海。自然彩色胶片感。"
+    },
+    "train": {
+      "en": "Paint the passenger from @image1 seated by a red and cream train window, with a white cottage across the sea. She gazes out the window at the sunlit sea, shoulders relaxed. Keep her features, blue dress and straw hat with its red ribbon. Hayao Miyazaki style.",
+      "zh-CN": "宫崎骏画风。@image1 的乘客坐在红黄相间的电车里，窗外隔海可见白屋。她双肩放松，静静望着窗外波光粼粼的海面。保留五官、蓝裙和红缎带草帽。"
+    },
+    "soda_detail": {
+      "en": "Keep the face, small red bow clip and ivory slip dress of the woman from @image1. She stands beside the wooden counter in a seaside soda shop, face and shoulders square to the eye-level camera. Frame her head to toe with both white shoes visible. Daylight reveals fine texture on both fair cheeks and a faint shadow beneath her jaw. A glass of cherry soda glows ruby red on the counter, a bead of water glinting below the rim. Blue water sparkles between the syrup bottles. Color film.",
+      "zh-CN": "保留 @image1 里女子的五官、耳边小红蝴蝶结和象牙白吊带裙。她站在海边汽水店的木吧台旁，脸和双肩正对平视镜头，全身入镜，两只白鞋完整可见。柔和日光照亮白皙双颊，肤纹细腻，下颌留浅影。吧台上的樱桃汽水透出宝石红，杯沿下的一滴水珠映着太阳。糖浆瓶之间露出闪着波光的蓝海。自然彩色胶片照。"
+    },
+    "train_detail": {
+      "en": "In Hayao Miyazaki’s style show the passenger from @image1 standing between two seats inside the red and cream train. She gazes out the window at the soft glints on the sea. Keep her features, blue dress, straw hat and red ribbon. Full length, both shoes clear of the seats. Sunset light from the sea falls across the wood floor and the folds of her skirt.",
+      "zh-CN": "宫崎骏画风，红黄相间的电车里，@image1 的乘客静立在两排座椅之间。她静静望着窗外海面上的波光。保留五官、蓝裙、草帽和红缎带。全身入画，座椅不遮挡双鞋。海面反射的夕照铺在木地板上，映亮裙子的褶皱。"
+    },
+    "soda_cinema": {
+      "en": "Create a color film still inside the soda shop at the end of the pier. Keep the features, long chestnut hair, red bow clip by the ear and ivory slip dress of the woman in @image1. Her face and shoulders are square to the eye-level camera. A white wall reflects daylight onto both cheeks. Fine texture shows through light makeup on her fair skin, a faint shadow under her chin. On the wooden counter the setting sun appears inside the red cherry soda. A drop near the rim mirrors the blue sea. Keep the glass highlights crisp and the green and amber syrup bottles translucent.",
+      "zh-CN": "在码头尽头的汽水店拍一帧彩色胶片画面。保留 @image1 里女子的五官、栗棕长发、耳边小红蝴蝶结发夹和象牙白吊带裙。脸和双肩正对平视镜头。白墙反射的日光照亮两颊，白皙肌肤在淡妆下仍有细微纹理，下颌留一道浅影。木吧台上，一轮金色落日恰好映在透红的樱桃汽水里，杯沿下的水珠倒映着蓝海。杯壁亮处轮廓清楚，绿色和琥珀色的玻璃糖浆瓶依然通透。"
+    },
+    "train_cinema": {
+      "en": "Frame the passenger from @image1 through the first window of the red and cream train. She gazes out the window at the sunlit sea, shoulders relaxed. Preserve her features, blue dress, straw hat and red ribbon. Her forearms rest on a worn wood sill. Light from the sea tints the lower edge of her sleeves turquoise. The next pane holds a faint reflection of a tiny island cottage, its roof lit gold under peach clouds. Fine ink outlines over a painted sunset in Hayao Miyazaki’s style.",
+      "zh-CN": "透过红黄相间的电车的第一扇车窗看 @image1 的乘客。她双肩放松，静静望着窗外波光粼粼的海面。保留五官、蓝裙、草帽和红缎带。她的前臂轻搭在磨旧的木窗台上，海面的反光给袖口染上一层浅青。相邻玻璃里隐约映着岛上的白屋，桃色云霞下，屋顶泛着金光。宫崎骏手绘画风，细墨线勾出夕照里的轮廓。"
+    }
+  },
+  "p-h3-image": {
+    "soda": {
+      "en": "An eye-level color film portrait on a coastal train. Keep the woman’s features, fair skin, red bow clip and ivory slip dress from @image1. She sits at the soda bar with face and shoulders square to the camera, both cheeks softly lit. Red cherry soda on the wooden counter, a drop below the rim. Blue sea outside.",
+      "zh-CN": "海岸列车上的平视彩色胶片人像。保留 @image1 的五官、白皙肌肤、红蝴蝶结发夹和象牙白吊带裙。女子静坐汽水吧，脸和双肩正对镜头，两颊光线柔和。木吧台上一杯樱桃红汽水，杯沿下缀着水珠。窗外碧海。"
+    },
+    "train": {
+      "en": "Center the woman in @image1 at the red and cream train window above a sunset sea. She gazes out the window at the sunlit sea, shoulders relaxed. Preserve her face, blue dress and straw hat with its red ribbon. Hayao Miyazaki style.",
+      "zh-CN": "宫崎骏画风。红黄相间的电车的车窗居中，窗外是晚霞下的浅海。沿用 @image1 里少女的五官、蓝裙和红缎带草帽。她双肩放松，静静望着窗外波光粼粼的海面。"
+    },
+    "soda_detail": {
+      "en": "Frame the woman from @image1 head to toe in the coastal train’s soda bar. She stands with face and shoulders square to the eye-level camera, both white shoes visible. Keep her features, red bow clip in long chestnut hair and ivory slip dress. Light from the opposite window reaches both sides of her fair face, with soft shadows beneath her cheekbones. A glass of red cherry soda rests on the wooden counter, a bead under the rim. The bright blue sea fills the window. Natural film colors.",
+      "zh-CN": "海岸列车的汽水吧里，@image1 的女子静立，脸和双肩正对平视镜头。全身入镜，两只白鞋清晰可见。保留原本的五官、栗棕长发、耳边小红蝴蝶结和象牙白吊带裙。对面车窗的日光照亮白皙双颊，颧骨下只有浅浅的影子。木吧台上放着樱桃红汽水，杯沿下凝着一颗水珠。窗外海水湛蓝，保留自然的彩色胶片质感。"
+    },
+    "train_detail": {
+      "en": "Center the woman from @image1 standing still by the window inside a red and cream train. She gazes out the window at the soft glints on the sea. Preserve her face, blue dress, straw hat and red ribbon. Full length with both shoes in view. The sunset sea fills the window, casting gold on the floor. Hayao Miyazaki’s hand-drawn style.",
+      "zh-CN": "宫崎骏手绘画风。红黄相间的电车里，@image1 的少女静立窗边，居中全身入画，双鞋完整可见。她静静望着窗外海面上的波光。保留五官、蓝裙、草帽和红缎带。晚霞下的海面占满车窗，在地板上投下一片金黄。"
+    },
+    "soda_cinema": {
+      "en": "Photograph the woman from @image1 on the last coastal train, using natural color film. Keep her features, long chestnut hair, small red bow by one ear and ivory slip dress. Seen at eye level from across the soda bar, she sits with face and shoulders square to the camera. Light from the opposite window fills both cheeks, preserving the texture of fair skin and a faint shadow beneath her jaw. Colored syrup bottles cast long shadows across the wooden counter. A droplet on the red cherry soda glass mirrors a striped umbrella. Between two headrests a ribbon of sea retains its deep blue.",
+      "zh-CN": "海岸末班列车上的彩色胶片照片。保留 @image1 里女子的五官、自然垂落的栗棕长发、耳边小红蝴蝶结和象牙白吊带裙。隔着汽水吧平视她，脸和双肩正对镜头。对面车窗透进的日光照亮两颊，白皙肌肤的细微纹理清晰可见，下颌留一点浅影。彩色玻璃糖浆瓶在木吧台上投下长影，樱桃红汽水杯沿下的水珠映着沙滩伞的条纹。两张椅背之间，海面仍是一线浓郁的蓝。"
+    },
+    "train_cinema": {
+      "en": "In Hayao Miyazaki’s hand-drawn style, frame the woman from @image1 inside a single open window of the red and cream train. She gazes out the window at the sunlit sea, shoulders relaxed. Keep her face, blue dress, straw hat and red ribbon. Soft blue light reflected from the sea fills the shade beneath her brim. Sunset turns the upper edge of the window gold. Behind her the opposite window holds a small white island cottage under a bank of pink clouds.",
+      "zh-CN": "宫崎骏手绘动画风格，一扇敞开的红黄相间的电车车窗框住 @image1 里的少女。她双肩放松，静静望着窗外波光粼粼的海面。保留她的五官、蓝裙、草帽和红缎带。海面反射的蓝光柔柔照进帽檐下的阴影，夕阳映亮窗框上沿。她身后对面的车窗里，粉色云霞下露出小岛上的白屋。"
+    }
+  }
+}

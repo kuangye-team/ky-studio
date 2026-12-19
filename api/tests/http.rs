@@ -853,7 +853,8 @@ async fn custom_video_dimensions_are_checked_against_the_uploaded_clip() {
         (720, 480, true),
         (360, 240, true),
         (640, 360, false),
-        (768, 512, false),
+        (768, 512, true),
+        (3240, 2160, true),
         (719, 480, false),
     ] {
         let request = json!({
@@ -887,7 +888,7 @@ async fn video_edit_validation_chooses_a_recipe_with_the_supplied_inputs() {
     )
     .await;
     let mut request = json!({
-        "capability":"video.edit","operation":"erase","prompt":"Remove the cone in <video1>.",
+        "capability":"video.edit","operation":"erase","prompt":"Remove the cone in @video1.",
         "inputs":[{"role":"source_video","asset_id":asset["id"]}]
     });
     let upscale = json!({
@@ -2128,11 +2129,11 @@ async fn plugin_online_actions_check_policy_and_wait_for_manager_results() {
                 Json(json!({"manager":{"network_mode":*network.lock().unwrap(),"security_level":"normal"}}))
             }))
             .route("/v2/customnode/installed", get(move || async move {
-                Json(if installed.lock().unwrap().is_null() {
-                    json!({})
-                } else {
-                    json!({"renamed":{"enabled":true,"cnr_id":"comfyui-gguf-reboot"}})
-                })
+                let mut packs = json!({"ComfyUI-Studio-Manager":{"enabled":true,"ver":"unknown"}});
+                if !installed.lock().unwrap().is_null() {
+                    packs["renamed"] = json!({"enabled":true,"cnr_id":"comfyui-gguf-reboot"});
+                }
+                Json(packs)
             }))
             .route("/v2/manager/queue/status", get(|| async {
                 Json(json!({"pending_count":0,"in_progress_count":0,"is_processing":false}))
@@ -2146,7 +2147,11 @@ async fn plugin_online_actions_check_policy_and_wait_for_manager_results() {
                 let task = history.lock().unwrap();
                 let id = task["ui_id"].as_str().unwrap();
                 assert_eq!(uri.query().unwrap(),format!("ui_id={id}"));
-                let status = if task["kind"] == "install" {"success"} else {"error"};
+                let status = if task["kind"] == "reinstall" && task["params"]["id"] == "comfyui-gguf-reboot" {
+                    "error"
+                } else {
+                    "success"
+                };
                 Json(json!({"history":{"ui_id":id,"status":{"completed":true,"status_str":status}}}))
             }))
     ).await;
@@ -2177,7 +2182,11 @@ async fn plugin_online_actions_check_policy_and_wait_for_manager_results() {
     assert_eq!(find("comfyui-gguf-reboot")["can_install"], false);
     assert_eq!(find("comfyui-gguf-reboot")["can_online_reinstall"], false);
     assert_eq!(find("comfyui-manager")["can_online_reinstall"], false);
-    assert_eq!(find("comfyui-studio-manager")["can_online_install"], false);
+    let manager = find("comfyui-studio-manager");
+    assert_eq!(manager["can_online_install"], false);
+    assert_eq!(manager["can_online_reinstall"], true);
+    assert_eq!(manager["registry_version"], "1.0.3");
+    assert!(manager["online_reason"].is_null());
     let install = format!("{url}/comfyui-gguf-reboot/online_install");
     for blocked in ["offline", "private", "unknown"] {
         *mode.lock().unwrap() = blocked;
@@ -2207,6 +2216,19 @@ async fn plugin_online_actions_check_policy_and_wait_for_manager_results() {
     );
     assert_eq!(task.lock().unwrap()["kind"], "reinstall");
     assert_eq!(task.lock().unwrap()["params"]["id"], "comfyui-gguf-reboot");
+    let studio_manager = format!("{url}/comfyui-studio-manager/online_reinstall");
+    let result = body(
+        studio
+            .call(&cookie, Method::POST, &studio_manager, None)
+            .await,
+    )
+    .await;
+    assert_eq!(result["status"], "pending");
+    let task = task.lock().unwrap();
+    assert_eq!(task["kind"], "reinstall");
+    assert_eq!(task["params"]["id"], "comfyui-studio-manager");
+    assert_eq!(task["params"]["selected_version"], "1.0.3");
+    assert_eq!(task["params"]["version"], "1.0.3");
 }
 
 #[tokio::test]
@@ -2461,6 +2483,25 @@ async fn plugin_reinstall_requires_an_installed_managed_copy() {
         .unwrap();
     assert_eq!(plugin["status"], "disabled");
     assert_eq!(plugin["can_reinstall"], true);
+    // Another tab may finish installing the files before this request arrives.
+    let installed = body(
+        studio
+            .call(
+                &cookie,
+                Method::POST,
+                "/api/instances/default/plugins/comfyui-studio-manager/install",
+                None,
+            )
+            .await,
+    )
+    .await;
+    assert_eq!(installed["status"], "pending");
+    assert_eq!(installed["can_enable"], false);
+    assert!(!disabled.exists());
+    assert!(
+        dir.join("custom_nodes/ComfyUI-Studio-Manager/__init__.py")
+            .is_file()
+    );
 }
 
 #[tokio::test]
@@ -4172,6 +4213,15 @@ async fn instance_directory_prefers_the_program_folder_and_rejects_ambiguous_dat
 
 #[tokio::test]
 async fn remote_instance_scene_follows_studio_manager_across_probes_saves_and_reconnects() {
+    check_instance_scene("remote").await;
+}
+
+#[tokio::test]
+async fn local_instance_scene_follows_studio_manager_across_probes_saves_and_reconnects() {
+    check_instance_scene("local").await;
+}
+
+async fn check_instance_scene(kind: &str) {
     let scene = Arc::new(Mutex::new("autodl-app"));
     let reported = scene.clone();
     let engine = Server::start(
@@ -4192,7 +4242,7 @@ async fn remote_instance_scene_follows_studio_manager_across_probes_saves_and_re
     let studio = Studio::new("http://127.0.0.1:1").await;
     let cookie = studio.setup().await;
     let mut input = json!({
-        "name": "Remote", "kind": "remote", "url": format!("{}/comfy", engine.url),
+        "name": "ComfyUI", "kind": kind, "url": format!("{}/comfy", engine.url),
         "scene": "autodl-container", "directory": "/srv/ComfyUI",
     });
     let probe = body(
@@ -4215,6 +4265,7 @@ async fn remote_instance_scene_follows_studio_manager_across_probes_saves_and_re
     )
     .await;
     assert_eq!(saved["scene"], "autodl-app");
+    assert_eq!(saved["kind"], kind);
     let id = saved["id"].as_str().unwrap();
     let path = format!("/api/instances/{id}");
     let status = format!("{path}/status");
@@ -4244,6 +4295,7 @@ async fn remote_instance_scene_follows_studio_manager_across_probes_saves_and_re
         .await;
         let item = &list["instances"][1];
         assert_eq!(item["scene"], next);
+        assert_eq!(item["kind"], kind);
         assert_eq!(item["directory"], "/srv/ComfyUI");
         assert_eq!(item["name"], "Renamed");
     }

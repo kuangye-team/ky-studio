@@ -42,6 +42,8 @@
     {
       "id": "comfyui-studio-manager",
       "name": "ComfyUI-Studio-Manager",
+      "registry_id": "comfyui-studio-manager",
+      "registry_version": "1.0.3",
       "label": "ComfyUI-Studio-Manager",
       "required_files": [
         "install.py",
@@ -58,8 +60,8 @@
         "speech/worker.py"
       ],
       "archive_urls": [
-        "https://github.com/kuangye-team/ComfyUI-Studio-Manager/releases/download/v1.0.3/dist.tar.gz",
-        "https://cdn.kuangye.team/github/kuangye-team/ComfyUI-Studio-Manager/releases/download/v1.0.3/dist.tar.gz"
+        "https://github.com/kuangye-team/ComfyUI-Studio-Manager/releases/download/v1.0.4/dist.tar.gz",
+        "https://cdn.kuangye.team/github/kuangye-team/ComfyUI-Studio-Manager/releases/download/v1.0.4/dist.tar.gz"
       ]
     }
   ],
@@ -91,6 +93,7 @@
     }
   },
   "torch": {
+    "supported": ["2.15", "2.14", "2.13", "2.12", "2.11", "2.10", "2.9", "2.8", "2.7"],
     "packages": ["torch==2.10.0", "torchvision==0.25.0", "torchaudio==2.10.0"],
     "cuda_version": "12.8",
     "sample": "torch-2.10.0%2B{channel}-cp313-cp313-manylinux_2_28_x86_64.whl",

@@ -1,0 +1,12 @@
+.continue-creation {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.continue-creation svg { flex: none; color: var(--accent); }
+.continue-creation button { flex: 1 1 calc(50% - 4px); min-height: 44px; }
+@media (min-width: 601px) {
+  .continue-creation button { flex: none; min-height: 36px; }
+}

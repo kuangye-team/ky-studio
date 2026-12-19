@@ -241,7 +241,7 @@ pub(super) async fn prepare(
     if w["edit_video"].is_object() && b.params["edit_size"] == "custom" {
         let values = parameters(t, &b.params)?;
         let dimensions = assets::video_dimensions(state, &assets::path(state, &assets[0])).await?;
-        crate::workflows::video::check_size(w, &values, Some(dimensions))?;
+        crate::workflows::video::check_size(&values, Some(dimensions))?;
     }
     w["input_slots"] = slots.into();
     if w["defaults"].get("frame_time").is_some() {

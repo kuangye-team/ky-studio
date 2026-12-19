@@ -1,17 +1,22 @@
 import { localizeMessage, useTranslation } from '../../shared/i18n'
-import { ArrowRight, Clock3, Download, Trash2, X } from 'lucide-react'
+import { ArrowRight, Clock3, Trash2, X } from 'lucide-react'
 import { useState } from 'react'
 import { useDeleteJob } from './queries'
 import { message } from '../../shared/api/client'
 import { jobLabels, isActiveJob } from './status'
 import { isCreationMode, allModes, promptHint } from '../creation/modes'
 import type { Job } from './types'
+import { useAssetsByIds } from '../assets/queries'
+import { jobReferences, parseMentions } from '../creation/references/mentions'
+import { PromptContent } from '../creation/prompt/mention/MentionView'
 import { OutputPreview } from '../assets/AssetPreview'
 import { DialogAction, Modal } from '../../shared/ui'
 import type { Draft } from '../creation/useCreation'
+import ContinueCreation from '../creation/ContinueCreation'
 import CancelJob from './CancelJob'
 import { audioParameterLabel } from '../creation/audio/parameters'
 import { JobTimes } from './JobTimes'
+import { AssetDownload } from '../assets/AssetDownload'
 import { LicenseNotice } from '../licenses/LicenseNotice'
 
 export function JobModal({
@@ -44,6 +49,10 @@ export function JobModal({
       setDeleting(false)
     }
   }
+  const negative = String(job.params.negative_prompt ?? '')
+  const hasMentions = mode?.kind !== 'audio' && [job.prompt, negative].some(text => !parseMentions(text).next().done)
+  const assets = useAssetsByIds(hasMentions ? job.inputs.map(input => input.asset_id) : [])
+  const references = jobReferences(job.inputs, assets.data, assets.isPending)
   const voiceSettings = mode?.kind === 'audio' && job.params.speaker
   return (
     <Modal title={t('Job details')} close={close} wide>
@@ -54,7 +63,11 @@ export function JobModal({
         </div>
         {job.prompt && <div>
           <span className="field-label">{mode?.kind === 'audio' ? t(promptHint(mode, job.operation)) : t('Prompt')}</span>
-          <p className="prompt-text">{job.prompt}</p>
+          <div className="prompt-text">{hasMentions ? <PromptContent text={job.prompt} references={references} /> : job.prompt}</div>
+        </div>}
+        {negative && <div>
+          <span className="field-label">{t('Content to avoid')}</span>
+          <div className="prompt-text"><PromptContent text={negative} references={references} /></div>
         </div>}
         {mode?.kind === 'audio' && (['voice_description', 'lyrics', 'reference_text'] as const).map((key) =>
           job.params[key] ? <div key={key}>
@@ -94,10 +107,8 @@ export function JobModal({
             <div className="preview-wrap">
               <OutputPreview asset={asset} />
             </div>
-            <a className="text-button download-link" href={asset.url} download={asset.name}>
-              <Download size={15} />
-              {t('Download work')}
-            </a>
+            <ContinueCreation job={job} asset={asset} create={create} />
+            <AssetDownload asset={asset} work />
           </div>
         ))}
         {(job.status === 'queued' || job.status === 'running') && (

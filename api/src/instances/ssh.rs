@@ -206,11 +206,19 @@ if [ -n "$root" ]; then
         if [ -x "$python" ]; then exec "$python" "$@"; fi
     done
 fi
-if command -v python3 >/dev/null; then exec python3 "$@"; fi
-for python in "$HOME/miniconda3/bin/python" "$HOME/anaconda3/bin/python" /opt/conda/bin/python; do
-    if [ -x "$python" ]; then exec "$python" "$@"; fi
+# Noninteractive SSH may expose a bare system Python ahead of ComfyUI's Conda
+# environment. Check module availability without importing torch or reading stdin.
+fallback=
+for python in "$(command -v python3)" "$HOME/miniconda3/bin/python" "$HOME/anaconda3/bin/python" /opt/conda/bin/python "$(command -v python)"; do
+    [ -x "$python" ] || continue
+    if [ -z "$fallback" ]; then fallback=$python; fi
+    if "$python" -I -c 'from importlib.util import find_spec
+raise SystemExit(not (find_spec("pip") and find_spec("torch")))' </dev/null >/dev/null 2>&1; then
+        exec "$python" "$@"
+    fi
 done
-exec python "$@"
+# A fresh installation may not have either package yet.
+exec "${fallback:-python}" "$@"
 "#;
     let venv = if settings.is_some_and(|s| s.venv) {
         "yes"
@@ -328,6 +336,11 @@ mod tests {
             );
         };
         check(&profile, &tmp.path().join("miniconda3/bin/python"));
+        let system = tmp.path().join("python3");
+        std::fs::write(&system, "#!/bin/sh\nexit 1").unwrap();
+        std::fs::set_permissions(&system, std::fs::Permissions::from_mode(0o700)).unwrap();
+        check(&profile, &tmp.path().join("miniconda3/bin/python"));
+        check(&profile, &system);
         check(&profile, &root.join("venv/bin/python"));
         let explicit = tmp.path().join("custom python");
         profile.setup.as_mut().unwrap().python = explicit.to_string_lossy().into();

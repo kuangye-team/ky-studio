@@ -7,8 +7,8 @@ export function hasPublicLibrary(scene: Scene) {
   return scenes.some(s => s.id === scene && s.providers.includes('autodl'))
 }
 
-export function remoteSceneLabel(scene: Scene) {
-  return scene === 'standard' ? 'Standard container' : scenes.find(s => s.id === scene)?.label || ''
+export function sceneLabel(scene: Scene) {
+  return scenes.find(s => s.id === scene)?.label ?? 'Standard instance'
 }
 
 export const engineLabels: Record<Engine['status'], string> = {

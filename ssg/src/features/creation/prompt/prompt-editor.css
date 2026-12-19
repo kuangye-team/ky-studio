@@ -90,3 +90,10 @@
   .prompt-toolbar[data-open='false'] { display: none; }
   .prompt-toolbar button { width: 40px; height: 44px; }
 }
+.prompt-field[data-compact] { margin: 0; }
+.prompt-field[data-compact] .prompt-document { min-height: 80px; }
+.shot-card:has(.prompt-field) { grid-template-columns: minmax(0, 1fr) auto; }
+.shot-card .prompt-field { display: contents; }
+.shot-card .prompt-heading { grid-area: 1 / 2; }
+.shot-card .shot-transitions, .shot-card .prompt-field > :not(.prompt-heading) { grid-column: 1 / -1; }
+.shot-card .prompt-heading .field-label { position: absolute; clip-path: inset(50%); }

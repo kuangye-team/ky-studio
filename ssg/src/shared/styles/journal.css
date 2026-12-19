@@ -1,0 +1,400 @@
+[data-theme="journal"] {
+  color-scheme: light;
+  --canvas: #fafbf8;
+  --nav-base: #fcfdfb;
+  --panel: #fff;
+  --surface: #eff4fa;
+  --surface-hover: #e7effa;
+  --ink: #203957;
+  --muted: #566c82;
+  --line: #dae2eb;
+  --line-strong: #bccddd;
+  --accent: #2c60ad;
+  --accent-hover: #1e4c93;
+  --on-accent: #fff;
+  --accent-soft: #e5efff;
+  --spot: var(--accent);
+  --primary-fill: var(--accent);
+  --theme-preview: var(--art-journal-preview, none);
+}
+
+[data-theme="tabby"] {
+  color-scheme: light;
+  --canvas: #fbf6ea;
+  --nav-base: #fffaf1;
+  --panel: #fffdf8;
+  --surface: #f5ecdb;
+  --surface-hover: #f5e8d4;
+  --ink: #49362d;
+  --muted: #766050;
+  --line: #eadcc8;
+  --line-strong: #d7c3a7;
+  --accent: #a34425;
+  --accent-hover: #8d361a;
+  --on-accent: #fff;
+  --accent-soft: #fce7d4;
+  --spot: var(--accent);
+  --primary-fill: #b64e2c;
+  --theme-preview: var(--art-tabby-preview, none);
+}
+
+/* Both journals use the same page layout and independent sets of stickers. */
+:root:is([data-theme="journal"], [data-theme="tabby"]) {
+  --radius-control: 11px;
+
+  .skiff-seal { display: none; }
+  .skiff-brand b { font-weight: var(--title-weight); color: var(--heading); }
+  .nav-group a.active { background: var(--accent-soft); color: var(--accent); }
+  .new-creation, .account-submit { box-shadow: 0 3px 0 var(--accent-hover); }
+  .sidebar-body::after {
+    margin: auto 0 0;
+    max-height: 128px;
+    background: var(--companion) center bottom / contain no-repeat;
+    filter: var(--sticker-shadow);
+    mask-image: none;
+    opacity: 1;
+  }
+  .about-art, .content-container:has(.dashboard), .account-screen {
+    background: var(--ruling), var(--canvas);
+  }
+  .about-art::before {
+    background: var(--companion) 72% center / auto 78% no-repeat;
+    filter: var(--sticker-shadow);
+    mask-image: none;
+  }
+
+  /* Keep the drawing above the title on phones and next to it on wide pages. */
+  .content-inner:has(> .dashboard) { padding-block: 18px 34px; }
+  .dashboard-heading { position: relative; }
+  .dashboard-heading::before {
+    content: '';
+    width: 100%;
+    height: var(--scene-height);
+    margin-bottom: 9px;
+    background: var(--landscape) center / contain no-repeat;
+    filter: var(--sticker-shadow);
+    pointer-events: none;
+  }
+  .dashboard-heading h1, .account-content h1 {
+    color: var(--heading);
+    font-family: var(--font-display);
+    font-weight: var(--title-weight);
+  }
+  .dashboard-heading h1 { font-size: clamp(22px, 6.6cqi, 29px); }
+  .dashboard-heading h1:lang(en) { font-size: clamp(19px, 5.7cqi, 26px); }
+  .dashboard-date { font-weight: 500; }
+  .dashboard .dashboard-filters button { font-weight: 550; }
+  .dashboard-filters button[aria-pressed="false"] { color: var(--ink); }
+  .dashboard-section { position: relative; overflow: visible; }
+  .dashboard-section::before {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+  }
+  .dashboard-section h2 {
+    color: var(--heading);
+    font-weight: var(--title-weight);
+    padding: 10px 6.5%;
+  }
+  .dashboard-section h2:lang(en) { padding-right: 46%; }
+  .dashboard-section h2::before {
+    inset: 10% 6% 10% 55%;
+    mask-image: none;
+    background: var(--art) center / contain no-repeat;
+    filter: var(--sticker-shadow);
+  }
+  .tool-list { border-radius: inherit; overflow: hidden; }
+  .tool-link { min-height: 78px; }
+  .tool-link + .tool-link::before { height: 0; border-top: 1px dashed var(--line); }
+  .tool-symbol { color: var(--tone); background: var(--tint); }
+  .tool-description small { font-size: var(--text-sm); }
+
+  @container dashboard (width >= 540px) {
+    .dashboard-heading {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 12px;
+      min-height: clamp(90px, 11.5cqi, 170px);
+    }
+    .dashboard-heading::before {
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: min(65%, 100% - 332px);
+      height: 140%;
+      margin: 0;
+      background-position: right center;
+    }
+    .dashboard-heading:has(+ .environment-notice)::before { height: 100%; }
+    .dashboard-heading h1 {
+      display: flex;
+      align-items: center;
+      gap: .5em;
+      font-size: clamp(28px, 3.5cqi, 46px);
+    }
+    .dashboard-heading h1:lang(en) { font-size: clamp(23px, 2.55cqi, 35px); }
+    .dashboard-heading h1::after {
+      content: '';
+      width: 2em;
+      height: 1.1em;
+      background: var(--ornament) center / contain no-repeat;
+      filter: var(--sticker-shadow);
+    }
+    .dashboard-date { font-size: var(--text-body); gap: 8px; }
+    .dashboard .dashboard-filters { width: fit-content; }
+    .dashboard .dashboard-filters button { min-width: 70px; }
+    .tool-list { min-height: clamp(360px, 28vw, 436px); }
+    .tool-link { min-height: 86px; }
+  }
+  @container (width >= 538px) {
+    .dashboard-section h2 {
+      justify-content: center;
+      padding: 32px 16px;
+      text-align: center;
+    }
+    .dashboard-section h2:lang(en) { padding-right: 16px; }
+    .dashboard-section h2::before { inset: 23% 16% 10%; }
+  }
+  @media (min-width: 761px) and (pointer: fine) {
+    .sidebar:not(.collapsed) :is(nav > a, .nav-parent) { min-height: 38px; }
+    .sidebar:not(.collapsed) .nav-children a { min-height: 29px; padding-block: 4px; }
+    .nav-group + .nav-group { margin-top: 20px; }
+  }
+
+  .account-kicker { color: var(--accent); }
+  .account-kicker::before { background: var(--mark) center / contain no-repeat; }
+  .account-input input:not([aria-invalid="true"]) { background: var(--panel); }
+  .account-frame { padding-top: clamp(12px, 5dvh, 54px); }
+  .account-frame::after {
+    flex-basis: min(56vw, 360px);
+    filter: var(--sticker-shadow);
+    mask-image: none;
+  }
+  @media (min-width: 800px) and (orientation: landscape), (min-width: 1200px) {
+    .account-frame { padding-top: 0; }
+    .account-content { width: min(37vw, 398px); margin-left: max(8vw, 25vw - 200px); }
+    .account-content h1 { font-size: clamp(40px, 4vw, 54px); }
+    .account-content h1:lang(en) { font-size: clamp(30px, 3.4vw, 46px); }
+    .account-frame::after { width: min(50%, 92dvh); right: max(3%, 28% - 46dvh); }
+  }
+}
+
+/* Sunny Sails — ruled stationery with striped tape. */
+:root[data-theme="journal"] {
+  --font-display: 'Avenir Next', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --title-weight: 700;
+  --heading: #193e73;
+  --ruling: linear-gradient(transparent calc(100% - 1px), #487dc51b 0) center top / 100% 32px;
+  --sticker-shadow: drop-shadow(0 2px 1px #254d811b) drop-shadow(0 4px 6px #294f8010);
+  --scene-height: 23cqi;
+  --landscape: var(--art-journal-land, none);
+  --companion: var(--art-journal-buddy, none);
+  --ornament: var(--art-journal-accent, none);
+  --mark: var(--art-journal-mark, none);
+
+  .new-creation, .account-submit { border-radius: 13px; }
+  .content-container:has(.dashboard)::before, .account-screen::before {
+    content: '';
+    display: block;
+    height: 5px;
+    flex: none;
+    background: repeating-linear-gradient(120deg, #648fce 0 16px, transparent 16px 30px, #ee7762 30px 46px, transparent 46px 60px);
+  }
+  .dashboard .dashboard-filters {
+    gap: 4px;
+    margin-block: 17px 26px;
+    padding: 4px;
+    border: 1px solid var(--line);
+    background: var(--panel);
+    border-radius: 14px;
+    box-shadow: 0 2px 0 var(--line);
+  }
+  .dashboard .dashboard-filters button { border-radius: 10px; }
+  .dashboard-section[data-kind="image"] {
+    --art: var(--art-journal-image, none);
+    --tone: #2d63af;
+    --tint: #e6f1ff;
+    --tape: #93beee;
+  }
+  .dashboard-section[data-kind="video"] {
+    --art: var(--art-journal-video, none);
+    --tone: #b74b32;
+    --tint: #ffede5;
+    --tape: #f6a694;
+  }
+  .dashboard-section[data-kind="audio"] {
+    --art: var(--art-journal-audio, none);
+    --tone: #8a6116;
+    --tint: #fff4ce;
+    --tape: #f5cd65;
+  }
+  .dashboard-groups { row-gap: 28px; }
+  .dashboard-section {
+    border-radius: 16px;
+    box-shadow: 0 3px 0 var(--line), 0 5px 15px #26477809;
+  }
+  .dashboard-section::before {
+    inset: -8px auto auto 7%;
+    width: 76px;
+    height: 18px;
+    background: repeating-linear-gradient(-50deg, #fff5 0 5px, transparent 5px 10px), var(--tape);
+    opacity: .82;
+    transform: rotate(-4deg);
+  }
+  .dashboard-section[data-kind="video"]::before { transform: rotate(3deg); }
+  .dashboard-section h2 {
+    background: var(--tint);
+    min-height: clamp(90px, 31cqi, 125px);
+    border: 0;
+    border-radius: 15px 15px 0 0;
+  }
+  .tool-link + .tool-link::before { border-color: var(--line-strong); }
+  @container dashboard (width >= 540px) {
+    .dashboard .dashboard-filters { margin-block: 10px 32px; }
+  }
+  @container (width >= 538px) {
+    .dashboard-section h2 { border-radius: 15px 0 0 15px; }
+  }
+
+  .account-kicker::before { width: 28px; height: 23px; }
+  .account-frame::after {
+    background:
+      var(--companion) center 12% / auto min(42%, 156px) no-repeat,
+      var(--landscape) center 88% / min(92%, 580px) auto no-repeat;
+  }
+  @media (min-width: 800px) and (orientation: landscape), (min-width: 1200px) {
+    .account-kicker::before { width: 30px; height: 3px; border-radius: 2px; background: #f2ba38; }
+    .account-frame::after {
+      background:
+        var(--companion) center 43% / min(47%, 36vh) auto no-repeat,
+        var(--ornament) 92% 27% / 20% auto no-repeat,
+        var(--mark) 8% 39% / 14% auto no-repeat,
+        var(--landscape) center 80% / 98% auto no-repeat;
+    }
+  }
+}
+
+/* Tabby Studio — dotted paper, binding holes and highlighter strokes. */
+:root[data-theme="tabby"] {
+  --font-display: 'Skiff Title', 'Songti SC', Georgia, serif;
+  --title-weight: 900;
+  --heading: #543326;
+  --ruling: radial-gradient(circle, #c8a57760 .8px, transparent 1.1px) center / 18px 18px;
+  --sticker-shadow: drop-shadow(0 1px .8px #703b183d) drop-shadow(0 4px 3px #8a562e19);
+  --scene-height: 25cqi;
+  --landscape: var(--art-tabby-land, none);
+  --companion: var(--art-tabby-buddy, none);
+  --ornament: var(--art-tabby-accent, none);
+  --mark: var(--art-tabby-mark, none);
+
+  .dashboard .dashboard-filters { gap: 8px; margin-block: 17px 23px; }
+  .dashboard .dashboard-filters button {
+    box-shadow: 0 2px 0 var(--line);
+    background: var(--panel);
+    border: 1px solid var(--line);
+  }
+  .dashboard .dashboard-filters button:hover { background: var(--surface-hover); }
+  .dashboard .dashboard-filters button[aria-pressed="true"] {
+    background: var(--primary-fill);
+    border-color: var(--primary-fill);
+    box-shadow: 0 2px 0 var(--accent-hover);
+  }
+  .dashboard-section[data-kind="image"] {
+    --art: var(--art-tabby-image, none);
+    --tone: #aa6b09;
+    --tint: #fff0cd;
+    --highlight: #ffe297;
+  }
+  .dashboard-section[data-kind="video"] {
+    --art: var(--art-tabby-video, none);
+    --tone: #ae492b;
+    --tint: #ffebdb;
+    --highlight: #fac2a7;
+  }
+  .dashboard-section[data-kind="audio"] {
+    --art: var(--art-tabby-audio, none);
+    --tone: #2c6a70;
+    --tint: #e1f0eb;
+    --highlight: #b1ddd3;
+  }
+  .dashboard-groups { row-gap: 20px; }
+  .dashboard-section {
+    border-radius: 12px;
+    box-shadow: 0 1px 0 #d6c1a1, 0 4px 0 -1px #fffaf0, 0 5px 0 -1px #d6c1a1, 0 8px 11px #7248180d;
+    padding-top: 15px;
+  }
+  .dashboard-section::before {
+    inset: 9px 6% auto;
+    height: 10px;
+    background: radial-gradient(circle, #e7d6bb 0 3px, #d2bc9c 3px 3.6px, transparent 4px) 0 0 / 23px 10px round no-repeat;
+  }
+  .dashboard-section h2 {
+    background: none;
+    min-height: clamp(90px, 30cqi, 124px);
+    border-bottom: 1px solid var(--line);
+  }
+  .dashboard-section h2:lang(zh)::after {
+    content: '';
+    position: absolute;
+    height: .5em;
+    width: 4.6em;
+    left: 5.7%;
+    top: 50%;
+    z-index: -1;
+    border-radius: 6px 2px 4px 2px;
+    background: var(--highlight);
+    transform: rotate(-2deg);
+  }
+  .tool-symbol { border-radius: 50%; }
+  @container dashboard (width >= 540px) {
+    .dashboard-heading::before { height: 145%; }
+    .dashboard-heading h1::after { width: 1.5em; height: 1.5em; }
+    .dashboard .dashboard-filters { margin-block: 16px 33px; }
+  }
+  @container (width >= 538px) {
+    .dashboard-section h2 { border: 0; margin-top: 4px; }
+    .dashboard-section h2:lang(zh)::after { inset: calc(32px + .6em) auto auto; }
+  }
+
+  .account-kicker::before { height: 34px; width: 33px; }
+  .account-content h1 {
+    width: fit-content;
+    padding-right: 1em;
+    background:
+      var(--art-tabby-paw, none) right 38% / .78em auto no-repeat,
+      var(--art-tabby-highlighter, none) left bottom / calc(100% - 1em) .28em no-repeat;
+  }
+
+  /* Scale the whole collage together so the books and brushes stay on the mat. */
+  .account-frame { row-gap: 16px; padding-bottom: max(12px, env(safe-area-inset-bottom)); }
+  .account-frame::after {
+    flex: 1 0 96px;
+    max-height: min(61vw, 388px);
+    aspect-ratio: 3 / 2;
+    margin: auto;
+    background:
+      var(--art-tabby-pencil, none) 25% 97% / 26% auto,
+      var(--art-tabby-yarn, none) 95% 91% / 29% auto,
+      var(--companion) 48% 65% / 55% auto,
+      var(--art-tabby-brushes, none) 7% 75% / 17% auto,
+      var(--art-tabby-mat, none) center 94% / 100% auto,
+      var(--mark) 15% 18% / 15% auto,
+      var(--art-tabby-stars, none) 46% 8% / 10% auto,
+      var(--ornament) 92% 4% / 18% auto;
+    background-repeat: no-repeat;
+  }
+  @media (min-width: 800px) and (orientation: landscape), (min-width: 1200px) {
+    .account-frame { padding-bottom: 52px; }
+    .account-frame::after {
+      inset: 47% 28% auto auto;
+      width: min(49%, 98dvh);
+      max-height: none;
+      translate: 50% -50%;
+    }
+  }
+  @media (max-height: 700px) {
+    .account-frame { padding-block: 0 max(12px, env(safe-area-inset-bottom)); row-gap: 0; }
+  }
+}

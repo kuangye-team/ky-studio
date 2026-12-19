@@ -301,6 +301,7 @@ export function App({ username, logout, rename, firstRun }: WorkspaceSession) {
                 engine={errors.engine ? null : engine}
                 draftSnapshot={currentDraft}
                 draft={draft?.mode === route.mode ? draft : undefined}
+                create={(d) => create(d.mode, d)}
                 workflows={workflows}
                 openJob={showJob}
                 setupEnvironment={() => setGuide('add')}

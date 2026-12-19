@@ -2,26 +2,24 @@ import { useUploadAsset } from '../../assets/queries'
 import { localizeMessage, useTranslation } from '../../../shared/i18n'
 import { ArrowLeft, ArrowRight, FolderOpen, Upload, X } from 'lucide-react'
 import { useId, useRef, useState } from 'react'
-import { kinds, type Asset, type Kind } from '../../assets/types'
+import { kinds, type Kind } from '../../assets/types'
 import { message } from '../../../shared/api/client'
 import { SelectedAssetPreview } from '../../assets/AssetPreview'
+import type { References } from '../references/mentions'
 import MediaPicker from '../../assets/MediaPicker'
 import './reference-materials.css'
 
 type Props = {
   ids: string[]
-  assets: Asset[]
+  references: References
   allowedKinds: Kind[]
   description: string
   busy: boolean
-  onChange: (ids: string[]) => void
+  onChange: (ids: string[], addedKind?: Kind) => void
   onUploading: (busy: boolean) => void
   notify: (message: string) => void
 }
 
-const referenceLabels: Record<Kind, string> = {
-  image: '<Picture {{number}}>', video: '<Video {{number}}>', audio: '<Audio {{number}}>',
-}
 // Uploads are classified by extension on the server, including files dragged
 // from apps that leave the browser's MIME type empty.
 const extensions: Record<Kind, string[]> = {
@@ -35,11 +33,10 @@ const uploadLabels: Record<Kind, string> = { image: 'Upload images', audio: 'Upl
 const groupOrder: Kind[] = ['image', 'audio', 'video']
 
 export default function ReferenceMaterials({ allowedKinds, description, ...props }: Props) {
-  const { ids, assets, onChange, busy } = props
+  const { ids, references, onChange, busy } = props
   const { t } = useTranslation()
   const labelId = useId()
-  const byId = new Map(assets.map(asset => [asset.id, asset]))
-  const chosen = ids.map((id, position) => ({ id, position, asset: byId.get(id) }))
+  const chosen = ids.map((id, position) => ({ ...references.items[position], id, position }))
 
   function move(from: number, to: number) {
     const next = [...ids]
@@ -56,7 +53,7 @@ export default function ReferenceMaterials({ allowedKinds, description, ...props
       </div>
       <small className="field-help">{description}</small>
       {[...groupOrder, undefined].map(kind => {
-        const items = chosen.filter(item => item.asset?.kind === kind)
+        const items = chosen.filter(item => item.kind === kind)
         const canAdd = kind && allowedKinds.includes(kind)
         if (!canAdd && !items.length) return null
         const heading = t(kind ? groupLabels[kind] : 'Unavailable media')
@@ -66,7 +63,7 @@ export default function ReferenceMaterials({ allowedKinds, description, ...props
             {items.length > 0 && (
               <ol className="reference-items" aria-label={t('Added Reference Media')}>
                 {items.map(({ id, asset, position }, index) => {
-                  const label = kind ? t(referenceLabels[kind], { number: index + 1 }) : t('Media')
+                  const label = references.items[position]?.label ?? t('Media')
                   return (
                     <li key={id + '-' + index}>
                       <div className="reference-cover">
@@ -132,7 +129,7 @@ function ReferenceUpload({ ids, kind, busy, onChange, onUploading, notify }: Upl
         try {
           const asset = await upload(file)
           next.push(asset.id)
-          onChange([...next])
+          onChange([...next], kind)
         } catch (error) {
           errors.push(t('{{fileName}} upload failed, {{value2}}', { fileName: file.name, value2: localizeMessage(message(error), t) }))
         }
@@ -170,7 +167,7 @@ function ReferenceUpload({ ids, kind, busy, onChange, onUploading, notify }: Upl
           }} />
       </div>
       {picker && <MediaPicker label={t(groupLabels[kind])} kind={kind} excludeIds={ids}
-        onSelect={selection => onChange([...ids, ...selection])} onUpload={() => fileInput.current?.click()} close={() => setPicker(false)} />}
+        onSelect={selection => onChange([...ids, ...selection], kind)} onUpload={() => fileInput.current?.click()} close={() => setPicker(false)} />}
     </>
   )
 }

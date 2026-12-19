@@ -19,6 +19,16 @@ try {
   for (const name of [launcher, ...(windows ? [] : ['start.sh']), 'bin/' + binary]) {
     await copyFile(join(source, name), join(cwd, name))
   }
+  const server = join(cwd, 'bin', binary)
+  const env = { ...process.env }
+  for (const key in env) {
+    if (/^(STUDIO_|COMFYUI_)/i.test(key)) delete env[key]
+  }
+  env.STUDIO_API_PORT = '0'
+  const missing = spawnSync(server, [], { cwd: temp, env, encoding: 'utf8', timeout: 10000 })
+  assert.equal(missing.status, 1, missing.error?.message || missing.stderr)
+  assert.match(missing.stderr, /resources\.pak/)
+
   const pack = join(cwd, 'bin/resources.pak')
   if (process.argv[2]) await copyFile(join(source, 'bin/resources.pak'), pack)
   else await packResources(join(source, 'dist'), pack)
@@ -27,15 +37,7 @@ try {
     .replace(/^COMFYUI_URL=.*$/m, 'COMFYUI_URL=http://127.0.0.1:1')
   await writeFile(join(cwd, '.env.example'), example)
 
-  for (const firstRun of [true, false]) {
-    const expected = firstRun ? example : example
-      .replace(/^STUDIO_DATA_DIR=.*$/m, 'STUDIO_DATA_DIR=./saved workspace')
-      .replace(/\r?\n/g, '\r\n')
-    if (!firstRun) await writeFile(join(cwd, '.env'), expected)
-    const script = join(cwd, launcher)
-    const child = windows
-      ? spawn(process.env.ComSpec || 'cmd.exe', ['/d', '/c', 'call', script], { cwd: temp })
-      : spawn('sh', [script], { cwd: temp })
+  async function verify(child, data, name) {
     let output = ''
     child.stdout.on('data', chunk => { output += chunk })
     child.stderr.on('data', chunk => { output += chunk })
@@ -43,7 +45,7 @@ try {
       const deadline = Date.now() + 20000
       let url
       while (!(url = /Workspace running at (http:\/\/127\.0\.0\.1:\d+)/.exec(output)?.[1])) {
-        assert.equal(child.exitCode, null, 'Launcher exited early. ' + output)
+        assert.equal(child.exitCode, null, 'Server exited early. ' + output)
         assert(Date.now() < deadline, 'Server startup timed out. ' + output)
         await delay(100)
       }
@@ -81,9 +83,8 @@ try {
       assert.equal(range.headers.get('content-encoding'), null)
       assert.equal(await range.text(), html.slice(0, 10))
       assert.equal((await fetch(url + '/index.html', { headers: { Range: 'bytes=99999999-' } })).status, 416)
-      assert.equal(await readFile(join(cwd, '.env'), 'utf8'), expected)
-      assert((await readFile(join(cwd, firstRun ? 'data' : 'saved workspace', 'studio.sqlite3'))).length > 0)
-      console.log('Verified ' + binary + (firstRun ? ' on first launch' : ' with saved settings'))
+      assert((await readFile(join(cwd, data, 'studio.sqlite3'))).length > 0)
+      console.log('Verified ' + binary + ' ' + name)
     } finally {
       if (child.pid && child.exitCode === null) {
         const closed = once(child, 'close')
@@ -96,6 +97,24 @@ try {
       }
     }
   }
+
+  await verify(spawn(server, [], { cwd: temp, env }), 'data', 'without a launcher')
+  await rm(join(cwd, 'data'), { recursive: true, maxRetries: 5 })
+
+  const script = join(cwd, launcher)
+  const launch = () => windows
+    ? spawn(process.env.ComSpec || 'cmd.exe', ['/d', '/c', 'call', script], { cwd: temp, env })
+    : spawn('sh', [script], { cwd: temp, env })
+  const settings = join(cwd, '.env')
+  await verify(launch(), 'data', 'on first launch')
+  assert.equal(await readFile(settings, 'utf8'), example)
+
+  const saved = example
+    .replace(/^STUDIO_DATA_DIR=.*$/m, 'STUDIO_DATA_DIR=./saved workspace')
+    .replace(/\r?\n/g, '\r\n')
+  await writeFile(settings, saved)
+  await verify(launch(), 'saved workspace', 'with saved settings')
+  assert.equal(await readFile(settings, 'utf8'), saved)
 } finally {
   // Windows can briefly keep the server executable locked after taskkill returns.
   await rm(temp, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 })

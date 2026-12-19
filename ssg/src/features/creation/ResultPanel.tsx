@@ -9,6 +9,8 @@ import { useJobs } from '../jobs/queries'
 import { JobPageNotice } from '../jobs/JobPageNotice'
 import { Pager } from '../../shared/ui/Pager'
 import type { Mode } from './types'
+import type { Draft } from './useCreation'
+import ContinueCreation from './ContinueCreation'
 import { Preview, Thumb } from '../assets/Preview'
 import { OutputPreview } from '../assets/AssetPreview'
 import { Empty } from '../../shared/ui'
@@ -72,13 +74,14 @@ function aspectLabel(width: number, height: number) {
   return `${width / a}:${height / a}`
 }
 
-function ResultPreview({ kind, params, presets, job, submitting, openJob }: {
+function ResultPreview({ kind, params, presets, job, submitting, openJob, create }: {
   kind: Kind
   params: Params
   presets?: { name: string; width: number; height: number }[]
   job?: Job
   submitting: boolean
   openJob: (job: JobSummary) => void
+  create: (draft: Draft) => void
 }) {
   const { t } = useTranslation()
   const Icon = kind === 'audio' ? Music2 : kind === 'video' ? Film : ImageIcon
@@ -132,6 +135,7 @@ function ResultPreview({ kind, params, presets, job, submitting, openJob }: {
       </div>
     </div>
     {asset && license && <LicenseNotice variant="output" license={license} />}
+    {asset && job && <ContinueCreation job={job} asset={asset} create={create} />}
     {active && !submitting && <div className="result-progress">
       {percent !== undefined && <div className="result-progress-label"><span>{t('Current Step')}</span><strong>{percent}%</strong></div>}
       <progress className="generation-progress" aria-label={percent !== undefined ? t('Current Step Progress') : t('Generation Progress')}
@@ -157,7 +161,7 @@ function Work({ asset, job, openJob }: { asset: Asset; job: JobSummary; openJob:
 }
 
 export default function ResultPanel({ panelRef, kind, params, presets, mode, previewJob, submitting, tab, setTab,
-  openJob, openJobs, requestBody }: {
+  openJob, openJobs, requestBody, create }: {
   panelRef: Ref<HTMLElement>
   kind: Kind
   params: Params
@@ -170,6 +174,7 @@ export default function ResultPanel({ panelRef, kind, params, presets, mode, pre
   setTab: (tab: ResultTab) => void
   openJob: (job: JobSummary) => void
   openJobs: () => void
+  create: (draft: Draft) => void
 }) {
   const { t } = useTranslation()
   const id = useId()
@@ -206,7 +211,7 @@ export default function ResultPanel({ panelRef, kind, params, presets, mode, pre
     </div>
     <div role="tabpanel" className="preview-pane" id={id + '-preview-panel'} aria-labelledby={id + '-preview'} hidden={tab !== 'preview'} tabIndex={0}>
       {tab === 'preview' && <ResultPreview kind={kind} params={params} presets={presets}
-        job={previewJob} submitting={submitting} openJob={openJob} />}
+        job={previewJob} submitting={submitting} openJob={openJob} create={create} />}
       {tab === 'preview' && recent.length > 0 && <section className="recent-works" aria-label={t('Recent Works')}>
         <div className="recent-heading">
           <h3>{t('Recent Works')}</h3>

@@ -589,11 +589,7 @@ async fn probe(State(s): State<AppState>, Json(mut input): Json<Probe>) -> Resul
     let e = preview(&s, input.profile, input.id.as_deref()).await?;
     if let Some(stats) = e.stats().await {
         let info = e.studio_info().await;
-        let scene = if e.profile.kind == "remote" {
-            Engine::scene(&s, &info)
-        } else {
-            None
-        };
+        let scene = Engine::scene(&s, &info);
         let mut directory = directory(&e, &info, &stats).await;
         if e.profile.kind == "local" && directory.is_some() {
             let known = find_installations(&s).await?;
@@ -610,7 +606,8 @@ async fn probe(State(s): State<AppState>, Json(mut input): Json<Probe>) -> Resul
     let script = r#"
 import os, sys
 paths = [sys.argv[1]] if sys.argv[1] else [
-    "/root/ComfyUI", "/root/autodl-tmp/ComfyUI", "/opt/ComfyUI", os.path.expanduser("~/ComfyUI")
+    "/root/ComfyUI", "/root/autodl-tmp/ComfyUI", "/opt/ComfyUI",
+    os.path.expanduser("~/ComfyUI"), os.path.expanduser("~/comfy/ComfyUI")
 ]
 found = {p for p in paths if os.path.isabs(p) and os.path.isfile(os.path.join(p, "main.py"))}
 if len(found) == 1:

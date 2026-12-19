@@ -20,47 +20,36 @@
 :root[data-theme="space"] {
   --font-display: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   --radius-control: 7px;
-  --stars: var(--art-space-stars, none);
-  --orbit: var(--art-space-orbit, none);
-  --planet: var(--art-space-planet, none);
-  --astronaut: var(--art-space-astronaut, none);
+  --voyage: var(--art-space-voyage, none);
+  --skyline: var(--art-space-skyline, none);
+  --signal: var(--art-space-signal, none);
   --stripes: linear-gradient(to right, #c4e1ff 43%, transparent 43% 54%, #a2cdff 54% 78%, transparent 78% 88%, #80b7f9 88%);
 
   .new-creation, .quick-search, .account-submit, .account-input input { border-radius: var(--radius-control); }
   .new-creation { box-shadow: 0 1px 12px #5baff21a; }
   .skiff-seal { display: none; }
   .skiff-brand b { font-family: var(--font-display); font-weight: 600; }
-  .sidebar-body::after { background: var(--orbit) center 40% / cover no-repeat; }
-  .about-art::before { background: var(--planet) center / 90% auto no-repeat, var(--stars) center / cover; }
+  .sidebar-body::after { background: none; }
+  .about-art::before { background: var(--theme-preview) center / cover; }
 
-  /* Fade the horizon and the star field independently behind the workspace. */
   .content-inner:has(> .dashboard) {
     position: relative;
     isolation: isolate;
     padding-top: 26px;
   }
-  .content-inner:has(> .dashboard)::before,
-  .content-inner:has(> .dashboard)::after {
+  .content-inner:has(> .dashboard)::before {
     content: '';
     position: absolute;
-    z-index: -1;
     inset: 0 0 auto;
-    height: clamp(330px, 32vw, 480px);
+    z-index: -1;
+    height: clamp(242px, 26vw, 375px);
+    background:
+      linear-gradient(90deg, #070f1fdd, #08111c33 64%, #070e192b),
+      var(--skyline) 60% 42% / cover no-repeat;
+    mask-image: linear-gradient(black 10%, transparent 83%);
     pointer-events: none;
   }
-  .content-inner:has(> .dashboard)::before {
-    background:
-      radial-gradient(ellipse 85% 68% at 79% 99%, var(--canvas) 62%, #0e2347 87%, #2757a1 98%,
-        #aecff8 99%, #cedeff 99.4%, #78b7ff 100%, #2f6ecd 100.6%, #183768 104%, #0a1933 119%, transparent 140%),
-      radial-gradient(ellipse at 50% -17%, #11274a, transparent 70%);
-    mask-image: linear-gradient(black 43%, transparent);
-  }
-  .content-inner:has(> .dashboard)::after {
-    background: var(--stars) 38% top / 590px auto, var(--orbit) 43% top / 120% 100% no-repeat;
-    opacity: .63;
-    mask-image: linear-gradient(black 18%, transparent 59%);
-  }
-
+  .dashboard-heading { text-shadow: 0 2px 10px #061022; }
   .dashboard-heading h1 { font-weight: 650; letter-spacing: .015em; }
   .dashboard-date { letter-spacing: .04em; color: #bfd3f1; }
   .dashboard-filters {
@@ -79,25 +68,16 @@
     border-radius: var(--radius-panel);
   }
   .dashboard-section[data-kind="image"] h2 {
-    --art: var(--planet);
-    --placement: right 1.6cqi top 43% / var(--art-width, 61%) auto;
-    --field: 10% 17%;
-    --arcs: 53% 41%;
-    --glow: #2c538c;
+    --art: var(--voyage);
+    --view: center top / cover;
   }
   .dashboard-section[data-kind="video"] h2 {
-    --art: var(--art-space-ship, none);
-    --placement: right 4cqi top 47% / var(--art-width, 59%) auto;
-    --field: 78% 70%;
-    --arcs: 26% 14%;
-    --glow: #315a92;
+    --art: var(--voyage);
+    --view: center 61% / 100% auto;
   }
   .dashboard-section[data-kind="audio"] h2 {
-    --art: var(--astronaut);
-    --placement: right 2cqi top 3.5cqi / 52% auto;
-    --field: 10% 88%;
-    --arcs: 96% 24%;
-    --glow: #385584;
+    --art: var(--signal);
+    --view: 57% center / cover;
   }
   .dashboard-section h2 {
     flex-direction: column-reverse;
@@ -110,23 +90,15 @@
     font-weight: 600;
     text-shadow: 0 1px 7px #020e22;
     background:
-      var(--art) var(--placement) no-repeat,
-      var(--stars) var(--field) / 136% auto,
-      var(--orbit) var(--arcs) / 170% 201%,
-      radial-gradient(ellipse 90% 132% at 79% 95%, var(--glow), transparent 70%),
-      linear-gradient(130deg, #152d4e, #091a35 72%);
+      linear-gradient(27deg, #061122fa, #071221c2 22%, transparent 59%),
+      var(--art) var(--view) no-repeat var(--nav-base);
     border-color: #334d70;
   }
   .dashboard-section h2:lang(en) {
-    --art-width: 55%;
     font-size: clamp(15px, 5.5cqi, 24px);
     padding-right: 6.5%;
   }
-  .dashboard-section h2::before {
-    background: var(--art-space-grid, none) center / 36px 36px;
-    mask-image: linear-gradient(90deg, #0008, transparent 55%);
-    opacity: .85;
-  }
+  .dashboard-section h2::before { content: none; }
   .dashboard-section h2:lang(zh)::after, .account-kicker::before {
     content: '';
     width: 26px;
@@ -138,9 +110,6 @@
   .tool-link { min-height: 80px; }
   .tool-open { color: #819bbc; }
 
-  @container (width < 300px) {
-    .dashboard-section[data-kind] h2 { --art-width: 53%; }
-  }
   @container dashboard (width >= 540px) {
     .dashboard-heading h1 { font-size: clamp(29px, 3.25cqi, 39px); }
     .dashboard-filters { width: fit-content; }
@@ -153,11 +122,11 @@
   /* Single categories and the first tablet card have a full-height illustration. */
   @container (width >= 538px) {
     .dashboard-section[data-kind] h2 {
-      --placement: center 42% / min(90%, 480px) auto;
+      --view: center 25% / cover;
       padding: 26px;
       font-size: 26px;
     }
-    .dashboard-section[data-kind="audio"] h2 { --placement: center 25% / auto 66%; }
+    .dashboard-section[data-kind="audio"] h2 { --view: 68% center / cover; }
     .dashboard-section h2:lang(en) { padding-right: 26px; }
   }
   @media (min-width: 1000px) {
@@ -176,29 +145,26 @@
   .account-kicker { color: var(--accent); }
   .account-frame { padding-top: 18px; }
   .account-frame::after {
-    flex-basis: min(72vw, 360px);
-    background:
-      var(--astronaut) 86% 46% / min(42%, 215px) auto no-repeat,
-      var(--planet) 10% 34% / 44% auto no-repeat,
-      var(--stars) center / 560px auto,
-      var(--orbit) 60% 30% / 122% 85% no-repeat,
-      radial-gradient(ellipse 119% 54% at 39% 126%, #0a1527 65%, #194379 94%, #9cc3ff 99%, white 100%,
-        #78b9fc 100.5%, #376abe 102%, #19376b 106%, #0e284d 127%, transparent 176%);
-    mask-image: linear-gradient(transparent, black 14%);
+    flex-basis: min(86vw, 556px);
+    background: var(--voyage) center 14% / cover no-repeat;
+    mask-image: linear-gradient(transparent, black 16%);
+  }
+  @media (max-width: 799px) and (max-height: 700px) {
+    .account-frame::after { margin-top: -10px; }
   }
   @media (min-width: 800px) and (orientation: landscape), (min-width: 1200px) {
     .account-frame { padding-top: 0; }
     .account-frame::after {
-      width: 100%;
+      width: 67%;
       background:
-        var(--astronaut) 91% 54% / min(32vw, 46vh) auto no-repeat,
-        var(--planet) 55% 26% / min(24vw, 41vh) auto no-repeat,
-        var(--stars) center / 650px auto,
-        var(--orbit) right 48% / 76% auto no-repeat,
-        radial-gradient(ellipse 91% 49% at 100% 116%, #060c18 48%, #0a1b35 87%, #185298 97%,
-          #a3d7ff 99.6%, white 100%, #619fee 100.5%, #234d96 102%, #132e5b 111%, transparent 147%),
-        radial-gradient(ellipse at 80% 32%, #112e5b, #0a1c3a 38%, transparent 73%);
-      mask-image: linear-gradient(90deg, transparent 33%, black 46%);
+        linear-gradient(to bottom, #030a18cc, transparent 18%, transparent 79%, #030a1855),
+        var(--voyage) center 20% / cover no-repeat;
+      mask-image: linear-gradient(90deg, transparent, #0005 11%, black 34%);
     }
+    .account-language .select-toggle { text-shadow: 0 1px 5px #000; }
+    .account-language svg { filter: drop-shadow(0 1px 3px #040c1c); }
+  }
+  @media (min-width: 800px) and (max-width: 1100px) and (orientation: landscape) {
+    .account-frame::after { width: 59%; }
   }
 }

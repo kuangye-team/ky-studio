@@ -3,8 +3,11 @@
   "motion": "动作迁移|模仿|舞步|动作参考|跟随.*动作|照着.*动作|跟着.*跳|motion transfer|imitate|match.*(?:motion|steps|dance)|follow.*(?:motion|steps|dance)",
   "voice": "音色|声音说|声音朗读|声音念|声线|音质参考|声音参考|voice (?:of|from|reference|sample)|timbre|voice clone|using .*voice",
   "recording": "口型|口形|对嘴|同步|原声|跟随.*配音|lip[ -]?sync|in sync|original recording",
+  "noDialogue": {
+    "en": "No dialogue, spoken lines or narration.",
+    "zh-CN": "全程无对话、无台词、无旁白。"
+  },
   "erase": {
-    "mention": "(?i)<(?:video|视频)\\s*[0-9]+>",
     "verb": "(?i)(?:\\b(?:remove|erase|delete|eliminate|clear away|take out|get rid of|clean up)\\b|去除|去掉|抹去|擦除|擦掉|消去|消除|清除|删除|移除|删去|删掉|移走|抹掉|清理掉|清理|拿掉)",
     "quoted": "[\"“「『‘【]([^\"”」』’】\\n]+)[\"”」』’】]",
     "prefix": "(?i)^(?:(?:please|the|a|an|in the video|from the video)\\s+|请|帮我|把|将|掉|视频中(?:的)?|视频里(?:的)?|原视频中(?:的)?|视频中的|画面中的|画面中(?:的)?|画面里(?:的)?|中的|里的|中|的|[:：\\s])+",
@@ -27,7 +30,12 @@
       "标志牌": "sign",
       "广告牌": "billboard",
       "麦克风": "microphone",
-      "自行车": "bicycle"
+      "自行车": "bicycle",
+      "红蝴蝶结发夹": "red bow hair clip",
+      "红缎带": "red ribbon",
+      "海星发夹": "starfish hair clip",
+      "圆框眼镜": "round glasses",
+      "红帆船": "red sailboat"
     },
     "background": "(?i)(?:\\b(?:and|then|while)\\b\\s+|并且|并|然后|同时|再)(.+)$"
   }

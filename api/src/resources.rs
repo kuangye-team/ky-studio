@@ -39,7 +39,13 @@ impl Resources {
         if path.extension().is_none_or(|ext| ext != "pak") {
             return Ok(Self::Directory(path.to_owned()));
         }
-        let mut archive = tar::Archive::new(GzDecoder::new(fs::File::open(path)?));
+        let file = fs::File::open(path).map_err(|err| match err.kind() {
+            std::io::ErrorKind::NotFound => Error::missing(
+                "Could not find resources.pak. Extract the complete release archive and try again.",
+            ),
+            _ => Error::from(err),
+        })?;
+        let mut archive = tar::Archive::new(GzDecoder::new(file));
         let mut files = HashMap::new();
         let mut remaining = 256 * 1024 * 1024;
         for item in archive.entries()? {

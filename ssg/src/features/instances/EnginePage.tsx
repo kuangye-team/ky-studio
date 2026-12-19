@@ -25,7 +25,7 @@ import {
   X,
 } from 'lucide-react'
 import { api, message, post } from '../../shared/api/client'
-import { engineLabels, remoteSceneLabel } from './scenes'
+import { engineLabels, sceneLabel } from './scenes'
 import type { Engine, Instance, InstanceConfig, InstanceList } from './types'
 import InstanceEditor from './editor/InstanceEditor'
 import EnvironmentGuide from './EnvironmentGuide'
@@ -133,7 +133,7 @@ export default function EnginePage({ instances, updateInstances, activate, refre
       setBusy('')
     }
   }
-  const scene = state?.scene ?? selected?.scene
+  const scene = state?.scene ?? selected?.scene ?? 'standard'
   const addInstance = (
     <button className="primary" disabled={!!busy} onClick={() => setEditing('new')}>
       <Plus size={16} />
@@ -281,13 +281,7 @@ export default function EnginePage({ instances, updateInstances, activate, refre
               </div>
               <div>
                 <small>{t('Instance type')}</small>
-                <strong>
-                  {t(
-                    selected.kind === 'remote'
-                      ? remoteSceneLabel(scene ?? selected.scene)
-                      : 'Standard instance',
-                  )}
-                </strong>
+                <strong>{t(sceneLabel(scene))}</strong>
               </div>
               <div>
                 <small>{t('Service Address')}</small>
@@ -308,7 +302,7 @@ export default function EnginePage({ instances, updateInstances, activate, refre
                 </div>
               )}
             </div>
-            {selected.kind === 'remote' && scene !== 'standard' && (
+            {scene !== 'standard' && (
               <p className="field-help">
                 {t('To stop compute charges, shut down the cloud computer in AutoDL.')}
               </p>

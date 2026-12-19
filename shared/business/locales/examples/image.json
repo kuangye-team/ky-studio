@@ -1,0 +1,236 @@
+{
+  "qwen-image": {
+    "soda": {
+      "en": "Front-facing color film portrait in a seaside soda shop. A 24-year-old East Asian woman with sweet influencer features and fair skin faces the lens in soft daylight. Chestnut hair, small red bow clip, ivory slip dress. A dewy glass of cherry soda rests on the wooden counter. Clear blue sea outside. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店的正面胶片照。24岁东亚女子正对镜头，清甜的网红脸，白皙的皮肤，栗发别着小红蝴蝶结，身穿象牙白吊带裙。柔和日光照亮双颊，木吧台上的樱桃汽水杯壁凝着水珠，窗外海水湛蓝。她一手轻握杯身，吸管朝向她。"
+    },
+    "train": {
+      "en": "A summer sunset in Hayao Miyazaki’s hand-drawn style. Show a red and cream two-car train in full side view on a mirror-still sea, nose left. A young woman in a blue dress and a straw hat with a red ribbon sits inside the train, looking out the first passenger window at the sea. The train is reflected below.",
+      "zh-CN": "宫崎骏风格的手绘夏日黄昏。浅海如镜，映出两节复古电车的完整侧影。车头朝左，车身下半部砖红，上半部奶黄。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外的海面。草帽上系着红缎带。"
+    },
+    "soda_detail": {
+      "en": "A 24-year-old East Asian woman sits across the wooden counter in a seaside soda shop. Her face and shoulders squarely face the lens. Soft frontal daylight reveals fair skin with natural texture, sweet influencer features and bright eyes. A small red bow clip holds her chestnut hair above an ivory slip dress. A clear drop clings beneath the rim of the cherry soda at lower left. Amber syrup bottles and turquoise sea behind her. Bright color film, gentle shadows. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店，24岁东亚女子坐在木吧台对面，脸和双肩正对镜头。清甜的网红脸，双眼明亮，白皙的皮肤保留自然纹理。耳边一枚小红蝴蝶结发夹，栗色长发垂在象牙白吊带裙上。左下方那杯樱桃汽水的杯沿下凝着一滴水。身后是琥珀色糖浆瓶和碧蓝的海。正面柔光，明亮的彩色胶片，阴影轻浅。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_detail": {
+      "en": "Draw a summer sea in Hayao Miyazaki’s style. Place a red and cream two-car train just right of center, broadside, with open water ahead of its left-facing nose. Rails lie under the shallows. A young woman in a blue dress sits inside the carriage behind the first passenger window. She gazes out at the light on the sea. A red ribbon circles her straw hat. Peach light outlines the roof. A slightly darker reflection lies directly under both cars. Far left, a white cottage stands on a grassy island.",
+      "zh-CN": "宫崎骏手绘动画风格。夏日浅海没过铁轨，两节复古电车侧对镜头，车身下半部砖红，上半部奶黄。列车略偏右，朝左的车头前留出一片水面。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。草帽上系着红缎带。蜜桃色晚霞勾亮车顶，正下方是略深一色的完整倒影。左前方的草洲上有间白屋。"
+    },
+    "soda_cinema": {
+      "en": "A 35 mm summer film still in a seaside soda shop. A 24-year-old East Asian woman sits centered, facing the camera head-on, shoulders parallel to the counter. She has sweet influencer features, fair skin, calm eyes and softly closed lips. A red bow clip catches the light in her loose chestnut hair. A large open doorway behind the camera lights both cheeks. Keep a soft shadow under the chin and detail in the ivory slip dress. A glass of cherry soda casts red light across the wooden counter. A droplet mirrors a tiny white sail. Green glass bottles frame the blue harbor. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店的35毫米夏日胶片剧照。24岁东亚女子坐在画面中央，脸正对镜头，肩线与吧台平行。清甜精致的网红脸，白皙的皮肤，眼神放松，双唇轻合。栗色长发间的小红蝴蝶结映着光。日光从镜头后方敞开的店门照进来，双颊明亮，下巴有浅浅的影子，象牙白吊带裙仍能看清细褶。木吧台上，一杯樱桃汽水映出一道红光，杯壁上的水珠倒映着小小的白帆。绿玻璃瓶之间是湛蓝的海港。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_cinema": {
+      "en": "A wide summer film still in Hayao Miyazaki’s hand-drawn style. Towering peach clouds with lilac undersides fill the upper half. Just right of center, a brick-red and cream two-car train faces left in full profile. The sea covers the rails. A young woman in a blue dress sits inside the carriage. She gazes out the first window at the sunlit water, shoulders relaxed. Soft light touches her cheek beneath a straw hat with a red ribbon. A white cottage stands on the far left island. Leave open water ahead. A fine gold edge runs along the enamel roof. Below, thin blue strokes break the reflected windows into bands of honey.",
+      "zh-CN": "宫崎骏风格的手绘动画电影远景。夏日晚霞里，蓬松的蜜桃色积云占据上半幅，云底透出淡紫。画面偏右，两节复古电车侧对镜头，车身下半部砖红，上半部奶黄，车头朝左，铁轨隐在浅海下。蓝裙少女坐在车厢内的第一扇车窗旁，双肩放松，静静望着窗外洒满金色余晖的海面。草帽系着红缎带，柔光落在帽檐下的脸颊上。左前方的小岛上立着一间白屋。车头和小岛之间留一片空海。搪瓷车顶镶着细细的金边，水中倒影被几笔蓝色细纹分开，窗格化成一段段蜂蜜色的光。"
+    }
+  },
+  "flux-2-klein": {
+    "soda": {
+      "en": "A 24-year-old East Asian woman faces the camera at a seaside soda shop. Sweet influencer features, fair skin in soft frontal light, red bow clip, ivory slip dress. Dew on a glass of cherry soda on the wooden counter. Bright color film. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "24岁东亚女子在海边汽水店正对镜头，清甜的网红脸，白皙的皮肤。正面柔光，小红蝴蝶结发夹，象牙白吊带裙。木吧台上的樱桃汽水杯壁凝着水珠。明亮彩色胶片。她一手轻握杯身，吸管朝向她。"
+    },
+    "train": {
+      "en": "Low evening sun warms a red and cream two-car train on the sea. Both cars are in profile, nose left, above their reflection. A young woman in a blue dress and a straw hat with a red ribbon sits inside the train, looking out the first passenger window at the sea. Hand-painted summer light in the style of Hayao Miyazaki.",
+      "zh-CN": "宫崎骏笔下的夏日暮色。夕照落在浅海上的红黄相间的两节电车上，整列车侧对镜头，车头朝左，水中倒影清晰。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外的海面。草帽上系着红缎带。"
+    },
+    "soda_detail": {
+      "en": "A 24-year-old East Asian woman in an ivory slip dress sits facing the lens across the wooden counter of a seaside soda shop. Her shoulders are square to the camera. A red bow clip gathers a lock of chestnut hair. Light bouncing off white tiles in front of her illuminates her sweet influencer features and fair skin, with a soft shadow beneath her chin. A droplet shines on a glass of cherry soda. Blue water beyond the green bottles. Color film portrait. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "24岁东亚女子穿象牙白吊带裙，坐在海边汽水店的木吧台对面，脸和双肩正对镜头。小红蝴蝶结发夹拢住一缕栗色长发。面前白瓷砖反射的日光照亮清甜的网红脸，白皙的皮肤细腻清晰，下巴留一点浅影。樱桃汽水杯壁的一滴水珠闪着光。绿玻璃瓶后是湛蓝的海。彩色胶片人像。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_detail": {
+      "en": "In a hand-drawn summer scene in Hayao Miyazaki’s style, light from the left gilds the rounded cab of a red and cream two-car train. Both cars are seen side-on against the sea, with space ahead on the left. A young woman in a blue dress sits inside the carriage behind the first passenger window. She gazes out at the light on the sea. A red ribbon circles her straw hat. The brim shades her forehead. The train’s reflection touches the wheels in the shallows.",
+      "zh-CN": "宫崎骏风格的手绘夏日海景。左侧斜阳照亮红黄相间的电车的圆车头。两节车厢完整侧向观众，左边留出一片海。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。草帽上系着红缎带。浅水里的倒影正好与车轮相接。"
+    },
+    "soda_cinema": {
+      "en": "A 24-year-old East Asian woman in an ivory slip dress sits opposite us at a seaside soda shop. Eye-level 50 mm film portrait, face and shoulders straight toward the camera. Sweet influencer features, fair skin with a few fine freckles, loose chestnut hair clipped with a tiny red bow. The white canvas above the camera spreads daylight across both cheeks. Soft shadows remain along the jaw. Sunlight through a glass of cherry soda draws ripples on the wooden counter. A bright drop hangs below the rim. Beyond emerald bottles, a striped awning frames the cobalt sea. Fine color film grain. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "24岁东亚女子穿着象牙白吊带裙，坐在海边汽水店的对座。50毫米镜头平视取景，脸和双肩正对镜头。清甜的网红脸，白皙的皮肤上有几颗淡雀斑，栗色长发别着小红蝴蝶结。相机上方的白色篷布把日光柔柔地铺在双颊上，下颌仍留一道浅影。阳光穿过樱桃汽水，在木吧台上投出粼粼水纹，杯沿下悬着一滴水珠。越过翠绿的玻璃瓶，条纹篷下透出一线碧海。细颗粒彩色胶片。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_cinema": {
+      "en": "The last sunlight comes from the left across a blue sea, a hand-painted film still in Hayao Miyazaki’s style. A low grassy island with a white cottage sits far ahead of a brick-red and cream two-car train. The entire train faces left in profile, its rails hidden under water. A young woman in a blue dress sits inside the train behind the first passenger window. She gazes out the window at the soft glints on the sea. Light catches the weave of her straw hat above a red ribbon. Under a bank of apricot clouds, the shaded sides of the cars turn russet. The reflection below dissolves into narrow violet strokes.",
+      "zh-CN": "宫崎骏风格的手绘动画剧照。最后一缕夕阳从左侧掠过蓝色海湾。远方草洲上立着白屋，近处红黄相间的两节电车侧面完整入画，车头朝左，铁轨没入海水。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。红缎带上方的草帽编纹接住一线光。杏色云层下，车身背光处沉成红褐色，正下方的倒影渐渐散成细长的紫色笔触。"
+    }
+  },
+  "flux-3-image-klein": {
+    "soda": {
+      "en": "At the center of a seaside soda shop, a 24-year-old East Asian woman sits facing the camera. Her sweet influencer features and fair skin are evenly lit. Red bow clip, ivory slip dress. Below, a glass of cherry soda beads with dew on the wooden counter. Bright film colors, blue sea. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店，平视正面半身照。画面中央的24岁东亚女子正对镜头，清甜的网红脸，白皙的皮肤，双颊受光均匀。小红蝴蝶结发夹，象牙白吊带裙。下方木吧台上的樱桃汽水杯壁凝着水珠。明亮胶片色彩，湛蓝海面。她一手轻握杯身，吸管朝向她。"
+    },
+    "train": {
+      "en": "A broadside view of a red and cream two-car train facing left on a shallow sea, its reflection below and pink clouds above. A young woman in a blue dress and a straw hat with a red ribbon sits inside the train, looking out the first passenger window at the sea. Hand-drawn summer evening in Hayao Miyazaki’s style.",
+      "zh-CN": "宫崎骏手绘动画风格。夏日傍晚，红黄相间的两节电车侧对镜头，车头朝左，完整倒映在浅海里，头顶是粉色云团。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外的海面。草帽上系着红缎带。"
+    },
+    "soda_detail": {
+      "en": "Eye-level color film photograph through the serving hatch of a seaside soda shop. A 24-year-old East Asian woman sits centered, face and shoulders square to the lens. Daylight from the hatch illuminates both eyes, sweet influencer features and fair skin. A red bow clip holds her chestnut hair clear of her cheek. The folds of her ivory slip dress are visible. At lower left a droplet glints on the cherry soda glass on the wooden counter. Green bottles and a bright blue bay fill the background. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "从海边汽水店的售卖窗平视取景，明亮的彩色胶片照。24岁东亚女子坐在中央，脸和肩膀正对镜头。窗口的柔光照亮双眼，清甜的网红脸，白皙的皮肤。小红蝴蝶结发夹将栗色长发别在耳后，象牙白吊带裙上的细褶清晰可见。左下方木吧台上，樱桃汽水杯壁的一滴水珠闪着光。背景是绿色玻璃瓶和湛蓝的海湾。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_detail": {
+      "en": "Paint a quiet summer crossing in Hayao Miyazaki’s style. On the right half of a calm sea, a red and cream two-car train faces left in full profile. Its reflection stretches into the foreground. A young woman in a blue dress sits inside the carriage behind the first passenger window. She gazes out at the light on the sea. A red ribbon circles her straw hat. A white cottage stands on the island at far left. A low shaft of sunlight joins the cottage roof to the front of the train.",
+      "zh-CN": "宫崎骏画风的夏日渡海旅程。平静海面右半边是红黄相间的两节电车的完整侧影，车头朝左，倒影伸向近处。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。草帽上系着红缎带。左前方的小岛上有间白屋。一束斜阳从小屋的瓦顶一直铺到车头。"
+    },
+    "soda_cinema": {
+      "en": "Bright summer film still through the serving hatch of a seaside soda shop. The camera looks straight at a 24-year-old East Asian woman from eye level. She faces the lens squarely in an ivory slip dress, a small red bow clip in chestnut hair. Sweet influencer features, fair skin and a relaxed, closed mouth. The open hatch spreads daylight across both cheeks with a thin shadow beneath the jaw. At the left edge a red shutter blurs. A glass of cherry soda on the wooden counter catches a white glint in one droplet. Amber bottles frame a second window onto the deep blue bay. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "从海边汽水店的售卖窗拍一帧明亮的夏日电影。镜头与双眼齐平，24岁东亚女子的脸和双肩正对镜头，象牙白吊带裙，栗发间一枚小红蝴蝶结。清甜精致的网红脸，白皙的皮肤，嘴唇自然轻合。面前敞开的窗口透进柔光，脸颊两边都很明亮，下颌留下一道薄影。左缘虚化的红色百叶窗前，木吧台上的樱桃汽水杯壁有一滴水珠映着白光。背后琥珀色的糖浆瓶之间，另一扇窗框住深蓝海湾。细腻胶片颗粒。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_cinema": {
+      "en": "A panoramic hand-drawn film still in the style of Hayao Miyazaki. A red and cream two-car train sits between two banks of salmon clouds, one in the sky and one mirrored in a summer sea. Frame both cars side-on with open water to the left of the rounded nose. The rails are submerged. A young woman in a blue dress sits inside the carriage. She gazes out the first window at the sunlit water, shoulders relaxed. Soft light touches her cheek beneath a straw hat with a red ribbon. Fine ink lines separate the dark window frames from sunlit paint. A distant island cottage and a single leaning tree punctuate the gap ahead.",
+      "zh-CN": "宫崎骏风格的手绘动画宽幅剧照。夏日海天之间，一列红黄相间的两节电车夹在两片珊瑚色云霞中，一片在天上，一片倒映在浅海里。整列车正侧面入画，圆车头朝左，前方水面开阔，铁轨藏在水下。蓝裙少女坐在车厢内的第一扇车窗旁，双肩放松，静静望着窗外洒满金色余晖的海面。草帽系着红缎带，柔光落在帽檐下的脸颊上。细墨线把深色窗框和受光的车漆分开。远处小岛上，一间白屋和一棵斜树落在车头前的留白里。"
+    }
+  },
+  "krea-2": {
+    "soda": {
+      "en": "Sunlit color film, seaside soda shop. Front-facing 24-year-old East Asian woman, sweet influencer look, fair skin, red hair bow, ivory slip dress. A dewy cherry soda on the wooden counter. Blue sea. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店，明亮彩色胶片。24岁东亚女子正对镜头，清甜的网红脸，白皙的皮肤，小红蝴蝶结，象牙白吊带裙。木吧台上樱桃汽水杯壁挂着水珠，窗外蓝海。她一手轻握杯身，吸管朝向她。"
+    },
+    "train": {
+      "en": "Hayao Miyazaki style, summer gouache. A red and cream two-car train faces left, side-on over its reflection in a pink sea. A young woman in a blue dress and a straw hat with a red ribbon sits inside the train, looking out the first passenger window at the sea.",
+      "zh-CN": "宫崎骏画风，夏日水粉画。红黄相间的两节电车侧对镜头，车头朝左，倒映在粉色暮海中。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外的海面。草帽上系着红缎带。"
+    },
+    "soda_detail": {
+      "en": "Vivid slide film portrait inside a seaside soda shop. Eye-level view of a 24-year-old East Asian woman facing the lens squarely. Soft light on both cheeks, sweet influencer features, fair skin. Red bow clip in chestnut hair, ivory slip dress. Dew on the cherry soda glass, honey-colored wooden counter. A strip of blue sea between the green bottles. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店的夏日彩色胶片。平视半身，24岁东亚女子的脸和肩膀正对镜头。柔光落在双颊，清甜的网红脸，白皙的皮肤。栗发别着小红蝴蝶结，象牙白吊带裙。樱桃汽水杯沿下的水珠，蜜色木吧台，绿玻璃瓶之间的一线蓝海。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_detail": {
+      "en": "Hand-painted cels in Hayao Miyazaki’s style. A red and cream two-car train in full profile, facing left on a lavender sea. A young woman in a blue dress sits inside the carriage behind the first passenger window. She gazes out at the light on the sea. A red ribbon circles her straw hat. Gold rims the roof. Pale blue brushstrokes cut across the reflection. At far left a white cottage sits under a mountain of peach clouds.",
+      "zh-CN": "宫崎骏画风，手绘赛璐璐动画。淡紫色浅海上，红黄相间的两节电车侧面完整入画，车头朝左。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。草帽上系着红缎带。车顶一线金光，水中倒影间穿过几笔浅蓝。左前方的白屋上空，蜜桃色积云堆成小山。"
+    },
+    "soda_cinema": {
+      "en": "A bright frame from a summer road movie. In a seaside soda shop, a 24-year-old East Asian woman sits facing the camera head-on across a wooden counter. Fair skin, sweet influencer features, a tiny red bow clip and an ivory slip dress. Daylight reflected from the pavement in front of her lights both eyes. Fine grain in the shallow shadows. A bead on the cherry soda glass reflects the striped awning. Bottle green and peacock blue on rich color film. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "夏日公路电影里明亮的一帧。海边汽水店，24岁东亚女子隔着木吧台正对镜头。清甜的网红脸，白皙的皮肤，栗发间一枚小红蝴蝶结，象牙白吊带裙。前方石板路反射的日光点亮双眼，浅影里看得见细细的胶片颗粒。樱桃汽水杯沿下的一滴水珠映着条纹篷。瓶身翠绿，海水孔雀蓝，色彩鲜明。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_cinema": {
+      "en": "Hayao Miyazaki style, inked cels over a gouache seascape. Side view of a red and cream two-car train facing left, both ends clear of the frame edges. A young woman in a blue dress sits inside the carriage. She gazes out the first window at the sunlit water, shoulders relaxed. Soft light touches her cheek beneath a straw hat with a red ribbon. A sliver of gold on the brim echoes the lit roof. Dry brush softens the lilac undersides of the clouds. Beneath each square window the sea holds a broken ochre reflection. A tiny island cottage at far left catches the last light.",
+      "zh-CN": "宫崎骏画风，水粉海景上叠着细线勾勒的赛璐璐画。红黄相间的两节电车侧对镜头，车头朝左，首尾都留有余地。蓝裙少女坐在车厢内的第一扇车窗旁，双肩放松，静静望着窗外洒满金色余晖的海面。草帽系着红缎带，柔光落在帽檐下的脸颊上。帽檐的一线金色呼应车顶的夕照。干笔轻扫出云底的灰紫，方窗正下方是浅海里一段段赭黄的倒影。画面最左边，小岛上的白屋刚好被余晖照亮。"
+    }
+  },
+  "minimax-h3-image": {
+    "soda": {
+      "en": "A bright color film portrait inside a seaside soda shop. A 24-year-old East Asian woman sits facing the camera, shoulders square. Sweet influencer features, fair skin, a small red bow in chestnut hair, an ivory slip dress. Daylight lights both cheeks. A dewy cherry soda on the wooden counter, blue sea beyond. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店，明亮的彩色胶片半身照。24岁东亚女子坐在木吧台前，脸和双肩正对镜头。清甜的网红脸，白皙的皮肤，栗发别着小红蝴蝶结，象牙白吊带裙。日光照亮双颊，樱桃汽水杯壁凝着水珠，窗外是蓝海。她一手轻握杯身，吸管朝向她。"
+    },
+    "train": {
+      "en": "In the style of Hayao Miyazaki, a red and cream two-car train faces left in full profile on a shallow sea. A young woman in a blue dress and a straw hat with a red ribbon sits inside the train, looking out the first passenger window at the sea. Sunset colors the reflection peach.",
+      "zh-CN": "宫崎骏风格的夏日浅海。红黄相间的两节电车侧对镜头，车头朝左，首尾完整。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外的海面。草帽上系着红缎带。晚霞把水里的倒影染成桃色。"
+    },
+    "soda_detail": {
+      "en": "An eye-level portrait across the wooden counter of a seaside soda shop, shot on 35 mm color film. A 24-year-old East Asian woman faces the camera squarely, both eyes visible, lips gently closed. She has a sweet influencer look, fair skin and loose chestnut hair with a small red bow clip. Soft daylight from behind the camera lights her face, leaving a light shadow under her chin. The folds in her ivory slip dress stay visible. A bead glints below the rim of a ruby cherry soda. Green syrup bottles frame the blue bay. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店，隔着木吧台平视拍一张35毫米彩色胶片人像。24岁东亚女子的脸和双肩正对镜头，双唇轻合。清甜的网红脸，白皙的皮肤，耳边的小红蝴蝶结别住栗色长发。柔和日光从镜头后方照亮整张脸，下巴留一层浅影，象牙白吊带裙的褶皱清楚可见。樱桃汽水杯沿下一滴水珠闪着光，绿玻璃糖浆瓶之间露出湛蓝的海湾。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_detail": {
+      "en": "A summer crossing in Hayao Miyazaki’s hand-drawn style. A red and cream two-car train fills the right two thirds, broadside to the viewer. Its nose points left toward a distant island cottage. The shallow sea hides the rails. A young woman in a blue dress sits inside the carriage behind the first passenger window. She gazes out at the light on the sea. A red ribbon circles her straw hat. The ribbon stands out against the dark interior. Low sunlight picks out each window in the reflection.",
+      "zh-CN": "宫崎骏画风的夏日渡海场景。红黄相间的两节电车侧面占画面右侧约三分之二，车头朝左，正对远处岛上的白屋。铁轨没在浅海下。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。草帽上的红缎带在暗处格外醒目。斜阳把倒影里的窗格一扇扇照亮。"
+    },
+    "soda_cinema": {
+      "en": "A summer film still inside a seaside soda shop. Frame a 24-year-old East Asian woman waist up, face and shoulders square to the camera, eyes level with the lens. Sweet influencer features, fair skin with fine texture, relaxed closed lips. A little red bow clips her chestnut hair above one ear. Daylight reflected off the wall behind the camera lights both eyes. Soft shadows shape her jaw. Her ivory slip dress retains its weave. On the wooden counter, ruby cherry soda casts a red crescent across the grain. A droplet reflects the striped awning. Emerald bottles, deep blue sea, fine 35 mm grain. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店的夏日电影静帧。平视半身取景，24岁东亚女子的脸和双肩正对镜头，视线与镜头齐平。清甜精致的网红脸，白皙的皮肤保留细小纹理，双唇自然轻合，耳边的小红蝴蝶结别住栗色长发。镜头后方白墙反射的日光点亮双眼，下颌有柔和浅影，象牙白吊带裙的织纹依然分明。木吧台上，樱桃汽水投出一道红月牙，杯沿下的水珠映着条纹篷。翠绿玻璃瓶衬着深蓝的海，明亮细腻的35毫米彩色胶片质感。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_cinema": {
+      "en": "A hand-drawn summer film still in Hayao Miyazaki’s style, seen just above the water. Leave a strip of blue sea between a white island cottage at far left and the nose of a red and cream two-car train at right. Both cars appear in profile, wheels touching their reflection above submerged rails. A young woman in a blue dress sits inside the carriage. She gazes out the first window at the sunlit water, shoulders relaxed. Soft light touches her cheek beneath a straw hat with a red ribbon. Sunset gilds the worn enamel at the sill. Amber rectangles float in the reflected lavender shade of a tall cloud.",
+      "zh-CN": "贴近海面平视，宫崎骏风格的夏日手绘动画剧照。左前方是岛上的白屋，右边是红黄相间的两节电车的完整侧影，屋子和朝左的车头之间隔着一段蓝海。铁轨没入水下，车轮与倒影相接。蓝裙少女坐在车厢内的第一扇车窗旁，双肩放松，静静望着窗外洒满金色余晖的海面。草帽系着红缎带，柔光落在帽檐下的脸颊上。夕阳在略有磨损的搪瓷窗沿上镀了层金色。高耸的积云倒映在海里，一格格琥珀色的窗影落在淡紫色的云影间。"
+    }
+  },
+  "z-image": {
+    "soda": {
+      "en": "Straight-on film portrait inside a seaside soda shop. A 24-year-old East Asian woman with sweet influencer features, fair skin, a red bow clip and an ivory slip dress faces the camera. Soft daylight on both cheeks. A dewy glass of cherry soda on the wooden counter, blue harbor. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店，正面胶片人像。24岁东亚女子正对镜头，清甜的网红脸，白皙的皮肤，栗发别着小红蝴蝶结，象牙白吊带裙。柔和日光照亮双颊。木吧台上的樱桃汽水杯壁挂着水珠，远处是蓝色海港。她一手轻握杯身，吸管朝向她。"
+    },
+    "train": {
+      "en": "Hand-drawn summer dusk in Hayao Miyazaki’s style. The sea mirrors a red and cream two-car train in full side view, nose left. A young woman in a blue dress and a straw hat with a red ribbon sits inside the train, looking out the first passenger window at the sea. Fine paper grain.",
+      "zh-CN": "宫崎骏画风的夏日黄昏，纸纹细腻。浅海映着红黄相间的两节电车的完整侧影，车头向左。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外的海面。草帽上系着红缎带。"
+    },
+    "soda_detail": {
+      "en": "A waist-up color film portrait in a seaside soda shop. A 24-year-old East Asian woman faces us directly across the wooden counter, eyes level and lips resting closed. Sweet influencer features, fair skin with fine pores, light makeup. A red bow clip tucks loose chestnut hair behind her ear. Soft light from the front keeps both cheeks bright and the white folds of her ivory slip dress distinct. A drop glints on the cherry soda glass. Blue water shows between emerald bottles. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店的彩色胶片半身照。24岁东亚女子隔着木吧台正对镜头，双眼平视，嘴唇自然轻合。清甜的网红脸，妆容清淡，白皙的皮肤保留细小毛孔。小红蝴蝶结发夹把栗色碎发拢到耳后。迎面柔光让双颊明亮，象牙白吊带裙的褶皱依然清晰。樱桃汽水杯壁一滴水珠闪着亮光，翠绿的糖浆瓶间露出蓝色海面。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_detail": {
+      "en": "A hand-painted summer sea in the style of Hayao Miyazaki. In full side view a red and cream two-car train faces a small island on the left. A young woman in a blue dress sits inside the train behind the first passenger window. She gazes out the window at the soft glints on the sea. The sun catches the woven edge of her straw hat and its red ribbon. Faint streaks of blue show through the train’s reflection. Thick peach paint marks the lit edges of the clouds.",
+      "zh-CN": "宫崎骏风格的手绘夏日浅海。红黄相间的两节电车从侧面完整入画，朝向左边的小岛。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。草帽的编边和红缎带映着阳光。几道淡蓝的水纹透过车身倒影，云朵受光的边缘厚涂着蜜桃色。"
+    },
+    "soda_cinema": {
+      "en": "A bright 35 mm color film portrait in a seaside soda shop. A 24-year-old East Asian woman sits across a worn wooden counter, face and shoulders square to the lens. Her sweet influencer look comes from a light touch of makeup and clear eyes. Daylight reflected off a white wall behind the camera reveals fine hairs and tiny freckles on fair skin. A small red bow clip catches one chestnut strand. The weave of her ivory slip dress stays visible in the sun. One droplet under the rim of a ruby cherry soda holds a pinpoint of white. Amber bottles blur against the blue harbor. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店，35毫米彩色胶片，光线明亮柔和。隔着磨得发亮的木吧台平视，24岁东亚女子的脸和双肩正对镜头。清甜的网红脸，妆容清淡，双眼清亮。镜头后方白墙反射的日光照出白皙的皮肤、细软绒毛和几颗浅雀斑。栗色发丝用小红蝴蝶结别在耳后。阳光下仍能看清象牙白吊带裙的织纹。深红的樱桃汽水杯沿下，一滴水珠里有一点白光。琥珀色玻璃瓶虚化在蓝色海港前。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_cinema": {
+      "en": "A frame of traditional animation in Hayao Miyazaki’s style. Tiny chips in the brick-red paint reveal a cream undercoat along the doors of a two-car train. The train faces left in full profile on a shallow sea, reflected down to the last window. A young woman in a blue dress sits inside the carriage. She gazes out the first window at the sunlit water, shoulders relaxed. Soft light touches her cheek beneath a straw hat with a red ribbon. A white cottage sits on a distant island. A fine gold line catches on her brim. Behind the crisp outlines, the grain of watercolor paper shows through violet shadows in the sunset clouds.",
+      "zh-CN": "宫崎骏风格的手绘动画剧照。两节电车的车门边，砖红漆剥落处露出一点奶黄色底漆。整列车侧对镜头，车头朝左，浅海中连最后一扇车窗的倒影都清晰可辨。蓝裙少女坐在车厢内的第一扇车窗旁，双肩放松，静静望着窗外洒满金色余晖的海面。草帽系着红缎带，柔光落在帽檐下的脸颊上。远处岛上有间白屋。帽檐沾着一线金光。车身轮廓干净，背后晚霞的紫色暗部隐约透出水彩纸的纹路。"
+    }
+  },
+  "moss-image": {
+    "soda": {
+      "en": "Color film portrait in a seaside soda shop. Centered, a 24-year-old East Asian woman faces the camera, sweet influencer features, fair skin, red hair bow, ivory slip dress. Soft light on her face. A dewy cherry soda at lower right on the wooden counter. Bright blue sea. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店的彩色胶片人像。画面中央，24岁东亚女子正对镜头，清甜的网红脸，白皙的皮肤，小红蝴蝶结，象牙白吊带裙。柔光照亮双颊，右下方木吧台上的樱桃汽水杯壁凝着水珠。窗外海水湛蓝。她一手轻握杯身，吸管朝向她。"
+    },
+    "train": {
+      "en": "A summer seascape in Hayao Miyazaki’s style. A reflection in the foreground, a red and cream two-car train facing left in profile above it, peach clouds beyond. A young woman in a blue dress and a straw hat with a red ribbon sits inside the train, looking out the first passenger window at the sea.",
+      "zh-CN": "宫崎骏画风的夏日海景。近处是海中倒影，中景是红黄相间的两节电车，侧影完整，车头向左，远处是桃色晚霞。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外的海面。草帽上系着红缎带。"
+    },
+    "soda_detail": {
+      "en": "An eye-level film photograph in a seaside soda shop. At the center a 24-year-old East Asian woman faces the lens with both shoulders parallel to the wooden counter. Soft frontal daylight reveals sweet influencer features, fair skin and clear eyes. A red bow clip gathers her chestnut hair over one strap of an ivory slip dress. At lower right a glass of cherry soda catches a glint in a droplet below the rim. Behind her a row of green bottles meets the blue horizon. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店，彩色胶片平视取景。中央的24岁东亚女子正对镜头，双肩与木吧台平行。迎面柔光照亮整张清甜的网红脸，白皙的皮肤，双眼清亮。小红蝴蝶结发夹拢住栗色长发，象牙白吊带裙的肩带完整入画。右下角的樱桃汽水杯沿下，一滴水珠接住阳光。身后一排绿色糖浆瓶与蓝色海平线相接。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_detail": {
+      "en": "Fine blue lines cross the reflection in the foreground of a hand-painted sea in Hayao Miyazaki’s style. In the middle distance a red and cream two-car train faces left in full profile, its wheels just touching the water. A young woman in a blue dress sits inside the carriage behind the first passenger window. She gazes out at the light on the sea. A red ribbon circles her straw hat. Far left, a white island cottage catches the last light under apricot clouds.",
+      "zh-CN": "宫崎骏手绘画风。前景几道细蓝的水纹穿过浅海里的倒影。中景是红黄相间的两节电车的完整侧影，车头向左，车轮刚好贴着水面。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。草帽上系着红缎带。左远处，杏色云霞下小岛上的白屋映着余晖。"
+    },
+    "soda_cinema": {
+      "en": "A bright film still inside a seaside soda shop with three accents of red. At upper left a red bow clip pins the chestnut hair of a 24-year-old East Asian woman. Center frame, she faces the camera squarely in an ivory slip dress. Soft daylight from the front illuminates her sweet influencer features and fair skin, leaving a faint shadow below her chin. At lower right, a glass of ruby cherry soda with a clear droplet rests on the wooden counter. Above the green bottles a red stripe on the awning meets the blue bay. Fine color film grain. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店，明亮的胶片剧照里有三处红色。左上角，一枚小红蝴蝶结别住24岁东亚女子的栗色长发。她坐在画面中央，脸和双肩正对镜头，身穿象牙白吊带裙。正前方的柔和日光映亮清甜的网红脸，白皙的皮肤保留纹理，下巴有一层淡影。右下方，木吧台上的樱桃汽水红得透亮，杯沿下凝着一滴水珠。再往上，绿玻璃瓶后方，遮阳篷的一道红边横过碧蓝的海湾。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_cinema": {
+      "en": "A hand-painted panorama in Hayao Miyazaki’s style. In the foreground the sea reflects a row of honey-colored windows, each broken by a thin blue ripple. Above them a red and cream two-car train spans the middle distance in full profile. Rails disappear beneath the shallows. A young woman in a blue dress sits inside the carriage. She gazes out the first window at the sunlit water, shoulders relaxed. Soft light touches her cheek beneath a straw hat with a red ribbon. Sunlight catches the ribbon. Leave open water ahead of the left-facing cab. Far across it, a white island cottage looks tiny under peach clouds heaped above a violet horizon.",
+      "zh-CN": "宫崎骏风格的手绘动画全景。近处海中倒映着一排蜜色窗格，每一格都被纤细的蓝色水纹轻轻分开。中景是一列红黄相间的两节电车，从侧面完整入画，铁轨藏在浅海下。蓝裙少女坐在车厢内的第一扇车窗旁，双肩放松，静静望着窗外洒满金色余晖的海面。柔光落在帽檐下的脸颊上。左侧斜阳映亮草帽上的红缎带。朝左的车头前方留出一片海。隔海远望，紫色天际线上堆满了桃色积云，衬得岛上的白屋格外小。"
+    }
+  },
+  "anima": {
+    "soda": {
+      "en": "anime coloring, solo, facing viewer, red hair bow. A 24-year-old East Asian woman with fair skin and sweet influencer features faces the camera in an ivory sundress. A dewy cherry soda sits on the wooden counter of a seaside soda shop. Bright film colors. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "anime coloring, solo, facing viewer。海边汽水店，24岁东亚女子正对镜头，清甜的网红脸，白皙的皮肤，小红蝴蝶结，象牙白吊带裙。木吧台上的樱桃汽水凝着水珠，明亮胶片色彩。她一手轻握杯身，吸管朝向她。"
+    },
+    "train": {
+      "en": "anime film still, Hayao Miyazaki style, summer sunset, mirror sea. A red and cream two-car train faces left in full profile above its reflection. A young woman in a blue dress and a straw hat with a red ribbon sits inside the train, looking out the first passenger window at the sea.",
+      "zh-CN": "动画剧照，宫崎骏画风，夏日晚霞，镜面浅海。红黄相间的两节电车的侧影完整，车头朝左，水中倒影清晰。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外的海面。草帽上系着红缎带。"
+    },
+    "soda_detail": {
+      "en": "anime coloring, upper body, facing viewer, closed mouth, red hair bow. In a seaside soda shop a 24-year-old East Asian woman faces the viewer squarely across the wooden counter. Sweet influencer features, fair skin, loose chestnut hair and an ivory sundress. Bright frontal light, one soft shadow below the chin. A single white dot marks a drop on the cherry soda glass. Bottle green and ocean blue, fine film grain. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "anime coloring, upper body, facing viewer, closed mouth。海边汽水店，24岁东亚女子隔着木吧台正对镜头。清甜的网红脸，白皙的皮肤，栗发间一枚小红蝴蝶结，象牙白吊带裙。迎面柔光，下巴只留一层浅影。樱桃汽水杯壁的水珠用一点纯白提亮。瓶身翠绿，海水湛蓝，细腻胶片颗粒。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_detail": {
+      "en": "anime landscape, Hayao Miyazaki style, cel shading, watercolor clouds. A red and cream two-car train faces left across a shallow sea. Both cars and their reflection fit in the frame. A young woman in a blue dress sits inside the carriage behind the first passenger window. She gazes out at the light on the sea. A red ribbon circles her straw hat. The dark interior frames her hat. Sunset lights the roof and a tiny white cottage on an island to the left.",
+      "zh-CN": "动画风景，宫崎骏画风，赛璐璐明暗，水彩云霞。红黄相间的两节电车侧对镜头，车头朝左，车身和浅海中的倒影完整入画。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。草帽上系着红缎带。深色车厢衬出草帽和红缎带的轮廓。车顶与左边小岛上的白屋都沐浴在夕阳里。"
+    },
+    "soda_cinema": {
+      "en": "anime screencap, cel shading, facing viewer, closed mouth, red hair bow. Bright summer animation still inside a seaside soda shop. A 24-year-old East Asian woman faces the camera head-on, both shoulders in view. Sweet influencer features, fair skin, chestnut hair over an ivory sundress. Fine lines define her eyes. Soft frontal daylight leaves a single pale shadow beneath her fringe. Red light through the cherry soda traces a crescent on the wooden counter. A drop near the rim catches a painted white sail. Green bottles, a blue watercolor harbor and fine film grain. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "anime screencap, cel shading, facing viewer, closed mouth。海边汽水店的夏日动画电影静帧。24岁东亚女子的脸和双肩正对镜头。清甜的网红脸，白皙的皮肤，栗发间的小红蝴蝶结，象牙白吊带裙。双眼用细线描绘，迎面柔光，额发下只留一道浅影。木吧台上，透过樱桃汽水的红光画出一道月牙，杯沿下的水珠里映着一叶白帆。翠绿玻璃瓶，蓝色水彩海港，细腻胶片颗粒。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_cinema": {
+      "en": "anime film still, Hayao Miyazaki style, fine brown outlines, painted summer sky. From water level a red and cream two-car train appears in full profile on a sea of reflected clouds. Its rounded nose points left toward a distant island cottage. A young woman in a blue dress sits inside the train behind the first passenger window. She gazes out the window at the soft glints on the sea. A red ribbon circles her straw hat. Cel shadows under the eaves turn plum, with gold along the roof seam. Each amber window has a softer twin in the blue reflection below.",
+      "zh-CN": "动画电影剧照，宫崎骏画风，细棕色勾线，手绘夏日天空。贴近水面平视，倒映着云霞的浅海上是红黄相间的两节电车的完整侧影。圆车头朝左，指向远方岛上的白屋。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。红缎带绕草帽一圈。车檐下是清晰的梅紫色阴影，车顶接缝沾着金光。每一扇琥珀色的车窗在下方蓝色的倒影里都有一个更柔和的影子。"
+    }
+  },
+  "p-h3-image": {
+    "soda": {
+      "en": "A bright summer film portrait at a seaside soda shop. A 24-year-old East Asian woman faces the camera with sweet influencer features and fair skin. Small red bow in chestnut hair, ivory slip dress. One dewy cherry soda on the wooden counter. Blue sea through the window. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店的夏日胶片照。24岁东亚女子正对镜头，清甜的网红脸，白皙的皮肤。栗发别着小红蝴蝶结，身穿象牙白吊带裙。木吧台上一杯樱桃汽水挂着水珠，窗外海面明亮湛蓝。她一手轻握杯身，吸管朝向她。"
+    },
+    "train": {
+      "en": "Center a red and cream two-car train above its reflection on the sea. Side view, nose left. A young woman in a blue dress and a straw hat with a red ribbon sits inside the train, looking out the first passenger window at the sea. Summer sunset in Hayao Miyazaki’s style.",
+      "zh-CN": "宫崎骏画风的夏日晚霞。画面中央是一列红黄相间的两节电车，侧面朝左，下方是浅海里的倒影。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外的海面。草帽上系着红缎带。"
+    },
+    "soda_detail": {
+      "en": "A bright square of sunlight falls on the wooden counter in a seaside soda shop. A 24-year-old East Asian woman sits facing the camera squarely. Her sweet influencer features and fair skin are lit by soft daylight from the front. A small red bow clip in loose chestnut hair, an ivory slip dress with fine visible folds. A drop of dew catches the light on a glass of ruby cherry soda. Amber bottles against the blue bay. Summer color film. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店的木吧台上落着一方阳光。24岁东亚女子坐在对面，脸和双肩正对镜头。清甜的网红脸，白皙的皮肤在正面柔光下明亮细腻。栗色长发别着小红蝴蝶结，象牙白吊带裙的细褶清晰可见。樱桃汽水红得透亮，杯沿下的水珠闪着光。琥珀色玻璃瓶衬着蓝色海湾，夏日彩色胶片质感。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_detail": {
+      "en": "A hand-drawn sunset in Hayao Miyazaki’s style. Center the full side view of a red and cream two-car train with space on the left ahead of the cab. The shallow sea covers the rails and mirrors both cars. A young woman in a blue dress sits inside the carriage behind the first passenger window. She gazes out at the light on the sea. A red ribbon circles her straw hat. Warm light edges the roof against a soft violet cloud.",
+      "zh-CN": "宫崎骏风格的手绘黄昏。画面中央是红黄相间的两节电车的完整侧面，左边车头前留一段空隙。浅海没过铁轨，映出两节车厢。蓝裙少女坐在车厢内的第一扇车窗旁，静静望着窗外海面上的波光。草帽上系着红缎带。淡紫色云朵衬着车顶一圈融融的暖光。"
+    },
+    "soda_cinema": {
+      "en": "A bright live-action film still inside a seaside soda shop. At eye level a 24-year-old East Asian woman sits facing the camera across the wooden counter. Her shoulders are square, eyes calm and lips gently closed. Sweet influencer features, fair skin, a small red bow clip in long chestnut hair. Reflected daylight from the doorway behind the camera keeps both cheeks bright, with shallow shadows around her jaw. The ivory slip dress retains its fine texture. A bead on a glass of cherry soda reflects a miniature horizon. Green syrup bottles stand in a row against the blue harbor. Fine color film grain. One hand loosely holds the glass, its straw angled toward her.",
+      "zh-CN": "海边汽水店里明亮的电影剧照。隔着木吧台平视，24岁东亚女子的脸和双肩正对镜头，目光安静，双唇轻合。清甜的网红脸，白皙的皮肤，栗色长发间别着一枚小红蝴蝶结。相机后方店门处反射的日光柔和地照亮双颊，下颌留着浅影，象牙白吊带裙的细密纹理依然清楚。樱桃汽水杯壁上的一滴水珠里映着小小的海平线。整排绿色糖浆瓶后是蓝色海港，画面带细腻的彩色胶片颗粒。她一手轻握杯身，吸管朝向她。"
+    },
+    "train_cinema": {
+      "en": "A quiet summer frame in Hayao Miyazaki’s hand-drawn style. A red and cream two-car train stretches across the center of a mirror-still sea, nose left, both ends in view. A young woman in a blue dress sits inside the carriage. She gazes out the first window at the sunlit water, shoulders relaxed. Soft light touches her cheek beneath a straw hat with a red ribbon. A white cottage sits on a low island. Peach sunlight lies along the roof. The blue shadow beneath the train meets its reflection, where the rows of warm windows soften into short strokes of ochre.",
+      "zh-CN": "宫崎骏风格的手绘夏日电影画面。海面如镜，中央横着一列红黄相间的两节电车，车头向左，首尾完整。蓝裙少女坐在车厢内的第一扇车窗旁，双肩放松，静静望着窗外洒满金色余晖的海面。草帽系着红缎带，柔光落在帽檐下的脸颊上。低矮的小岛上有间白屋。蜜桃色夕照铺在车顶，车底的蓝色阴影与水中倒影相接，一排暖黄的窗影渐渐化成几笔柔和的赭色。"
+    }
+  }
+}

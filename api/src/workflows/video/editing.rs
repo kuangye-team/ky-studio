@@ -6,19 +6,20 @@ use crate::{
 };
 use serde_json::json;
 
-// Studio edit budgets apply to the decoded source, independently of any
-// additional frames requested for a transition.
+// Match ComfyUI's ImageScale and H3 node input range for custom dimensions.
+const MAX_RESOLUTION: u64 = 16384;
+
 pub fn configure_edit(w: &mut Value, defaults: &mut Value) {
     let limits = match json_str(&w["series_id"]) {
-        "minimax-h3" => json!({"side":832,"short_side":480,"seconds":14}),
-        "ltx-2.3" | "ltx-2.5" => json!({"side":1280,"seconds":10,"frames":241}),
-        _ => json!({"side":832,"seconds":5,"frames":81}),
+        "minimax-h3" => json!({"seconds":14}),
+        "ltx-2.3" | "ltx-2.5" => json!({"seconds":10,"frames":241}),
+        _ => json!({"seconds":5,"frames":81}),
     };
     defaults["edit_size"] = "original".into();
-    w["choices"]["edit_size"] = json!(["original", "maximum", "custom"]);
+    w["choices"]["edit_size"] = json!(["original", "custom"]);
     for key in ["edit_width", "edit_height"] {
         defaults[key] = 0.into();
-        w["limits"][key] = json!({"min":0,"max":limits["side"],"step":2});
+        w["limits"][key] = json!({"min":0,"max":MAX_RESOLUTION,"step":2});
     }
     if w["operation"] != "extend_video" {
         defaults["duration"] = limits["seconds"].clone();
@@ -76,32 +77,17 @@ pub fn tracked_fill(t: &mut Template) -> Result<()> {
     Ok(())
 }
 
-/// Both axes are even for video encoding. Allow the rounding of the
-/// dependent dimension, but never allow a stretched or oversized frame.
-pub(crate) fn check_size(w: &Value, v: &Value, source: Option<(u64, u64)>) -> Result<()> {
+/// Allow rounding the linked dimension to an even number for video encoding.
+pub(crate) fn check_size(v: &Value, source: Option<(u64, u64)>) -> Result<()> {
     let x = v["edit_width"].as_u64().unwrap_or(0);
     let y = v["edit_height"].as_u64().unwrap_or(0);
-    let limits = &w["edit_video"];
-    let side = limits["side"].as_u64().unwrap();
-    let short = limits["short_side"].as_u64().unwrap_or(side);
-    if x.min(y) < 2
-        || x.max(y) > side
-        || x.min(y) > short
-        || !x.is_multiple_of(2)
-        || !y.is_multiple_of(2)
-    {
-        return Err(Error::invalid(
-            "Choose even dimensions within the video size limit.",
-        ));
+    if x.min(y) < 2 || !x.is_multiple_of(2) || !y.is_multiple_of(2) {
+        return Err(Error::invalid("Use even numbers for the width and height."));
     }
-    if let Some((a, b)) = source {
-        let scale = (side as f64 / a.max(b) as f64).min(short as f64 / a.min(b) as f64);
-        let max = |n| (n as f64 * scale + 1e-6).floor() as u64;
-        if x > max(a) || y > max(b) || (x * b).abs_diff(y * a) >= 2 * a.max(b) {
-            return Err(Error::invalid(
-                "Keep the original video proportions and stay within the size limit.",
-            ));
-        }
+    if let Some((a, b)) = source
+        && (x * b).abs_diff(y * a) >= 2 * a.max(b)
+    {
+        return Err(Error::invalid("Keep the original video proportions."));
     }
     Ok(())
 }
@@ -182,7 +168,6 @@ pub fn bind_edit(g: &mut Value, t: &Template, v: &Value) -> Result<()> {
         g[&crop] = json!({"class_type":"VideoTemporalCrop","inputs":{"video":[trim,0],"start_frame":0,"length":limits["frames"]}});
     }
 
-    let side = limits["side"].as_i64().unwrap();
     let resize = t.spec["video_input"]["source_resize"].as_str();
     let source = json!([components, 0]);
     // Restoration workflows already pad to the model grid and crop after decoding.
@@ -192,12 +177,6 @@ pub fn bind_edit(g: &mut Value, t: &Template, v: &Value) -> Result<()> {
     if !custom {
         g["edit_source"] = json!({"class_type":"GetImageSize","inputs":{"image":source}});
     }
-    let clamp = if v["edit_size"] == "original" {
-        "1,"
-    } else {
-        ""
-    };
-    let ratio = format!("min({clamp}{side}/a,{side}/b)");
     let grid = resize
         .and_then(|id| g[id]["inputs"]["resolution_steps"].as_i64())
         .unwrap_or(32);
@@ -210,7 +189,7 @@ pub fn bind_edit(g: &mut Value, t: &Template, v: &Value) -> Result<()> {
             return (json!(n), json!(aligned));
         }
         g[&key] = json!({"class_type":"ComfyMathExpression","inputs":{
-            "expression":format!("max(2,2*floor(({variable}*{ratio}+0.000001)/2))"),
+            "expression":format!("max(2,2*floor({variable}/2))"),
             "values.a":["edit_source",0],"values.b":["edit_source",1]
         }});
         if resize.is_some() {
