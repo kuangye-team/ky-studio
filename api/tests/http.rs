@@ -2030,6 +2030,58 @@ async fn plugin_inventory_distinguishes_gguf_forks_in_the_same_checkout_folder()
 }
 
 #[tokio::test]
+async fn plugin_inventory_uses_remote_declarations_for_unversioned_packs() {
+    let backend = Server::start(
+        Router::new()
+            .route("/v2/manager/version", get(|| async { "V4.5" }))
+            .route(
+                "/studio-manager/instance",
+                get(|uri: axum::http::Uri| async move {
+                    assert_eq!(uri.query(), Some("include=plugin_versions"));
+                    Json(json!({"manager":{"network_mode":"public"}, "plugin_versions":{
+                        "comfyui-studio-manager":"1.0.3", "renamed":"26.12.09",
+                        "extra":"0.1", "web_only":"v2.0", "unused":"3.0"
+                    }}))
+                }),
+            )
+            .route(
+                "/v2/customnode/installed",
+                get(|| async {
+                    Json(json!({
+                        "ComfyUI-Studio-Manager":{"enabled":true,"ver":"unknown","invalid_installation":true},
+                        "Renamed":{"enabled":true,"ver":"unknown","cnr_id":"comfyui-gguf-reboot"},
+                        "Extra":{"enabled":true,"ver":"1.2"}
+                    }))
+                }),
+            )
+            .route(
+                "/extensions",
+                get(|| async { Json(json!(["/extensions/Web_Only/index.js"])) }),
+            ),
+    )
+    .await;
+    let studio = Studio::new(&backend.url).await;
+    let cookie = studio.setup().await;
+    let data = body(
+        studio
+            .call(&cookie, Method::GET, "/api/instances/default/plugins", None)
+            .await,
+    )
+    .await;
+    let plugins = data["plugins"].as_array().unwrap();
+    assert_eq!(plugins.len(), 5);
+    for (name, version) in [
+        ("ComfyUI-Studio-Manager", "1.0.3"),
+        ("comfyui-gguf-reboot", "26.12.09"),
+        ("Extra", "1.2"),
+        ("Web_Only", "2.0"),
+    ] {
+        let plugin = plugins.iter().find(|v| v["name"] == name).unwrap();
+        assert_eq!(plugin["version"], version);
+    }
+}
+
+#[tokio::test]
 async fn plugin_inventory_and_runtime_arguments_work_with_only_an_instance_url() {
     let backend = Server::start(
         Router::new()

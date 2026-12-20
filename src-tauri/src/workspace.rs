@@ -182,4 +182,9 @@ pub fn shutdown(app: &AppHandle) {
 }
 
 #[cfg(test)]
+pub(crate) fn desktop_resources() -> PathBuf {
+    PathBuf::from(env!("KY_STUDIO_DESKTOP_RESOURCES"))
+}
+
+#[cfg(test)]
 mod tests;

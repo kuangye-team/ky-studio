@@ -60,8 +60,8 @@
         "speech/worker.py"
       ],
       "archive_urls": [
-        "https://github.com/kuangye-team/ComfyUI-Studio-Manager/releases/download/v1.0.4/dist.tar.gz",
-        "https://cdn.kuangye.team/github/kuangye-team/ComfyUI-Studio-Manager/releases/download/v1.0.4/dist.tar.gz"
+        "https://github.com/kuangye-team/ComfyUI-Studio-Manager/releases/download/v1.0.5/dist.tar.gz",
+        "https://cdn.kuangye.team/github/kuangye-team/ComfyUI-Studio-Manager/releases/download/v1.0.5/dist.tar.gz"
       ]
     }
   ],

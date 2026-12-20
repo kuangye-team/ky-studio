@@ -356,11 +356,9 @@
       ]
     }
   },
-  "5840": {
-    "class_type": "LTXVAddGeneratedKeyframes",
+  "refine_mask": {
+    "class_type": "LTXVCropGuides",
     "inputs": {
-      "interval_frames": 24,
-      "frame_indices": "",
       "positive": [
         "5838",
         0
@@ -369,13 +367,32 @@
         "5838",
         1
       ],
+      "latent": [
+        "5831",
+        0
+      ]
+    }
+  },
+  "5840": {
+    "class_type": "LTXVAddGeneratedKeyframes",
+    "inputs": {
+      "interval_frames": 24,
+      "frame_indices": "",
+      "positive": [
+        "refine_mask",
+        0
+      ],
+      "negative": [
+        "refine_mask",
+        1
+      ],
       "vae": [
         "5741",
         0
       ],
       "latent": [
-        "5831",
-        0
+        "refine_mask",
+        2
       ],
       "keyframes": [
         "5839",

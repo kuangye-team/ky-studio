@@ -208,15 +208,43 @@ if [ -n "$root" ]; then
 fi
 # Noninteractive SSH may expose a bare system Python ahead of ComfyUI's Conda
 # environment. Check module availability without importing torch or reading stdin.
+usable_python() {
+    "$1" -I -c 'from importlib.util import find_spec
+raise SystemExit(not (find_spec("pip") and find_spec("torch")))' </dev/null >/dev/null 2>&1
+}
+# Conda records named environments even when SSH does not activate them.
+# Use a separate descriptor so the selected interpreter inherits the request on stdin.
+registry="$HOME/.conda/environments.txt"
+conda_python=
+if [ -f "$registry" ] && [ -r "$registry" ]; then
+    processes=
+    if [ -d "$root" ]; then
+        for process in /proc/[0-9]*; do
+            if [ "$process/cwd" -ef "$root" ]; then processes="$processes $process"; fi
+        done
+    fi
+    while IFS= read -r prefix <&3 || [ -n "$prefix" ]; do
+        case "$prefix" in /*) ;; *) continue ;; esac
+        candidate="$prefix/bin/python"
+        [ -x "$candidate" ] || continue
+        # Prefer a registered interpreter already running from this installation.
+        for process in $processes; do
+            if [ "$process/exe" -ef "$candidate" ] && usable_python "$candidate"; then
+                exec "$candidate" "$@" 3<&-
+            fi
+        done
+        if [ -z "$conda_python" ] && usable_python "$candidate"; then
+            conda_python=$candidate
+        fi
+    done 3< "$registry"
+fi
 fallback=
 for python in "$(command -v python3)" "$HOME/miniconda3/bin/python" "$HOME/anaconda3/bin/python" /opt/conda/bin/python "$(command -v python)"; do
     [ -x "$python" ] || continue
     if [ -z "$fallback" ]; then fallback=$python; fi
-    if "$python" -I -c 'from importlib.util import find_spec
-raise SystemExit(not (find_spec("pip") and find_spec("torch")))' </dev/null >/dev/null 2>&1; then
-        exec "$python" "$@"
-    fi
+    if usable_python "$python"; then exec "$python" "$@"; fi
 done
+if [ -n "$conda_python" ]; then exec "$conda_python" "$@"; fi
 # A fresh installation may not have either package yet.
 exec "${fallback:-python}" "$@"
 "#;
@@ -307,6 +335,53 @@ mod tests {
         for arg in ["IdentitiesOnly=yes", "IdentityAgent=none", "BatchMode=yes"] {
             assert!(cmd.as_std().get_args().any(|a| a == arg));
         }
+    }
+
+    #[test]
+    fn ssh_python_finds_registered_conda_env_and_preserves_input() {
+        let tmp = tempfile::tempdir().unwrap();
+        let home = tmp.path();
+        let profile: Profile = serde_json::from_value(serde_json::json!({
+            "kind": "remote", "name": "test", "url": "http://localhost:8180",
+            "directory": home.join("ComfyUI"), "setup": {"venv": false}
+        }))
+        .unwrap();
+        let executable = |path: &Path, body: &str| {
+            std::fs::create_dir_all(path.parent().unwrap()).unwrap();
+            std::fs::write(path, format!("#!/bin/sh\n{body}")).unwrap();
+            std::fs::set_permissions(path, std::fs::Permissions::from_mode(0o700)).unwrap();
+        };
+        executable(&home.join("python3"), "exit 1");
+        executable(&home.join("conda/bin/python"), "exit 1");
+        let env = home.join("conda/envs/custom name");
+        executable(
+            &env.join("bin/python"),
+            r#"if [ "$1" = "-I" ]; then exit 0; fi
+read -r line
+printf '%s:%s:%s' "$0" "$1" "$line""#,
+        );
+        std::fs::create_dir(home.join(".conda")).unwrap();
+        std::fs::write(
+            home.join(".conda/environments.txt"),
+            format!("{0}/missing\n{0}/conda\n{1}", home.display(), env.display()),
+        )
+        .unwrap();
+        let args = python(&profile, &["run"]);
+        let mut child = std::process::Command::new("/bin/sh")
+            .args(&args[1..])
+            .env("HOME", home)
+            .env("PATH", home)
+            .stdin(Stdio::piped())
+            .stdout(Stdio::piped())
+            .spawn()
+            .unwrap();
+        std::io::Write::write_all(&mut child.stdin.take().unwrap(), b"request\n").unwrap();
+        let out = child.wait_with_output().unwrap();
+        assert!(out.status.success());
+        assert_eq!(
+            out.stdout,
+            format!("{}/bin/python:run:request", env.display()).as_bytes()
+        );
     }
 
     #[test]

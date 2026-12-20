@@ -1406,6 +1406,12 @@ fn ltx_render_options_select_only_the_stages_and_models_they_use() {
             );
             if suffix.starts_with("-dfr") {
                 assert_eq!(graph["5918"]["inputs"]["value"], 7);
+                if mode == "t2v" {
+                    // Upsampling drops the mask. Without it, nonzero frames look occupied.
+                    assert_eq!(graph["refine_mask"]["class_type"], "LTXVCropGuides");
+                    assert_eq!(graph["refine_mask"]["inputs"]["latent"], json!(["5831", 0]));
+                    assert_eq!(graph["5840"]["inputs"]["latent"], json!(["refine_mask", 2]));
+                }
                 let (fps_source, samples) = if fps == 48 {
                     ("5886", "5884")
                 } else {

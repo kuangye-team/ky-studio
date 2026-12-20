@@ -2,10 +2,6 @@ use super::*;
 use reqwest::{Client, redirect::Policy};
 use serde_json::{Value, json};
 
-fn desktop_resources() -> PathBuf {
-    PathBuf::from(env!("KY_STUDIO_DESKTOP_RESOURCES"))
-}
-
 #[test]
 fn desktop_resources_are_packed() {
     assert!(desktop_resources().join("resources.pak").is_file());

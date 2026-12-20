@@ -103,15 +103,22 @@ pub(super) async fn verified_bin(state: &AppState) -> Option<PathBuf> {
     Some(dir)
 }
 
-fn build() -> Option<(&'static str, &'static Build)> {
-    let platform = match (std::env::consts::OS, std::env::consts::ARCH) {
+fn platform(os: &str, arch: &str, has_loader: impl Fn(&str) -> bool) -> Option<&'static str> {
+    Some(match (os, arch) {
         ("macos", "aarch64") => "darwin-arm64",
         ("macos", "x86_64") => "darwin-x64",
         ("windows", "x86_64" | "aarch64") => "win32-x64",
-        ("linux", "x86_64") if cfg!(target_env = "gnu") => "linux-x64",
-        ("linux", "aarch64") if cfg!(target_env = "gnu") => "linux-arm64",
+        // Studio ships as a musl binary. Check the host for the tools' ELF interpreter.
+        ("linux", "x86_64") if has_loader("/lib64/ld-linux-x86-64.so.2") => "linux-x64",
+        ("linux", "aarch64") if has_loader("/lib/ld-linux-aarch64.so.1") => "linux-arm64",
         _ => return None,
-    };
+    })
+}
+
+fn build() -> Option<(&'static str, &'static Build)> {
+    let platform = platform(std::env::consts::OS, std::env::consts::ARCH, |loader| {
+        Path::new(loader).is_file()
+    })?;
     MANIFEST.builds.get(platform).map(|build| (platform, build))
 }
 
@@ -397,6 +404,18 @@ mod tests {
     use super::*;
     use axum::{Router, routing::get};
     use flate2::{Compression, write::GzEncoder};
+
+    #[test]
+    fn linux_downloads_depend_on_the_host_loader() {
+        for (arch, loader, key) in [
+            ("x86_64", "/lib64/ld-linux-x86-64.so.2", "linux-x64"),
+            ("aarch64", "/lib/ld-linux-aarch64.so.1", "linux-arm64"),
+        ] {
+            assert_eq!(platform("linux", arch, |path| path == loader), Some(key));
+            assert!(MANIFEST.builds.contains_key(key));
+            assert_eq!(platform("linux", arch, |_| false), None);
+        }
+    }
 
     #[test]
     fn manual_sources_are_exclusive_and_auto_checks_all_four() {

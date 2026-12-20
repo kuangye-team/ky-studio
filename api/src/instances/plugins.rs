@@ -19,6 +19,7 @@ use serde_json::json;
 use std::process::Stdio;
 use tokio::{io::AsyncWriteExt, process::Command};
 
+const INVENTORY: &str = "studio-manager/instance?include=plugin_versions";
 const MANAGER: &str = "comfyui-manager";
 
 async fn files(
@@ -202,7 +203,7 @@ struct Manager {
     version: Option<(u32, u32)>,
     release: String,
     packs: Value,
-    policy: Value,
+    instance: Value,
 }
 
 impl Manager {
@@ -215,7 +216,7 @@ impl Manager {
         let path = format!("{prefix}customnode/installed");
         let (packs, instance) = tokio::join!(e.read(&path), async {
             if prefix == "v2/" {
-                e.read("studio-manager/instance").await
+                e.read(INVENTORY).await
             } else {
                 None
             }
@@ -224,7 +225,7 @@ impl Manager {
             version: (prefix == "v2/").then_some(api),
             release,
             packs: packs.unwrap_or_default(),
-            policy: instance.unwrap_or_default()["manager"].take(),
+            instance: instance.unwrap_or_default(),
         })
     }
 
@@ -244,10 +245,10 @@ impl Manager {
             return Some("Online reinstallation requires ComfyUI-Manager 4.5 or later.");
         }
         // Use the live policy when possible. Startup preferences may still await a restart.
-        let policy = if self.policy.is_null() {
+        let policy = if self.instance["manager"].is_null() {
             &disk["manager"]
         } else {
-            &self.policy
+            &self.instance["manager"]
         };
         match json_str(&policy["network_mode"]) {
             "public" | "personal_cloud" => (),
@@ -354,6 +355,15 @@ async fn online_change(e: &Engine, registry: &str, version: &str, kind: &str) ->
         .map_err(|_| unconfirmed())?
 }
 
+fn plugin_key(id: &str) -> String {
+    let normalized = id.replace('_', "-");
+    if COMFY.plugins.iter().any(|p| p.id == normalized) {
+        normalized
+    } else {
+        id.to_owned()
+    }
+}
+
 async fn loaded_modules(e: &Engine) -> std::collections::BTreeMap<String, String> {
     // Check representative nodes for plugins without web extensions. A full
     // object_info request would also evaluate every unrelated node's inputs.
@@ -411,20 +421,21 @@ async fn inspect(e: &Engine) -> Result<(Value, Option<Value>)> {
     let mut other = std::collections::BTreeMap::new();
     let mut manager = manager.unwrap_or_default();
     if stats.is_some() && manager.version.is_none() {
-        manager.policy = e.studio_info().await["manager"].clone();
+        manager.instance = e.read(INVENTORY).await.unwrap_or_default();
     }
     states["network"] = json!({
-        "current": manager.policy["network_mode"],
+        "current": manager.instance["manager"]["network_mode"],
         "saved": disk["manager"]["network_mode"],
         "editable": disk["can_edit_network"] == true,
-        "running": stats.is_some() || manager.policy.is_object(),
+        "running": stats.is_some() || manager.instance["manager"].is_object(),
     });
-    if manager.policy.is_object() {
+    if manager.instance["manager"].is_object() {
         loaded.insert(
             "comfyui-studio-manager".into(),
             "ComfyUI-Studio-Manager".into(),
         );
     }
+    let declared = &manager.instance["plugin_versions"];
     let mut versions = std::collections::BTreeMap::new();
     for (name, pack) in object(&manager.packs) {
         let Some(active) = pack["enabled"].as_bool() else {
@@ -461,13 +472,10 @@ async fn inspect(e: &Engine) -> Result<(Value, Option<Value>)> {
         if !active && other.contains_key(&id) {
             continue;
         }
-        let normalized = id.replace('_', "-");
-        let key = if COMFY.plugins.iter().any(|p| p.id == normalized) {
-            normalized
-        } else {
-            id.clone()
-        };
-        versions.insert(key, release_version(json_str(&pack["ver"])));
+        let key = plugin_key(&id);
+        let version = release_version(json_str(&pack["ver"]))
+            .or_else(|| release_version(json_str(&declared[&module])));
+        versions.insert(key, version);
         other.insert(
             id,
             (
@@ -489,7 +497,11 @@ async fn inspect(e: &Engine) -> Result<(Value, Option<Value>)> {
             ),
         );
     }
-    for name in loaded.into_values() {
+    for (module, name) in loaded {
+        if let Some(version) = release_version(json_str(&declared[&module])) {
+            let key = plugin_key(&name.to_lowercase());
+            versions.entry(key).or_default().get_or_insert(version);
+        }
         other.insert(name.to_lowercase(), (name, "enabled"));
     }
     if let Some(release) = release_version(&manager.release) {
@@ -800,7 +812,7 @@ mod tests {
             version: Some((4, 2)),
             release: String::new(),
             packs: json!({"comfyui-gguf-reboot": {"enabled":true}}),
-            policy: Value::Null,
+            instance: Value::Null,
         };
         let disk = json!({"manager":{"network_mode":"public","security_level":"normal"}});
         let registry = Some("comfyui-gguf-reboot");
@@ -818,9 +830,10 @@ mod tests {
         manager.version = Some((4, 5));
         assert!(manager.online_limit(registry, true, &disk).is_none());
         assert!(manager.online_limit(registry, true, &Value::Null).is_some());
-        manager.policy = json!({"network_mode":"personal_cloud","security_level":"strong"});
+        manager.instance =
+            json!({"manager":{"network_mode":"personal_cloud","security_level":"strong"}});
         assert!(manager.online_limit(registry, false, &disk).is_some());
-        manager.policy["security_level"] = "normal".into();
+        manager.instance["manager"]["security_level"] = "normal".into();
         manager.packs["comfyui-gguf-reboot"]["enabled"] = false.into();
         assert!(manager.online_limit(registry, true, &disk).is_some());
         manager.packs["other"] = json!({"enabled":true,"cnr_id":"comfyui-gguf-reboot"});

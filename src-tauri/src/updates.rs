@@ -463,6 +463,7 @@ mod tests {
             let data = tempfile::tempdir().unwrap();
             let state = studio_api::AppState::open(studio_api::Config {
                 data_dir: data.path().into(),
+                resource_dir: crate::workspace::desktop_resources().join("resources.pak"),
                 latest_json_urls: sources
                     .iter()
                     .map(|name| format!("http://{address}/{name}").parse().unwrap())
